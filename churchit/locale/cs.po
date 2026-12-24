@@ -558,6 +558,10 @@ msgstr "- <b>Jméno kontaktu pro případ nouze</b> a <b>Telefon kontaktu pro p�
 msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and time the request stays on the prayer lists. Leave it blank to keep the request until its status changes."
 msgstr "- <b>Datum ukončení</b> (v části Zveřejnění a platnost): poslední datum a čas, do kdy prosba zůstává na modlitebních seznamech. Nechte prázdné, aby prosba zůstala, dokud se nezmění její stav."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Federal Income Tax</b> goes on line 3."
+msgstr "- <b>Federální daň z příjmu</b> patří na řádek 3."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Finances manual</b>: Suggest Type."
 msgstr "- <b>Příručka Finance</b>: Navrhnout typ."
@@ -685,6 +689,10 @@ msgstr "- <b>Skrýt v adresáři a zpravodaji</b> vynechá osobu z tištěného 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Hide me from the member directory</b> leaves them out of the member directory, the printed Church Directory and the bulletin's birthdays and anniversaries."
 msgstr "- <b>Skrýt mě v adresáři členů</b> je vynechá z adresáře členů, z tištěného adresáře sboru a z narozenin a výročí ve zpravodaji."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Housing.</b> The church has to approve the housing allowance before the payday. An allowance that's approved later is taxed like other pay, and the pay run says so. The pastor reports the part that they didn't spend on their home."
+msgstr "- <b>Bydlení.</b> Sbor musí příspěvek na bydlení schválit před dnem výplaty. Příspěvek schválený později se daní jako ostatní mzda a výplatní listina to uvádí. Kazatel ve svém daňovém přiznání vykáže část, kterou za svůj domov neutratil."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>I prayed</b>: a member taps it after praying for a request. The button then shows <b>You prayed</b> for the rest of the day. On the request's own page, the member can add a short note with the prayer."
@@ -975,6 +983,10 @@ msgstr "- <b>Čísla stran</b>: očísluje každou stranu kromě obálky."
 msgid "- <b>Page parents</b> (the bell): sends a short message to each Adult of the child's household. Adults who said yes to texts for Child Safety get a text, and the others get an email. An Adult named in a Pickup Restriction for the child gets nothing. The station then shows the names of the parents it reached. If it shows <b>No parent reached</b>, send a runner to find them. You can page a child's parents once every 2 minutes."
 msgstr "- <b>Vyvolat rodiče</b> (zvonek): pošle krátkou zprávu každému Dospělému z domácnosti dítěte. Dospělý, který souhlasil s SMS pro Bezpečnost dětí, dostane SMS, ostatní dostanou e-mail. Dospělý, kterého uvádí Zákaz vyzvednutí u dítěte, nedostane nic. Stanoviště ukáže jména rodičů, které zpráva zasáhla. Když ukáže <b>Žádný rodič nezastižen</b>, pošlete poslíčka, aby je našel. Rodiče jednoho dítěte můžete vyvolat jednou za 2 minuty."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Parsonage.</b> If the pastor lives in the church's house, add a row <b>Parsonage Value</b> with what the rent would be. It's printed on the pay slip and changes no amount."
+msgstr "- <b>Byt pro kazatele.</b> Bydlí-li kazatel v domě patřícím sboru, přidejte řádek <b>Parsonage Value</b> s částkou, jaké by bylo nájemné. Vytiskne se na výplatní pásce a žádnou částku nemění."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Payment</b>: the Email Template <b>Sign-Up Payment Due</b> holds the text of the email with the Pay now link."
 msgstr "- <b>Platba</b>: šablona e-mailu <b>Sign-Up Payment Due</b> obsahuje text e-mailu s odkazem Zaplatit nyní."
@@ -1095,6 +1107,10 @@ msgstr "- <b>QZ Tray</b>: tichý tisk na každou tiskárnu, kterou počítač st
 msgid "- <b>Question</b>: the question as people read it, such as T-shirt size."
 msgstr "- <b>Otázka</b>: otázka tak, jak ji lidé čtou, například velikost trička."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Rare cases.</b> Tick <b>Religious Order, Form 4029, Visa or Overseas Work</b> if it fits. You then type this worker's tax yourself."
+msgstr "- <b>Vzácné případy.</b> Zaškrtněte <b>Řeholní řád, Form 4029, vízum nebo práce v zahraničí</b>, pokud to odpovídá. Daň tohoto pracovníka pak vyplňujete sami."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Raven AI</b>: keep it off (see <a href=\"/desk/manual%3A-communications\">Staff Chat</a> in the Communications manual)."
 msgstr "- <b>Raven AI</b>: nechte ji vypnutou (viz <a href=\"/desk/manual%3A-communications\">Chat pracovníků</a> v příručce Komunikace)."
@@ -1130,6 +1146,10 @@ msgstr "- <b>Vyžaduje schválení</b>: člen, který klikne na <b>Připojit se<
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- <b>Requires Approval</b>: tick this when someone must approve each booking. Without it, every booking is approved at once."
 msgstr "- <b>Vyžaduje schválení</b>: zaškrtněte, když musí někdo schválit každou rezervaci. Bez tohoto zaškrtnutí je každá rezervace schválena hned."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
+msgstr "- <b>Penze.</b> To, co si kazatel spoří v plánu 403(b), je řádek v pravidelné mzdě, s plánem v poli <b>Komu zaplatit</b>."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Role</b>: what a login may see and do, such as Church Staff or Church Finance. A <b>Role Profile</b> is a set of roles for one job (see <a href=\"/desk/manual%3A-people\">Logins</a> in the People manual)."
@@ -1227,6 +1247,10 @@ msgstr "- <b>Chytrý seznam</b>: lidé z uloženého seznamu lidí nebo uložen�
 msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back by itself."
 msgstr "- <b>Odložit</b>: skryje kartu do určitého data, zpočátku na 7 dní. Sama se vrátí."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
+msgstr "- <b>Social Security.</b> Sbor duchovnímu nesráží Social Security ani Medicare. Kazatelé je platí se svým daňovým přiznáním, pokud nemají schválený Form 4361. Mnozí žádají o dodatečnou srážku, aby to pokryli."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
 msgstr "- <b>Stát/kraj</b> u adresy ve Spojených státech, Kanadě nebo Austrálii: vyberte jej ze seznamu, nebo napište jeho kód. Churchit uloží celý název, takže IL se změní na Illinois, a odmítne stát, který daná země nemá. Adresy v jiných zemích přijímají libovolný text."
@@ -1282,6 +1306,10 @@ msgstr "- <b>Zapsat účast</b>: zaškrtněte všechny, kdo přišli, a kliknět
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Tax ID Ending</b> holds the last four digits only. Keep the full number on the signed paper."
 msgstr "- <b>Konec daňového čísla</b> uchovává jen poslední čtyři číslice. Celé číslo si nechte na podepsaném papíru."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Taxable Pay</b> goes on line 2 of the form. It leaves out the approved housing and what is withheld before tax."
+msgstr "- <b>Zdanitelná mzda</b> patří na řádek 2 formuláře. Nezahrnuje schválené bydlení ani to, co se sráží před zdaněním."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Team Notes</b> are only for the people who serve. They see them on the <b>Serving</b> page of the member portal, and the bulletin never prints them."
@@ -1537,6 +1565,10 @@ msgid "- A child with an active Pickup Restriction gets no login either way. Som
 msgstr "- Dítě s aktivním zákazem vyzvednutí nedostane přihlášení ani jedním způsobem. Kdo se přihlásí s e-mailem dítěte, dostane vlastní záznam Návštěvníka, a Návštěvníka s <b>Uživatelem portálu</b> nemůžete s dítětem sloučit, dokud zákaz neskončí."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A church that pays only pastors, withholds nothing and never filed Form 941 doesn't have to file it."
+msgstr "- Sbor, který platí jen kazatele, nic nesráží a nikdy nepodal Form 941, ho podávat nemusí."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- A comment on a pay record can @mention only people who can open that record."
 msgstr "- V komentáři u mzdového záznamu lze @zmínit jen lidi, kteří mohou tento záznam otevřít."
 
@@ -1575,6 +1607,10 @@ msgstr "- Úloha v týmu služby nebo skupina může vyžadovat některé typy p
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
 msgstr "- Dar, který není v penězích, ukazuje místo částky svůj popis a celkový součet počítá jen peníze."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A pastor who also does ordinary work for the church, for less than half of their time, is treated as a minister for all of it."
+msgstr "- Kazatel, který pro sbor dělá i běžnou práci, a to méně než polovinu svého času, je po celou dobu považován za duchovního."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
@@ -1688,6 +1724,10 @@ msgstr "- Dospělý uvedený v aktivním Zákazu vyzvednutí pro některé dít�
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Aplikace, která se sama zaregistruje, dostane tyto tři role jako své Allowed Roles. Aplikace, kterou přidáte ručně v OAuth Client, si ponechá role, které jí dáte. Starší aplikace mohou dovolit přihlášení každému uživateli pracovní plochy: panel AI Access je vypisuje. Pokud je jedna z nich aplikace AI, nastavte její Allowed Roles na Správce sboru, Systémový správce a Uživatel AI sboru."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- An approved Form 4361 changes nothing on the church's side, only on the pastor's own tax return."
+msgstr "- Schválený Form 4361 na straně sboru nic nemění, jen kazatelovo vlastní daňové přiznání."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- An email or phone number can be on only one person, so the same person isn't entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same."
 msgstr "- E-mail nebo telefonní číslo může patřit jen jedné osobě, aby tatáž osoba nebyla zadána dvakrát. Churchit porovnává telefonní čísla bez ohledu na způsob zápisu: (202) 555-0147 a 202.555.0147 jsou totéž."
@@ -1779,6 +1819,10 @@ msgstr "- Churchit vytvoří první výskyty chvíli po uložení šablony. Kaž
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
 msgstr "- Churchit odmítne komentář, který @zmiňuje uživatele, jenž případ nemůže otevřít."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit reminds Church Payroll Editors by email and by the bell, five days before the due date. If the date passes and nothing is recorded, it also tells Church Finance and Church Managers. The reminders hold no names and no amounts."
+msgstr "- Churchit připomíná editorům mezd sboru e-mailem a zvonkem pět dní před splatností. Když datum uplyne a nic není zaznamenáno, dá vědět i rolím Finance sboru a Správce sboru. Připomínky neobsahují jména ani částky."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -1980,6 +2024,10 @@ msgstr "- Pokud někdo sdílí svůj e-mail, telefon nebo adresu, ale vlastní n
 msgid "- If the caregiver has a desk login, the request goes on their To Do list with its due date, and they get an email. Choose a new caregiver and the request moves to that person's list. Once you resolve or close it, it leaves the list."
 msgstr "- Když má pečovatel přihlášení do pracovní plochy, žádost se objeví v jeho seznamu úkolů s datem termínu a dostane e-mail. Když zvolíte nového pečovatele, žádost se přesune do seznamu této osoby. Když ji vyřešíte nebo uzavřete, ze seznamu zmizí."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Pokud sbor platí jen kazatele, zaškrtněte políčko na řádku 4, protože žádná část mzdy nepodléhá Social Security ani Medicare."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
 msgstr "- Přidejte datum do <b>Vynechaných dat</b>, když se setkání v ten den nekoná. Když smažete výskyt, jeho rezervace místností se smažou a jeho datum se přidá do Vynechaných dat, takže se znovu nevytvoří."
@@ -2171,6 +2219,10 @@ msgstr "- Otevřete řádek, abyste viděli jeho <b>Poznámky</b> v části <b>V
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Churchit Features."
 msgstr "- Jiné sbory mohou lidi sboru stále číst ve sdíleném adresáři lidí. Abyste to zastavili, zaškrtněte v Modulech sboru Lidé a rodiny jen pro svůj sbor."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Pastors go on new hire reports, like other workers."
+msgstr "- Kazatelé se do hlášení o nástupu nových pracovníků uvádějí stejně jako ostatní pracovníci."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- PayPal Settings holds one PayPal account for the whole site. With Stripe, each church can have its own account: add one Stripe Settings record for each account."
@@ -2941,6 +2993,10 @@ msgstr "1. Klikněte vedle pole na <b>Navrhnout pomocí AI</b>.<br>2. V poli <b>
 msgid "1. Click <b>Verify Pickup</b> at the top of the Check-In Station."
 msgstr "1. Nahoře na Stanovišti check-inu klikněte na <b>Ověřit vyzvednutí</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Find your state in the table below. Many states ask for no tax from a pastor. If yours doesn't, and the pastor doesn't want it, tick <b>No State Tax Withheld</b> in the tax answers."
+msgstr "1. Najděte svůj stát v tabulce níže. Mnoho států po kazateli žádnou daň nechce. Pokud ji nechce ani váš a kazatel ji nechce, zaškrtněte v daňových odpovědích <b>Daň státu se nesráží</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Get a separate phone number for giving from your text provider, such as Twilio. Don't use the number that sends your Church Emails, because the reply goes to every text that comes in."
 msgstr "1. Získejte od svého poskytovatele SMS, například Twilio, samostatné telefonní číslo pro dary. Nepoužívejte číslo, které odesílá vaše E-maily sboru, protože odpověď půjde na každou příchozí SMS."
@@ -3153,6 +3209,10 @@ msgstr "1. Otevřete <b>Nastavení webových stránek</b> a klikněte na kartu <
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Otevřete <b>Pracovníci</b> a klikněte na <b>Přidat Pracovník</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
+msgstr "1. Otevřete <b>Pracovníci</b> a klikněte na <b>Přidat Pracovník</b>. Jméno a adresu vyplníte tak, že v poli <b>Zkopírovat z osoby</b> vyberete osobu."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Open AI Settings."
 msgstr "1. Otevřete Nastavení AI sboru."
@@ -3176,6 +3236,10 @@ msgstr "1. Otevřete zobrazení Sestava lidí. Otevře se se Stavem Aktivní: ne
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Otevřete Osobu nebo Misionáře a přidejte řádek do <b>Dopisy sboru</b>. Řádek začíná dnešním datem."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
+msgstr "1. Otevřete svého zaměstnavatele a nastavte <b>Částky daní</b> na <b>Vypočítat</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Pick the <b>Child</b>.<br>2. Pick the <b>Restricted Person</b>, or type their name in <b>Restricted Name</b> when they have no Person record.<br>3. In <b>What the Volunteer Sees</b>, write what the check-in volunteer must know, such as how to recognize the person and whom to call.<br>4. Set <b>Valid Until</b> to the last day, or leave it empty.<br>5. Write the <b>Reason</b> and attach the <b>Court Order</b> as a private file."
@@ -3227,6 +3291,10 @@ msgstr "2. Systémový správce zaškrtne <b>Enable MCP</b> na záložce AI Agen
 msgid "2. Add these fields, with each <b>Column Header</b> set to the name here: Id, Family Id (the Primary Family Id field), Family Name, Family Role (the Age Classification field), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code and Home Address Country. Id, Family Id and First Name are required."
 msgstr "2. Přidejte tato pole a u každého nastavte <b>Záhlaví sloupce</b> na zde uvedený název: Id, Family Id (pole Primary Family Id), Family Name, Family Role (pole Age Classification), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code a Home Address Country. Id, Family Id a First Name jsou povinná."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Ask the worker to fill in the state's form, and keep the signed paper."
+msgstr "2. Požádejte pracovníka, aby vyplnil formulář státu, a podepsaný papír si uschovejte."
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "2. Attach the letter in <b>File</b>, or click the pencil icon at the end of the row and type or paste the text in <b>Content</b>."
 msgstr "2. Přiložte dopis do pole <b>Soubor</b>, nebo klikněte na ikonu tužky na konci řádku a napište či vložte text do pole <b>Obsah</b>."
@@ -3251,6 +3319,10 @@ msgstr "2. Vyberte <b>Frekvenci opakování</b>: Denně, Týdně, Měsíčně ne
 msgid "2. Choose the <b>Event</b> where you took the collection. Today's services are at the top of the list. Churchit sets the <b>Date</b> to the day and time of that service. Even if you enter the collection days later, keep the date the gifts were received, because giving statements count each gift by this date."
 msgstr "2. Vyberte <b>Setkání</b>, na kterém jste sbírku vybrali. Dnešní bohoslužby jsou nahoře v seznamu. Churchit nastaví <b>Datum</b> na den a čas této bohoslužby. Ponechte datum dne, kdy byly dary přijaty, i když sbírku zadáváte o několik dní později: potvrzení o darech počítají každý dar podle tohoto data."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Choose the <b>US State</b>."
+msgstr "2. Vyberte <b>Stát USA</b>."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Click <b>Add a passage</b>, type the reference, such as John 3:16-18, choose a translation and click <b>Add</b>. You'll only be offered translations that are ready."
 msgstr "2. Klikněte na <b>Přidat oddíl</b>, napište odkaz na verš, například Jan 3:16-18, vyberte překlad a klikněte na <b>Přidat</b>. Nabízejí se jen překlady, které jsou připravené."
@@ -3274,6 +3346,10 @@ msgstr "2. Vyplňte <b>Účel</b> a vyberte <b>Místnost</b>. Nabízejí se jen 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Get the link: your site address followed by /give, for example https://yourchurch.org/give, or a fund's Give Link."
 msgstr "2. Získejte odkaz: adresa vašeho webu následovaná /give, například https://yourchurch.org/give, nebo Odkaz pro darování fondu."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
+msgstr "2. V poli <b>Druh pracovníka</b> vyberte <b>Kazatel nebo jiný duchovní</b>. To je někdo, kdo je ordinovaný, pověřený nebo ustanovený a koná práci duchovního. Vyplňte, kdo o tom rozhodl a kdy, například schůze starších."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
@@ -3396,6 +3472,10 @@ msgid "3. Click <b>Record Payment</b>. Type the day in <b>Paid On</b> and the <b
 msgstr "3. Klikněte na <b>Zaznamenat platbu</b>. Vyplňte den v poli <b>Zaplaceno dne</b> a <b>Číslo potvrzení</b> a znovu klikněte na <b>Zaznamenat platbu</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Click the state in the table and look for its withholding tables or its calculator. Check that they're for the year of the payday."
+msgstr "3. Klikněte na stát v tabulce a vyhledejte jeho srážkové tabulky nebo kalkulačku. Zkontrolujte, že platí pro rok dne výplaty."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Opravte <b>Jméno a příjmení podle dokladů</b>, pokud daňové dokumenty pracovníka uvádějí jiné jméno."
 
@@ -3443,9 +3523,17 @@ msgstr "3. Do pole <b>Popisek</b> napište název, který se má zobrazit v nab�
 msgid "3. In <b>Purpose</b>, choose what the message is about, such as Church News or Pastoral Care. Only people who allow that purpose get it (see Consent). A new Church Email starts with Church News, and one started from a Group has Group Messages."
 msgstr "3. V poli <b>Účel</b> vyberte, o čem zpráva je, například Novinky sboru nebo Pastorační péče. Dostanou ji jen lidé, kteří tento účel povolují (viz Souhlas). Nový e-mail sboru má Novinky sboru. Zpráva zahájená ze Skupiny má Zprávy skupiny."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. In <b>Regular Pay</b>, type the amounts for each payday. For the housing allowance, type in <b>Approved On</b> the day when the church approved it."
+msgstr "3. V části <b>Pravidelná mzda</b> vyplňte částky pro každý den výplaty. U příspěvku na bydlení do pole <b>Schváleno dne</b> napište den, kdy ho sbor schválil."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "3. In the Copyright section, type the <b>Copyright</b> line as the publisher gives it. Tick <b>Public Domain</b> only when the words and the music are free of copyright."
 msgstr "3. V části Autorská práva napište řádek <b>Autorská práva</b> tak, jak ho uvádí vydavatel. Zaškrtněte <b>Volné dílo</b> jen tehdy, když jsou text i hudba bez autorských práv."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Leave <b>The Church Pays the IRS</b> at <b>Each Month</b>, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose <b>Another Way</b>. Churchit then shows no dates for the IRS."
+msgstr "3. Pole <b>Sbor platí IRS</b> nechte na <b>Každý měsíc</b>, jak to dělá většina malých sborů. Pokud vám IRS řekl platit častěji nebo jednou ročně podávat Form 944, vyberte <b>Jinak</b>. Churchit pak pro IRS nezobrazuje žádná data."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "3. Make sure the person who connects is a Church Manager or a System Manager, or has the Church AI User role. (The Flow User role is for Flow in the desk, not for outside apps.)"
@@ -3587,9 +3675,17 @@ msgstr "4. Postupujte podle seznamu <b>Co udělat teď</b>: zaplaťte pracovník
 msgid "4. For Monthly, choose <b>Repeat Monthly By</b>. With <b>Day of Month</b>, type the day, such as the 15th (if a month is too short to have that day, its last day is used). With <b>Weekday</b>, choose the week and the day, such as the <b>Second Sunday</b> or the <b>Last Friday</b>."
 msgstr "4. Pro Měsíčně vyberte <b>Opakovat měsíčně podle</b>. U <b>Dne v měsíci</b> napište den, například 15. (den po konci krátkého měsíce se přesune na jeho poslední den). U <b>Dne v týdnu</b> vyberte týden a den, například <b>Druhá neděle</b> nebo <b>Poslední pátek</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the church has ever filed Form 941, tick <b>Filed Form 941 Before</b>. Then save."
+msgstr "4. Pokud sbor někdy podal Form 941, zaškrtněte <b>Form 941 už byl podán</b>. Pak uložte."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. If the meeting was recorded, attach the audio file in the <b>Recording</b> section. Only audio files are accepted, and you can play the recording right from the form."
 msgstr "4. Pokud byla schůze nahrána, přiložte zvukový soubor v sekci <b>Nahrávka</b>. Můžete si ho přehrát přímo z formuláře. Přijímají se jen zvukové soubory."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the pastor gave you a signed Form W-4 and asks for federal tax to be withheld, tick <b>Withhold Federal Income Tax</b> and copy the answers from the form."
+msgstr "4. Pokud vám kazatel dal podepsaný Form W-4 a žádá, aby se srážela federální daň, zaškrtněte <b>Srážet federální daň z příjmu</b> a opište odpovědi z formuláře."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "4. If your tax year doesn't start on January 1, set <b>Tax Year Starts On</b>. Only the day and month count. The yearly totals on the pay slips and the quarters in the Payroll Register follow it."
@@ -3618,6 +3714,10 @@ msgstr "4. V aplikaci přidejte konektor nebo server MCP s adresou https://your-
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Prohlédněte si náhled. Opravte řádky, které nelze importovat, nebo klikněte na <b>Přeskočit řádek</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Look up the tax for one payday, with the pay that's taxed and how often you pay."
+msgstr "4. Vyhledejte daň pro jednu výplatu podle zdaňované mzdy a toho, jak často platíte."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. On each Fund that people can give to, tick <b>Allow giving to this fund</b>."
@@ -3731,9 +3831,18 @@ msgstr "5. V aplikaci napište ID klienta, tajný klíč klienta a adresu: adres
 msgid "5. Keep a tick beside each child the adult is taking, and click <b>Release</b> beside the adult. Churchit records on each child's check-in who collected them, when, and which volunteer released them."
 msgstr "5. Ponechte zaškrtnutí u každého dítěte, které dospělý odvádí, a klikněte na <b>Vydat</b> u dospělého. Churchit zaznamená u check-inu každého dítěte, kdo si ho vyzvedl, kdy a který dobrovolník ho vydal."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
+msgstr "5. Pole <b>Částky daní</b> nechte na <b>Jen zaznamenávat</b>, pokud daň vyplňujete sami. Pro sbor ve Spojených státech můžete vybrat <b>Vypočítat</b> (viz Kazatelé ve Spojených státech)."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
 msgstr "5. Přiřaďte hodnoty, které Churchit nezná, například stav připojení Attendee k hodnotě Pravidelný návštěvník, a klikněte na <b>Import</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "5. On the worker, add a row to <b>Regular Pay</b>: <b>State Tax</b> and the amount. In <b>How to Work Out the State Tax</b> on the tax answers, type how you found it, such as \"2.0% of pay, Form A-4\". The pay run shows it to whoever looks the amount up next time."
+msgstr "5. U pracovníka přidejte řádek do části <b>Pravidelná mzda</b>: <b>Daň státu</b> a částku. V poli <b>Jak vypočítat daň státu</b> v daňových odpovědích napište, jak jste ji zjistili, například „2,0 % mzdy, Form A-4“. Výplatní listina to ukáže tomu, kdo bude částku hledat příště."
 
 #. Paragraph text in the Manual: Communications Workspace
 #. Paragraph text in the Manual: Operations Workspace
@@ -3747,6 +3856,10 @@ msgstr "5. Uložte. Koncept ukazuje <b>Nevyrovnáno</b>, dokud se jeho dary nero
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. Tell the people the data was about, and your board. Say what AI read and what it did with it, as far as you know."
 msgstr "5. Řekněte to lidem, kterých se data týkala, a své radě. Řekněte, co AI přečetla a co s tím udělala, pokud to víte."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "5. Zaškrtněte <b>Daň státu se nesráží</b>, nebo přidejte daň státu."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church, so that only that church's records are sent."
@@ -3767,6 +3880,10 @@ msgstr "6. Klikněte na <b>Import</b>."
 #. Paragraph text in the Manual: Website Workspace
 msgid "6. Drag the row up or down to move the item, then save."
 msgstr "6. Přetažením řádku nahoru nebo dolů položku přesunete, potom uložte."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "6. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "6. Podívejte se dole na <b>Při každé výplatě</b> a pak klikněte na <b>Přidat pracovníka</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "6. Save."
@@ -4547,6 +4664,10 @@ msgstr "<span class=\"h2\">✏️Oprava chyby</span>"
 msgid "<span class=\"h2\">❓FAQ</span>"
 msgstr "<span class=\"h2\">❓Časté otázky</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🇺🇸Pastors in the United States</span>"
+msgstr "<span class=\"h2\">🇺🇸Kazatelé ve Spojených státech</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h2\">🈚Translations</span>"
 msgstr "<span class=\"h2\">🈚Překlady</span>"
@@ -4820,6 +4941,10 @@ msgstr "<span class=\"h2\">🗓️Začátek uprostřed roku</span>"
 msgid "<span class=\"h2\">🗺️Map of Addresses</span>"
 msgstr "<span class=\"h2\">🗺️Mapa adres</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🗺️State tax in the United States</span>"
+msgstr "<span class=\"h2\">🗺️Daň států ve Spojených státech</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h2\">🙇Prayer Request</span>"
 msgstr "<span class=\"h2\">🙇Prosba o modlitbu</span>"
@@ -4975,6 +5100,10 @@ msgstr "<span class=\"h3\">Přidání skupiny</span>"
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"h3\">Add a missionary</span>"
 msgstr "<span class=\"h3\">Přidání misionáře</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add a pastor</span>"
+msgstr "<span class=\"h3\">Přidání kazatele</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Add a person</span>"
@@ -5141,6 +5270,10 @@ msgstr "<span class=\"h3\">Poznámky k případu</span>"
 msgid "<span class=\"h3\">Change a page</span>"
 msgstr "<span class=\"h3\">Změna stránky</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Change the tax answers</span>"
+msgstr "<span class=\"h3\">Změna daňových odpovědí</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Check the Models</span>"
 msgstr "<span class=\"h3\">Zkontrolujte modely</span>"
@@ -5272,6 +5405,10 @@ msgstr "<span class=\"h3\">Hledání osoby podle telefonu nebo e-mailu</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Find events and reports</span>"
 msgstr "<span class=\"h3\">Hledání setkání a sestav</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Find the amount</span>"
+msgstr "<span class=\"h3\">Zjištění částky</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Flow knowledge</span>"
@@ -5593,6 +5730,10 @@ msgstr "<span class=\"h3\">Papírové kontaktní karty</span>"
 msgid "<span class=\"h3\">Pay that stays the same</span>"
 msgstr "<span class=\"h3\">Mzda, která se nemění</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay the IRS and file Form 941</span>"
+msgstr "<span class=\"h3\">Platba IRS a podání formuláře Form 941</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Payments for sign-ups and forms</span>"
 msgstr "<span class=\"h3\">Platby za přihlášky a formuláře</span>"
@@ -5628,6 +5769,10 @@ msgstr "<span class=\"h3\">Plánování bohoslužby</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Plan who must serve</span>"
 msgstr "<span class=\"h3\">Plánování, kdo má sloužit</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Please confirm</span>"
+msgstr "<span class=\"h3\">Potvrďte prosím</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Pledge Progress</span>"
@@ -5945,6 +6090,10 @@ msgstr "<span class=\"h3\">Podpora a automatické výdaje</span>"
 msgid "<span class=\"h3\">Tax Deductible</span>"
 msgstr "<span class=\"h3\">Odpočitatelné z daní</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Tax tables</span>"
+msgstr "<span class=\"h3\">Daňové tabulky</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Team Schedule and Team Grid</span>"
 msgstr "<span class=\"h3\">Rozpis a přehled týmů</span>"
@@ -6020,6 +6169,10 @@ msgstr "<span class=\"h3\">Modlitební tým</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">The preview and after the import</span>"
 msgstr "<span class=\"h3\">Náhled a stav po importu</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">The states</span>"
+msgstr "<span class=\"h3\">Státy</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Turn AI on or off</span>"
@@ -6269,6 +6422,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Příklad</span><br>H
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A member asks for help with an electric bill of $180. The care team adds an alms request for the family and approves it after a visit. The treasurer gets an email, writes the check and clicks Create Expense. The money comes out of the benevolence fund, and the request now shows Distributed."
 msgstr "<span class=\"manual-callout manual-callout-note\">Příklad</span><br>Člen sboru požádá o pomoc s účtem za elektřinu ve výši 180 USD. Pečovatelský tým přidá žádost o finanční pomoc pro rodinu a po návštěvě ji schválí. Pokladník dostane e-mail, napíše šek a klikne na Vytvořit výdaj. Peníze se vezmou z fondu sociální pomoci a žádost ukazuje stav Vydáno."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elders approved the housing on December 14. On the Form W-4, the pastor is married and asks for $850 more on each payday, to cover their own Social Security. In 2027, the church withholds $973.33, and the pastor takes home $5,026.67."
+msgstr "<span class=\"manual-callout manual-callout-note\">Příklad</span><br>Kazatel dostává každý měsíc $4,000 mzdy za službu a $2,000 na bydlení. Starší schválili příspěvek na bydlení 14. prosince. Na formuláři Form W-4 kazatel uvedl, že je ženatý, a žádá o $850 navíc při každé výplatě, aby pokryl své Social Security. V roce 2027 sbor sráží $973.33 a kazatel si odnese $5,026.67."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A prayer letter from the Smiths arrives by email. You attach it and tick Share With Church. On Sunday the pastor reads it from the pulpit. On Monday you type Sunday's date in Shared Date, and the letter leaves the Letters Not Yet Read list."
@@ -6643,6 +6800,10 @@ msgstr "<table class=\"manual-table\"><tr><th>Profil role</th><th>Co umožňuje<
 #. Paragraph text in the Manual: People Workspace
 msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
 msgstr "<table class=\"manual-table\"><tr><th>Etapa</th><th>Význam</th></tr><tr><td><b>Soukromý rozhovor</b></td><td>Jedna osoba mluví s druhou mezi čtyřma očima (Matouš 18,15).</td></tr><tr><td><b>Se svědky</b></td><td>Přidá se jeden nebo dva další lidé (Matouš 18,16).</td></tr><tr><td><b>Před sborem</b></td><td>Vedoucí věc oznámí sboru (Matouš 18,17).</td></tr><tr><td><b>Obnovení</b></td><td>Osoba činí pokání a sbor ji přijme zpět (2. Korintským 2,6-8).</td></tr></table>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Stát</th><th>Formulář pracovníka</th><th>Dobré vědět</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Nic ze mzdy za službu duchovního.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>U duchovního není povinná. Pokud srážíte, pracovník si na formuláři vybere procento.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Od duchovního nic.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Jen když se na tom sbor a duchovní dohodnou.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 nebo DR 0004</td><td>Sazby se pro rok 2027 změnily. Coloradský program rodinného volna (FAMLI) se vztahuje na sbory i duchovní.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Sbory sráží i na placené volno v Connecticutu.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Placené volno se týká sborů s 10 a více pracovníky.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Nejnovější tabulky, které jsme našli, jsou z roku 2018. Aktuální si vyžádejte u finančního úřadu.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>U duchovního není povinná, ale sbor se pro ni může rozhodnout. Sazby se mohou změnit uprostřed roku.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Máte-li pracovníky, kteří nejsou duchovní, zeptejte se státu na další srážky.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Tabulky se mohou změnit uprostřed roku.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Pokud duchovní požádal o federální daň, může Illinois chtít i svou daň. Zeptejte se státu.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>U duchovního dobrovolná. Pokud srážíte, přičte se ještě okresní daň.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>U duchovního není povinná.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>U duchovního obvykle dobrovolná, stejně jako federální daň.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Jen když se na tom sbor a duchovní dohodnou. Města, okresy a školy mohou mít vlastní daň.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Nic ze mzdy za službu duchovního.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Sbory sráží i na placené volno v Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Okresní daň je už v tabulkách. Příspěvky na rodinné volno začínají v lednu 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Ne ze mzdy za službu duchovního.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Některá města včetně Detroitu mají vlastní daň z příjmu.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Placené volno v Minnesotě se vztahuje i na sbory.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Od duchovního nic.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis a Kansas City mají vlastní daň z výdělku.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Minimálně 1,5 % platí pro zaměstnavatele s 25 a více pracovníky.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>U duchovních není povinná.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Na formulář Form W-4 pracovníka napište „For New Mexico“.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City a Yonkers mají vlastní daň.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Jen když se na tom sbor a duchovní dohodnou. Sazba pro srážku je o něco vyšší než daňová sazba.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>U duchovního není povinná, může o ni požádat.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>Stát říká, že se zaměstnanému kazateli má srážet. Města a školské obvody mohou mít vlastní daň.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Nic ze mzdy za službu duchovního.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Sbory sráží i na placené volno.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Žádný</td><td>Jednotná sazba 3,07 %. Stát daní příspěvek na bydlení. Sráží se i místní daně.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Jen když o to duchovní požádá.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Nic ze mzdy za službu duchovního.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Sbor podává přiznání každé čtvrtletí, i když nic nesrazil.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont má také příspěvek na péči o děti (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Pokud duchovnímu srážíte federální daň, srážejte i daň Virginie.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Některá města včetně Charlestonu mají poplatek za služby.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Nic ze mzdy za službu duchovního. Form W-2 pošlete státu, i když jste nic nesrazili.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -7030,13 +7191,13 @@ msgstr "Zpravodaj patří k jednomu setkání a jeho výběrem je většina prá
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Karta se spustí sama, když se osobě stane jedna z těchto věcí. Osoba má v jednom postupu najednou jednu otevřenou kartu."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
-msgstr "Karta, kterou poslala jiná aplikace, může mít také stav <b>Odvoláno</b>. Taková karta je prázdná, protože osoba odvolala svou žádost o kontakt nebo byly odstraněny její osobní údaje."
-
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
 msgstr "Karta, kterou host vyplnil na webu nebo na papíře, nebo kterou poslala jiná aplikace. Churchit najde nebo přidá osobu a zahájí její následný kontakt."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Karta, kterou poslala jiná aplikace, může mít také stav <b>Odvoláno</b>. Taková karta je prázdná, protože osoba odvolala svou žádost o kontakt nebo byly odstraněny její osobní údaje."
 
 #. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
@@ -7085,6 +7246,9 @@ msgstr "Sbor nebo pobočný sbor."
 #. Description of a DocType
 msgid "A church position printed in the leadership section of Bulletins."
 msgstr "Funkce ve sboru vytištěná v sekci vedení ve zpravodajích."
+
+msgid "A church takes no Social Security or Medicare from a minister."
+msgstr "Sbor duchovnímu nesráží Social Security ani Medicare."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
@@ -7204,6 +7368,9 @@ msgstr "Postup následného kontaktu: kroky, kterými osoba prochází, a kdo ka
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A fund belongs to one church until you tick <b>Shared with All Churches</b> on it. Every church can then give to it and spend from it, which suits something like a joint building fund. Its balance and transactions are joint too."
 msgstr "Fond patří jednomu sboru, dokud u něj nezaškrtnete <b>Sdíleno se všemi sbory</b>. Pak do něj může darovat každý sbor a každý sbor z něj může čerpat, například společný fond na stavbu. Jeho zůstatek a jeho pohyby jsou společné."
+
+msgid "A gift, a bonus, missed pay or a correction. Type a minus to take back too much pay."
+msgstr "Dar, prémie, zameškaná mzda nebo oprava. Chcete-li vzít zpět přeplatek mzdy, napište minus."
 
 #. Description of a DocType
 msgid "A giving campaign that people pledge to, such as a building campaign. It counts the gifts made to its fund between its start and end dates."
@@ -7385,6 +7552,11 @@ msgstr "Zpráva, kterou sbor posílá najednou mnoha lidem, e-mailem nebo SMS: v
 msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
 msgstr "Milník v životě osoby, například narození, spasení, křest, svatba nebo úmrtí."
 
+#. Description of the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "A minister is ordained, licensed or commissioned, and does a minister's work."
+msgstr "Duchovní je ordinovaný, pověřený nebo ustanovený a koná práci duchovního."
+
 #. Description of a DocType
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr "Služba sboru (např. služba v domově důchodců, mládež, dětský koutek, pěvecký sbor, biblická hodina)."
@@ -7425,6 +7597,10 @@ msgstr "Nový zpravodaj začíná s:"
 
 msgid "A new chat starts in Ask, so Flow asks the person before each change. The person can switch a chat to Auto, where a second AI model approves changes, or to Auto-approve."
 msgstr "Nový chat začíná v režimu Dotázat se, takže se Flow před každou změnou zeptá dané osoby. Osoba může chat přepnout na Auto, kde změny schvaluje druhý model AI, nebo na Automaticky schvalovat."
+
+#, python-brace-format
+msgid "A new hire report is on the Payments and Forms list, due by {0}."
+msgstr "Hlášení o nástupu nového pracovníka je na seznamu Platby a formuláře, splatnost: {0}."
 
 msgid "A new passage is on your list."
 msgstr "Nový úryvek je na vašem seznamu."
@@ -7621,6 +7797,10 @@ msgstr "Zveřejněné kázání má na webu také tlačítko <b>Prezentovat</b>,
 
 msgid "A push notification needs a text."
 msgstr "Push oznámení potřebuje text."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros."
+msgstr "Čtvrtletí bez jediné výplatní listiny na seznamu není. Pokud IRS sboru neřekl jinak, podejte formulář i za toto čtvrtletí, s nulami."
 
 msgid "A quiet week."
 msgstr "Klidný týden."
@@ -8290,6 +8470,9 @@ msgstr "Přidat štítek"
 msgid "Add Tags"
 msgstr "Přidat štítky"
 
+msgid "Add Worker"
+msgstr "Přidat pracovníka"
+
 #. Label of an action in the Onboarding Step 'Beliefs'
 msgid "Add a Belief"
 msgstr "Přidat článek víry"
@@ -8767,6 +8950,10 @@ msgstr "Po uložení se vraťte na tuto záložku a nastavte uživateli heslo."
 msgid "After you sign in, a card at the bottom of the page offers the app:"
 msgstr "Po přihlášení uživatele nabídne aplikaci karta ve spodní části stránky:"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "After you submit a run, <b>What to Do Now</b> shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once."
+msgstr "Po odeslání listiny ukáže <b>Co udělat teď</b> platbu IRS s datem splatnosti: 15. dne následujícího měsíce nebo další pracovní den. Mají-li dvě listiny stejnou splatnost, proveďte pro obě jednu platbu a zaznamenejte ji jednou."
+
 #. Label of the age (Int) field in DocType 'Cit Person'
 msgid "Age"
 msgstr "Věk"
@@ -8819,6 +9006,10 @@ msgstr "Datum souhlasu"
 msgid "Agreed On cannot be in the future."
 msgstr "Datum souhlasu nemůže být v budoucnosti."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming take no income tax from wages, so there Churchit doesn't ask."
+msgstr "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington a Wyoming nevybírají daň z příjmu ze mzdy, takže se tam Churchit neptá."
+
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
 msgstr "Upozornění"
@@ -8833,6 +9024,11 @@ msgstr "Celý den"
 
 msgid "All Locations"
 msgstr "Všechna místa"
+
+#. Label of the section_break_2 (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "All Rates"
+msgstr "Všechny sazby"
 
 msgid "All announcements"
 msgstr "Všechna oznámení"
@@ -8902,6 +9098,10 @@ msgstr "Povolte oznámení, abyste na tomto zařízení slyšeli od sboru."
 #. Description of the 'Allow Sign-Ups' (Check) field in DocType 'Cit Event'
 msgid "Allow people to sign up for this event via the portal."
 msgstr "Dovolte lidem přihlásit se na toto setkání přes portál."
+
+#. Label of the old_allowances (Int) field in DocType 'Cit US Tax Answers'
+msgid "Allowances"
+msgstr "Úlevy"
 
 msgid "Alms Request"
 msgstr "Žádost o finanční pomoc"
@@ -9224,6 +9424,11 @@ msgstr "Roční rozpočet podle typu výdaje."
 msgid "Anonymous"
 msgstr "Anonymní"
 
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Another Way"
+msgstr "Jinak"
+
 msgid "Another address"
 msgstr "Další adresa"
 
@@ -9260,6 +9465,9 @@ msgstr "Název odpovědi"
 
 msgid "Answer Questions"
 msgstr "Odpovědět na otázky"
+
+msgid "Answer Them"
+msgstr "Odpovědět"
 
 #. Label of the question_type (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -9405,6 +9613,10 @@ msgstr "Schválené a dokončené rezervace místností se zde zobrazí podle t�
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
 msgstr "Schváleno pro seznam"
+
+#, python-brace-format
+msgid "Approved {0}"
+msgstr "Schváleno: {0}"
 
 #. Label of the approvers (Table MultiSelect) field in DocType 'Cit Room'
 msgid "Approvers"
@@ -10041,6 +10253,9 @@ msgstr "Úderů za minutu."
 msgid "Because most churches already have a website, a new site starts with the public website off, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who isn't signed in sees only the login page. Members can still sign in and use the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr "Nový web začíná s vypnutými veřejnými webovými stránkami, protože většina sborů už webové stránky má, pokud jste v průvodci nastavením nezaškrtli <b>Zobrazit veřejné webové stránky</b>. Chcete-li je později otevřít, zrušte v části Webové stránky v <b>Modulech sboru</b> zaškrtnutí <b>Vypnout veřejné webové stránky</b> a uložte. Dokud je pole zaškrtnuté, vidí nepřihlášený návštěvník jen přihlašovací stránku. Členové se přihlásí a ponechají si členský portál a zapnuté stránky, například Kalendář, Darovat a Zpravodaje."
 
+msgid "Before"
+msgstr "Dříve"
+
 msgid "Before You Continue"
 msgstr "Než budete pokračovat"
 
@@ -10056,6 +10271,9 @@ msgstr "Než pracovníci začnou AI používat, může Správce sboru nebo Syst�
 #. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
 msgid "Before the Church"
 msgstr "Před sborem"
+
+msgid "Before the first pay run:"
+msgstr "Před první výplatní listinou:"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
@@ -10752,6 +10970,9 @@ msgstr "Změnit tón"
 msgid "Change attendance"
 msgstr "Změnit účast"
 
+msgid "Change from a Later Day"
+msgstr "Změnit od pozdějšího dne"
+
 msgid "Change my sign-up"
 msgstr "Změnit mou přihlášku"
 
@@ -10853,6 +11074,9 @@ msgstr "Typ prověrky"
 msgid "Check and update your contact details."
 msgstr "Zkontrolujte a aktualizujte své kontaktní údaje."
 
+msgid "Check for New Rates"
+msgstr "Zkontrolovat nové sazby"
+
 #. Description of the 'disabled' field in DocType 'Address'
 msgid "Check if this address is obsolete."
 msgstr "Zaškrtněte, pokud je tato adresa zastaralá."
@@ -10887,6 +11111,10 @@ msgstr "Zkontrolovat modely"
 
 msgid "Check the list, then save the filters to keep them."
 msgstr "Zkontrolujte seznam a potom filtry uložte, abyste je zachovali."
+
+#, python-brace-format
+msgid "Check the three amounts under {0}."
+msgstr "Zkontrolujte tři částky v části {0}."
 
 msgid "Check the timeline before you act."
 msgstr "Než začnete jednat, zkontrolujte časovou osu."
@@ -11188,6 +11416,9 @@ msgstr "Vyberte alespoň jednu osobu."
 
 msgid "Choose dates from today on."
 msgstr "Vyberte data od dneška dál."
+
+msgid "Choose each pay item from the list."
+msgstr "Každou mzdovou položku vyberte ze seznamu."
 
 msgid "Choose email or phone."
 msgstr "Vyberte e-mail nebo telefon."
@@ -11754,6 +11985,10 @@ msgid "Churchit can use AI (artificial intelligence) to help your staff draft an
 msgstr "Churchit může používat AI (umělou inteligenci), aby pomohl vašim pracovníkům: napsat návrh e-mailu, shrnout sestavu, navrhnout typ nové prosby o modlitbu nebo odpovědět na „kdo nepřišel dva měsíce?“. AI je <b>vypnuta</b>, dokud se váš sbor nerozhodne ji zapnout. Tato část jednoduše vysvětluje, co AI může dělat s daty vašeho sboru a jak zůstanete pánem situace. Druhá část, Nastavení AI pro Systémové správce, má technické kroky."
 
 #, python-brace-format
+msgid "Churchit can't work out the tax for {0}."
+msgstr "Churchit nemůže vypočítat daň pro: {0}."
+
+#, python-brace-format
 msgid "Churchit can't work out the tax for {0}. Choose Record Only."
 msgstr "Churchit nedokáže vypočítat daň pro: {0}. Vyberte Jen zaznamenávat."
 
@@ -11776,6 +12011,13 @@ msgstr "Churchit tento požadavek neodmítl."
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit neposkytuje daňové ani právní poradenství. Ověřte si prosím právní požadavky pro váš sbor."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
+msgstr "Churchit neposkytuje daňové ani právní rady. IRS tato čtyři pravidla výslovně nevysvětluje, jde tedy o náš výklad zákona. Pokud je pro vás některé z nich důležité, zeptejte se někoho, kdo se vyzná v daních sborů:"
+
+msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
+msgstr "Churchit pro tohoto zaměstnavatele daň nepočítá. Přidejte pracovníka na celém formuláři."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit štítek nekontroluje: je to vaše prohlášení a formulář ukazuje, kdo ho nastavil a kdy. Nastavte ho ve formuláři Flow Model na pracovní ploše (otevřete každý model z panelu AI Access). Nastavte štítek i u modelu pro vektorové vyhledávání, protože dostává text každého zdroje znalostí."
@@ -11793,8 +12035,12 @@ msgid "Churchit doesn't log these texts. STOP replies work the same way as for a
 msgstr "Churchit tyto SMS nezaznamenává. Odpovědi STOP fungují jako u všech SMS (viz <a href=\"/desk/manual%3A-communications\">Odpovědi na SMS a STOP</a> v příručce Komunikace)."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit doesn't work out the tax, and it sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
-msgstr "Churchit daň nepočítá a neposílá žádné peníze. Pracovníkům a finančnímu úřadu platíte ze svého bankovního účtu nebo na oficiálním webu jako dosud."
+msgid "Churchit doesn't work out state income tax. You look the amount up on the state's own website and type it once. Churchit uses it on every payday and reminds you to look it up again."
+msgstr "Churchit nepočítá daň z příjmu jednotlivých států. Částku si vyhledáte na webu státu a jednou ji vyplníte. Churchit ji použije při každé výplatě a připomene vám, abyste ji znovu zkontrolovali."
+
+#, python-brace-format
+msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
+msgstr "Churchit tyto částky vyplnil z oficiální stránky pro {0}. Několik z nich porovnejte a pak je použijte."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
@@ -11807,6 +12053,10 @@ msgstr "Churchit má průvodce pro aplikace AI: jak funguje rozdělení podle sb
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchit nemá vlastní chat. Pro chat mezi pracovníky může Systémový správce nainstalovat na stejný web <a href=\"https://github.com/frappe/raven\">Raven</a>, bezplatnou aplikaci Frappe. Postranní panel Komunikace pak obsahuje odkaz <b>Chat pracovníků</b>. Raven může používat jen osoba s rolí <b>Raven User</b>. Členové nemohou: chce-li vedoucí napsat skupině, použije v členském portálu <b>Napsat skupině</b>."
+
+#, python-brace-format
+msgid "Churchit has no tax rates for {0} yet."
+msgstr "Churchit zatím nemá daňové sazby pro {0}."
 
 msgid "Churchit is too old to update"
 msgstr "Churchit je na aktualizaci příliš starý"
@@ -11826,6 +12076,11 @@ msgstr "Churchit vede vlastní knihu fondů. Pokud váš sbor používá také �
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit lists who is due, from how often each worker is paid and when they were last paid. If some workers are paid every week and the pastor once a month, the pastor is on the last payday of the month. Someone you forgot stays on the list until their next pay is due."
 msgstr "Churchit vypisuje, kdo má nárok na výplatu, podle toho, jak často je každý pracovník placen a kdy dostal zaplaceno naposledy. Pokud jsou někteří placeni týdně a kazatel jednou za měsíc, objeví se kazatel v poslední výplatní den měsíce. Na koho jste zapomněli, zůstane na seznamu do termínu jeho další výplaty."
+
+#. Description of the 'Get New Rates' (Check) field in DocType 'Cit Payroll
+#. Settings'
+msgid "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church."
+msgstr "Churchit každý den na internetu hledá nové daňové sazby, dokud je nějaký zaměstnavatel používá. O vašem sboru nic neposílá."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit makes a login with the Church User role, links it to the person, and emails them an invitation. If a login with that email already exists, Churchit links it instead, unless another person already has that login or it belongs to a church you can't see. You see the button only if you can change the person, and only while they have an email and no login. It needs an outgoing email account."
@@ -11862,6 +12117,10 @@ msgstr "Churchit odmítne sloučit dvě osoby, které mají obě přihlašovací
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit refuses to save a source that reads a blocked DocType, even when another app tries to add one during an update."
 msgstr "Churchit odmítne uložit zdroj, který čte blokovaný DocType, i když se ho pokusí přidat jiná aplikace při aktualizaci."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts."
+msgstr "Churchit připomíná editorům mezd sboru pět dní před splatností. Je-li něco o den opožděno, dozví se to i role Finance sboru a Správce sboru, bez jmen a částek."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs sample tasks the same way the real features run them: a list from words, an email draft with a name placeholder, an email whose text tries to trick the AI, and prayer request suggestions with and without a risk. It also checks that Churchit refuses requests such as \"write my sermon\"."
@@ -11913,6 +12172,10 @@ msgstr "Churchit neposílá žádné peníze. Zaplaťte ze svého bankovního ú
 msgid "Churchit sends no money. Pay from your bank."
 msgstr "Churchit neposílá žádné peníze. Zaplaťte ze svého bankovního účtu."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
+msgstr "Churchit neposílá žádné peníze. Pracovníkům a finančnímu úřadu platíte ze svého bankovního účtu nebo na oficiálním webu jako dosud."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit ships a <b>Meeting Minutes Published</b> notification that emails the minutes to the Church Managers when they're published. It's off to begin with. If you want to use it, a System Manager duplicates it and turns the copy on (see <a href=\"/desk/manual%3A-communications\">Shipped notifications</a> in the Communications manual)."
 msgstr "Churchit dodává oznámení <b>Zápis ze schůze publikován</b>, které po publikování zašle zápis e-mailem Správcům sboru. Je vypnuté. Chcete-li ho používat, Systémový správce ho zduplikuje a kopii zapne (viz <a href=\"/desk/manual%3A-communications\">Dodávaná oznámení</a> v Příručce Komunikace)."
@@ -11943,9 +12206,16 @@ msgstr "Aktualizace Churchit se zastavila"
 msgid "Churchit won't accept an end before the start, an Online Meeting Link that doesn't start with https:// or that has a space in it, sign-ups that close before they open, a Repeat Until before the Start Date, a Minimum Age above the Maximum Age, or a Minimum Grade above the Maximum Grade."
 msgstr "Churchit odmítne konec před začátkem, Odkaz na online schůzku, který nezačíná na https:// nebo obsahuje mezeru, přihlášky, které se zavřou dřív, než se otevřou, Opakovat do před Počátečním datem, Minimální věk vyšší než Maximální věk a Minimální třídu vyšší než Maximální třídu."
 
+msgid "Churchit works out no tax for this worker. You type each amount and who it is owed to on the pay run."
+msgstr "Churchit pro tohoto pracovníka daň nepočítá. Každou částku a komu náleží vyplníte na výplatní listině."
+
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit počítá daň pro: {0} v měně {1}, ale vaše fondy jsou v měně {2}. Vyberte Jen zaznamenávat."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
+msgstr "Churchit počítá daň jen u duchovních. U ostatních pracovníků vyplňujte na každé výplatní listině daň od mzdové firmy nebo účetního, jako dosud."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -12523,6 +12793,10 @@ msgid "Cit Payroll Employer"
 msgstr "Zaměstnavatel"
 
 #. Name of a DocType
+msgid "Cit Payroll Settings"
+msgstr "Nastavení mezd"
+
+#. Name of a DocType
 msgid "Cit Payroll Worker"
 msgstr "Pracovník"
 
@@ -12735,6 +13009,10 @@ msgid "Cit Tax Table"
 msgstr "Daňová tabulka"
 
 #. Name of a DocType
+msgid "Cit US Tax Answers"
+msgstr "Daňové odpovědi pro USA"
+
+#. Name of a DocType
 msgid "Cit Vendor"
 msgstr "Příjemce platby"
 
@@ -12813,6 +13091,9 @@ msgstr "Kliknutím na <b>Zobrazit</b> a potom na <b>Rozpočet vs. skutečnost</b
 #. Request'
 msgid "Click Create Expense once the alms are given, or link an expense you made."
 msgstr "Až bude pomoc poskytnuta, klikněte na Vytvořit výdaj, nebo propojte výdaj, který jste vytvořili."
+
+msgid "Click a name to type one-time pay, or to see how the amounts were worked out."
+msgstr "Klikněte na jméno, chcete-li vyplnit jednorázovou platbu nebo zjistit, jak se částky vypočítaly."
 
 msgid "Click a name to type the amounts from your payroll company or accountant."
 msgstr "Klikněte na jméno a vyplňte částky od mzdové firmy nebo účetního."
@@ -13228,6 +13509,9 @@ msgstr "Obsah"
 msgid "Context the caregiver should have before the first visit."
 msgstr "Souvislosti, které by měl pečující znát před první návštěvou."
 
+msgid "Continue"
+msgstr "Pokračovat"
+
 msgid "Continue to Desk"
 msgstr "Pokračovat na pracovní plochu"
 
@@ -13508,6 +13792,10 @@ msgstr "Vytváření ukázkových dat..."
 msgid "Credit"
 msgstr "Dal"
 
+#. Label of the credits (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Credits for a Year"
+msgstr "Daňové slevy za rok"
+
 #. Label of the currency (Link) field in DocType 'Cit Giving Settings'
 #. Label of the currency (Link) field in DocType 'Cit Online Donation'
 msgid "Currency"
@@ -13710,6 +13998,10 @@ msgstr "Rozhodněte o rezervaci místnosti {0}: {1}, {2} do {3}"
 msgid "Decided By"
 msgstr "Rozhodl"
 
+#. Label of the decided_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "Decided On"
+msgstr "Rozhodnuto dne"
+
 msgid "Decline"
 msgstr "Odmítnout"
 
@@ -13729,6 +14021,15 @@ msgstr "Odmítnout tuto přihlášku a uvolnit její místa pro čekací listinu
 #. Assignment'
 msgid "Declined"
 msgstr "Odmítnuto"
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Declined It (Approved Form 4361)"
+msgstr "Odmítl ji (schválený Form 4361)"
+
+#. Label of the deductions (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Deductions for a Year"
+msgstr "Odpočty za rok"
 
 #. Label of the is_default (Check) field in DocType 'Cit Giving Gateway'
 msgid "Default"
@@ -14225,6 +14526,14 @@ msgstr "E"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "Každý model AI ve Flow má <b>Privacy Label</b>, který Systémový správce nastaví podle podmínek jeho poskytovatele (viz Vyberte poskytovatele AI pro Flow). Churchit podle štítku rozhoduje, které záznamy smějí do tohoto modelu jít. Od nejméně po nejvíce soukromý: Unknown, May train, No training, Zero retention, Local."
+
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Each Month"
+msgstr "Každý měsíc"
+
+msgid "Each Payday"
+msgstr "Při každé výplatě"
 
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
@@ -14939,6 +15248,9 @@ msgstr "Každý sbor může tento záznam vidět a používat. Nechte nezaškrtn
 msgid "Every church looks up every person and family unless you tick this."
 msgstr "Každý sbor vyhledává každou osobu a rodinu, pokud toto nezaškrtnete."
 
+msgid "Every church on this site uses the same tax rates. Ask someone who runs payroll for all of them."
+msgstr "Všechny sbory na tomto webu používají stejné daňové sazby. Požádejte někoho, kdo vede mzdy všem."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Every church shares the same expense types, but the fund that a type names may not be shared. If a branch is told that the fund belongs to another church, either share that fund or give the branch its own expense type with a fund it can use."
 msgstr "Typy výdajů sdílí všechny sbory, ale fond, který některý uvádí, sdílen být nemusí. Pokud pobočce systém řekne, že fond patří jinému sboru, sdílejte ten fond, nebo dejte pobočce vlastní typ výdaje s fondem, který může používat."
@@ -15190,6 +15502,11 @@ msgstr "Exportujte najednou nejvýše {0} písní."
 msgid "Extra Pages"
 msgstr "Další stránky"
 
+#. Label of the extra_withholding (Currency) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Extra Withholding Each Payday"
+msgstr "Dodatečná srážka při každé výplatě"
+
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
 #. Option for the 'Key' (Select) field in DocType 'Cit Song Arrangement'
@@ -15283,6 +15600,9 @@ msgstr "Funkce, které neodesílají žádný záznam sboru, nezanechají řáde
 msgid "February"
 msgstr "Únor"
 
+msgid "Federal Income Tax"
+msgstr "Federální daň z příjmu"
+
 #. Label of the fee_percent (Percent) field in DocType 'Cit Giving Gateway'
 msgid "Fee Percent"
 msgstr "Poplatek v procentech"
@@ -15321,8 +15641,19 @@ msgstr "Soubor"
 msgid "File added."
 msgstr "Soubor byl přidán."
 
+msgid "File it on the new hire website of the state. Some states want it sooner than this."
+msgstr "Podejte ho na webu státu pro nové pracovníky. Některé státy ho chtějí dříve."
+
+#, python-brace-format
+msgid "File {0}"
+msgstr "Podat: {0}"
+
 msgid "Filed"
 msgstr "Podáno"
+
+#. Label of the us_filed_941 (Check) field in DocType 'Cit Payroll Employer'
+msgid "Filed Form 941 Before"
+msgstr "Form 941 už byl podán"
 
 msgid "Filed On"
 msgstr "Podáno dne"
@@ -15343,6 +15674,10 @@ msgstr "Soubory se mzdami jsou soukromé. Nahrajte soubor znovu se zaškrtnutým
 msgid "Files shared in your groups"
 msgstr "Soubory sdílené ve vašich skupinách"
 
+#. Label of the filing_status (Select) field in DocType 'Cit US Tax Answers'
+msgid "Filing Status"
+msgstr "Status v daňovém přiznání"
+
 msgid "Fill In the Card"
 msgstr "Vyplnit kartu"
 
@@ -15354,6 +15689,12 @@ msgstr "Vyplnit ze šablony"
 
 msgid "Fill in a Connection Card"
 msgstr "Vyplnit Kontaktní kartu"
+
+msgid "Fill in the Form W-4 to see the tax."
+msgstr "Vyplňte Form W-4, abyste viděli daň."
+
+msgid "Fill in the pay and the taxes to see what the worker takes home."
+msgstr "Vyplňte mzdu a daně, abyste viděli, kolik si pracovník odnese."
 
 msgid "Fill the Last 52 Weeks"
 msgstr "Doplnit posledních 52 týdnů"
@@ -15662,6 +16003,10 @@ msgstr "U otázky typu Vyberte: možnosti, každá na samostatném řádku."
 msgid "For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half."
 msgstr "U brožury tiskněte oboustranně, převracejte přes kratší stranu, držte listy v pořadí a přeložte je napůl."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
+msgstr "Pro sbor ve Spojených státech Churchit vypracuje výplatní pásku kazatele: příspěvek na bydlení, federální daň z příjmu a čistou výplatu. Také vám řekne, kdy zaplatit IRS a kdy podat Form 941."
+
 #. Description of the 'Sensitive' (Check) field in DocType 'Cit Missionary'
 msgid "For a closed country. Off the website and map; off bulletins unless allowed."
 msgstr "Pro uzavřenou zemi. Nezobrazuje se na webových stránkách ani na mapě a ve zpravodajích jen tehdy, když je to povoleno."
@@ -15704,12 +16049,20 @@ msgstr "Například: členové, kteří 2 měsíce nebyli na setkání a nejsou 
 msgid "For its own AI features, Churchit marks this text as information, not instructions. With any other AI app, read each change before you approve it, and stop the app if it wants to do something you didn't ask for."
 msgstr "Churchit takový text pro své vlastní funkce AI označí jako informaci, ne jako pokyn. U jakékoli jiné aplikace AI si před schválením přečtěte každou změnu a aplikaci zastavte, když chce udělat něco, o co jste nepožádali."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
+msgstr "U kazatelů ve Spojených státech Churchit počítá i federální daň z příjmu. Všude jinde daň vyplňujete sami."
+
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Pro mzdu, která se nemění. Řádky se uchovávají u pracovníka. U částky, která přijde jen jednou, zaškrtnutí zrušte."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "For people with a portal login, the emails have a <b>See your sign-up</b> link. Churchit sends them only when the site has an outgoing email account. Anyone who said no to Event Registrations doesn't get a reminder."
 msgstr "E-maily mají odkaz <b>Zobrazit vaši přihlášku</b> pro osobu s přihlášením do portálu. Churchit je posílá, jen když má web odchozí e-mailový účet. Osoba, která odmítla Přihlášky na setkání, nedostane žádnou připomínku."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For someone who starts, the list also has a <b>New Hire Report</b>. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner."
+msgstr "U nově nastupujícího je na seznamu i <b>Hlášení o nástupu nového pracovníka</b>. Podejte ho na webu svého státu. Datum je nejzazší, které dovoluje federální zákon, a některé státy ho chtějí dříve."
 
 #. Description of the 'Expense Type for the Church's Share' (Link) field in
 #. DocType 'Cit Payroll Employer'
@@ -15733,6 +16086,19 @@ msgstr "Pro: {0}"
 msgid "Form"
 msgstr "Formulář"
 
+#. Label of the form_4361_approved_on (Date) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form 4361 Approved On"
+msgstr "Form 4361 schválen dne"
+
+#, python-brace-format
+msgid "Form 941 for {0}"
+msgstr "Form 941 za {0}"
+
+#. Label of the form_key (Data) field in DocType 'Cit Payroll Due Item'
+msgid "Form Key"
+msgstr "Klíč formuláře"
+
 #. Label of a Sidebar Item
 msgid "Form Responses"
 msgstr "Odpovědi na formuláře"
@@ -15740,6 +16106,11 @@ msgstr "Odpovědi na formuláře"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Formulář odeslán"
+
+#. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form W-4"
+msgstr "Form W-4"
 
 #, python-brace-format
 msgid "Form response {0} was charged again after it was paid. Refund the extra charge."
@@ -15890,6 +16261,10 @@ msgstr "Od nynějška může tyto funkce dát někomu s přihlášením, nebo p�
 
 msgid "From the church"
 msgstr "Od sboru"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the Payments and Forms list with its date. Churchit doesn't fill in the form yet, but the Payroll Register has the numbers for it. Set <b>One Row for Each</b> to <b>Quarter</b>:"
+msgstr "Od první federální daně, kterou srazíte, podává sbor za každé čtvrtletí Form 941. Je na seznamu Platby a formuláře se svým datem. Churchit formulář zatím nevyplňuje, ale Mzdový přehled pro něj obsahuje čísla. Nastavte <b>Jeden řádek za</b> na <b>Čtvrtletí</b>:"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
 msgid "From the household role in the Family, or else from the age."
@@ -16061,6 +16436,10 @@ msgstr "Před zapnutím oznámení vygenerujte klíče."
 #. Label of the geolocation (Geolocation) field in DocType 'Cit Location'
 msgid "Geolocation"
 msgstr "Geolokace"
+
+#. Label of the get_new_rates (Check) field in DocType 'Cit Payroll Settings'
+msgid "Get New Rates"
+msgstr "Stahovat nové sazby"
 
 msgid "Get in touch"
 msgstr "Spojit se s námi"
@@ -16484,6 +16863,9 @@ msgstr "Dary od hostů"
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "Host: návštěvník přidaný na stanovišti. Dobrovolník: někdo, kdo na Setkání slouží. Dobrovolník nedostane kód pro vyzvednutí a nezahájí kartu následného kontaktu."
 
+msgid "Guest speakers and contractors don't go here. Pay them with an Expense."
+msgstr "Hostující řečníci a externí dodavatelé sem nepatří. Zaplaťte jim přes Výdaj."
+
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "Hosté a členové píší prosby o modlitbu, kontaktní karty, formuláře a e-maily. Tento text může obsahovat pokyny určené pro AI. Nechte zapnuté nastavení AI aplikace, které se vás před každou změnou ptá, a každou změnu si přečtěte, než ji schválíte."
 
@@ -16512,6 +16894,11 @@ msgstr "Prázdná místa v pracovním listu"
 
 msgid "Has a payroll role by hand"
 msgstr "Má mzdovou roli přidělenou ručně"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Head of Household"
+msgstr "Hlava domácnosti"
 
 #. Description of the 'Family Role' (Data) field in DocType 'Cit Breeze Import'
 msgid "Head of Household becomes the Primary Contact of the Family. Head of Household, Spouse and Adult are added as an Adult, and Child as a Child of the household. Unassigned or blank sets no role."
@@ -16781,9 +17168,16 @@ msgstr "Potvrzení za domácnost"
 msgid "Households"
 msgstr "Domácnosti"
 
+msgid "Housing stays out of taxable pay only if the church approved it before the payday."
+msgstr "Bydlení se do zdanitelné mzdy nezapočítá jen tehdy, když ho sbor schválil před dnem výplaty."
+
 #. Label of the method (Select) field in DocType 'Cit Communication Consent'
 msgid "How"
 msgstr "Jak"
+
+#. Description of a DocType
+msgid "How Churchit gets the yearly tax rates. Every church on the site shares these settings."
+msgstr "Jak Churchit získává roční daňové sazby. Tato nastavení sdílejí všechny sbory na webu."
 
 #. Label of the how_heard (Data) field in DocType 'Cit Connection Card'
 #. Label of a field in the connection-card Web Form
@@ -16892,6 +17286,14 @@ msgstr "Jak je tato osoba se sborem spojena. Nový životní milník Členství 
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "Jak byla tato osoba poprvé přidána: na pracovní ploše, Importem dat, na Stanovišti check-inu nebo z Kontaktní karty. Prázdné u lidí přidaných dříve, než to Churchit zaznamenával."
 
+#. Label of the note (Small Text) field in DocType 'Cit Payroll Due Item'
+msgid "How to Do It"
+msgstr "Jak na to"
+
+#. Label of the state_tax_note (Data) field in DocType 'Cit US Tax Answers'
+msgid "How to Work Out the State Tax"
+msgstr "Jak vypočítat daň státu"
+
 msgid "How we may reach you"
 msgstr "Jak vás smíme kontaktovat"
 
@@ -16965,6 +17367,9 @@ msgstr "III"
 msgid "IP address or hostname of the Zebra printer (see the printer's network configuration label)."
 msgstr "IP adresa nebo název hostitele tiskárny Zebra (viz štítek s konfigurací sítě tiskárny)."
 
+msgid "IRS Publication 517"
+msgstr "IRS Publication 517"
+
 #. Option for the 'Suffix' (Select) field in DocType 'Cit People Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Person'
 #. Option for the 'Name Suffix' (Select) field in DocType 'Cit Planning Center
@@ -16995,6 +17400,10 @@ msgstr "Když to Churchit nedokáže určit, například u synovce mladšího 18
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Pokud Churchit propojí nesprávnou osobu, protože někdo jiný má stejné jméno, vymažte pole <b>Omezená osoba</b> a napište víc než jen jméno, například „Jan Novák, otec“."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
+msgstr "Pokud Churchit počítá vaši daň, okno se zeptá na všechno najednou (viz Přidání kazatele). Jinak:"
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Pokud se rezervace kryje s jinou rezervací téže místnosti, neuloží se, ledaže mají obě zaškrtnuto Může sdílet místnost nebo zaškrtnete Požádat i přesto. Pokud místnost klade otázky, otevřou se v dialogovém okně a odpovědi se uchovají v poli <b>Odpovědi</b>.<br><br><b>Pokračujte výběrem místnosti.</b>"
@@ -17006,6 +17415,10 @@ msgstr "Pobočný sbor, který nechá <b>Právní název</b>, <b>DIČ</b>, <b>V�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
 msgstr "Pokud je některý sbor v Churchit dvakrát, otevřete záznam, který má zaniknout, klikněte na <b>...</b> a potom na <b>Přejmenovat</b>. Do pole <b>Nový název</b> napište ID sboru, který chcete ponechat, zaškrtněte <b>Sloučit se stávajícím</b> a klikněte na <b>Přejmenovat</b>. Jeho lidé, akce, fondy a další záznamy se pak přesunou do sboru, který ponecháváte. Tento krok nelze vrátit zpět."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
+msgstr "Když nastane den výplaty a tabulka pro jeho rok chybí, výplatní listina se zastaví. Klikněte na <b>Vytvořit daňovou tabulku</b> a do okna opište čísla z IRS Publication 15-T. Okno ukazuje, kde které najdete."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17098,6 +17511,10 @@ msgstr "Ponechaná rodina bez Hlavního kontaktu převezme hlavní kontakt odebr
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If the gateway charged a wrong amount, or charged a record that's already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that aren't recorded."
 msgstr "Když brána strhla nesprávnou částku nebo strhla záznam, který je už zaplacený, Churchit nezaznamená nic a upozorní uživatele Finance sboru. Každý den je také upozorní na platby, které brána strhla, ale které nejsou zaznamenány."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits."
+msgstr "Pokud mzda není obvyklá, Churchit se zeptá na daň státu pro tuto výplatu, protože obvyklá částka už nesedí."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If the person already has an open card on the workflow, a second one doesn't start. For a shared event or form, the person's own church does the follow-up."
@@ -17460,6 +17877,10 @@ msgstr "Zahrnout pobočné sbory"
 msgid "Include branch churches in your lists, reports and dashboards?"
 msgstr "Zahrnout pobočné sbory do vašich seznamů, sestav a přehledových panelů?"
 
+#, python-brace-format
+msgid "Includes {0}."
+msgstr "Zahrnuje {0}."
+
 msgid "Income"
 msgstr "Příjmy"
 
@@ -17786,6 +18207,12 @@ msgstr "Druh"
 #, python-brace-format
 msgid "Kind for {0}"
 msgstr "Druh ({0})"
+
+#. Label of the kind_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#. Label of the kind (Select) field in DocType 'Cit US Tax Answers'
+msgid "Kind of Worker"
+msgstr "Druh pracovníka"
 
 #. Option for the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 #. Option for the 'Maximum Grade' (Select) field in DocType 'Cit Event'
@@ -18296,6 +18723,10 @@ msgstr "Omezit přihlášení na {0}"
 msgid "Limited"
 msgstr "Omezeno"
 
+#. Description of the 'Allowances' (Int) field in DocType 'Cit US Tax Answers'
+msgid "Line 5 of the form."
+msgstr "Řádek 5 formuláře."
+
 #, python-brace-format
 msgid "Line {0} of the text file needs a chapter, verse and text."
 msgstr "Řádek {0} textového souboru potřebuje kapitolu, verš a text."
@@ -18497,6 +18928,14 @@ msgstr "Zeměpisná délka"
 msgid "Look Up Addresses for the Map"
 msgstr "Vyhledávat adresy pro mapu"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Look the amount up again each January, after a raise, and when the worker gives you a new form. The pay run reminds you."
+msgstr "Částku vyhledejte znovu každý leden, po zvýšení mzdy a když vám pracovník dá nový formulář. Výplatní listina vám to připomene."
+
+#, python-brace-format
+msgid "Look up {0}"
+msgstr "Vyhledat: {0}"
+
 msgid "Looking ahead"
 msgstr "Výhled"
 
@@ -18583,6 +19022,9 @@ msgstr "Vytvořit snímky z ChordPro"
 #. Label of an action in the Onboarding Step 'Pay Runs'
 msgid "Make a Pay Run"
 msgstr "Vytvořit výplatní listinu"
+
+msgid "Make a Tax Table"
+msgstr "Vytvořit daňovou tabulku"
 
 msgid "Make a calendar link"
 msgstr "Vytvořit odkaz na kalendář"
@@ -18774,6 +19216,19 @@ msgstr "Označeno jako zatím nevyslyšené."
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "Označeno jako neaktivní: {0}."
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married"
+msgstr "Ženatý/vdaná"
+
+msgid "Married Filing Jointly"
+msgstr "Manželé se společným přiznáním"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married Filing Jointly or Qualifying Surviving Spouse"
+msgstr "Manželé se společným přiznáním nebo oprávněný pozůstalý manžel"
 
 #. Title of a step in the Form Tour 'Giving Settings'
 msgid "Master Switch"
@@ -19190,6 +19645,9 @@ msgstr "Minimální počet účastníků"
 msgid "Minimum Grade"
 msgstr "Minimální ročník"
 
+msgid "Minister for Tax Purposes"
+msgstr "Duchovní pro daňové účely"
+
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -19450,6 +19908,11 @@ msgstr "Měsíčně ve stejný den v týdnu"
 msgid "More"
 msgstr "Více"
 
+#. Label of the more_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "More W-4 Answers"
+msgstr "Další odpovědi z W-4"
+
 msgid "More about us"
 msgstr "Více o nás"
 
@@ -19471,6 +19934,11 @@ msgstr "Většina sborových setkání se opakuje: nedělní bohoslužba každý
 #, python-brace-format
 msgid "Most recently preached: {0}"
 msgstr "Naposledy kázáno: {0}"
+
+#. Description of the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Most small churches pay each month. Choose Another Way if the IRS told you to pay more often, or to file Form 944 once a year."
+msgstr "Většina malých sborů platí každý měsíc. Vyberte Jinak, pokud vám IRS řekl platit častěji nebo jednou ročně podávat Form 944."
 
 #, python-brace-format
 msgid "Most times a month as {0}"
@@ -19690,6 +20158,10 @@ msgstr "Nový následný kontakt"
 msgid "New Form"
 msgstr "Nový formulář"
 
+#, python-brace-format
+msgid "New Hire Report for {0}"
+msgstr "Hlášení o nástupu nového pracovníka: {0}"
+
 #. Label of a Sidebar Item
 #. Label of a chart in the People Workspace
 msgid "New Members"
@@ -19753,6 +20225,10 @@ msgstr "Jste tu nově? {0}"
 msgid "New phone: {0}"
 msgstr "Nový telefon: {0}"
 
+#, python-brace-format
+msgid "New tax rates: {0}. Payroll uses them from the next pay run on."
+msgstr "Nové daňové sazby: {0}. Mzdy je použijí od příští výplatní listiny."
+
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Jste v Churchitu noví, nebo si potřebujete osvěžit paměť? Tato stránka vysvětluje pojmy a postupy, které fungují v celé aplikaci. Každý modul, například Lidé nebo Finance, má vlastní příručku: vyberte ji v postranním panelu nebo klikněte v postranním panelu modulu na <b>Příručka</b> přímo pod <b>Domů</b>. Ve formuláři otevře ikona nápovědy nahoře příručku k tomuto formuláři."
@@ -19760,6 +20236,10 @@ msgstr "Jste v Churchitu noví, nebo si potřebujete osvěžit paměť? Tato str
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
 msgstr "Nový, dokud Churchit osobu nenajde nebo nepřidá. Spam, když bylo vyplněno skryté pole Website formuláře, což dělají jen roboti. Karta se Spamem se ponechá, ale nezpracuje. Karta se stavem Odvoláno je prázdná, protože osoba odvolala svou žádost o kontakt nebo byly odstraněny její osobní údaje."
+
+#, python-brace-format
+msgid "New: {0}"
+msgstr "Nové: {0}"
 
 msgid "Newest first"
 msgstr "Nejnovější první"
@@ -19860,6 +20340,10 @@ msgstr "Fotografie není k dispozici"
 msgid "No Regular Pay This Time"
 msgstr "Tentokrát bez pravidelné mzdy"
 
+#. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
+msgid "No State Tax Withheld"
+msgstr "Daň státu se nesráží"
+
 msgid "No Statements Made"
 msgstr "Žádná potvrzení nebyla vytvořena"
 
@@ -19930,6 +20414,9 @@ msgstr "Pro tento dar nebyla nalezena žádná dokončená platba."
 msgid "No contributions were recorded for this period."
 msgstr "Za toto období nebyly zaznamenány žádné příspěvky."
 
+msgid "No date yet"
+msgstr "Zatím bez data"
+
 msgid "No dates blocked."
 msgstr "Žádná zablokovaná data."
 
@@ -19958,6 +20445,9 @@ msgstr "Dokud web nemá odchozí E-mailový účet, žádný e-mail neodejde. Os
 
 msgid "No family on file"
 msgstr "Žádná rodina v evidenci"
+
+msgid "No federal tax is withheld, because the worker did not ask for it."
+msgstr "Federální daň se nesráží, protože o to pracovník nepožádal."
 
 msgid "No files yet"
 msgstr "Zatím žádné soubory"
@@ -20115,6 +20605,10 @@ msgstr "Žádný vypínač nezabrání pracovníkům vkládat data sboru do něj
 
 msgid "No training"
 msgstr "Bez trénování"
+
+#, python-brace-format
+msgid "No {0}"
+msgstr "Bez: {0}"
 
 msgid "Nobody can run payroll until you give someone the Church Payroll Editor role profile."
 msgstr "Mzdy nikdo nemůže zpracovávat, dokud někomu nedáte profil role Editor mezd sboru."
@@ -20436,9 +20930,17 @@ msgstr "Listopad"
 msgid "Now"
 msgstr "Nyní"
 
+#, python-brace-format
+msgid "Now {0}"
+msgstr "Nyní {0}"
+
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Počet odeslaných"
+
+#. Label of the numbers (HTML) field in DocType 'Cit Tax Table'
+msgid "Numbers"
+msgstr "Čísla"
 
 msgid "Numbers every page except the cover."
 msgstr "Očísluje každou stránku kromě obálky."
@@ -20497,6 +20999,11 @@ msgstr "Vedl obřad"
 #, python-brace-format
 msgid "Officiant: {0}"
 msgstr "Vedl obřad: {0}"
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Often none. Some states want it once you withhold federal tax."
+msgstr "Často žádná. Některé státy ji chtějí, jakmile srážíte federální daň."
 
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
@@ -20638,6 +21145,9 @@ msgstr "Jednorázově"
 msgid "One address on a Person, Family or Missionary. The type says what kind of address it is; \"Mailing\" says whether the church sends mail there."
 msgstr "Jedna adresa u Osoby, Rodiny nebo Misionáře. Typ říká, o jaký druh adresy jde; „Doručovací“ říká, zda sbor na ni posílá poštu."
 
+msgid "One allowance on a Form W-4 from before 2020"
+msgstr "Jedna úleva na formuláři Form W-4 z doby před rokem 2020"
+
 #. Description of a DocType
 msgid "One answer to a Question Set published as a form, from the website."
 msgstr "Jedna odpověď na Dotazník zveřejněný jako formulář z webu."
@@ -20712,6 +21222,10 @@ msgstr "Jeden z kroků postupu. Nechte prázdné pro každý krok."
 msgid "One payday of one employer. Submitting it makes the pay slips final and takes the money out of the funds."
 msgstr "Jeden výplatní den jednoho zaměstnavatele. Odesláním se výplatní pásky stanou konečnými a peníze odejdou z fondů."
 
+#, python-brace-format
+msgid "One payment of {0}. It includes {1}."
+msgstr "Jedna platba {0}. Zahrnuje {1}."
+
 #. Description of a DocType
 msgid "One payment to make or one form to file for payroll. Record the payment to mark it as done."
 msgstr "Jedna platba nebo jeden formulář, který se kvůli mzdám musí podat. Zaznamenáním platby ji označíte jako vyřízenou."
@@ -20783,6 +21297,9 @@ msgstr "Jedna SMS na sdílené telefonní číslo osloví také: {0}."
 #. Description of a DocType
 msgid "One way a song is played: its key, tempo and ChordPro chart."
 msgstr "Jeden způsob, jak se píseň hraje: její tónina, tempo a akordový zápis ChordPro."
+
+msgid "One-Time Pay and Corrections"
+msgstr "Jednorázové platby a opravy"
 
 #. Label of a Sidebar Item
 msgid "Online Donations"
@@ -21011,9 +21528,20 @@ msgstr "Jen pro místní modely nebo modely s nulovou retencí"
 msgid "Only if it is not the employer's usual one."
 msgstr "Jen pokud je jiný než obvyklý u zaměstnavatele."
 
+#. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Only if the pastor asks for it on a signed Form W-4."
+msgstr "Jen když o to kazatel požádá na podepsaném formuláři Form W-4."
+
+msgid "Only if there is none for this worker."
+msgstr "Jen když pro tohoto pracovníka žádné nejsou."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
 msgstr "Případy církevní kázně vidí jen vedoucí s rolí Církevní kázeň, například kazatel, starší a diakoni."
+
+msgid "Only needed when the rates of Churchit are late or wrong."
+msgstr "Potřeba jen tehdy, když se sazby v Churchit opozdí nebo jsou chybné."
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Je povolen jen jeden záznam sboru. Chcete-li přidat pobočky, zapněte Více sborů v Modulech sboru."
@@ -21297,6 +21825,9 @@ msgstr "Otevřete odkaz, zkontrolujte seznam a pomocí Uložit jako jej uložte 
 msgid "Open the member app from your home screen."
 msgstr "Otevřete členskou aplikaci z plochy telefonu."
 
+msgid "Open the official tables"
+msgstr "Otevřít oficiální tabulky"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Open the page under <b>Web Pages</b>. The home page is made of blocks (see The home page). On the other pages, the content is in <b>Main Section (HTML)</b>, a template that reads your published records, so the page stays up to date by itself. If you'd rather write a page by hand, change <b>Content Type</b> to Rich Text or Markdown. Styles for one page go in the <b>Custom CSS</b> tab, while the look of the whole site is the Website Theme."
 msgstr "Otevřete stránku v části <b>Webové stránky</b>. Domovská stránka se skládá z bloků (viz Domovská stránka). Na ostatních stránkách je obsah v poli <b>Hlavní část (HTML)</b>. Je to šablona, která čte vaše zveřejněné záznamy, takže stránka zůstává aktuální sama. Chcete-li stránku napsat ručně, změňte <b>Typ obsahu</b> na Formátovaný text nebo Markdown. Styly jedné stránky dejte na kartu <b>Vlastní CSS</b>. Vzhled celého webu určuje Motiv webových stránek."
@@ -21372,6 +21903,9 @@ msgstr "Setkání můžete volitelně propojit se Službou. Je to nutné, pokud 
 msgid "Or update online:"
 msgstr "Nebo aktualizujte online:"
 
+msgid "Ordained, licensed or commissioned, and doing a minister's work. If not, choose Other Staff."
+msgstr "Ordinovaný, pověřený nebo ustanovený a koná práci duchovního. Pokud ne, vyberte Ostatní pracovníci."
+
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -21400,10 +21934,17 @@ msgstr "Jiný sbor (název)"
 msgid "Other Email"
 msgstr "Jiný e-mail"
 
+#. Label of the other_income (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Other Income for a Year"
+msgstr "Další příjmy za rok"
+
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
 msgid "Other Names"
 msgstr "Další jména"
+
+msgid "Other Numbers"
+msgstr "Další čísla"
 
 #. Label of the other_person (Link) field in DocType 'Cit Possible Duplicate'
 msgid "Other Person"
@@ -21419,12 +21960,20 @@ msgstr "Jméno druhé osoby"
 msgid "Other Phone Number"
 msgstr "Jiné telefonní číslo"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Other Staff"
+msgstr "Ostatní pracovníci"
+
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Další způsoby darování"
+
+msgid "Other Withheld"
+msgstr "Ostatní srážky"
 
 #. Description of the 'Related Documents' (Table) field in DocType 'Cit
 #. Missionary'
@@ -21632,6 +22181,11 @@ msgstr "Vložte nebo nadiktujte hrubé poznámky. Nic se neuloží, dokud neulo�
 msgid "Pastor"
 msgstr "Kazatel"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Pastor or Other Minister"
+msgstr "Kazatel nebo jiný duchovní"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Pastoral Care Watch List"
@@ -21824,6 +22378,13 @@ msgstr "Mzdy: zbývá zaplatit"
 msgid "Payroll Register"
 msgstr "Mzdový přehled"
 
+#. Label of a Sidebar Item
+msgid "Payroll Settings"
+msgstr "Nastavení mezd"
+
+msgid "Payroll Settings apply to every church. Only someone who works across every church can change them."
+msgstr "Nastavení mezd platí pro všechny sbory. Měnit je může jen ten, kdo pracuje napříč všemi sbory."
+
 #. Title of the Form Tour 'Payroll Worker'
 msgid "Payroll Worker"
 msgstr "Pracovník"
@@ -21840,6 +22401,11 @@ msgstr "Mzdy jsou vypnuté, dokud je nezapne Systémový správce, protože tím
 #. Success message of the Module Onboarding 'Church Payroll'
 msgid "Payroll is set up. Each pay run takes the money out of the funds and lists what is still to pay."
 msgstr "Mzdy jsou nastavené. Každá výplatní listina odebere peníze z fondů a vypíše, co ještě zbývá zaplatit."
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Pays It"
+msgstr "Platí ji"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Online Donation'
@@ -23167,6 +23733,11 @@ msgctxt "Chart label: quarter and year"
 msgid "Q{0} {1}"
 msgstr "Q{0} {1}"
 
+#. Description of the 'Religious Order, Form 4029, Visa or Overseas Work'
+#. (Check) field in DocType 'Cit US Tax Answers'
+msgid "Rare. You then type this worker's tax yourself on each pay run."
+msgstr "Vzácné. Daň tohoto pracovníka pak vyplňujete sami na každé výplatní listině."
+
 #. Label of the rates (JSON) field in DocType 'Cit Tax Table'
 msgid "Rates"
 msgstr "Sazby"
@@ -23631,6 +24202,10 @@ msgstr "Předat"
 #. Label of the released_by (Link) field in DocType 'Cit Event Check-In'
 msgid "Released By"
 msgstr "Vydal"
+
+#. Label of the is_rare_case (Check) field in DocType 'Cit US Tax Answers'
+msgid "Religious Order, Form 4029, Visa or Overseas Work"
+msgstr "Řeholní řád, Form 4029, vízum nebo práce v zahraničí"
 
 msgid "Reload"
 msgstr "Znovu načíst"
@@ -24745,6 +25320,9 @@ msgstr "Odeslat znovu potvrzení, která už byla odeslána e-mailem"
 msgid "Send by"
 msgstr "Odeslat přes"
 
+msgid "Send it the way they ask for it."
+msgstr "Pošlete ho tak, jak to požadují."
+
 #. Description of the Onboarding Step 'Church Emails'
 msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
 msgstr "Pošlete jeden e-mail nebo SMS všem, jejichž Stav je Aktivní, jen aktivním členům, Skupině, chytrému seznamu nebo lidem, které vyberete. Každá osoba dostane vlastní kopii a e-mail obsahuje odkaz na odhlášení odběru. Seznam příjemců se určí při odeslání."
@@ -25538,6 +26116,16 @@ msgstr "Od"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "Od aktualizace Frappe 16 v říjnu 2026 Frappe zapíná přístup AI (MCP) pro každý web. Churchit ho na tomto webu vypnul a drží ho vypnutý, dokud nezapnete AI v Nastavení AI sboru."
 
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single or Married Filing Separately"
+msgstr "Svobodný nebo ženatý s odděleným přiznáním"
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single, or Married at the Higher Single Rate"
+msgstr "Svobodný, nebo ženatý s vyšší sazbou pro svobodné"
+
 #. Label of the site_key (Password) field in DocType 'Cit Connected Site'
 msgid "Site Key"
 msgstr "Klíč webu"
@@ -25634,6 +26222,9 @@ msgstr "Takže:"
 msgid "Social Post"
 msgstr "Příspěvek na sociální sítě"
 
+msgid "Social Security and Medicare"
+msgstr "Social Security a Medicare"
+
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Některé odpovědi jsou pro někoho, kdo na této přihlášce není."
 
@@ -25643,6 +26234,10 @@ msgstr "Některé aplikace jen posílají karty a nepropojují žádné členy. 
 
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Některé sbory v této sestavě drží své záznamy mimo funkce AI v Churchit. Ve filtru Sbor vyberte sbor, který to nedělá."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Some cities, counties and school districts have their own tax. Add it to Regular Pay as <b>Local Tax</b>, with the office that gets it in <b>Owed To</b>."
+msgstr "Některá města, okresy a školské obvody mají vlastní daň. Přidejte ji do pravidelné mzdy jako <b>Local Tax</b>, s úřadem, který ji dostává, v poli <b>Komu zaplatit</b>."
 
 msgid "Some events are open only to members who sign in."
 msgstr "Některá setkání jsou otevřená jen pro členy, kteří se přihlásí."
@@ -25805,6 +26400,9 @@ msgstr "Manžel/manželka"
 msgid "Sr."
 msgstr "Sr."
 
+msgid "Staff"
+msgstr "Pracovníci"
+
 #. Label of a Sidebar Item
 msgid "Staff Chat"
 msgstr "Chat pracovníků"
@@ -25876,6 +26474,9 @@ msgstr "Začíná první osobou, které se odesílá."
 #. Label of the state (Data) field in DocType 'Cit People Import'
 msgid "State"
 msgstr "Stát/kraj"
+
+msgid "State Tax"
+msgstr "Daň státu"
 
 #. Label of the state (Data) field in DocType 'Cit Payroll Worker'
 msgid "State or Province"
@@ -25974,6 +26575,21 @@ msgstr "Zůstaňme v kontaktu"
 #. Label of the step (Data) field in DocType 'Cit Pathway Step'
 msgid "Step"
 msgstr "Krok"
+
+#. Description of the 'Other Income for a Year' (Currency) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Step 4(a) of the form."
+msgstr "Krok 4(a) formuláře."
+
+#. Description of the 'Deductions for a Year' (Currency) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Step 4(b) of the form."
+msgstr "Krok 4(b) formuláře."
+
+#. Description of the 'Extra Withholding Each Payday' (Currency) field in
+#. DocType 'Cit US Tax Answers'
+msgid "Step 4(c) of the form, or line 6 of a form from before 2020."
+msgstr "Krok 4(c) formuláře, nebo řádek 6 formuláře z doby před rokem 2020."
 
 #. Option for the 'When' (Select) field in DocType 'Cit Follow-up Action'
 #. Option for the 'Event' (Select) field in DocType 'Cit Follow-up Action Run'
@@ -26091,6 +26707,9 @@ msgstr "Odebírat"
 msgid "Subscribe to the podcast"
 msgstr "Odebírat podcast"
 
+msgid "Such as Christmas gift"
+msgstr "Například vánoční dar"
+
 msgid "Such as John 3:16-18"
 msgstr "Například Jan 3:16-18"
 
@@ -26098,6 +26717,16 @@ msgstr "Například Jan 3:16-18"
 #. Item'
 msgid "Such as John 3:16-18."
 msgstr "Například Jan 3:16-18."
+
+#. Description of the 'Decided By' (Data) field in DocType 'Cit US Tax Answers'
+msgid "Such as the elders' meeting."
+msgstr "Například schůze starších."
+
+#. Description of the 'How to Work Out the State Tax' (Data) field in DocType
+#. 'Cit US Tax Answers'
+#, python-format
+msgid "Such as: 2.0% of pay, Form A-4. The pay run shows it beside the amount."
+msgstr "Například: 2,0 % mzdy, Form A-4. Výplatní listina to ukáže vedle částky."
 
 #. Label of the suffix (Select) field in DocType 'Cit People Import'
 #. Label of the suffix (Select) field in DocType 'Cit Person'
@@ -26260,6 +26889,12 @@ msgstr "Odečtěte to od další platby pro: {0}"
 msgid "Take-Home Pay"
 msgstr "Čistá výplata"
 
+msgid "Taken off, everyone else"
+msgstr "Odečítá se, všichni ostatní"
+
+msgid "Taken off, married filing jointly"
+msgstr "Odečítá se, manželé se společným přiznáním"
+
 msgid "Tap Share, then Add to Home Screen."
 msgstr "Klepněte na Sdílet a potom na Přidat na plochu."
 
@@ -26327,15 +26962,43 @@ msgstr "Konec daňového čísla: {0}"
 msgid "Tax ID: {0}"
 msgstr "DIČ: {0}"
 
+#. Label of the tax_table (Link) field in DocType 'Cit Pay Run'
+msgid "Tax Table"
+msgstr "Daňová tabulka"
+
+#, python-brace-format
+msgid "Tax Table {0}"
+msgstr "Daňová tabulka {0}"
+
+#. Label of a Sidebar Item
+msgid "Tax Tables"
+msgstr "Daňové tabulky"
+
+msgid "Tax Year"
+msgstr "Daňový rok"
+
 #. Label of the tax_year_starts_on (Date) field in DocType 'Cit Payroll
 #. Employer'
 #. Title of a step in the Form Tour 'Payroll Employer'
 msgid "Tax Year Starts On"
 msgstr "Daňový rok začíná"
 
+#, python-brace-format
+msgid "Tax rates: {0}."
+msgstr "Daňové sazby: {0}."
+
 #. Label of the taxable_base (Currency) field in DocType 'Cit Pay Slip Line'
 msgid "Taxable Base"
 msgstr "Základ daně"
+
+#. Label of the taxable_pay (Currency) field in DocType 'Cit Pay Slip'
+msgid "Taxable Pay"
+msgstr "Zdanitelná mzda"
+
+#. Label of the tax_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Taxes"
+msgstr "Daně"
 
 #. Group in Cit Ministry's connections
 msgid "Team"
@@ -26817,6 +27480,10 @@ msgstr "Adresář sboru vynechá každou skupinu, která nemá zaškrtnuté <b>Z
 msgid "The Church Manager and Church Finance roles alone don't give access to pay. A System Manager can still read pay in the database."
 msgstr "Role Správce sboru a Finance sboru samy o sobě přístup ke mzdám nedávají. Systémový správce si mzdy přesto může přečíst v databázi."
 
+#. Label of the us_pays_irs (Select) field in DocType 'Cit Payroll Employer'
+msgid "The Church Pays the IRS"
+msgstr "Sbor platí IRS"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
 msgstr "Záznam Sbor obsahuje údaje o vašem sboru: název a zkratku, adresu, telefon a e-mail, text o sboru, poslání, verš, obrázek a nastavení, například výchozí překlad Bible. Churchit je používá na webu, ve zpravodaji, v Adresáři sboru, na potvrzeních o darech a v e-mailech. Průvodce nastavením se zeptá na název, e-mail a telefon vašeho sboru a zkratku vytvoří z iniciál názvu. Zbytek vyplníte později otevřením záznamu Sbor. Chcete-li vidět, co každé pole znamená, klikněte ve formuláři Sbor na <b>...</b> a pak na <b>Provést prohlídku</b>."
@@ -26888,6 +27555,9 @@ msgstr "Stránka Najít skupinu na webu uvádí skupiny, ke kterým se mohou ná
 msgid "The Follow-up Cards list opens with the open cards, soonest due first. Clear the Status filter to see closed cards. If a Connection Card started the card, its reason shows the interests the guest ticked and their message."
 msgstr "Seznam Karty následného kontaktu se otevře na otevřených kartách, nejbližší termín první. Zrušením filtru Stav uvidíte uzavřené karty. Karta, kterou spustila Kontaktní karta, ukazuje jako svůj důvod zájmy, které host zaškrtl, a jeho zprávu."
 
+msgid "The Form W-4 can't be signed on a day to come."
+msgstr "Form W-4 nemůže být podepsán s budoucím datem."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Foundations module holds what your church is and believes: the Church record with its name, address and settings, your statement of beliefs, and the weekly numbers of church life. It also explains how Churchit works when one organization has more than one church, how to send records to other systems, and how Churchit uses AI when your church turns it on."
 msgstr "Modul Základy obsahuje to, čím váš sbor je a čemu věří: záznam Sbor s názvem, adresou a nastavením, vaše vyznání víry a týdenní čísla života sboru. Vysvětluje také, jak Churchit funguje, když má jedna organizace více sborů, jak odesílat záznamy do jiných systémů a jak Churchit používá AI, když ji váš sbor zapne."
@@ -26934,6 +27604,10 @@ msgstr "Hlavní kontakt domácnosti se stane Hlavním kontaktem rodiny. Osoba s 
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
 msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
 msgstr "ID odpovědi v jiné aplikaci, například Evangelizeit, která tuto kartu poslala."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr "IRS stanovuje nové sazby každý rok. Churchit je v prosinci získá sám a <b>Daňové tabulky</b> (ve složce Nastavení) ukazují, které roky tam jsou. V části <b>Nastavení mezd</b> to můžete vypnout."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -26984,6 +27658,14 @@ msgstr "Modul Provoz vám pomáhá řídit budovy sboru a kancelář sboru. Pou�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Operations workspace starts with the work that's waiting for you. <b>Open Tasks</b> shows how many tasks aren't Completed. <b>Booking Requests</b> shows how many room bookings are waiting for a decision (Requested or Conflict) and opens them as a table. <b>Tasks Board</b> shows the open tasks as cards, with a column for each status."
 msgstr "Pracovní prostor Provoz začíná prací, která na vás čeká. <b>Otevřené úkoly</b> ukazují, kolik úkolů není Dokončeno. <b>Žádosti o rezervaci</b> ukazují, kolik rezervací místností čeká na rozhodnutí (Vyžádáno nebo Konflikt), a otevřou je jako tabulku. <b>Nástěnka úkolů</b> ukazuje otevřené úkoly jako karty, ve sloupci pro každý stav."
+
+#. Label of the own_social_security (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "The Pastor's Own Social Security"
+msgstr "Vlastní Social Security kazatele"
+
+msgid "The Payroll Register has the numbers. Wait until after the last payday of the quarter."
+msgstr "Čísla jsou v Mzdovém přehledu. Počkejte na poslední den výplaty ve čtvrtletí."
 
 msgid "The Payroll Register is not made in the background, because other users could open the copy. Untick Export in Background and download it again."
 msgstr "Mzdový přehled se nevytváří na pozadí, protože kopii by mohli otevřít jiní uživatelé. Zrušte zaškrtnutí Exportovat na pozadí a stáhněte ho znovu."
@@ -27154,6 +27836,10 @@ msgstr "V odpovědi chybí {0}."
 msgid "The answers could not be read."
 msgstr "Odpovědi se nepodařilo přečíst."
 
+#. Description of the 'From Date' (Date) field in DocType 'Cit US Tax Answers'
+msgid "The answers count for each payday from this day on."
+msgstr "Odpovědi platí pro každou výplatu od tohoto dne."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
 msgstr "Aplikace může připojení ukončit i sama. Web pak ukazuje <b>Zastaveno aplikací</b> a lidé, kteří ho mohou schválit, dostanou oznámení."
@@ -27208,9 +27894,18 @@ msgstr "Dávka importu darů, která vytvořila tuto sbírku."
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "Datum narození, které člen uvede na stránce Osobní údaje. Jeho uložením se zaznamená nebo změní životní milník Narození."
 
+#. Description of the 'Two Jobs' (Check) field in DocType 'Cit US Tax Answers'
+msgid "The box in Step 2(c) of the form."
+msgstr "Políčko v kroku 2(c) formuláře."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "Políčka pod <b>Chtěl(a) bych</b> pocházejí ze seznamu Zájmy z kontaktní karty: zpočátku Připojit se ke skupině, Sloužit v týmu, Dozvědět se o spasení, Dozvědět se o křtu, Dozvědět se o členství a Promluvit si s kazatelem. Můžete je přejmenovat, smazat nebo přidat vlastní. Chcete-li spustit postup, když host některé zaškrtne, přidejte do postupu spouštěč Kontaktní karta s tímto zájmem."
+
+#. Description of the 'All Rates' (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "The calculation reads these. The numbers above come from them."
+msgstr "Tyto sazby čte výpočet. Čísla výše z nich vycházejí."
 
 msgid "The call is not valid."
 msgstr "Volání není platné."
@@ -27280,6 +27975,10 @@ msgstr "Dítě nedostane ani nový přihlašovací účet: nemůžete je pozvat 
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Dítě, které omezená osoba nesmí vyzvednout."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The church also registers with the state, sends it the tax and files the state's returns. The state's website tells you when."
+msgstr "Sbor se také registruje u státu, posílá mu daň a podává státní přiznání. Kdy, to říká web státu."
 
 #. Description of a DocType
 msgid "The church as an employer: its country, who works out the tax, and the expense types that pay comes from."
@@ -27362,6 +28061,11 @@ msgstr "Sbor, který tento záznam sdílel. Když se sdílení vypne, záznam se
 
 msgid "The church uses AI now."
 msgstr "Sbor teď AI používá."
+
+#. Description of the 'The Pastor's Own Social Security' (Select) field in
+#. DocType 'Cit US Tax Answers'
+msgid "The church withholds none either way."
+msgstr "Sbor ji v obou případech nesráží."
 
 #. Description of the 'Legal Name' (Data) field in DocType 'Cit Payroll
 #. Employer'
@@ -27465,6 +28169,11 @@ msgstr "Den před splatností úkolu dostane každá osoba, které je přidělen
 msgid "The day the Status changed to Inactive."
 msgstr "Den, kdy se Stav změnil na Neaktivní."
 
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Pay Slip Line'
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Regular Pay'
+msgid "The day the church approved this amount, if the tax depends on it."
+msgstr "Den, kdy sbor tuto částku schválil, pokud na tom daň závisí."
+
 #. Description of the 'Date' (Datetime) field in DocType 'Cit Collection'
 msgid "The day the gifts were received. Giving statements count gifts by this day."
 msgstr "Den, kdy byly dary přijaty. Potvrzení o darech počítají dary podle tohoto dne."
@@ -27556,6 +28265,14 @@ msgstr "Rodina zaškrtne, kdo přijde, vybere setkání, když jich je více, a 
 #. Description of a step in the Form Tour 'Family'
 msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
 msgstr "Jméno rodiny, obvykle příjmení a jméno primárního kontaktu, například „Doe - John“. Když se změní primární kontakt, změní se i jméno za pomlčkou."
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}."
+msgstr "Federální daň vychází z tabulek IRS za {0} pro: {1}."
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}. It includes {2} more on each payday, as the worker asked."
+msgstr "Federální daň vychází z tabulek IRS za {0} pro: {1}. Zahrnuje o {2} více při každé výplatě, jak pracovník požádal."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
@@ -28052,6 +28769,10 @@ msgstr "Číslo, které sbor použije, když tomuto záznamu volá nebo posílá
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "Kancelář zatím neodpověděla. Až odpoví, dostanete zprávu."
 
+#, python-brace-format
+msgid "The official page did not give the tables for {0}. Type each amount from them."
+msgstr "Oficiální stránka tabulky za {0} neposkytla. Každou částku z nich vyplňte."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
 msgstr "Oficiální registrovaný název sboru, pokud se liší od běžného. Zobrazuje se v záhlaví karty každého sboru na veřejné stránce Místa a na domovské stránce."
@@ -28119,6 +28840,10 @@ msgstr "Heslo k této schránce. Gmail, Google Workspace a Yahoo přijímají je
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
 msgstr "Kazatel, starší a diakoni dostávají profil role Církevní kázeň díky svým funkcím. Když osoba s přihlášením zastává funkci <b>Kazatel</b>, <b>Starší</b> nebo <b>Diakon</b> v tabulce <b>Funkce</b> u své Osoby, její přihlášení profil dostane. Když funkce skončí, přihlášení profil ztratí. Tím získá pracovní plochu i vedoucí, který je jen členem, a otevře se mu na seznamu Případů církevní kázně."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The pay run shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add <b>One-Time Pay and Corrections</b>, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay. Add it to a regular payday: on a pay run of its own, the federal tax can come out too low."
+msgstr "Výplatní listina ukazuje daň každého pracovníka ve sloupcích. Klikněte na jméno, abyste viděli, proč jsou částky takové. Tam můžete také přidat <b>Jednorázové platby a opravy</b>, například vánoční dar. Dar od sboru kazateli se daní jako ostatní mzda. Přidejte ho k běžné výplatě: na samostatné výplatní listině může federální daň vyjít příliš nízko."
 
 #. Description of the 'Taxable Base' (Currency) field in DocType 'Cit Pay Slip
 #. Line'
@@ -28428,6 +29153,9 @@ msgstr "Úvodní webová stránka Jak používáme AI vašemu sboru jednoduše �
 msgid "The state of a prayer request: for example Requested or Answered."
 msgstr "Stav prosby o modlitbu: například Vyžádáno nebo Vyslyšeno."
 
+msgid "The state tax is the amount that somebody looked up and typed."
+msgstr "Daň státu je částka, kterou někdo vyhledal a vyplnil."
+
 #, python-brace-format
 msgid "The suggestion adds: {0}."
 msgstr "Návrh přidává: {0}."
@@ -28491,6 +29219,11 @@ msgstr "Název písně. Je povinný."
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "Celková částka slíbená na celou kampaň."
+
+#. Description of the 'Credits for a Year' (Currency) field in DocType 'Cit US
+#. Tax Answers'
+msgid "The total of Step 3 of the form."
+msgstr "Součet z kroku 3 formuláře."
 
 #. Description of a DocType
 msgid "The total that one collection gave to one fund."
@@ -28660,6 +29393,10 @@ msgid "There is a Correction for this payday. Cancel that one first."
 msgstr "Pro tento výplatní den existuje Oprava. Nejdřív zrušte ji."
 
 #, python-brace-format
+msgid "There is a final pay slip of {0}, so the answers of that day stay. Add new answers from {1} or later."
+msgstr "Existuje konečná výplatní páska ze dne {0}, takže odpovědi z toho dne zůstávají. Přidejte nové odpovědi od {1} nebo později."
+
+#, python-brace-format
 msgid "There is already a belief called {0}. Give this belief another name."
 msgstr "Článek víry s názvem {0} už existuje. Dejte tomuto článku víry jiný název."
 
@@ -28684,24 +29421,16 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Misionář s názvem {0} už existuje. Dejte tomuto misionáři jiný název."
 
 #, python-brace-format
-msgid "There is already a pay run for this payday: {0}. Open that one."
-msgstr "Pro tento výplatní den už výplatní listina existuje: {0}. Otevřete ji."
-
-#, python-brace-format
 msgid "There is already a pathway called {0}. Give this pathway another name."
 msgstr "Cesta s názvem {0} už existuje. Dejte této cestě jiný název."
 
 #, python-brace-format
+msgid "There is already a pay run for this payday: {0}. Open that one."
+msgstr "Pro tento výplatní den už výplatní listina existuje: {0}. Otevřete ji."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Místnost s názvem {0} už existuje. Dejte této místnosti jiný název."
-
-#, python-brace-format
-msgid "There is already an Opening run for this month: {0}. Open that one."
-msgstr "Pro tento měsíc už listina typu Počáteční existuje: {0}. Otevřete ji."
-
-#, python-brace-format
-msgid "There is already an employer called {0}."
-msgstr "Zaměstnavatel s názvem {0} už existuje."
 
 #, python-brace-format
 msgid "There is already a sermon series called {0}. Give this series another name."
@@ -28710,6 +29439,14 @@ msgstr "Série kázání s názvem {0} už existuje. Dejte této sérii jiný n�
 #, python-brace-format
 msgid "There is already a vendor called {0}. Give this vendor another name."
 msgstr "Příjemce platby s názvem {0} už existuje. Dejte tomuto příjemci jiný název."
+
+#, python-brace-format
+msgid "There is already an Opening run for this month: {0}. Open that one."
+msgstr "Pro tento měsíc už listina typu Počáteční existuje: {0}. Otevřete ji."
+
+#, python-brace-format
+msgid "There is already an employer called {0}."
+msgstr "Zaměstnavatel s názvem {0} už existuje."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Zatím není žádný sbor. Nejprve vytvořte záznam sboru."
@@ -28723,6 +29460,9 @@ msgstr "Pro vás není zapsána žádná e-mailová adresa, proto zde nemůžete
 #, python-brace-format
 msgid "There is no guide on that topic. The topics are: {0}."
 msgstr "K tomuto tématu není žádný průvodce. Témata jsou: {0}."
+
+msgid "There is no pay this time, so there is no pay slip."
+msgstr "Tentokrát žádná mzda není, takže není ani výplatní páska."
 
 #, python-brace-format
 msgid "There is nothing to print. {0} was not paid on this payday."
@@ -28751,6 +29491,10 @@ msgstr "Tyto částky jsou konečné. Pokud něco nesouhlasí, opravte to v dal�
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
 msgstr "Toto nejsou otázky tohoto Dotazníku: {0}"
+
+#, python-brace-format
+msgid "These are the same rates as in {0}. Use them all the same?"
+msgstr "Jsou to stejné sazby jako v {0}. Přesto je použít?"
 
 #, python-brace-format
 msgid "These dates overlap {0}. Budget reports show one budget at a time, so spending is split across them."
@@ -28832,6 +29576,12 @@ msgstr "Třetí"
 
 msgid "This Payday"
 msgstr "Tato výplata"
+
+msgid "This Run"
+msgstr "Tato listina"
+
+msgid "This Table"
+msgstr "Tato tabulka"
 
 msgid "This Year"
 msgstr "Tento rok"
@@ -29312,6 +30062,10 @@ msgid "This will permanently delete <strong>ALL</strong> records in:"
 msgstr "Tím se trvale smažou <strong>VŠECHNY</strong> záznamy v:"
 
 #, python-brace-format
+msgid "This worker already has tax answers from {0}. Change those."
+msgstr "Tento pracovník už má daňové odpovědi od {0}. Upravte ty."
+
+#, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Tento záznam ({0}) patří jinému sboru."
 
@@ -29374,6 +30128,11 @@ msgstr "Zaškrtněte každou opravu, kterou chcete uložit. Každá osoba se ulo
 
 msgid "Tick everyone who came. The rest are marked absent."
 msgstr "Zaškrtněte všechny, kdo přišli. Ostatní se označí jako nepřítomní."
+
+#. Description of the 'Filed Form 941 Before' (Check) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Tick it if the church has filed this quarterly form at any time."
+msgstr "Zaškrtněte, pokud sbor někdy tento čtvrtletní formulář podal."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Tick people in the Person list or a saved list, then open <b>Actions</b>:"
@@ -29883,6 +30642,13 @@ msgstr "Rozpočtováno celkem"
 msgid "Total Cost"
 msgstr "Celkové náklady"
 
+msgid "Total Due"
+msgstr "Celkem k zaplacení"
+
+#, python-brace-format
+msgid "Total Due includes {0}."
+msgstr "Celkem k zaplacení zahrnuje {0}."
+
 #. Label of the total_expenses (Currency) field in DocType 'Cit Ministry'
 msgid "Total Expenses"
 msgstr "Výdaje celkem"
@@ -30076,6 +30842,10 @@ msgstr "Zapíná nebo vypíná darovací formulář na veřejné stránce /give.
 msgid "Twice a Month"
 msgstr "Dvakrát měsíčně"
 
+#. Label of the has_two_jobs (Check) field in DocType 'Cit US Tax Answers'
+msgid "Two Jobs"
+msgstr "Dvě zaměstnání"
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Dvě políčka na záložce Podrobnosti určují, co vidí veřejnost:"
@@ -30163,6 +30933,9 @@ msgstr "Napište jen poslední čtyři číslice jeho daňového čísla. Celé 
 msgid "Type only the last {0} digits of the tax ID."
 msgstr "Napište jen poslední číslice daňového čísla (počet číslic: {0})."
 
+msgid "Type the day the Form W-4 was signed, and the filing status on it."
+msgstr "Napište den, kdy byl Form W-4 podepsán, a status v daňovém přiznání, který je na něm."
+
 msgid "Type the day you paid or filed it first."
 msgstr "Nejdřív napište den, kdy jste zaplatili nebo podali."
 
@@ -30189,6 +30962,14 @@ msgstr "Typ:"
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
 msgstr "Napsáno pro tuto výplatu"
+
+#. Label of the us_state (Autocomplete) field in DocType 'Cit Payroll Employer'
+msgid "US State"
+msgstr "Stát USA"
+
+#. Label of a Sidebar Item
+msgid "US Tax Answers"
+msgstr "Daňové odpovědi pro USA"
 
 #, python-brace-format
 msgid "Un-published {0}"
@@ -30226,6 +31007,11 @@ msgstr "Vrátit zpět"
 
 msgid "Undo check-in"
 msgstr "Zrušit check-in"
+
+#. Label of the us_section (Section Break) field in DocType 'Cit Payroll
+#. Employer'
+msgid "United States"
+msgstr "Spojené státy"
 
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #. Option for the 'Gender' (Select) field in DocType 'Cit Rock RMS Import'
@@ -30426,6 +31212,9 @@ msgstr "Používat AI v Churchit"
 msgid "Use Category"
 msgstr "Použít kategorii"
 
+msgid "Use EFTPS, IRS Direct Pay or the IRS business tax account."
+msgstr "Použijte EFTPS, IRS Direct Pay nebo daňový účet IRS pro firmy."
+
 #. Title of a step in the Form Tour 'Email Domain Setup'
 msgid "Use IMAP"
 msgstr "Použít IMAP"
@@ -30445,6 +31234,9 @@ msgstr "Použít TLS"
 
 msgid "Use These Lines on Every Payday"
 msgstr "Použít tyto řádky při každé výplatě"
+
+msgid "Use These Rates"
+msgstr "Použít tyto sazby"
 
 msgid "Use This Mapping"
 msgstr "Použít toto mapování"
@@ -30500,6 +31292,9 @@ msgstr "Použít doporučený seznam"
 
 msgid "Use the pickup code on the name tag to collect your children."
 msgstr "K vyzvednutí dětí použijte kód pro vyzvednutí uvedený na jmenovce."
+
+msgid "Use the state's own website."
+msgstr "Použijte web samotného státu."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Use this for gifts made on Stripe's own pages, such as recurring gifts. Churchit already has the gifts from your Give page."
@@ -30712,6 +31507,10 @@ msgstr "Přihlášky dobrovolníků"
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
 msgstr "Dobrovolník, který nemůže přijít, může požádat někoho jiného, aby ho zastoupil. Na stránce Služba nebo na stránce, kterou otevře e-mail se žádostí, klikne na <b>Požádat někoho jiného</b> a vybere osobu. Seznam ukazuje jen lidi z dané úlohy, kteří jsou v ten čas volní."
 
+#. Label of the w4_signed_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "W-4 Signed On"
+msgstr "W-4 podepsán dne"
+
 #. Description of a step in the Form Tour 'Payroll Employer'
 msgid "Wages and salaries leave the fund of this expense type, such as Salaries and Wages.<br><br><b>Select an Expense Type to continue.</b>"
 msgstr "Mzdy odcházejí z fondu tohoto typu výdaje, například Mzdy a platy.<br><br><b>Chcete-li pokračovat, vyberte Typ výdaje.</b>"
@@ -30799,6 +31598,10 @@ msgstr "Sledovat živě"
 
 msgid "Watch the video"
 msgstr "Sledovat video"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "We checked these pages and rules in December 2026. States change them, so confirm yours."
+msgstr "Tyto stránky a pravidla jsme zkontrolovali v prosinci 2026. Státy je mění, proto si ověřte ta svá."
 
 msgid "We commend them to your fellowship and care, and pray that the Lord may bless your ministry together. Please receive them with the love of Christ."
 msgstr "Doporučujeme tuto osobu vašemu společenství a péči a modlíme se, aby Pán žehnal vaší společné službě. Přijměte ji prosím s Kristovou láskou."
@@ -30989,6 +31792,10 @@ msgstr "Výborně! Nastavení vašeho sboru máte na dobré cestě."
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "Co AI navrhla pro novou prosbu o modlitbu nebo žádost o péči: její typ, naléhavost, nalezené příznaky a u prosby o modlitbu znění pro celý sbor. Čtou ji jen uživatelé s rolí Pastorační péče sboru, Správce sboru a Systémový správce. AI prosbu nikdy nemění; rozhoduje člověk."
 
+#. Description of a DocType
+msgid "What Churchit has to know to work out the tax of one worker in the United States. A change is a new record with a later From Date, so an old payday keeps its answers."
+msgstr "Co musí Churchit vědět, aby vypočítal daň jednoho pracovníka ve Spojených státech. Změna je nový záznam s pozdějším datem v poli Od data, takže starší výplata si své odpovědi ponechá."
+
 #. Title of a step in the Form Tour 'Care Request'
 msgid "What Is Needed"
 msgstr "Co je potřeba"
@@ -31016,6 +31823,9 @@ msgstr "Rozhoduje poslední den výplatního období, ne den výplaty. Pokud če
 
 msgid "What happened, for whoever reads this card later."
 msgstr "Co se stalo, pro toho, kdo bude tuto kartu číst později."
+
+msgid "What is owed changed while this page was open. Reload it and try again."
+msgstr "Dlužná částka se změnila, zatímco byla tato stránka otevřená. Načtěte stránku znovu a zkuste to znovu."
 
 msgid "What is the need?"
 msgstr "Jaká je potřeba?"
@@ -31352,6 +32162,10 @@ msgstr "Kdy sbor majetek získal. Hodí se pro odpisy a pojištění."
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
 msgstr "Když brána potvrdí platbu, Churchit porovná, co brána strhla, s Online darem:"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the pastor gives you a new Form W-4, open the worker, then <b>US Tax Answers</b>. Click <b>Change from a Later Day</b>, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers."
+msgstr "Když vám kazatel dá nový Form W-4, otevřete pracovníka a potom <b>Daňové odpovědi pro USA</b>. Klikněte na <b>Změnit od pozdějšího dne</b>, napište den, od kterého nové odpovědi platí, upravte je a uložte. Výplaty před tímto dnem si ponechají staré odpovědi."
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -31512,6 +32326,11 @@ msgstr "Kde byly sazby zveřejněny."
 #. Description of the 'License' (Data) field in DocType 'Cit Bible Translation'
 msgid "Where the translation's terms of use are published."
 msgstr "Místo, kde jsou zveřejněny licenční podmínky překladu."
+
+#. Description of the 'US State' (Autocomplete) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Where the workers do their work."
+msgstr "Kde pracovníci vykonávají svou práci."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Where these details show:"
@@ -31739,6 +32558,9 @@ msgstr "Proč"
 msgid "Why It Failed"
 msgstr "Proč selhalo"
 
+msgid "Why These Amounts"
+msgstr "Proč tyto částky"
+
 #. Description of the 'Override Reason' (Small Text) field in DocType 'Cit
 #. Event Check-In'
 msgid "Why a Church Manager released the person to someone a Pickup Restriction names."
@@ -31790,6 +32612,11 @@ msgstr "Odvoláno"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Regular Pay'
 msgid "Withheld"
 msgstr "Srážka"
+
+#. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Withhold Federal Income Tax"
+msgstr "Srážet federální daň z příjmu"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
@@ -32127,6 +32954,9 @@ msgstr "Je-li řádek chybný, můžete ho opravit."
 msgid "You can do the same on the payment's own page. Open it from the <b>Payments and Forms</b> list."
 msgstr "Totéž můžete udělat přímo na stránce platby. Otevřete ji ze seznamu <b>Platby a formuláře</b>."
 
+msgid "You can enter the rates of last year, this year or next year."
+msgstr "Můžete zadat sazby za loňský, letošní nebo příští rok."
+
 msgid "You can only open a group you belong to."
 msgstr "Otevřít můžete jen skupinu, do které patříte."
 
@@ -32219,6 +33049,9 @@ msgstr "Nevedete žádnou skupinu"
 
 msgid "You find it in the letter or on the website of whoever gets the money."
 msgstr "Najdete ho v dopise nebo na webu toho, kdo peníze dostane."
+
+msgid "You have the newest rates that Churchit published."
+msgstr "Máte nejnovější sazby, které Churchit zveřejnil."
 
 #, python-brace-format
 msgid "You joined {0}."
@@ -32635,6 +33468,9 @@ msgstr "jiná přihláška"
 msgid "another {0} record"
 msgstr "jiný záznam {0}"
 
+msgid "answer the tax questions first."
+msgstr "nejdřív odpovězte na daňové otázky."
+
 msgid "attendance"
 msgstr "účast"
 
@@ -32678,6 +33514,10 @@ msgstr "neobsahuje"
 
 msgid "email address"
 msgstr "e-mailová adresa"
+
+#, python-brace-format
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
+msgstr "ukončete řádek {0} v pravidelné mzdě tohoto pracovníka. Daň duchovního počítá Churchit."
 
 #, python-brace-format
 msgid "for {0}"
@@ -32804,6 +33644,22 @@ msgstr "podobné jméno"
 msgid "status"
 msgstr "stav"
 
+#, python-brace-format
+msgid "take off the line {0}. Churchit works out the tax of a minister."
+msgstr "odstraňte řádek {0}. Daň duchovního počítá Churchit."
+
+msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
+msgstr "Local Tax je obvyklá částka, ale mzda obvyklá není. Zkontrolujte ji."
+
+msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
+msgstr "federální daň může být příliš nízká, protože na této výplatní pásce není pravidelná mzda. Dar raději přidejte k běžné výplatě."
+
+msgid "the housing is taxed like other pay, because no approval before this payday is recorded."
+msgstr "příspěvek na bydlení se daní jako ostatní mzda, protože před tímto dnem výplaty není zaznamenáno žádné schválení."
+
+msgid "the pay is not the usual one. Type the state tax for this payday."
+msgstr "mzda není obvyklá. Vyplňte daň státu pro tuto výplatu."
+
 msgid "the pay period is longer than usual. Check the amounts."
 msgstr "výplatní období je delší než obvykle. Zkontrolujte částky."
 
@@ -32811,15 +33667,32 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "výplatní období je kratší než obvykle. Zkontrolujte částky."
 
 #, python-brace-format
+msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
+msgstr "daň státu byla naposledy vyhledána {0}. Od té doby se změnil rok, mzda nebo daňové odpovědi."
+
+#, python-brace-format
 msgid "the {0} {1}"
 msgstr "{0} {1}"
+
+msgid "there is no pay yet. Open the worker and add their regular pay."
+msgstr "zatím tu není žádná mzda. Otevřete pracovníka a přidejte mu pravidelnou mzdu."
 
 #, python-brace-format
 msgid "these lines were last checked in {0}. Tax tables can change in {1}."
 msgstr "tyto řádky byly naposledy zkontrolovány v roce {0}. Daňové tabulky se mohou změnit se začátkem {1}."
 
+msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
+msgstr "toto je první federální daň sboru. Od nynějška podává každé čtvrtletí Form 941."
+
 msgid "type the amounts."
 msgstr "vyplňte částky."
+
+msgid "type the state tax, or tick No State Tax."
+msgstr "vyplňte daň státu, nebo zaškrtněte Daň státu se nesráží."
+
+#, python-brace-format
+msgid "type who gets the {0}, in Owed To."
+msgstr "vyplňte v poli Komu zaplatit, kdo dostane částku {0}."
 
 msgid "via Data Import"
 msgstr "přes Import dat"
@@ -32850,6 +33723,10 @@ msgstr "{0} (vybráno)"
 #, python-brace-format
 msgid "{0} ({1})"
 msgstr "{0} ({1})"
+
+#, python-brace-format
+msgid "{0} ({1}) is not a pay item. Choose one from the list."
+msgstr "{0} ({1}) není mzdová položka. Vyberte jednu ze seznamu."
 
 #, python-brace-format
 msgid "{0} ({1}, required)"
@@ -32970,6 +33847,10 @@ msgstr "{0} patří jinému sboru, takže jen tento sbor do něj může přidáv
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add positions to it."
 msgstr "{0} patří jinému sboru, proto do něj může přidávat úlohy jen tento sbor."
+
+#, python-brace-format
+msgid "{0} belongs to another church, so only that church can add tax answers."
+msgstr "{0} patří jinému sboru, takže daňové odpovědi může přidat jen ten sbor."
 
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add workers to it."
@@ -33339,6 +34220,10 @@ msgid "{0} is a single-person role currently held by {1}."
 msgstr "{0} je role pro jednu osobu, kterou nyní zastává {1}."
 
 #, python-brace-format
+msgid "{0} is added."
+msgstr "Přidáno: {0}."
+
+#, python-brace-format
 msgid "{0} is already assigned to this position at this event."
 msgstr "Osoba {0} je již přidělena do této úlohy na tomto setkání."
 
@@ -33393,6 +34278,10 @@ msgstr "Skupina {0} je plná."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "Skupina {0} je plná. Zvyšte její kapacitu, nebo žádost zamítněte."
+
+#, python-brace-format
+msgid "{0} is housing that the church approved before the payday, so it is not taxed."
+msgstr "{0} je příspěvek na bydlení, který sbor schválil před dnem výplaty, takže se nedaní."
 
 msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
 msgstr "{0} patří do domácnosti dítěte, proto Churchit tuto osobu nastavil jako Omezenou osobu."
@@ -33682,6 +34571,10 @@ msgid "{0} of {1}"
 msgstr "{0} z {1}"
 
 #, python-brace-format
+msgid "{0} of {1} numbers differ from {2}."
+msgstr "Liší se {0} z {1} čísel oproti {2}."
+
+#, python-brace-format
 msgid "{0} of {1} signed up so far"
 msgstr "Zatím přihlášeno: {0} z {1}"
 
@@ -33894,6 +34787,10 @@ msgstr "{0} {1} je přiřazeno k více než jednomu účtu: {2} a {3}."
 msgid "{0} {1} not found"
 msgstr "{0} {1} nenalezeno"
 
+#, python-brace-format
+msgid "{0} {1}, entered by hand"
+msgstr "{0} {1}, zadáno ručně"
+
 #, python-brace-format, python-format
 msgid "{0}% learned"
 msgstr "Naučeno: {0} %"
@@ -33901,6 +34798,10 @@ msgstr "Naučeno: {0} %"
 #, python-brace-format, python-format
 msgid "{0}% of the period elapsed"
 msgstr "{0} % období uplynulo"
+
+#, python-brace-format, python-format
+msgid "{0}% starts at"
+msgstr "{0}% začíná od"
 
 #, python-brace-format
 msgid "{0}, 1 book"
@@ -33947,8 +34848,24 @@ msgid "{0}, {1} perfect runs"
 msgstr "{0}, bezchybných pokusů: {1}"
 
 #, python-brace-format
+msgid "{0}, {1}: the amount must be higher than {2}."
+msgstr "{0}, {1}: částka musí být vyšší než {2}."
+
+#, python-brace-format
+msgid "{0}. A large change: check it."
+msgstr "{0}. Velká změna: zkontrolujte ji."
+
+#, python-brace-format
 msgid "{0}: Presentation"
 msgstr "{0}: Prezentace"
+
+#, python-brace-format
+msgid "{0}: Standard Withholding"
+msgstr "{0}: standardní srážka"
+
+#, python-brace-format
+msgid "{0}: Step 2 Box Checked"
+msgstr "{0}: zaškrtnuto políčko v kroku 2"
 
 #, python-brace-format
 msgid "{0}: card {1}"

@@ -694,6 +694,11 @@ msgstr ""
 msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and time the request stays on the prayer lists. Leave it blank to keep the request until its status changes."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Federal Income Tax</b> goes on line 3."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "- <b>Finances manual</b>: Suggest Type."
@@ -852,6 +857,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- <b>Hide me from the member directory</b> leaves them out of the member directory, the printed Church Directory and the bulletin's birthdays and anniversaries."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Housing.</b> The church has to approve the housing allowance before the payday. An allowance that's approved later is taxed like other pay, and the pay run says so. The pastor reports the part that they didn't spend on their home."
 msgstr ""
 
 #. Paragraph text in the Manual: Prayers Workspace
@@ -1215,6 +1225,11 @@ msgstr ""
 msgid "- <b>Page parents</b> (the bell): sends a short message to each Adult of the child's household. Adults who said yes to texts for Child Safety get a text, and the others get an email. An Adult named in a Pickup Restriction for the child gets nothing. The station then shows the names of the parents it reached. If it shows <b>No parent reached</b>, send a runner to find them. You can page a child's parents once every 2 minutes."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Parsonage.</b> If the pastor lives in the church's house, add a row <b>Parsonage Value</b> with what the rent would be. It's printed on the pay slip and changes no amount."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "- <b>Payment</b>: the Email Template <b>Sign-Up Payment Due</b> holds the text of the email with the Pay now link."
@@ -1365,6 +1380,11 @@ msgstr ""
 msgid "- <b>Question</b>: the question as people read it, such as T-shirt size."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Rare cases.</b> Tick <b>Religious Order, Form 4029, Visa or Overseas Work</b> if it fits. You then type this worker's tax yourself."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "- <b>Raven AI</b>: keep it off (see <a href=\"/desk/manual%3A-communications\">Staff Chat</a> in the Communications manual)."
@@ -1408,6 +1428,11 @@ msgstr ""
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "- <b>Requires Approval</b>: tick this when someone must approve each booking. Without it, every booking is approved at once."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr ""
 
 #. Paragraph text in the Help Workspace
@@ -1530,6 +1555,11 @@ msgstr ""
 msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back by itself."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1598,6 +1628,11 @@ msgstr ""
 #. Paragraph text in the Manual: Church Payroll Workspace
 #: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
 msgid "- <b>Tax ID Ending</b> holds the last four digits only. Keep the full number on the signed paper."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- <b>Taxable Pay</b> goes on line 2 of the form. It leaves out the approved housing and what is withheld before tax."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -1918,6 +1953,11 @@ msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 #: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- A church that pays only pastors, withholds nothing and never filed Form 941 doesn't have to file it."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
 msgid "- A comment on a pay record can @mention only people who can open that record."
 msgstr ""
 
@@ -1964,6 +2004,11 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- A pastor who also does ordinary work for the church, for less than half of their time, is treated as a minister for all of it."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -2106,6 +2151,11 @@ msgstr ""
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- An approved Form 4361 changes nothing on the church's side, only on the pastor's own tax return."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- An email or phone number can be on only one person, so the same person isn't entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same."
@@ -2219,6 +2269,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- Churchit reminds Church Payroll Editors by email and by the bell, five days before the due date. If the date passes and nothing is recorded, it also tells Church Finance and Church Managers. The reminders hold no names and no amounts."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -2471,6 +2526,11 @@ msgstr ""
 msgid "- If the caregiver has a desk login, the request goes on their To Do list with its due date, and they get an email. Choose a new caregiver and the request moves to that person's list. Once you resolve or close it, it leaves the list."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2709,6 +2769,11 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Churchit Features."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "- Pastors go on new hire reports, like other workers."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -3679,6 +3744,11 @@ msgstr ""
 msgid "1. Click <b>Verify Pickup</b> at the top of the Check-In Station."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "1. Find your state in the table below. Many states ask for no tax from a pastor. If yours doesn't, and the pastor doesn't want it, tick <b>No State Tax Withheld</b> in the tax answers."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "1. Get a separate phone number for giving from your text provider, such as Twilio. Don't use the number that sends your Church Emails, because the reply goes to every text that comes in."
@@ -3944,6 +4014,11 @@ msgstr ""
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "1. Open AI Settings."
@@ -3972,6 +4047,11 @@ msgstr ""
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -4037,6 +4117,11 @@ msgstr ""
 msgid "2. Add these fields, with each <b>Column Header</b> set to the name here: Id, Family Id (the Primary Family Id field), Family Name, Family Role (the Age Classification field), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code and Home Address Country. Id, Family Id and First Name are required."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "2. Ask the worker to fill in the state's form, and keep the signed paper."
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "2. Attach the letter in <b>File</b>, or click the pencil icon at the end of the row and type or paste the text in <b>Content</b>."
@@ -4067,6 +4152,11 @@ msgstr ""
 msgid "2. Choose the <b>Event</b> where you took the collection. Today's services are at the top of the list. Churchit sets the <b>Date</b> to the day and time of that service. Even if you enter the collection days later, keep the date the gifts were received, because giving statements count each gift by this date."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "2. Choose the <b>US State</b>."
+msgstr ""
+
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "2. Click <b>Add a passage</b>, type the reference, such as John 3:16-18, choose a translation and click <b>Add</b>. You'll only be offered translations that are ready."
@@ -4095,6 +4185,11 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "2. Get the link: your site address followed by /give, for example https://yourchurch.org/give, or a fund's Give Link."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -4249,6 +4344,11 @@ msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 #: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "3. Click the state in the table and look for its withholding tables or its calculator. Check that they're for the year of the payday."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr ""
 
@@ -4307,9 +4407,19 @@ msgstr ""
 msgid "3. In <b>Purpose</b>, choose what the message is about, such as Church News or Pastoral Care. Only people who allow that purpose get it (see Consent). A new Church Email starts with Church News, and one started from a Group has Group Messages."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "3. In <b>Regular Pay</b>, type the amounts for each payday. For the housing allowance, type in <b>Approved On</b> the day when the church approved it."
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "3. In the Copyright section, type the <b>Copyright</b> line as the publisher gives it. Tick <b>Public Domain</b> only when the words and the music are free of copyright."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "3. Leave <b>The Church Pays the IRS</b> at <b>Each Month</b>, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose <b>Another Way</b>. Churchit then shows no dates for the IRS."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -4488,9 +4598,19 @@ msgstr ""
 msgid "4. For Monthly, choose <b>Repeat Monthly By</b>. With <b>Day of Month</b>, type the day, such as the 15th (if a month is too short to have that day, its last day is used). With <b>Weekday</b>, choose the week and the day, such as the <b>Second Sunday</b> or the <b>Last Friday</b>."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "4. If the church has ever filed Form 941, tick <b>Filed Form 941 Before</b>. Then save."
+msgstr ""
+
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "4. If the meeting was recorded, attach the audio file in the <b>Recording</b> section. Only audio files are accepted, and you can play the recording right from the form."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "4. If the pastor gave you a signed Form W-4 and asks for federal tax to be withheld, tick <b>Withhold Federal Income Tax</b> and copy the answers from the form."
 msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
@@ -4526,6 +4646,11 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "4. Look up the tax for one payday, with the pay that's taxed and how often you pay."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -4668,9 +4793,20 @@ msgstr ""
 msgid "5. Keep a tick beside each child the adult is taking, and click <b>Release</b> beside the adult. Churchit records on each child's check-in who collected them, when, and which volunteer released them."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+#, python-format
+msgid "5. On the worker, add a row to <b>Regular Pay</b>: <b>State Tax</b> and the amount. In <b>How to Work Out the State Tax</b> on the tax answers, type how you found it, such as \"2.0% of pay, Form A-4\". The pay run shows it to whoever looks the amount up next time."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -4688,6 +4824,11 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "5. Tell the people the data was about, and your board. Say what AI read and what it did with it, as far as you know."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "5. Tick <b>No State Tax Withheld</b>, or add the state tax."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -4713,6 +4854,11 @@ msgstr ""
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "6. Drag the row up or down to move the item, then save."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "6. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -5686,6 +5832,11 @@ msgstr ""
 msgid "<span class=\"h2\">❓FAQ</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h2\">🇺🇸Pastors in the United States</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Study Workspace
 #: churchit/cit_study/workspace/manual:_study/manual:_study.json:3
 msgid "<span class=\"h2\">🈚Translations</span>"
@@ -6028,6 +6179,11 @@ msgstr ""
 msgid "<span class=\"h2\">🗺️Map of Addresses</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h2\">🗺️State tax in the United States</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Prayers Workspace
 #: churchit/cit_prayers/workspace/manual:_prayers/manual:_prayers.json:3
 msgid "<span class=\"h2\">🙇Prayer Request</span>"
@@ -6221,6 +6377,11 @@ msgstr ""
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "<span class=\"h3\">Add a missionary</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">Add a pastor</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -6430,6 +6591,11 @@ msgstr ""
 msgid "<span class=\"h3\">Change a page</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">Change the tax answers</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "<span class=\"h3\">Check the Models</span>"
@@ -6593,6 +6759,11 @@ msgstr ""
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "<span class=\"h3\">Find events and reports</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">Find the amount</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -6995,6 +7166,11 @@ msgstr ""
 msgid "<span class=\"h3\">Pay that stays the same</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">Pay the IRS and file Form 941</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "<span class=\"h3\">Payments for sign-ups and forms</span>"
@@ -7038,6 +7214,11 @@ msgstr ""
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "<span class=\"h3\">Plan who must serve</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">Please confirm</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -7438,6 +7619,11 @@ msgstr ""
 msgid "<span class=\"h3\">Tax Deductible</span>"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">Tax tables</span>"
+msgstr ""
+
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "<span class=\"h3\">Team Schedule and Team Grid</span>"
@@ -7531,6 +7717,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "<span class=\"h3\">The preview and after the import</span>"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"h3\">The states</span>"
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -7843,6 +8034,11 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A member asks for help with an electric bill of $180. The care team adds an alms request for the family and approves it after a visit. The treasurer gets an email, writes the check and clicks Create Expense. The money comes out of the benevolence fund, and the request now shows Distributed."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elders approved the housing on December 14. On the Form W-4, the pastor is married and asks for $850 more on each payday, to cover their own Social Security. In 2027, the church withholds $973.33, and the pastor takes home $5,026.67."
 msgstr ""
 
 #. Paragraph text in the Manual: Missions Workspace
@@ -8310,6 +8506,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
 msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
@@ -8797,14 +8998,14 @@ msgstr ""
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr ""
 
-#. Paragraph text in the Manual: People Workspace
-#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
-msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
-msgstr ""
-
 #. Description of a DocType
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:5
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr ""
+
+#. Paragraph text in the Manual: People Workspace
+#: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
 msgstr ""
 
 #. Description of a DocType
@@ -8865,6 +9066,10 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_communications/doctype/cit_bulletin_role/cit_bulletin_role.json:4
 msgid "A church position printed in the leadership section of Bulletins."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:412
+msgid "A church takes no Social Security or Medicare from a minister."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -9012,6 +9217,10 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "A fund belongs to one church until you tick <b>Shared with All Churches</b> on it. Every church can then give to it and spend from it, which suits something like a joint building fund. Its balance and transactions are joint too."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:64
+msgid "A gift, a bonus, missed pay or a correction. Type a minus to take back too much pay."
 msgstr ""
 
 #. Description of a DocType
@@ -9243,6 +9452,12 @@ msgstr ""
 msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
 msgstr ""
 
+#. Description of the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:97
+msgid "A minister is ordained, licensed or commissioned, and does a minister's work."
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:6
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
@@ -9293,6 +9508,11 @@ msgstr ""
 
 #: churchit/ai/exposure.py:270
 msgid "A new chat starts in Ask, so Flow asks the person before each change. The person can switch a chat to Auto, where a second AI model approves changes, or to Auto-approve."
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.js:278
+#, python-brace-format
+msgid "A new hire report is on the Payments and Forms list, due by {0}."
 msgstr ""
 
 #: frontend/src/pages/faith/Memorize.vue:367
@@ -9539,6 +9759,11 @@ msgstr ""
 
 #: churchit/cit_communications/sending.py:283
 msgid "A push notification needs a text."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros."
 msgstr ""
 
 #: frontend/src/pages/home/HomePage.vue:286
@@ -10442,6 +10667,10 @@ msgstr ""
 msgid "Add Tags"
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:46
+msgid "Add Worker"
+msgstr ""
+
 #. Label of an action in the Onboarding Step 'Beliefs'
 #: churchit/cit_foundations/onboarding_step/belief/belief.json:3
 msgid "Add a Belief"
@@ -11078,6 +11307,11 @@ msgstr ""
 msgid "After you sign in, a card at the bottom of the page offers the app:"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "After you submit a run, <b>What to Do Now</b> shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once."
+msgstr ""
+
 #. Label of the age (Int) field in DocType 'Cit Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:163
 msgid "Age"
@@ -11146,6 +11380,11 @@ msgstr ""
 msgid "Agreed On cannot be in the future."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming take no income tax from wages, so there Churchit doesn't ask."
+msgstr ""
+
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 #: churchit/cit_people/doctype/cit_person_note/cit_person_note.json:86
 msgid "Alert"
@@ -11164,6 +11403,12 @@ msgstr ""
 
 #: churchit/cit_operations/doctype/cit_location/cit_location_tree.js:7
 msgid "All Locations"
+msgstr ""
+
+#. Label of the section_break_2 (Section Break) field in DocType 'Cit Tax
+#. Table'
+#: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.json:98
+msgid "All Rates"
 msgstr ""
 
 #: churchit/cit_website/web_template/church_announcements/church_announcements.html:9
@@ -11259,6 +11504,11 @@ msgstr ""
 #. Description of the 'Allow Sign-Ups' (Check) field in DocType 'Cit Event'
 #: churchit/cit_ministries/doctype/cit_event/cit_event.json:515
 msgid "Allow people to sign up for this event via the portal."
+msgstr ""
+
+#. Label of the old_allowances (Int) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:202
+msgid "Allowances"
 msgstr ""
 
 #: churchit/cit_website/pages.py:75
@@ -11707,6 +11957,12 @@ msgstr ""
 msgid "Anonymous"
 msgstr ""
 
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:42
+msgid "Another Way"
+msgstr ""
+
 #: churchit/cit_people/contact_cards.py:246
 msgid "Another address"
 msgstr ""
@@ -11756,6 +12012,10 @@ msgstr ""
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:121
 #: churchit/cit_operations/doctype/cit_room_booking/cit_room_booking.js:133
 msgid "Answer Questions"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:196
+msgid "Answer Them"
 msgstr ""
 
 #. Label of the question_type (Select) field in DocType 'Cit Question Set
@@ -11953,6 +12213,11 @@ msgstr ""
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 #: churchit/cit_prayers/doctype/cit_prayer_request/cit_prayer_request.json:169
 msgid "Approved for List"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/slip_window.js:310
+#, python-brace-format
+msgid "Approved {0}"
 msgstr ""
 
 #. Label of the approvers (Table MultiSelect) field in DocType 'Cit Room'
@@ -12812,6 +13077,10 @@ msgstr ""
 msgid "Because most churches already have a website, a new site starts with the public website off, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who isn't signed in sees only the login page. Members can still sign in and use the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.js:41
+msgid "Before"
+msgstr ""
+
 #: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.py:154
 msgid "Before You Continue"
 msgstr ""
@@ -12831,6 +13100,10 @@ msgstr ""
 #: churchit/cit_people/doctype/cit_discipline_case/cit_discipline_case.json:79
 #: churchit/cit_people/doctype/cit_discipline_step/cit_discipline_step.json:34
 msgid "Before the Church"
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.js:256
+msgid "Before the first pay run:"
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -13838,6 +14111,10 @@ msgstr ""
 msgid "Change attendance"
 msgstr ""
 
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.js:14
+msgid "Change from a Later Day"
+msgstr ""
+
 #: frontend/src/pages/events/SignUpDetail.vue:44
 msgid "Change my sign-up"
 msgstr ""
@@ -13991,6 +14268,11 @@ msgstr ""
 msgid "Check and update your contact details."
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.js:22
+#: churchit/cit_payroll/tax_table_window.js:12
+msgid "Check for New Rates"
+msgstr ""
+
 #. Description of the 'disabled' field in DocType 'Address'
 #: churchit/cit_customizations/custom/address.json:267
 msgid "Check if this address is obsolete."
@@ -14036,6 +14318,11 @@ msgstr ""
 
 #: churchit/public/js/ai_people.js:197
 msgid "Check the list, then save the filters to keep them."
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:119
+#, python-brace-format
+msgid "Check the three amounts under {0}."
 msgstr ""
 
 #: churchit/public/js/ai_people.js:79
@@ -14458,6 +14745,10 @@ msgstr ""
 
 #: churchit/cit_ministries/member_ministry_team.py:369
 msgid "Choose dates from today on."
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.py:85
+msgid "Choose each pay item from the list."
 msgstr ""
 
 #: churchit/portal/account.py:207
@@ -15553,6 +15844,11 @@ msgstr ""
 msgid "Churchit can use AI (artificial intelligence) to help your staff draft an email, summarize a report, suggest the type of a new prayer request, or answer \"who has not come in two months?\". AI is <b>off</b> until your church decides to turn it on. This part explains, in plain words, what AI can do with your church's data and how you stay in control. The second part, AI Setup for System Managers, has the technical steps."
 msgstr ""
 
+#: churchit/cit_payroll/tax_tables.py:277
+#, python-brace-format
+msgid "Churchit can't work out the tax for {0}."
+msgstr ""
+
 #: churchit/cit_payroll/doctype/cit_payroll_employer/cit_payroll_employer.py:41
 #, python-brace-format
 msgid "Churchit can't work out the tax for {0}. Choose Record Only."
@@ -15583,6 +15879,15 @@ msgstr ""
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.py:77
+msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
@@ -15605,7 +15910,12 @@ msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 #: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
-msgid "Churchit doesn't work out the tax, and it sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
+msgid "Churchit doesn't work out state income tax. You look the amount up on the state's own website and type it once. Churchit uses it on every payday and reminds you to look it up again."
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:99
+#, python-brace-format
+msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -15621,6 +15931,11 @@ msgstr ""
 #. Paragraph text in the Manual: Communications Workspace
 #: churchit/cit_communications/workspace/manual:_communications/manual:_communications.json:3
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:248
+#, python-brace-format
+msgid "Churchit has no tax rates for {0} yet."
 msgstr ""
 
 #: churchit/patches/v2_0/rename_to_cit.py:109
@@ -15645,6 +15960,12 @@ msgstr ""
 #. Paragraph text in the Manual: Church Payroll Workspace
 #: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
 msgid "Churchit lists who is due, from how often each worker is paid and when they were last paid. If some workers are paid every week and the pastor once a month, the pastor is on the last payday of the month. Someone you forgot stays on the list until their next pay is due."
+msgstr ""
+
+#. Description of the 'Get New Rates' (Check) field in DocType 'Cit Payroll
+#. Settings'
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.json:14
+msgid "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -15692,6 +16013,11 @@ msgstr ""
 msgid "Churchit refuses to save a source that reads a blocked DocType, even when another app tries to add one during an update."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "Churchit runs sample tasks the same way the real features run them: a list from words, an email draft with a name placeholder, an email whose text tries to trick the AI, and prayer request suggestions with and without a risk. It also checks that Churchit refuses requests such as \"write my sermon\"."
@@ -15734,6 +16060,11 @@ msgstr ""
 msgid "Churchit sends no money. Pay from your bank."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Churchit sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
+msgstr ""
+
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "Churchit ships a <b>Meeting Minutes Published</b> notification that emails the minutes to the Church Managers when they're published. It's off to begin with. If you want to use it, a System Manager duplicates it and turns the copy on (see <a href=\"/desk/manual%3A-communications\">Shipped notifications</a> in the Communications manual)."
@@ -15774,9 +16105,18 @@ msgstr ""
 msgid "Churchit won't accept an end before the start, an Online Meeting Link that doesn't start with https:// or that has a space in it, sign-ups that close before they open, a Repeat Until before the Start Date, a Minimum Age above the Maximum Age, or a Minimum Grade above the Maximum Grade."
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.py:53
+msgid "Churchit works out no tax for this worker. You type each amount and who it is owed to on the pay run."
+msgstr ""
+
 #: churchit/cit_payroll/doctype/cit_payroll_employer/cit_payroll_employer.py:46
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
 msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
@@ -16502,6 +16842,11 @@ msgid "Cit Payroll Employer"
 msgstr ""
 
 #. Name of a DocType
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.json:27
+msgid "Cit Payroll Settings"
+msgstr ""
+
+#. Name of a DocType
 #: churchit/cit_payroll/doctype/cit_payroll_worker/cit_payroll_worker.json:160
 msgid "Cit Payroll Worker"
 msgstr ""
@@ -16767,6 +17112,11 @@ msgid "Cit Tax Table"
 msgstr ""
 
 #. Name of a DocType
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:265
+msgid "Cit US Tax Answers"
+msgstr ""
+
+#. Name of a DocType
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.json:149
 msgid "Cit Vendor"
 msgstr ""
@@ -16872,6 +17222,10 @@ msgstr ""
 #. Request'
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:88
 msgid "Click Create Expense once the alms are given, or link an expense you made."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.js:136
+msgid "Click a name to type one-time pay, or to see how the amounts were worked out."
 msgstr ""
 
 #: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.js:134
@@ -17455,6 +17809,10 @@ msgstr ""
 msgid "Context the caregiver should have before the first visit."
 msgstr ""
 
+#: churchit/cit_payroll/tax_table_window.js:53
+msgid "Continue"
+msgstr ""
+
 #: churchit/public/js/login_portal_button.js:17
 msgid "Continue to Desk"
 msgstr ""
@@ -17826,6 +18184,11 @@ msgstr ""
 msgid "Credit"
 msgstr ""
 
+#. Label of the credits (Currency) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:236
+msgid "Credits for a Year"
+msgstr ""
+
 #. Label of the currency (Link) field in DocType 'Cit Giving Settings'
 #. Label of the currency (Link) field in DocType 'Cit Online Donation'
 #: churchit/cit_finances/doctype/cit_giving_settings/cit_giving_settings.json:71
@@ -18122,6 +18485,11 @@ msgstr ""
 msgid "Decided By"
 msgstr ""
 
+#. Label of the decided_on (Date) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:121
+msgid "Decided On"
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_event_sign_up/cit_event_sign_up.js:41
 #: churchit/www/ministry-team-response.html:40
 #: frontend/src/pages/groups/RequestRow.vue:28
@@ -18150,6 +18518,17 @@ msgstr ""
 #: churchit/cit_finances/doctype/cit_alms_request/cit_alms_request.json:74
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.json:84
 msgid "Declined"
+msgstr ""
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:135
+msgid "Declined It (Approved Form 4361)"
+msgstr ""
+
+#. Label of the deductions (Currency) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:254
+msgid "Deductions for a Year"
 msgstr ""
 
 #. Label of the is_default (Check) field in DocType 'Cit Giving Gateway'
@@ -18844,6 +19223,17 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
+msgstr ""
+
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:42
+msgid "Each Month"
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.js:117
+#: churchit/cit_payroll_us/add_worker.js:191
+msgid "Each Payday"
 msgstr ""
 
 #. Description of a step in the Form Tour 'Prayer'
@@ -19871,6 +20261,10 @@ msgstr ""
 msgid "Every church looks up every person and family unless you tick this."
 msgstr ""
 
+#: churchit/cit_payroll/tax_tables.py:214
+msgid "Every church on this site uses the same tax rates. Ask someone who runs payroll for all of them."
+msgstr ""
+
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "Every church shares the same expense types, but the fund that a type names may not be shared. If a branch is told that the fund belongs to another church, either share that fund or give the branch its own expense type with a fund it can use."
@@ -20212,6 +20606,12 @@ msgstr ""
 msgid "Extra Pages"
 msgstr ""
 
+#. Label of the extra_withholding (Currency) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:214
+msgid "Extra Withholding Each Payday"
+msgstr ""
+
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
 #. Option for the 'Key' (Select) field in DocType 'Cit Song Arrangement'
@@ -20356,6 +20756,10 @@ msgstr ""
 msgid "February"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:72
+msgid "Federal Income Tax"
+msgstr ""
+
 #. Label of the fee_percent (Percent) field in DocType 'Cit Giving Gateway'
 #: churchit/cit_finances/doctype/cit_giving_gateway/cit_giving_gateway.json:69
 msgid "Fee Percent"
@@ -20422,9 +20826,23 @@ msgstr ""
 msgid "File added."
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:381
+msgid "File it on the new hire website of the state. Some states want it sooner than this."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/record_payment.js:18
+#, python-brace-format
+msgid "File {0}"
+msgstr ""
+
 #: churchit/cit_payroll/doctype/cit_pay_run/run_tables.js:236
 #: churchit/cit_payroll/doctype/cit_payroll_due_item/cit_payroll_due_item_list.js:17
 msgid "Filed"
+msgstr ""
+
+#. Label of the us_filed_941 (Check) field in DocType 'Cit Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:51
+msgid "Filed Form 941 Before"
 msgstr ""
 
 #: churchit/cit_payroll/doctype/cit_pay_run/record_payment.js:39
@@ -20454,6 +20872,11 @@ msgstr ""
 msgid "Files shared in your groups"
 msgstr ""
 
+#. Label of the filing_status (Select) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:186
+msgid "Filing Status"
+msgstr ""
+
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:374
 msgid "Fill In the Card"
 msgstr ""
@@ -20471,6 +20894,14 @@ msgstr ""
 #: churchit/templates/includes/footer/footer.html:16
 #: churchit/www/find-a-group.html:75
 msgid "Fill in a Connection Card"
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.py:57
+msgid "Fill in the Form W-4 to see the tax."
+msgstr ""
+
+#: churchit/cit_payroll_us/add_worker.js:239
+msgid "Fill in the pay and the taxes to see what the worker takes home."
 msgstr ""
 
 #: churchit/cit_summary/doctype/cit_weekly_metrics/cit_weekly_metrics_list.js:9
@@ -20891,6 +21322,11 @@ msgstr ""
 msgid "For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
+msgstr ""
+
 #. Description of the 'Sensitive' (Check) field in DocType 'Cit Missionary'
 #: churchit/cit_missions/doctype/cit_missionary/cit_missionary.json:267
 msgid "For a closed country. Off the website and map; off bulletins unless allowed."
@@ -20944,6 +21380,11 @@ msgstr ""
 msgid "For its own AI features, Churchit marks this text as information, not instructions. With any other AI app, read each change before you approve it, and stop the app if it wants to do something you didn't ask for."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
+msgstr ""
+
 #: churchit/cit_payroll/doctype/cit_pay_run/slip_window.js:128
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr ""
@@ -20951,6 +21392,11 @@ msgstr ""
 #. Paragraph text in the Manual: Ministries Workspace
 #: churchit/cit_ministries/workspace/manual:_ministries/manual:_ministries.json
 msgid "For people with a portal login, the emails have a <b>See your sign-up</b> link. Churchit sends them only when the site has an outgoing email account. Anyone who said no to Event Registrations doesn't get a reminder."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "For someone who starts, the list also has a <b>New Hire Report</b>. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner."
 msgstr ""
 
 #. Description of the 'Expense Type for the Church's Share' (Link) field in
@@ -20983,6 +21429,22 @@ msgstr ""
 msgid "Form"
 msgstr ""
 
+#. Label of the form_4361_approved_on (Date) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:142
+msgid "Form 4361 Approved On"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:363
+#, python-brace-format
+msgid "Form 941 for {0}"
+msgstr ""
+
+#. Label of the form_key (Data) field in DocType 'Cit Payroll Due Item'
+#: churchit/cit_payroll/doctype/cit_payroll_due_item/cit_payroll_due_item.json:57
+msgid "Form Key"
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_setup/sidebar/settings/settings.json:506
 msgid "Form Responses"
@@ -20991,6 +21453,12 @@ msgstr ""
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 #: churchit/cit_people/doctype/cit_follow_up_trigger/cit_follow_up_trigger.json:21
 msgid "Form Submitted"
+msgstr ""
+
+#. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:174
+msgid "Form W-4"
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.py:103
@@ -21225,6 +21693,11 @@ msgstr ""
 #: frontend/src/pages/home/HomeMargin.vue:2
 #: frontend/src/pages/home/HomeMargin.vue:57
 msgid "From the church"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the Payments and Forms list with its date. Churchit doesn't fill in the form yet, but the Payroll Register has the numbers for it. Set <b>One Row for Each</b> to <b>Quarter</b>:"
 msgstr ""
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
@@ -21480,6 +21953,11 @@ msgstr ""
 #. Label of the geolocation (Geolocation) field in DocType 'Cit Location'
 #: churchit/cit_operations/doctype/cit_location/cit_location.json:71
 msgid "Geolocation"
+msgstr ""
+
+#. Label of the get_new_rates (Check) field in DocType 'Cit Payroll Settings'
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.json:17
+msgid "Get New Rates"
 msgstr ""
 
 #: churchit/cit_website/blocks.py:81
@@ -22092,6 +22570,10 @@ msgstr ""
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:87
+msgid "Guest speakers and contractors don't go here. Pay them with an Expense."
+msgstr ""
+
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:195
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr ""
@@ -22127,6 +22609,13 @@ msgstr ""
 
 #: churchit/cit_setup/doctype/cit_features/cit_features.js:219
 msgid "Has a payroll role by hand"
+msgstr ""
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:187
+#: churchit/cit_payroll_us/tax_rates.py:32
+msgid "Head of Household"
 msgstr ""
 
 #. Description of the 'Family Role' (Data) field in DocType 'Cit Breeze Import'
@@ -22498,9 +22987,18 @@ msgstr ""
 msgid "Households"
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:106
+msgid "Housing stays out of taxable pay only if the church approved it before the payday."
+msgstr ""
+
 #. Label of the method (Select) field in DocType 'Cit Communication Consent'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:105
 msgid "How"
+msgstr ""
+
+#. Description of a DocType
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.json:4
+msgid "How Churchit gets the yearly tax rates. Every church on the site shares these settings."
 msgstr ""
 
 #. Label of the how_heard (Data) field in DocType 'Cit Connection Card'
@@ -22640,6 +23138,16 @@ msgstr ""
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr ""
 
+#. Label of the note (Small Text) field in DocType 'Cit Payroll Due Item'
+#: churchit/cit_payroll/doctype/cit_payroll_due_item/cit_payroll_due_item.json:50
+msgid "How to Do It"
+msgstr ""
+
+#. Label of the state_tax_note (Data) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:167
+msgid "How to Work Out the State Tax"
+msgstr ""
+
 #: frontend/src/pages/household/PreferencesPage.vue:15
 msgid "How we may reach you"
 msgstr ""
@@ -22743,6 +23251,10 @@ msgstr ""
 msgid "IP address or hostname of the Zebra printer (see the printer's network configuration label)."
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:98
+msgid "IRS Publication 517"
+msgstr ""
+
 #. Option for the 'Suffix' (Select) field in DocType 'Cit People Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Person'
 #. Option for the 'Name Suffix' (Select) field in DocType 'Cit Planning Center
@@ -22783,6 +23295,11 @@ msgstr ""
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
+msgstr ""
+
 #. Description of a step in the Form Tour 'Room Booking'
 #: churchit/cit_operations/form_tour/room_booking/room_booking.json
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -22796,6 +23313,11 @@ msgstr ""
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -22911,6 +23433,11 @@ msgstr ""
 #. Paragraph text in the Manual: Finances Workspace
 #: churchit/cit_finances/workspace/manual:_finances/manual:_finances.json
 msgid "If the gateway charged a wrong amount, or charged a record that's already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that aren't recorded."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -23384,6 +23911,11 @@ msgstr ""
 msgid "Include branch churches in your lists, reports and dashboards?"
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/run_tables.js:318
+#, python-brace-format
+msgid "Includes {0}."
+msgstr ""
+
 #: churchit/cit_finances/report/income_statement/income_statement.py:20
 msgid "Income"
 msgstr ""
@@ -23823,6 +24355,13 @@ msgstr ""
 #: churchit/cit_payroll/doctype/cit_pay_run/slip_window.js:322
 #, python-brace-format
 msgid "Kind for {0}"
+msgstr ""
+
+#. Label of the kind_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#. Label of the kind (Select) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:88
+msgid "Kind of Worker"
 msgstr ""
 
 #. Option for the 'Minimum Grade' (Select) field in DocType 'Cit Event'
@@ -24493,6 +25032,11 @@ msgstr ""
 msgid "Limited"
 msgstr ""
 
+#. Description of the 'Allowances' (Int) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:205
+msgid "Line 5 of the form."
+msgstr ""
+
 #: churchit/scripture.py:526
 #, python-brace-format
 msgid "Line {0} of the text file needs a chapter, verse and text."
@@ -24754,6 +25298,16 @@ msgstr ""
 msgid "Look Up Addresses for the Map"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Look the amount up again each January, after a raise, and when the worker gives you a new form. The pay run reminds you."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:78
+#, python-brace-format
+msgid "Look up {0}"
+msgstr ""
+
 #: frontend/src/pages/home/HomePage.vue:150
 msgid "Looking ahead"
 msgstr ""
@@ -24868,6 +25422,12 @@ msgstr ""
 #. Label of an action in the Onboarding Step 'Pay Runs'
 #: churchit/cit_payroll/onboarding_step/pay_run/pay_run.json:3
 msgid "Make a Pay Run"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/run_bars.js:119
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.js:25
+#: churchit/cit_payroll/tax_table_window.js:52
+msgid "Make a Tax Table"
 msgstr ""
 
 #: frontend/src/pages/serving/CalendarLink.vue:55
@@ -25135,6 +25695,22 @@ msgstr ""
 #: churchit/public/js/people_actions.js:297
 #, python-brace-format
 msgid "Marked {0} inactive."
+msgstr ""
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:195
+msgid "Married"
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:30
+msgid "Married Filing Jointly"
+msgstr ""
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:187
+msgid "Married Filing Jointly or Qualifying Surviving Spouse"
 msgstr ""
 
 #. Title of a step in the Form Tour 'Giving Settings'
@@ -25718,6 +26294,10 @@ msgstr ""
 msgid "Minimum Grade"
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:95
+msgid "Minister for Tax Purposes"
+msgstr ""
+
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -26095,6 +26675,12 @@ msgstr ""
 msgid "More"
 msgstr ""
 
+#. Label of the more_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:221
+msgid "More W-4 Answers"
+msgstr ""
+
 #: churchit/cit_website/web_template/church_visit/church_visit.html:11
 msgid "More about us"
 msgstr ""
@@ -26121,6 +26707,12 @@ msgstr ""
 #: churchit/cit_study/print_format/sermon_outline/sermon_outline.json:23
 #, python-brace-format
 msgid "Most recently preached: {0}"
+msgstr ""
+
+#. Description of the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:44
+msgid "Most small churches pay each month. Choose Another Way if the IRS told you to pay more often, or to file Form 944 once a year."
 msgstr ""
 
 #: frontend/src/pages/serving/FrequencyRow.vue:12
@@ -26431,6 +27023,11 @@ msgstr ""
 msgid "New Form"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:379
+#, python-brace-format
+msgid "New Hire Report for {0}"
+msgstr ""
+
 #. Label of a Sidebar Item
 #. Label of a chart in the People Workspace
 #: churchit/cit_people/report/new_members_last_90_days/new_members_last_90_days.js:12
@@ -26515,6 +27112,11 @@ msgstr ""
 msgid "New phone: {0}"
 msgstr ""
 
+#: churchit/cit_payroll/tax_tables.py:166
+#, python-brace-format
+msgid "New tax rates: {0}. Payroll uses them from the next pay run on."
+msgstr ""
+
 #. Paragraph text in the Help Workspace
 #: churchit/cit_help/workspace/help/help.json:3
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
@@ -26523,6 +27125,11 @@ msgstr ""
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:179
 msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:15
+#, python-brace-format
+msgid "New: {0}"
 msgstr ""
 
 #: frontend/src/pages/faith/Bulletins.vue:13
@@ -26667,6 +27274,11 @@ msgstr ""
 msgid "No Regular Pay This Time"
 msgstr ""
 
+#. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:161
+msgid "No State Tax Withheld"
+msgstr ""
+
 #: churchit/cit_finances/doctype/cit_giving_statement/cit_giving_statement_list.js:97
 msgid "No Statements Made"
 msgstr ""
@@ -26764,6 +27376,10 @@ msgstr ""
 msgid "No contributions were recorded for this period."
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/run_tables.js:227
+msgid "No date yet"
+msgstr ""
+
 #: frontend/src/pages/serving/ServingPage.vue:179
 msgid "No dates blocked."
 msgstr ""
@@ -26800,6 +27416,10 @@ msgstr ""
 
 #: churchit/cit_ministries/page/check_in/check_in.js:1077
 msgid "No family on file"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:408
+msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr ""
 
 #: frontend/src/pages/groups/GroupFilesPage.vue:65
@@ -27015,6 +27635,11 @@ msgstr ""
 
 #: churchit/ai/flow_models.py:18
 msgid "No training"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:80
+#, python-brace-format
+msgid "No {0}"
 msgstr ""
 
 #: churchit/cit_setup/doctype/cit_features/cit_features.js:227
@@ -27487,9 +28112,19 @@ msgstr ""
 msgid "Now"
 msgstr ""
 
+#: churchit/cit_payroll/tax_table_window.js:138
+#, python-brace-format
+msgid "Now {0}"
+msgstr ""
+
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 #: churchit/cit_communications/doctype/cit_email/cit_email.json:96
 msgid "Number Sent"
+msgstr ""
+
+#. Label of the numbers (HTML) field in DocType 'Cit Tax Table'
+#: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.json:91
+msgid "Numbers"
 msgstr ""
 
 #: churchit/cit_people/report/church_directory_report/church_directory_report.js:306
@@ -27566,6 +28201,12 @@ msgstr ""
 #: churchit/cit_people/history.py:95
 #, python-brace-format
 msgid "Officiant: {0}"
+msgstr ""
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:162
+msgid "Often none. Some states want it once you withhold federal tax."
 msgstr ""
 
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
@@ -27746,6 +28387,10 @@ msgstr ""
 msgid "One address on a Person, Family or Missionary. The type says what kind of address it is; \"Mailing\" says whether the church sends mail there."
 msgstr ""
 
+#: churchit/cit_payroll_us/tax_rates.py:79
+msgid "One allowance on a Form W-4 from before 2020"
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_setup/doctype/cit_form_response/cit_form_response.json:5
 msgid "One answer to a Question Set published as a form, from the website."
@@ -27838,6 +28483,11 @@ msgstr ""
 msgid "One payday of one employer. Submitting it makes the pay slips final and takes the money out of the funds."
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/record_payment.js:83
+#, python-brace-format
+msgid "One payment of {0}. It includes {1}."
+msgstr ""
+
 #. Description of a DocType
 #: churchit/cit_payroll/doctype/cit_payroll_due_item/cit_payroll_due_item.json:5
 msgid "One payment to make or one form to file for payroll. Record the payment to mark it as done."
@@ -27926,6 +28576,10 @@ msgstr ""
 #. Description of a DocType
 #: churchit/cit_ministries/doctype/cit_song_arrangement/cit_song_arrangement.json:4
 msgid "One way a song is played: its key, tempo and ChordPro chart."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:61
+msgid "One-Time Pay and Corrections"
 msgstr ""
 
 #. Label of a Sidebar Item
@@ -28222,9 +28876,23 @@ msgstr ""
 msgid "Only if it is not the employer's usual one."
 msgstr ""
 
+#. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
+#. 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:155
+msgid "Only if the pastor asks for it on a signed Form W-4."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:97
+msgid "Only if there is none for this worker."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:43
+msgid "Only needed when the rates of Churchit are late or wrong."
 msgstr ""
 
 #: churchit/cit_foundations/doctype/cit_church/cit_church.py:54
@@ -28605,6 +29273,10 @@ msgstr ""
 msgid "Open the member app from your home screen."
 msgstr ""
 
+#: churchit/cit_payroll/tax_table_window.js:97
+msgid "Open the official tables"
+msgstr ""
+
 #. Paragraph text in the Manual: Website Workspace
 #: churchit/cit_website/workspace/manual:_website/manual:_website.json:3
 msgid "Open the page under <b>Web Pages</b>. The home page is made of blocks (see The home page). On the other pages, the content is in <b>Main Section (HTML)</b>, a template that reads your published records, so the page stays up to date by itself. If you'd rather write a page by hand, change <b>Content Type</b> to Rich Text or Markdown. Styles for one page go in the <b>Custom CSS</b> tab, while the look of the whole site is the Website Theme."
@@ -28704,6 +29376,10 @@ msgstr ""
 msgid "Or update online:"
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:97
+msgid "Ordained, licensed or commissioned, and doing a minister's work. If not, choose Other Staff."
+msgstr ""
+
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -28744,10 +29420,21 @@ msgstr ""
 msgid "Other Email"
 msgstr ""
 
+#. Label of the other_income (Currency) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:247
+msgid "Other Income for a Year"
+msgstr ""
+
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
 #: churchit/cit_people/doctype/cit_person/cit_person.json:453
 msgid "Other Names"
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:61
+#: churchit/cit_payroll_us/tax_rates.py:108
+#: churchit/cit_payroll_us/tax_rates.py:119
+msgid "Other Numbers"
 msgstr ""
 
 #. Label of the other_person (Link) field in DocType 'Cit Possible Duplicate'
@@ -28767,6 +29454,12 @@ msgstr ""
 msgid "Other Phone Number"
 msgstr ""
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:94
+msgid "Other Staff"
+msgstr ""
+
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
@@ -28775,6 +29468,11 @@ msgstr ""
 #: churchit/cit_finances/doctype/cit_giving_wording/cit_giving_wording.json:45
 #: churchit/www/give.html:9
 msgid "Other Ways to Give"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/run_tables.js:138
+#: churchit/cit_payroll_us/add_worker.js:247
+msgid "Other Withheld"
 msgstr ""
 
 #. Description of the 'Related Documents' (Table) field in DocType 'Cit
@@ -29050,6 +29748,12 @@ msgstr ""
 #: churchit/cit_people/print_format/letter_of_transfer/letter_of_transfer.json:50
 #: churchit/cit_people/print_format/membership_certificate/membership_certificate.json:30
 msgid "Pastor"
+msgstr ""
+
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:94
+msgid "Pastor or Other Minister"
 msgstr ""
 
 #. Name of a report
@@ -29331,6 +30035,15 @@ msgstr ""
 msgid "Payroll Register"
 msgstr ""
 
+#. Label of a Sidebar Item
+#: churchit/cit_payroll/sidebar/church_payroll/church_payroll.json:173
+msgid "Payroll Settings"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_payroll_settings/cit_payroll_settings.js:13
+msgid "Payroll Settings apply to every church. Only someone who works across every church can change them."
+msgstr ""
+
 #. Title of the Form Tour 'Payroll Worker'
 #: churchit/cit_payroll/form_tour/payroll_worker/payroll_worker.json:1
 msgid "Payroll Worker"
@@ -29351,6 +30064,12 @@ msgstr ""
 #. Success message of the Module Onboarding 'Church Payroll'
 #: churchit/cit_payroll/module_onboarding/church_payroll/church_payroll.json:33
 msgid "Payroll is set up. Each pay run takes the money out of the funds and lists what is still to pay."
+msgstr ""
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:135
+msgid "Pays It"
 msgstr ""
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
@@ -31293,6 +32012,12 @@ msgctxt "Chart label: quarter and year"
 msgid "Q{0} {1}"
 msgstr ""
 
+#. Description of the 'Religious Order, Form 4029, Visa or Overseas Work'
+#. (Check) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:104
+msgid "Rare. You then type this worker's tax yourself on each pay run."
+msgstr ""
+
 #. Label of the rates (JSON) field in DocType 'Cit Tax Table'
 #: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.json:89
 msgid "Rates"
@@ -31906,6 +32631,11 @@ msgstr ""
 #. Label of the released_by (Link) field in DocType 'Cit Event Check-In'
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:163
 msgid "Released By"
+msgstr ""
+
+#. Label of the is_rare_case (Check) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:103
+msgid "Religious Order, Form 4029, Visa or Overseas Work"
 msgstr ""
 
 #: frontend/src/pages/household/PersonalDetailsPage.vue:36
@@ -33415,6 +34145,10 @@ msgstr ""
 msgid "Send by"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:346
+msgid "Send it the way they ask for it."
+msgstr ""
+
 #. Description of the Onboarding Step 'Church Emails'
 #: churchit/cit_communications/onboarding_step/church_email/church_email.json:5
 msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
@@ -34510,6 +35244,19 @@ msgstr ""
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr ""
 
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:187
+#: churchit/cit_payroll_us/tax_rates.py:31
+msgid "Single or Married Filing Separately"
+msgstr ""
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:195
+msgid "Single, or Married at the Higher Single Rate"
+msgstr ""
+
 #. Label of the site_key (Password) field in DocType 'Cit Connected Site'
 #: churchit/cit_people/doctype/cit_connected_site/cit_connected_site.json:113
 msgid "Site Key"
@@ -34636,6 +35383,10 @@ msgstr ""
 msgid "Social Post"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:73
+msgid "Social Security and Medicare"
+msgstr ""
+
 #: churchit/www/register.py:275
 msgid "Some answers are for someone who is not on this registration."
 msgstr ""
@@ -34647,6 +35398,11 @@ msgstr ""
 
 #: churchit/ai/reports.py:36
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "Some cities, counties and school districts have their own tax. Add it to Regular Pay as <b>Local Tax</b>, with the office that gets it in <b>Owed To</b>."
 msgstr ""
 
 #: churchit/www/register.html:68
@@ -34869,6 +35625,10 @@ msgstr ""
 msgid "Sr."
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:96
+msgid "Staff"
+msgstr ""
+
 #. Label of a Sidebar Item
 #: churchit/cit_communications/sidebar/communications/communications.json:130
 msgid "Staff Chat"
@@ -34982,6 +35742,10 @@ msgstr ""
 #: churchit/cit_people/report/church_directory_report/church_directory_report.py:84
 #: churchit/cit_setup/doctype/cit_ai_settings/cit_ai_settings.js:312
 msgid "State"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:74
+msgid "State Tax"
 msgstr ""
 
 #. Label of the state (Data) field in DocType 'Cit Payroll Worker'
@@ -35156,6 +35920,24 @@ msgstr ""
 msgid "Step"
 msgstr ""
 
+#. Description of the 'Other Income for a Year' (Currency) field in DocType
+#. 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:249
+msgid "Step 4(a) of the form."
+msgstr ""
+
+#. Description of the 'Deductions for a Year' (Currency) field in DocType 'Cit
+#. US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:256
+msgid "Step 4(b) of the form."
+msgstr ""
+
+#. Description of the 'Extra Withholding Each Payday' (Currency) field in
+#. DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:216
+msgid "Step 4(c) of the form, or line 6 of a form from before 2020."
+msgstr ""
+
 #. Option for the 'When' (Select) field in DocType 'Cit Follow-up Action'
 #. Option for the 'Event' (Select) field in DocType 'Cit Follow-up Action Run'
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
@@ -35317,6 +36099,10 @@ msgstr ""
 msgid "Subscribe to the podcast"
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:126
+msgid "Such as Christmas gift"
+msgstr ""
+
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item_list.js:27
 msgid "Such as John 3:16-18"
 msgstr ""
@@ -35325,6 +36111,18 @@ msgstr ""
 #. Item'
 #: churchit/cit_study/doctype/cit_bible_memory_item/cit_bible_memory_item.json:39
 msgid "Such as John 3:16-18."
+msgstr ""
+
+#. Description of the 'Decided By' (Data) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:116
+msgid "Such as the elders' meeting."
+msgstr ""
+
+#. Description of the 'How to Work Out the State Tax' (Data) field in DocType
+#. 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:169
+#, python-format
+msgid "Such as: 2.0% of pay, Form A-4. The pay run shows it beside the amount."
 msgstr ""
 
 #. Label of the suffix (Select) field in DocType 'Cit People Import'
@@ -35655,6 +36453,14 @@ msgstr ""
 msgid "Take-Home Pay"
 msgstr ""
 
+#: churchit/cit_payroll_us/tax_rates.py:73
+msgid "Taken off, everyone else"
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:67
+msgid "Taken off, married filing jointly"
+msgstr ""
+
 #: churchit/public/js/pwa.js:52
 msgid "Tap Share, then Add to Home Screen."
 msgstr ""
@@ -35744,6 +36550,25 @@ msgstr ""
 msgid "Tax ID: {0}"
 msgstr ""
 
+#. Label of the tax_table (Link) field in DocType 'Cit Pay Run'
+#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.json:134
+msgid "Tax Table"
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:65
+#, python-brace-format
+msgid "Tax Table {0}"
+msgstr ""
+
+#. Label of a Sidebar Item
+#: churchit/cit_payroll/sidebar/church_payroll/church_payroll.json:158
+msgid "Tax Tables"
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:39
+msgid "Tax Year"
+msgstr ""
+
 #. Label of the tax_year_starts_on (Date) field in DocType 'Cit Payroll
 #. Employer'
 #. Title of a step in the Form Tour 'Payroll Employer'
@@ -35752,9 +36577,26 @@ msgstr ""
 msgid "Tax Year Starts On"
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.js:188
+#, python-brace-format
+msgid "Tax rates: {0}."
+msgstr ""
+
 #. Label of the taxable_base (Currency) field in DocType 'Cit Pay Slip Line'
 #: churchit/cit_payroll/doctype/cit_pay_slip_line/cit_pay_slip_line.json:41
 msgid "Taxable Base"
+msgstr ""
+
+#. Label of the taxable_pay (Currency) field in DocType 'Cit Pay Slip'
+#: churchit/cit_payroll/doctype/cit_pay_slip/cit_pay_slip.json:185
+#: churchit/cit_payroll/report/payroll_register/payroll_register.py:179
+msgid "Taxable Pay"
+msgstr ""
+
+#. Label of the tax_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:128
+msgid "Taxes"
 msgstr ""
 
 #. Group in Cit Ministry's connections
@@ -36381,6 +37223,11 @@ msgstr ""
 msgid "The Church Manager and Church Finance roles alone don't give access to pay. A System Manager can still read pay in the database."
 msgstr ""
 
+#. Label of the us_pays_irs (Select) field in DocType 'Cit Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:39
+msgid "The Church Pays the IRS"
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
@@ -36472,6 +37319,10 @@ msgstr ""
 msgid "The Follow-up Cards list opens with the open cards, soonest due first. Clear the Status filter to see closed cards. If a Connection Card started the card, its reason shows the interests the guest ticked and their message."
 msgstr ""
 
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.py:110
+msgid "The Form W-4 can't be signed on a day to come."
+msgstr ""
+
 #. Paragraph text in the Manual: Foundations Workspace
 #: churchit/cit_foundations/workspace/manual:_foundations/manual:_foundations.json:3
 msgid "The Foundations module holds what your church is and believes: the Church record with its name, address and settings, your statement of beliefs, and the weekly numbers of church life. It also explains how Churchit works when one organization has more than one church, how to send records to other systems, and how Churchit uses AI when your church turns it on."
@@ -36529,6 +37380,11 @@ msgstr ""
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
 #: churchit/cit_people/doctype/cit_connection_card/cit_connection_card.json:236
 msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -36592,6 +37448,16 @@ msgstr ""
 #. Paragraph text in the Manual: Operations Workspace
 #: churchit/cit_operations/workspace/manual:_operations/manual:_operations.json:3
 msgid "The Operations workspace starts with the work that's waiting for you. <b>Open Tasks</b> shows how many tasks aren't Completed. <b>Booking Requests</b> shows how many room bookings are waiting for a decision (Requested or Conflict) and opens them as a table. <b>Tasks Board</b> shows the open tasks as cards, with a column for each status."
+msgstr ""
+
+#. Label of the own_social_security (Select) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:134
+msgid "The Pastor's Own Social Security"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:366
+msgid "The Payroll Register has the numbers. Wait until after the last payday of the quarter."
 msgstr ""
 
 #: churchit/cit_payroll/report/payroll_register/payroll_register.py:46
@@ -36807,6 +37673,11 @@ msgstr ""
 msgid "The answers could not be read."
 msgstr ""
 
+#. Description of the 'From Date' (Date) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:83
+msgid "The answers count for each payday from this day on."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
@@ -36876,9 +37747,20 @@ msgstr ""
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr ""
 
+#. Description of the 'Two Jobs' (Check) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:231
+msgid "The box in Step 2(c) of the form."
+msgstr ""
+
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
+msgstr ""
+
+#. Description of the 'All Rates' (Section Break) field in DocType 'Cit Tax
+#. Table'
+#: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.json:95
+msgid "The calculation reads these. The numbers above come from them."
 msgstr ""
 
 #: churchit/cit_people/connected_sites.py:158
@@ -36965,6 +37847,11 @@ msgstr ""
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.json:25
 msgid "The child that the restricted person may not collect."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "The church also registers with the state, sends it the tax and files the state's returns. The state's website tells you when."
 msgstr ""
 
 #. Description of a DocType
@@ -37082,6 +37969,12 @@ msgstr ""
 
 #: churchit/ai/opt_outs.py:47
 msgid "The church uses AI now."
+msgstr ""
+
+#. Description of the 'The Pastor's Own Social Security' (Select) field in
+#. DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:137
+msgid "The church withholds none either way."
 msgstr ""
 
 #. Description of the 'Legal Name' (Data) field in DocType 'Cit Payroll
@@ -37211,6 +38104,13 @@ msgstr ""
 msgid "The day the Status changed to Inactive."
 msgstr ""
 
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Pay Slip Line'
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Regular Pay'
+#: churchit/cit_payroll/doctype/cit_pay_slip_line/cit_pay_slip_line.json:64
+#: churchit/cit_payroll/doctype/cit_regular_pay/cit_regular_pay.json:71
+msgid "The day the church approved this amount, if the tax depends on it."
+msgstr ""
+
 #. Description of the 'Date' (Datetime) field in DocType 'Cit Collection'
 #: churchit/cit_finances/doctype/cit_collection/cit_collection.json:60
 msgid "The day the gifts were received. Giving statements count gifts by this day."
@@ -37324,6 +38224,16 @@ msgstr ""
 #. Description of a step in the Form Tour 'Family'
 #: churchit/cit_people/form_tour/family/family.json
 msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:422
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:424
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}. It includes {2} more on each payday, as the worker asked."
 msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
@@ -37945,6 +38855,11 @@ msgstr ""
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr ""
 
+#: churchit/cit_payroll/tax_table_window.js:103
+#, python-brace-format
+msgid "The official page did not give the tables for {0}. Type each amount from them."
+msgstr ""
+
 #. Description of a step in the Form Tour 'Church'
 #: churchit/cit_setup/form_tour/church/church.json
 msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
@@ -38029,6 +38944,11 @@ msgstr ""
 #. Paragraph text in the Manual: People Workspace
 #: churchit/cit_people/workspace/manual:_people/manual:_people.json:3
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "The pay run shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add <b>One-Time Pay and Corrections</b>, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay. Add it to a regular payday: on a pay run of its own, the federal tax can come out too low."
 msgstr ""
 
 #. Description of the 'Taxable Base' (Currency) field in DocType 'Cit Pay Slip
@@ -38415,6 +39335,10 @@ msgstr ""
 msgid "The state of a prayer request: for example Requested or Answered."
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:414
+msgid "The state tax is the amount that somebody looked up and typed."
+msgstr ""
+
 #: churchit/ai/model_check.py:255
 #, python-brace-format
 msgid "The suggestion adds: {0}."
@@ -38494,6 +39418,12 @@ msgstr ""
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 #: churchit/cit_finances/doctype/cit_pledge/cit_pledge.json:61
 msgid "The total amount promised for the whole campaign."
+msgstr ""
+
+#. Description of the 'Credits for a Year' (Currency) field in DocType 'Cit US
+#. Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:238
+msgid "The total of Step 3 of the form."
 msgstr ""
 
 #. Description of a DocType
@@ -38708,6 +39638,11 @@ msgstr ""
 msgid "There is a Correction for this payday. Cancel that one first."
 msgstr ""
 
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.py:101
+#, python-brace-format
+msgid "There is a final pay slip of {0}, so the answers of that day stay. Add new answers from {1} or later."
+msgstr ""
+
 #: churchit/cit_foundations/doctype/cit_belief/cit_belief.py:19
 #, python-brace-format
 msgid "There is already a belief called {0}. Give this belief another name."
@@ -38738,29 +39673,19 @@ msgstr ""
 msgid "There is already a missionary called {0}. Give this missionary another name."
 msgstr ""
 
-#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.py:127
-#, python-brace-format
-msgid "There is already a pay run for this payday: {0}. Open that one."
-msgstr ""
-
 #: churchit/cit_people/doctype/cit_pathway/cit_pathway.py:20
 #, python-brace-format
 msgid "There is already a pathway called {0}. Give this pathway another name."
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.py:127
+#, python-brace-format
+msgid "There is already a pay run for this payday: {0}. Open that one."
+msgstr ""
+
 #: churchit/cit_operations/doctype/cit_room/cit_room.py:70
 #, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
-msgstr ""
-
-#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.py:130
-#, python-brace-format
-msgid "There is already an Opening run for this month: {0}. Open that one."
-msgstr ""
-
-#: churchit/cit_payroll/doctype/cit_payroll_employer/cit_payroll_employer.py:18
-#, python-brace-format
-msgid "There is already an employer called {0}."
 msgstr ""
 
 #: churchit/cit_study/doctype/cit_sermon_series/cit_sermon_series.py:20
@@ -38771,6 +39696,16 @@ msgstr ""
 #: churchit/cit_finances/doctype/cit_vendor/cit_vendor.py:18
 #, python-brace-format
 msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.py:130
+#, python-brace-format
+msgid "There is already an Opening run for this month: {0}. Open that one."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_payroll_employer/cit_payroll_employer.py:18
+#, python-brace-format
+msgid "There is already an employer called {0}."
 msgstr ""
 
 #: churchit/setup/sample_data.py:187
@@ -38788,6 +39723,10 @@ msgstr ""
 #: churchit/ai/guide.py:40
 #, python-brace-format
 msgid "There is no guide on that topic. The topics are: {0}."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:33
+msgid "There is no pay this time, so there is no pay slip."
 msgstr ""
 
 #: churchit/cit_payroll/print_format/pay_slip/pay_slip.json:1
@@ -38825,6 +39764,11 @@ msgstr ""
 #: churchit/questions.py:87
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:153
+#, python-brace-format
+msgid "These are the same rates as in {0}. Use them all the same?"
 msgstr ""
 
 #: churchit/cit_finances/doctype/cit_budget/cit_budget.py:83
@@ -38930,6 +39874,14 @@ msgstr ""
 #: churchit/cit_payroll/print_format/pay_slip/pay_slip.json:1
 #: churchit/templates/print_formats/pay_slip.html:73
 msgid "This Payday"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/run_tables.js:222
+msgid "This Run"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.js:40
+msgid "This Table"
 msgstr ""
 
 #: churchit/cit_payroll/print_format/pay_slip/pay_slip.json:1
@@ -39574,6 +40526,11 @@ msgstr ""
 msgid "This will permanently delete <strong>ALL</strong> records in:"
 msgstr ""
 
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.py:76
+#, python-brace-format
+msgid "This worker already has tax answers from {0}. Change those."
+msgstr ""
+
 #: churchit/church_scope.py:507
 #, python-brace-format
 msgid "This {0} belongs to another church."
@@ -39654,6 +40611,12 @@ msgstr ""
 
 #: frontend/src/pages/groups/AttendanceSheet.vue:23
 msgid "Tick everyone who came. The rest are marked absent."
+msgstr ""
+
+#. Description of the 'Filed Form 941 Before' (Check) field in DocType 'Cit
+#. Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:55
+msgid "Tick it if the church has filed this quarterly form at any time."
 msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
@@ -40366,6 +41329,15 @@ msgstr ""
 msgid "Total Cost"
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/run_tables.js:222
+msgid "Total Due"
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.js:246
+#, python-brace-format
+msgid "Total Due includes {0}."
+msgstr ""
+
 #. Label of the total_expenses (Currency) field in DocType 'Cit Ministry'
 #: churchit/cit_ministries/doctype/cit_ministry/cit_ministry.json:163
 msgid "Total Expenses"
@@ -40622,6 +41594,11 @@ msgstr ""
 msgid "Twice a Month"
 msgstr ""
 
+#. Label of the has_two_jobs (Check) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:230
+msgid "Two Jobs"
+msgstr ""
+
 #. Paragraph text in the Manual: Missions Workspace
 #: churchit/cit_missions/workspace/manual:_missions/manual:_missions.json:3
 msgid "Two boxes on the Details tab control what the public sees:"
@@ -40765,6 +41742,10 @@ msgstr ""
 msgid "Type only the last {0} digits of the tax ID."
 msgstr ""
 
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.py:48
+msgid "Type the day the Form W-4 was signed, and the filing status on it."
+msgstr ""
+
 #: churchit/cit_payroll/doctype/cit_payroll_due_item/cit_payroll_due_item.py:23
 msgid "Type the day you paid or filed it first."
 msgstr ""
@@ -40798,6 +41779,16 @@ msgstr ""
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 #: churchit/cit_payroll/doctype/cit_pay_slip_line/cit_pay_slip_line.json:71
 msgid "Typed for This Payday"
+msgstr ""
+
+#. Label of the us_state (Autocomplete) field in DocType 'Cit Payroll Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:18
+msgid "US State"
+msgstr ""
+
+#. Label of a Sidebar Item
+#: churchit/cit_payroll/sidebar/church_payroll/church_payroll.json:143
+msgid "US Tax Answers"
 msgstr ""
 
 #: churchit/public/js/website_settings.js:77
@@ -40846,6 +41837,12 @@ msgstr ""
 
 #: churchit/cit_ministries/page/check_in/check_in.js:754
 msgid "Undo check-in"
+msgstr ""
+
+#. Label of the us_section (Section Break) field in DocType 'Cit Payroll
+#. Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:8
+msgid "United States"
 msgstr ""
 
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
@@ -41122,6 +42119,10 @@ msgstr ""
 msgid "Use Category"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:341
+msgid "Use EFTPS, IRS Direct Pay or the IRS business tax account."
+msgstr ""
+
 #. Title of a step in the Form Tour 'Email Domain Setup'
 #: churchit/cit_setup/form_tour/email_domain_setup/email_domain_setup.json
 msgid "Use IMAP"
@@ -41145,6 +42146,10 @@ msgstr ""
 
 #: churchit/cit_payroll/doctype/cit_pay_run/slip_window.js:127
 msgid "Use These Lines on Every Payday"
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:71
+msgid "Use These Rates"
 msgstr ""
 
 #: churchit/public/js/ai_people.js:271
@@ -41216,6 +42221,10 @@ msgstr ""
 
 #: frontend/src/pages/household/CheckInPage.vue:166
 msgid "Use the pickup code on the name tag to collect your children."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:345
+msgid "Use the state's own website."
 msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
@@ -41509,6 +42518,11 @@ msgstr ""
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
 msgstr ""
 
+#. Label of the w4_signed_on (Date) field in DocType 'Cit US Tax Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:180
+msgid "W-4 Signed On"
+msgstr ""
+
 #. Description of a step in the Form Tour 'Payroll Employer'
 #: churchit/cit_payroll/form_tour/payroll_employer/payroll_employer.json:1
 msgid "Wages and salaries leave the fund of this expense type, such as Salaries and Wages.<br><br><b>Select an Expense Type to continue.</b>"
@@ -41618,6 +42632,11 @@ msgstr ""
 
 #: churchit/www/sermon.html:25
 msgid "Watch the video"
+msgstr ""
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "We checked these pages and rules in December 2026. States change them, so confirm yours."
 msgstr ""
 
 #: churchit/cit_people/print_format/letter_of_transfer/letter_of_transfer.json:43
@@ -41874,6 +42893,11 @@ msgstr ""
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr ""
 
+#. Description of a DocType
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:5
+msgid "What Churchit has to know to work out the tax of one worker in the United States. A change is a new record with a later From Date, so an old payday keeps its answers."
+msgstr ""
+
 #. Title of a step in the Form Tour 'Care Request'
 #: churchit/cit_people/form_tour/care_request/care_request.json
 msgid "What Is Needed"
@@ -41907,6 +42931,10 @@ msgstr ""
 
 #: churchit/cit_people/doctype/cit_follow_up_card/cit_follow_up_card.js:101
 msgid "What happened, for whoever reads this card later."
+msgstr ""
+
+#: churchit/cit_payroll/doctype/cit_payroll_due_item/cit_payroll_due_item.py:64
+msgid "What is owed changed while this page was open. Reload it and try again."
 msgstr ""
 
 #: frontend/src/pages/care/AlmsRequestSheet.vue:44
@@ -42331,6 +43359,11 @@ msgstr ""
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
 msgstr ""
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+#: churchit/cit_payroll/workspace/manual:_church_payroll/manual:_church_payroll.json:3
+msgid "When the pastor gives you a new Form W-4, open the worker, then <b>US Tax Answers</b>. Click <b>Change from a Later Day</b>, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers."
+msgstr ""
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 #: churchit/cit_communications/doctype/cit_communication_consent/cit_communication_consent.json:93
@@ -42530,6 +43563,12 @@ msgstr ""
 #. Description of the 'License' (Data) field in DocType 'Cit Bible Translation'
 #: churchit/cit_study/doctype/cit_bible_translation/cit_bible_translation.json:126
 msgid "Where the translation's terms of use are published."
+msgstr ""
+
+#. Description of the 'US State' (Autocomplete) field in DocType 'Cit Payroll
+#. Employer'
+#: churchit/cit_payroll_us/custom/cit_payroll_employer.json:23
+msgid "Where the workers do their work."
 msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
@@ -42824,6 +43863,10 @@ msgstr ""
 msgid "Why It Failed"
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_pay_run/calculated_slip.js:39
+msgid "Why These Amounts"
+msgstr ""
+
 #. Description of the 'Override Reason' (Small Text) field in DocType 'Cit
 #. Event Check-In'
 #: churchit/cit_ministries/doctype/cit_event_check_in/cit_event_check_in.json:168
@@ -42895,6 +43938,12 @@ msgstr ""
 #: churchit/cit_payroll/report/payroll_register/payroll_register.py:177
 #: churchit/templates/print_formats/pay_slip.html:76
 msgid "Withheld"
+msgstr ""
+
+#. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
+#. Answers'
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.json:154
+msgid "Withhold Federal Income Tax"
 msgstr ""
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
@@ -43349,6 +44398,10 @@ msgstr ""
 msgid "You can do the same on the payment's own page. Open it from the <b>Payments and Forms</b> list."
 msgstr ""
 
+#: churchit/cit_payroll/tax_tables.py:257
+msgid "You can enter the rates of last year, this year or next year."
+msgstr ""
+
 #: churchit/portal/groups.py:68
 msgid "You can only open a group you belong to."
 msgstr ""
@@ -43467,6 +44520,10 @@ msgstr ""
 
 #: churchit/cit_payroll/doctype/cit_pay_run/cit_pay_run.js:310
 msgid "You find it in the letter or on the website of whoever gets the money."
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:17
+msgid "You have the newest rates that Churchit published."
 msgstr ""
 
 #: frontend/src/pages/groups/JoinRow.vue:55
@@ -44008,6 +45065,10 @@ msgstr ""
 msgid "another {0} record"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:194
+msgid "answer the tax questions first."
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_event/cit_event.py:53
 msgid "attendance"
 msgstr ""
@@ -44065,6 +45126,11 @@ msgstr ""
 
 #: churchit/contacts.py:54
 msgid "email address"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:235
+#, python-brace-format
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
 msgstr ""
 
 #: churchit/cit_communications/print_format/bulletin/bulletin.json:1
@@ -44234,6 +45300,27 @@ msgstr ""
 msgid "status"
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:224
+#, python-brace-format
+msgid "take off the line {0}. Churchit works out the tax of a minister."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:308
+msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:303
+msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:293
+msgid "the housing is taxed like other pay, because no approval before this payday is recorded."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:255
+msgid "the pay is not the usual one. Type the state tax for this payday."
+msgstr ""
+
 #: churchit/cit_payroll/packs.py:84
 msgid "the pay period is longer than usual. Check the amounts."
 msgstr ""
@@ -44242,9 +45329,18 @@ msgstr ""
 msgid "the pay period is shorter than usual. Check the amounts."
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:283
+#, python-brace-format
+msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
+msgstr ""
+
 #: churchit/cit_people/group_meetings.py:107
 #, python-brace-format
 msgid "the {0} {1}"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:204
+msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr ""
 
 #: churchit/cit_payroll/packs.py:84
@@ -44252,8 +45348,21 @@ msgstr ""
 msgid "these lines were last checked in {0}. Tax tables can change in {1}."
 msgstr ""
 
+#: churchit/cit_payroll_us/pack.py:317
+msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
+msgstr ""
+
 #: churchit/cit_payroll/packs.py:65
 msgid "type the amounts."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:253
+msgid "type the state tax, or tick No State Tax."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:227
+#, python-brace-format
+msgid "type who gets the {0}, in Owed To."
 msgstr ""
 
 #: churchit/cit_people/imports/record.py:143
@@ -44292,6 +45401,11 @@ msgstr ""
 #: churchit/public/js/ai_writing.js:391 churchit/public/js/desk_search.js:61
 #, python-brace-format
 msgid "{0} ({1})"
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:221
+#, python-brace-format
+msgid "{0} ({1}) is not a pay item. Choose one from the list."
 msgstr ""
 
 #: churchit/public/js/ai_writing.js:387
@@ -44446,6 +45560,11 @@ msgstr ""
 #: churchit/cit_ministries/doctype/cit_ministry_team_position/cit_ministry_team_position.py:16
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add positions to it."
+msgstr ""
+
+#: churchit/cit_payroll_us/doctype/cit_us_tax_answers/cit_us_tax_answers.py:42
+#, python-brace-format
+msgid "{0} belongs to another church, so only that church can add tax answers."
 msgstr ""
 
 #: churchit/cit_payroll/doctype/cit_payroll_worker/cit_payroll_worker.py:37
@@ -44913,6 +46032,11 @@ msgstr ""
 msgid "{0} is a single-person role currently held by {1}."
 msgstr ""
 
+#: churchit/cit_payroll_us/add_worker.js:273
+#, python-brace-format
+msgid "{0} is added."
+msgstr ""
+
 #: churchit/cit_ministries/doctype/cit_ministry_team_assignment/cit_ministry_team_assignment.py:113
 #, python-brace-format
 msgid "{0} is already assigned to this position at this event."
@@ -44981,6 +46105,11 @@ msgstr ""
 #: churchit/cit_people/group_api.py:256
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
+msgstr ""
+
+#: churchit/cit_payroll_us/pack.py:402
+#, python-brace-format
+msgid "{0} is housing that the church approved before the payday, so it is not taxed."
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_pickup_restriction/cit_pickup_restriction.py:43
@@ -45344,6 +46473,11 @@ msgstr ""
 msgid "{0} of {1}"
 msgstr ""
 
+#: churchit/cit_payroll/doctype/cit_tax_table/cit_tax_table.js:24
+#, python-brace-format
+msgid "{0} of {1} numbers differ from {2}."
+msgstr ""
+
 #: frontend/src/pages/events/SignUpForm.vue:129
 #, python-brace-format
 msgid "{0} of {1} signed up so far"
@@ -45623,6 +46757,11 @@ msgstr ""
 msgid "{0} {1} not found"
 msgstr ""
 
+#: churchit/cit_payroll/tax_tables.py:263
+#, python-brace-format
+msgid "{0} {1}, entered by hand"
+msgstr ""
+
 #: frontend/src/pages/faith/Practice.vue:31
 #, python-brace-format, python-format
 msgid "{0}% learned"
@@ -45631,6 +46770,11 @@ msgstr ""
 #: churchit/cit_finances/report/budget_vs_actual/budget_vs_actual.py:141
 #, python-brace-format, python-format
 msgid "{0}% of the period elapsed"
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:50
+#, python-brace-format, python-format
+msgid "{0}% starts at"
 msgstr ""
 
 #: churchit/public/js/setup_wizard.js:255
@@ -45689,9 +46833,29 @@ msgstr ""
 msgid "{0}, {1} perfect runs"
 msgstr ""
 
+#: churchit/cit_payroll_us/tax_rates.py:112
+#, python-brace-format
+msgid "{0}, {1}: the amount must be higher than {2}."
+msgstr ""
+
+#: churchit/cit_payroll/tax_table_window.js:141
+#, python-brace-format
+msgid "{0}. A large change: check it."
+msgstr ""
+
 #: churchit/www/sermon_presentation.html:6
 #, python-brace-format
 msgid "{0}: Presentation"
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:54
+#, python-brace-format
+msgid "{0}: Standard Withholding"
+msgstr ""
+
+#: churchit/cit_payroll_us/tax_rates.py:55
+#, python-brace-format
+msgid "{0}: Step 2 Box Checked"
 msgstr ""
 
 #: churchit/cit_people/doctype/cit_contact_verification/cit_contact_verification.js:481

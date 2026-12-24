@@ -558,6 +558,10 @@ msgstr "- <b>Hätäyhteyshenkilön nimi</b> ja <b>Hätäyhteyshenkilön puhelin<
 msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and time the request stays on the prayer lists. Leave it blank to keep the request until its status changes."
 msgstr "- <b>Päättymispäivä</b> (Listaus ja vanheneminen -osiossa): viimeinen päivä ja kellonaika, jolloin pyyntö pysyy rukouslistoilla. Jätä tyhjäksi säilyttääksesi pyynnön, kunnes sen tila muuttuu."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Federal Income Tax</b> goes on line 3."
+msgstr "- <b>Liittovaltion tulovero</b> merkitään riville 3."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Finances manual</b>: Suggest Type."
 msgstr "- <b>Talouden käsikirja</b>: Ehdota tyyppiä."
@@ -685,6 +689,10 @@ msgstr "- <b>Piilota luettelosta ja seurakuntatiedotteesta</b> jättää henkil�
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Hide me from the member directory</b> leaves them out of the member directory, the printed Church Directory and the bulletin's birthdays and anniversaries."
 msgstr "- <b>Piilota minut jäsenluettelosta</b> jättää heidät pois jäsenluettelosta, painetusta yhteystietoluettelosta sekä seurakuntatiedotteen syntymäpäivistä ja vuosipäivistä."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Housing.</b> The church has to approve the housing allowance before the payday. An allowance that's approved later is taxed like other pay, and the pay run says so. The pastor reports the part that they didn't spend on their home."
+msgstr "- <b>Asuminen.</b> Seurakunnan on hyväksyttävä asumislisä ennen palkkapäivää. Myöhemmin hyväksytty lisä verotetaan kuten muu palkka, ja palkka-ajo kertoo siitä. Pastori ilmoittaa itse sen osan, jota ei käyttänyt kotiinsa."
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>I prayed</b>: a member taps it after praying for a request. The button then shows <b>You prayed</b> for the rest of the day. On the request's own page, the member can add a short note with the prayer."
@@ -975,6 +983,10 @@ msgstr "- <b>Sivunumerot</b>: numeroi jokaisen sivun paitsi kannen."
 msgid "- <b>Page parents</b> (the bell): sends a short message to each Adult of the child's household. Adults who said yes to texts for Child Safety get a text, and the others get an email. An Adult named in a Pickup Restriction for the child gets nothing. The station then shows the names of the parents it reached. If it shows <b>No parent reached</b>, send a runner to find them. You can page a child's parents once every 2 minutes."
 msgstr "- <b>Hälytä vanhemmat</b> (kello): lähettää lyhyen viestin lapsen kotitalouden jokaiselle aikuiselle. Aikuinen, joka on sanonut kyllä tekstiviesteille lasten turvallisuudesta, saa tekstiviestin, ja muut saavat sähköpostin. Aikuinen, jonka Hakukielto nimeää lapselle, ei saa mitään. Piste näyttää tavoitettujen vanhempien nimet. Jos se näyttää <b>Vanhempaa ei tavoitettu</b>, lähetä juoksija etsimään heidät. Yhden lapsen vanhemmat voi hälyttää kerran 2 minuutissa."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Parsonage.</b> If the pastor lives in the church's house, add a row <b>Parsonage Value</b> with what the rent would be. It's printed on the pay slip and changes no amount."
+msgstr "- <b>Pastorin asunto.</b> Jos pastori asuu seurakunnan talossa, lisää rivi <b>Parsonage Value</b> ja siihen se, mitä vuokra olisi. Se tulostetaan palkkalaskelmaan eikä muuta mitään summaa."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Payment</b>: the Email Template <b>Sign-Up Payment Due</b> holds the text of the email with the Pay now link."
 msgstr "- <b>Maksu</b>: sähköpostin mallipohja <b>Ilmoittautumisen maksu erääntyy</b> sisältää Maksa nyt -linkin sisältävän sähköpostin tekstin."
@@ -1095,6 +1107,10 @@ msgstr "- <b>QZ Tray</b>: äänetön tulostus mihin tahansa tulostimeen, jonka p
 msgid "- <b>Question</b>: the question as people read it, such as T-shirt size."
 msgstr "- <b>Kysymys</b>: kysymys sellaisena kuin ihmiset sen lukevat, esimerkiksi t-paidan koko."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Rare cases.</b> Tick <b>Religious Order, Form 4029, Visa or Overseas Work</b> if it fits. You then type this worker's tax yourself."
+msgstr "- <b>Harvinaiset tapaukset.</b> Rastita <b>Sääntökunta, Form 4029, viisumi tai työ ulkomailla</b>, jos se sopii. Silloin syötät tämän työntekijän veron itse."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Raven AI</b>: keep it off (see <a href=\"/desk/manual%3A-communications\">Staff Chat</a> in the Communications manual)."
 msgstr "- <b>Raven AI</b>: pidä se pois käytöstä (ks. <a href=\"/desk/manual%3A-communications\">Henkilökunnan chat</a> Viestinnän käsikirjassa)."
@@ -1130,6 +1146,10 @@ msgstr "- <b>Vaatii hyväksynnän</b>: jäsen, joka napsauttaa <b>Liity</b>, lä
 #. Paragraph text in the Manual: Operations Workspace
 msgid "- <b>Requires Approval</b>: tick this when someone must approve each booking. Without it, every booking is approved at once."
 msgstr "- <b>Vaatii hyväksynnän</b>: valitse se, kun jonkun on hyväksyttävä jokainen varaus. Ilman sitä jokainen varaus hyväksytään heti."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
+msgstr "- <b>Eläke.</b> Se, mitä pastori säästää 403(b)-eläkejärjestelyyn, on rivi kohdassa Vakiopalkka, ja järjestely merkitään kohtaan <b>Maksun saaja</b>."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Role</b>: what a login may see and do, such as Church Staff or Church Finance. A <b>Role Profile</b> is a set of roles for one job (see <a href=\"/desk/manual%3A-people\">Logins</a> in the People manual)."
@@ -1227,6 +1247,10 @@ msgstr "- <b>Älylista</b>: henkilöt tallennetulla henkilölistalla tai tallenn
 msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back by itself."
 msgstr "- <b>Torkuta</b>: piilottaa kortin tiettyyn päivään asti, aluksi 7 päiväksi. Se palaa itsestään."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
+msgstr "- <b>Social Security.</b> Seurakunta ei peri sananpalvelijalta Social Security- eikä Medicare-maksua. Pastorit maksavat ne oman veroilmoituksensa yhteydessä, ellei heillä ole hyväksyttyä lomaketta Form 4361. Monet pyytävät niitä varten lisäpidätystä."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
 msgstr "- <b>Osavaltio/maakunta</b> osoitteessa Yhdysvalloissa, Kanadassa tai Australiassa: valitse se listasta tai kirjoita sen koodi. Churchit säilyttää koko nimen, joten IL muuttuu muotoon Illinois, ja hylkää osavaltion, jota maassa ei ole. Muiden maiden osoitteet hyväksyvät mitä tahansa tekstiä."
@@ -1282,6 +1306,10 @@ msgstr "- <b>Kirjaa osallistujat</b>: valitse kaikki, jotka tulivat, ja napsauta
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Tax ID Ending</b> holds the last four digits only. Keep the full number on the signed paper."
 msgstr "- <b>Verotunnuksen loppuosa</b> sisältää vain neljä viimeistä numeroa. Säilytä koko numero allekirjoitetulla paperilla."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Taxable Pay</b> goes on line 2 of the form. It leaves out the approved housing and what is withheld before tax."
+msgstr "- <b>Verotettava palkka</b> merkitään lomakkeen riville 2. Siitä puuttuvat hyväksytty asumislisä ja se, mikä pidätetään ennen veroa."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- <b>Team Notes</b> are only for the people who serve. They see them on the <b>Serving</b> page of the member portal, and the bulletin never prints them."
@@ -1537,6 +1565,10 @@ msgid "- A child with an active Pickup Restriction gets no login either way. Som
 msgstr "- Lapsi, jolla on aktiivinen Hakukielto, ei saa tunnusta kummallakaan tavalla. Lapsen sähköpostilla kirjautuva saa oman Vierailijan, etkä voi yhdistää lapseen Vierailijaa, jolla on <b>Portaalin käyttäjä</b>, ennen kuin kielto päättyy."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A church that pays only pastors, withholds nothing and never filed Form 941 doesn't have to file it."
+msgstr "- Seurakunnan, joka maksaa palkkaa vain pastoreille, ei pidätä mitään eikä ole koskaan toimittanut lomaketta Form 941, ei tarvitse toimittaa sitä."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- A comment on a pay record can @mention only people who can open that record."
 msgstr "- Palkkatietueen kommentissa voi @mainita vain henkilöitä, jotka voivat avata kyseisen tietueen."
 
@@ -1575,6 +1607,10 @@ msgstr "- Palvelutehtävä tai ryhmä voi vaatia tiettyjä tarkistustyyppejä ja
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- A non-cash gift shows its description instead of an amount, and the total only counts money."
 msgstr "- Muu kuin rahalahja näyttää kuvauksensa summan sijaan, ja yhteissumma laskee vain rahan."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A pastor who also does ordinary work for the church, for less than half of their time, is treated as a minister for all of it."
+msgstr "- Pastori, joka tekee seurakunnalle myös tavallista työtä alle puolet ajastaan, katsotaan sananpalvelijaksi kaikessa tässä työssä."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A person can copy and paste church data into any AI tool. Only your church's policy stops this."
@@ -1688,6 +1724,10 @@ msgstr "- Aikuinen, joka on nimetty lasta koskevassa aktiivisessa Hakukiellossa,
 msgid "- An app that registers itself gets these three roles as its Allowed Roles. An app that you add by hand in OAuth Client keeps the roles you give it. Older apps may let every desk user sign in, and the AI Access panel lists them. If one is an AI app, set its Allowed Roles to Church Manager, System Manager and Church AI User."
 msgstr "- Sovellus, joka rekisteröityy itse, saa nämä kolme roolia Sallituiksi rooleikseen. Sovellus, jonka lisäät käsin OAuth-asiakkaaseen, säilyttää antamasi roolit. Vanhemmat sovellukset voivat antaa jokaisen työpöydän käyttäjän kirjautua sisään: Tekoälyn käyttöoikeudet -paneeli listaa ne. Jos yksi on tekoälysovellus, aseta sen Sallituiksi rooleiksi Seurakunnan ylläpitäjä, Järjestelmän ylläpitäjä ja Seurakunnan tekoälyn käyttäjä."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- An approved Form 4361 changes nothing on the church's side, only on the pastor's own tax return."
+msgstr "- Hyväksytty Form 4361 ei muuta mitään seurakunnan puolella, vain pastorin omassa veroilmoituksessa."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- An email or phone number can be on only one person, so the same person isn't entered twice. Churchit matches phone numbers however they are written: (202) 555-0147 and 202.555.0147 are the same."
 msgstr "- Sähköpostiosoite tai puhelinnumero voi olla vain yhdellä henkilöllä, jotta samaa henkilöä ei kirjata kahdesti. Churchit tunnistaa puhelinnumerot kirjoitustavasta riippumatta: (202) 555-0147 ja 202.555.0147 ovat sama."
@@ -1779,6 +1819,10 @@ msgstr "- Churchit tekee ensimmäiset toistumat hetken kuluttua siitä, kun tall
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit refuses a comment that @mentions a user who can't open the case."
 msgstr "- Churchit hylkää kommentin, jossa @mainitaan käyttäjä, joka ei voi avata asiaa."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit reminds Church Payroll Editors by email and by the bell, five days before the due date. If the date passes and nothing is recorded, it also tells Church Finance and Church Managers. The reminders hold no names and no amounts."
+msgstr "- Churchit muistuttaa Seurakunnan palkkojen muokkaajia sähköpostilla ja ilmoituskellolla viisi päivää ennen eräpäivää. Jos päivä menee ohi eikä mitään ole kirjattu, se kertoo asiasta myös Seurakunnan talous -roolille ja Seurakunnan ylläpitäjille. Muistutuksissa ei ole nimiä eikä summia."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit removes every name except the last name, along with the emails, phones, addresses, letters, photo, medical notes, emergency contact, allergies, anniversary, skills, church fields, portal login and Imported ID. The person is hidden from the directory, and the portal login is disabled."
@@ -1980,6 +2024,10 @@ msgstr "- Jos joku jakaa sähköpostinsa, puhelimensa tai osoitteensa mutta hän
 msgid "- If the caregiver has a desk login, the request goes on their To Do list with its due date, and they get an email. Choose a new caregiver and the request moves to that person's list. Once you resolve or close it, it leaves the list."
 msgstr "- Kun huolenpitäjällä on työpöytätunnus, pyyntö tulee hänen Tehtävät-listalleen määräpäivän mukaan päivättynä, ja hän saa sähköpostin. Kun valitset uuden huolenpitäjän, pyyntö siirtyy kyseisen henkilön listalle. Kun ratkaiset tai suljet sen, se poistuu listalta."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Jos seurakunta maksaa palkkaa vain pastoreille, rastita rivin 4 ruutu, koska mistään palkasta ei makseta Social Security- eikä Medicare-maksua."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
 msgstr "- Lisää päivä kohtaan <b>Ohituspäivät</b>, kun tilaisuutta ei pidetä sinä päivänä. Kun poistat toistuman, sen huonevaraukset poistetaan ja sen päivä lisätään Ohituspäiviin, joten sitä ei tehdä uudelleen."
@@ -2171,6 +2219,10 @@ msgstr "- Avaa rivi nähdäksesi sen <b>Muistiinpanot</b> kohdassa <b>Lisää</b
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Other churches can still read the people of a church in the shared People directory. To stop that, tick Keep People and Families Private to Each Church in Churchit Features."
 msgstr "- Muut seurakunnat voivat yhä lukea seurakunnan ihmiset jaetussa Henkilöt-luettelossa. Voit estää sen valitsemalla Seurakunnan ominaisuuksista Pidä henkilöt ja perheet seurakunnittain yksityisinä."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Pastors go on new hire reports, like other workers."
+msgstr "- Pastoreista tehdään ilmoitus uudesta työntekijästä kuten muistakin."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- PayPal Settings holds one PayPal account for the whole site. With Stripe, each church can have its own account: add one Stripe Settings record for each account."
@@ -2941,6 +2993,10 @@ msgstr "1. Napsauta <b>Luonnostele tekoälyllä</b> kentän vieressä.<br>2. Val
 msgid "1. Click <b>Verify Pickup</b> at the top of the Check-In Station."
 msgstr "1. Napsauta saapumiskirjauspisteen yläreunassa <b>Tarkista haku</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Find your state in the table below. Many states ask for no tax from a pastor. If yours doesn't, and the pastor doesn't want it, tick <b>No State Tax Withheld</b> in the tax answers."
+msgstr "1. Etsi osavaltiosi alla olevasta taulukosta. Monet osavaltiot eivät vaadi pastorilta veroa. Jos sinun osavaltiosi ei vaadi eikä pastori halua sitä, rastita verovastauksissa <b>Ei osavaltion veron pidätystä</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Get a separate phone number for giving from your text provider, such as Twilio. Don't use the number that sends your Church Emails, because the reply goes to every text that comes in."
 msgstr "1. Hanki antamista varten erillinen puhelinnumero tekstiviestipalvelun tarjoajalta, esimerkiksi Twiliolta. Älä käytä numeroa, josta Seurakunnan sähköpostit lähetetään, koska vastaus menee jokaiseen saapuvaan tekstiviestiin."
@@ -3153,6 +3209,10 @@ msgstr "1. Avaa <b>Verkkosivuston asetukset</b> ja napsauta <b>Navigointipalkki<
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Avaa <b>Työntekijät</b> ja napsauta <b>Lisää työntekijä</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
+msgstr "1. Avaa <b>Työntekijät</b> ja napsauta <b>Lisää työntekijä</b>. Voit täyttää nimen ja osoitteen valitsemalla henkilön kohdassa <b>Kopioi henkilöltä</b>."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "1. Open AI Settings."
 msgstr "1. Avaa Tekoälyasetukset."
@@ -3176,6 +3236,10 @@ msgstr "1. Avaa Henkilöraportti-näkymä. Se aukeaa tilassa Aktiivinen: poista 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Avaa Henkilö tai Lähetystyöntekijä ja lisää rivi kohtaan <b>Kirjeet seurakunnalle</b>. Rivin alussa on tämän päivän päiväys."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
+msgstr "1. Avaa työnantaja ja aseta <b>Verojen määrät</b> -kohtaan <b>Laske</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "1. Pick the <b>Child</b>.<br>2. Pick the <b>Restricted Person</b>, or type their name in <b>Restricted Name</b> when they have no Person record.<br>3. In <b>What the Volunteer Sees</b>, write what the check-in volunteer must know, such as how to recognize the person and whom to call.<br>4. Set <b>Valid Until</b> to the last day, or leave it empty.<br>5. Write the <b>Reason</b> and attach the <b>Court Order</b> as a private file."
@@ -3227,6 +3291,10 @@ msgstr "2. Järjestelmän ylläpitäjä valitsee <b>Ota MCP käyttöön</b> <b>J
 msgid "2. Add these fields, with each <b>Column Header</b> set to the name here: Id, Family Id (the Primary Family Id field), Family Name, Family Role (the Age Classification field), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code and Home Address Country. Id, Family Id and First Name are required."
 msgstr "2. Lisää nämä kentät ja aseta jokaisen <b>Sarakeotsikko</b> tässä annettuun nimeen: Id, Family Id (Primary Family Id -kenttä), Family Name, Family Role (Age Classification -kenttä), Title, First Name, Nick Name, Middle Name, Last Name, Suffix, Gender, Birthdate, Anniversary Date, Marital Status, Connection Status, Record Status, Inactive Reason, Is Deceased, Email, Mobile Phone, Home Phone, Work Phone, Home Address Street 1, Home Address Street 2, Home Address City, Home Address State, Home Address Postal Code ja Home Address Country. Id, Family Id ja First Name ovat pakollisia."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Ask the worker to fill in the state's form, and keep the signed paper."
+msgstr "2. Pyydä työntekijää täyttämään osavaltion lomake ja säilytä allekirjoitettu paperi."
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "2. Attach the letter in <b>File</b>, or click the pencil icon at the end of the row and type or paste the text in <b>Content</b>."
 msgstr "2. Liitä kirje kohtaan <b>Tiedosto</b> tai napsauta rivin lopun kynäkuvaketta ja kirjoita tai liitä teksti kohtaan <b>Sisältö</b>."
@@ -3251,6 +3319,10 @@ msgstr "2. Valitse <b>Toistuvuuden tiheys</b>: Päivittäin, Viikoittain, Kuukau
 msgid "2. Choose the <b>Event</b> where you took the collection. Today's services are at the top of the list. Churchit sets the <b>Date</b> to the day and time of that service. Even if you enter the collection days later, keep the date the gifts were received, because giving statements count each gift by this date."
 msgstr "2. Valitse <b>Tilaisuus</b>, jossa keräsit kolehdin. Tämän päivän jumalanpalvelukset ovat listan alussa. Churchit asettaa <b>Päiväyksen</b> kyseisen jumalanpalveluksen päiväksi ja ajaksi. Pidä päiväyksenä päivä, jona lahjat vastaanotettiin, myös silloin kun kirjaat kolehdin päiviä myöhemmin: lahjoitusyhteenvedot laskevat jokaisen lahjan tämän päiväyksen mukaan."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Choose the <b>US State</b>."
+msgstr "2. Valitse <b>Yhdysvaltain osavaltio</b>."
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "2. Click <b>Add a passage</b>, type the reference, such as John 3:16-18, choose a translation and click <b>Add</b>. You'll only be offered translations that are ready."
 msgstr "2. Napsauta <b>Lisää raamatunkohta</b>, kirjoita viite, esimerkiksi John 3:16-18, valitse käännös ja napsauta <b>Lisää</b>. Tarjolla ovat vain valmiit käännökset."
@@ -3274,6 +3346,10 @@ msgstr "2. Täytä <b>Tarkoitus</b> ja valitse sitten <b>Huone</b>. Tarjolla ova
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Get the link: your site address followed by /give, for example https://yourchurch.org/give, or a fund's Give Link."
 msgstr "2. Hae linkki: sivustosi osoite ja sen perään /give, esimerkiksi https://yourchurch.org/give, tai rahaston Anna lahja -linkki."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
+msgstr "2. Valitse kohdassa <b>Työntekijän laji</b> vaihtoehto <b>Pastori tai muu sananpalvelija</b>. Se tarkoittaa henkilöä, joka on vihitty, lisensoitu tai tehtävään asetettu ja tekee sananpalvelijan työtä. Kirjoita, kuka asiasta päätti ja milloin, esimerkiksi vanhimmiston kokous."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
@@ -3396,6 +3472,10 @@ msgid "3. Click <b>Record Payment</b>. Type the day in <b>Paid On</b> and the <b
 msgstr "3. Napsauta <b>Kirjaa maksu</b>. Kirjoita päivä kohtaan <b>Maksupäivä</b> ja <b>Vahvistusnumero</b>, ja napsauta sitten uudelleen <b>Kirjaa maksu</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Click the state in the table and look for its withholding tables or its calculator. Check that they're for the year of the payday."
+msgstr "3. Napsauta osavaltiota taulukossa ja etsi sen ennakonpidätystaulukot tai laskuri. Tarkista, että ne koskevat palkkapäivän vuotta."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Korjaa <b>Koko virallinen nimi</b>, jos työntekijän veropapereissa on toinen nimi."
 
@@ -3443,9 +3523,17 @@ msgstr "3. Kirjoita kohtaan <b>Nimike</b> valikossa näytettävä nimi, esimerki
 msgid "3. In <b>Purpose</b>, choose what the message is about, such as Church News or Pastoral Care. Only people who allow that purpose get it (see Consent). A new Church Email starts with Church News, and one started from a Group has Group Messages."
 msgstr "3. Valitse kohdassa <b>Tarkoitus</b>, mistä viesti kertoo, esimerkiksi Seurakunnan uutiset tai Sielunhoito. Viestin saavat vain ihmiset, jotka sallivat kyseisen tarkoituksen (katso Suostumus). Uudessa Seurakunnan sähköpostissa on Seurakunnan uutiset. Ryhmästä aloitetussa viestissä on Ryhmän viestit."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. In <b>Regular Pay</b>, type the amounts for each payday. For the housing allowance, type in <b>Approved On</b> the day when the church approved it."
+msgstr "3. Syötä kohtaan <b>Vakiopalkka</b> kunkin palkkapäivän summat. Kirjoita asumislisän kohdalla <b>Hyväksymispäivä</b>-kenttään päivä, jona seurakunta hyväksyi sen."
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "3. In the Copyright section, type the <b>Copyright</b> line as the publisher gives it. Tick <b>Public Domain</b> only when the words and the music are free of copyright."
 msgstr "3. Kirjoita Tekijänoikeus-osiossa <b>Tekijänoikeus</b>-rivi sellaisena kuin julkaisija sen antaa. Valitse <b>Vapaasti käytettävä</b> vain, kun sanat ja musiikki ovat tekijänoikeusvapaita."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Leave <b>The Church Pays the IRS</b> at <b>Each Month</b>, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose <b>Another Way</b>. Churchit then shows no dates for the IRS."
+msgstr "3. Jätä kohtaan <b>Seurakunta maksaa IRS:lle</b> arvo <b>Joka kuukausi</b>, kuten useimmat pienet seurakunnat. Jos IRS on käskenyt maksaa useammin tai toimittaa lomakkeen Form 944 kerran vuodessa, valitse <b>Muulla tavalla</b>. Silloin Churchit ei näytä IRS:n päivämääriä."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "3. Make sure the person who connects is a Church Manager or a System Manager, or has the Church AI User role. (The Flow User role is for Flow in the desk, not for outside apps.)"
@@ -3587,9 +3675,17 @@ msgstr "4. Seuraa listaa <b>Mitä tehdä nyt</b>: maksa työntekijöille ja sitt
 msgid "4. For Monthly, choose <b>Repeat Monthly By</b>. With <b>Day of Month</b>, type the day, such as the 15th (if a month is too short to have that day, its last day is used). With <b>Weekday</b>, choose the week and the day, such as the <b>Second Sunday</b> or the <b>Last Friday</b>."
 msgstr "4. Valitse Kuukausittain-toistuvuudelle <b>Toista kuukausittain</b>. Kun valitset <b>Kuukauden päivä</b>, kirjoita päivä, esimerkiksi 15. (päivä lyhyen kuukauden lopun jälkeen siirtyy kuukauden viimeiseen päivään). Kun valitset <b>Viikonpäivä</b>, valitse viikko ja päivä, esimerkiksi <b>Toinen sunnuntai</b> tai <b>Viimeinen perjantai</b>."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the church has ever filed Form 941, tick <b>Filed Form 941 Before</b>. Then save."
+msgstr "4. Jos seurakunta on joskus toimittanut lomakkeen Form 941, rastita <b>Form 941 toimitettu aiemmin</b>. Tallenna sitten."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. If the meeting was recorded, attach the audio file in the <b>Recording</b> section. Only audio files are accepted, and you can play the recording right from the form."
 msgstr "4. Jos kokous tallennettiin, liitä äänitiedosto <b>Tallenne</b>-osiossa. Voit toistaa sen lomakkeelta. Vain äänitiedostot hyväksytään."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. If the pastor gave you a signed Form W-4 and asks for federal tax to be withheld, tick <b>Withhold Federal Income Tax</b> and copy the answers from the form."
+msgstr "4. Jos pastori antoi sinulle allekirjoitetun lomakkeen Form W-4 ja pyytää pidättämään liittovaltion veroa, rastita <b>Pidätä liittovaltion tulovero</b> ja kopioi vastaukset lomakkeelta."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "4. If your tax year doesn't start on January 1, set <b>Tax Year Starts On</b>. Only the day and month count. The yearly totals on the pay slips and the quarters in the Payroll Register follow it."
@@ -3618,6 +3714,10 @@ msgstr "4. Lisää sovellukseen liitin tai MCP-palvelin osoitteella https://your
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Katso esikatselua. Korjaa rivit, joita ei voi tuoda, tai napsauta <b>Ohita rivi</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Look up the tax for one payday, with the pay that's taxed and how often you pay."
+msgstr "4. Selvitä yhden palkkapäivän vero verotettavan palkan ja maksuvälin mukaan."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. On each Fund that people can give to, tick <b>Allow giving to this fund</b>."
@@ -3731,9 +3831,18 @@ msgstr "5. Kirjoita sovelluksessa Asiakastunnus, Asiakassalaisuus ja osoite: siv
 msgid "5. Keep a tick beside each child the adult is taking, and click <b>Release</b> beside the adult. Churchit records on each child's check-in who collected them, when, and which volunteer released them."
 msgstr "5. Pidä valinta jokaisen lapsen vieressä, jonka aikuinen ottaa mukaansa, ja napsauta aikuisen vieressä <b>Luovuta</b>. Churchit kirjaa jokaisen lapsen saapumiskirjaukseen, kuka haki hänet, milloin ja mikä vapaaehtoinen luovutti hänet."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
+msgstr "5. Jätä <b>Verojen määrät</b> -kohtaan <b>Vain kirjaus</b>, jos syötät veron itse. Yhdysvalloissa toimiva seurakunta voi valita <b>Laske</b> (ks. Pastorit Yhdysvalloissa)."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
 msgstr "5. Kohdista arvot, joita Churchit ei tunne, esimerkiksi Connection Status Attendee arvoon Säännöllinen kävijä, ja napsauta <b>Tuo</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "5. On the worker, add a row to <b>Regular Pay</b>: <b>State Tax</b> and the amount. In <b>How to Work Out the State Tax</b> on the tax answers, type how you found it, such as \"2.0% of pay, Form A-4\". The pay run shows it to whoever looks the amount up next time."
+msgstr "5. Lisää työntekijän kohtaan <b>Vakiopalkka</b> rivi: <b>Osavaltion vero</b> ja summa. Kirjoita verovastauksissa kohtaan <b>Näin osavaltion vero lasketaan</b>, miten sait sen, esimerkiksi ”2,0 % palkasta, Form A-4”. Palkka-ajo näyttää sen sille, joka selvittää summan seuraavan kerran."
 
 #. Paragraph text in the Manual: Communications Workspace
 #. Paragraph text in the Manual: Operations Workspace
@@ -3747,6 +3856,10 @@ msgstr "5. Tallenna. Luonnoksessa näkyy <b>Epätasapainossa</b>, kun sen lahjoi
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. Tell the people the data was about, and your board. Say what AI read and what it did with it, as far as you know."
 msgstr "5. Kerro asiasta ihmisille, joita tiedot koskivat, ja hallitukselle. Kerro, mitä tekoäly luki ja mitä se teki tiedoilla, sikäli kuin tiedät."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "5. Rastita <b>Ei osavaltion veron pidätystä</b> tai lisää osavaltion vero."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "5. With more than one church, type <code>doc.church == \"CHURCH-ID\"</code> in <b>Condition</b>, with the ID of the church, so that only that church's records are sent."
@@ -3767,6 +3880,10 @@ msgstr "6. Napsauta <b>Tuo</b>."
 #. Paragraph text in the Manual: Website Workspace
 msgid "6. Drag the row up or down to move the item, then save."
 msgstr "6. Vedä riviä ylös tai alas siirtääksesi kohdetta ja tallenna sitten."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "6. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "6. Katso alhaalta kohta <b>Joka palkkapäivä</b> ja napsauta sitten <b>Lisää työntekijä</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "6. Save."
@@ -4547,6 +4664,10 @@ msgstr "<span class=\"h2\">✏️Korjaa virhe</span>"
 msgid "<span class=\"h2\">❓FAQ</span>"
 msgstr "<span class=\"h2\">❓UKK</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🇺🇸Pastors in the United States</span>"
+msgstr "<span class=\"h2\">🇺🇸Pastorit Yhdysvalloissa</span>"
+
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h2\">🈚Translations</span>"
 msgstr "<span class=\"h2\">🈚Käännökset</span>"
@@ -4820,6 +4941,10 @@ msgstr "<span class=\"h2\">🗓️Aloita kesken vuotta</span>"
 msgid "<span class=\"h2\">🗺️Map of Addresses</span>"
 msgstr "<span class=\"h2\">🗺️Osoitekartta</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🗺️State tax in the United States</span>"
+msgstr "<span class=\"h2\">🗺️Osavaltion vero Yhdysvalloissa</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h2\">🙇Prayer Request</span>"
 msgstr "<span class=\"h2\">🙇Rukouspyyntö</span>"
@@ -4975,6 +5100,10 @@ msgstr "<span class=\"h3\">Lisää ryhmä</span>"
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"h3\">Add a missionary</span>"
 msgstr "<span class=\"h3\">Lisää lähetystyöntekijä</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add a pastor</span>"
+msgstr "<span class=\"h3\">Lisää pastori</span>"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Add a person</span>"
@@ -5141,6 +5270,10 @@ msgstr "<span class=\"h3\">Tapauksen muistiinpanot</span>"
 msgid "<span class=\"h3\">Change a page</span>"
 msgstr "<span class=\"h3\">Muuta sivua</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Change the tax answers</span>"
+msgstr "<span class=\"h3\">Muuta verovastauksia</span>"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Check the Models</span>"
 msgstr "<span class=\"h3\">Tarkista mallit</span>"
@@ -5272,6 +5405,10 @@ msgstr "<span class=\"h3\">Etsi henkilö puhelimen tai sähköpostin perusteella
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Find events and reports</span>"
 msgstr "<span class=\"h3\">Etsi tilaisuuksia ja raportteja</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Find the amount</span>"
+msgstr "<span class=\"h3\">Selvitä summa</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Flow knowledge</span>"
@@ -5593,6 +5730,10 @@ msgstr "<span class=\"h3\">Paperiset yhteydenottokortit</span>"
 msgid "<span class=\"h3\">Pay that stays the same</span>"
 msgstr "<span class=\"h3\">Samana pysyvä palkka</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay the IRS and file Form 941</span>"
+msgstr "<span class=\"h3\">Maksa IRS:lle ja toimita Form 941</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Payments for sign-ups and forms</span>"
 msgstr "<span class=\"h3\">Ilmoittautumisten ja lomakkeiden maksut</span>"
@@ -5628,6 +5769,10 @@ msgstr "<span class=\"h3\">Suunnittele jumalanpalvelus</span>"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Plan who must serve</span>"
 msgstr "<span class=\"h3\">Suunnittele, ketkä palvelevat</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Please confirm</span>"
+msgstr "<span class=\"h3\">Varmista nämä</span>"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h3\">Pledge Progress</span>"
@@ -5945,6 +6090,10 @@ msgstr "<span class=\"h3\">Tuki ja automaattiset kulut</span>"
 msgid "<span class=\"h3\">Tax Deductible</span>"
 msgstr "<span class=\"h3\">Verovähennyskelpoinen</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Tax tables</span>"
+msgstr "<span class=\"h3\">Verotaulukot</span>"
+
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Team Schedule and Team Grid</span>"
 msgstr "<span class=\"h3\">Tiimin vuorolista ja tiimin ruudukko</span>"
@@ -6020,6 +6169,10 @@ msgstr "<span class=\"h3\">Rukoustiimi</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">The preview and after the import</span>"
 msgstr "<span class=\"h3\">Esikatselu ja tuonnin jälkeen</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">The states</span>"
+msgstr "<span class=\"h3\">Osavaltiot</span>"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">Turn AI on or off</span>"
@@ -6269,6 +6422,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Esimerkki</span><br>V
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A member asks for help with an electric bill of $180. The care team adds an alms request for the family and approves it after a visit. The treasurer gets an email, writes the check and clicks Create Expense. The money comes out of the benevolence fund, and the request now shows Distributed."
 msgstr "<span class=\"manual-callout manual-callout-note\">Esimerkki</span><br>Jäsen pyytää apua 180 euron sähkölaskuun. Huolenpitotiimi lisää perheelle avustuspyynnön ja hyväksyy sen vierailun jälkeen. Rahastonhoitaja saa sähköpostin, kirjoittaa šekin ja napsauttaa Luo kulu. Raha otetaan avustusrahastosta, ja pyynnön tilaksi tulee Toimitettu."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elders approved the housing on December 14. On the Form W-4, the pastor is married and asks for $850 more on each payday, to cover their own Social Security. In 2027, the church withholds $973.33, and the pastor takes home $5,026.67."
+msgstr "<span class=\"manual-callout manual-callout-note\">Esimerkki</span><br>Pastori saa joka kuukausi 4 000 dollaria pastorin palkkaa ja 2 000 dollaria asumiseen. Vanhimmat hyväksyivät asumislisän 14. joulukuuta. Lomakkeella Form W-4 pastori on naimisissa ja pyytää pidättämään 850 dollaria lisää joka palkkapäivänä oman Social Security -maksunsa kattamiseksi. Vuonna 2027 seurakunta pidättää 973,33 dollaria, ja pastorille jää käteen 5 026,67 dollaria."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>A prayer letter from the Smiths arrives by email. You attach it and tick Share With Church. On Sunday the pastor reads it from the pulpit. On Monday you type Sunday's date in Shared Date, and the letter leaves the Letters Not Yet Read list."
@@ -6643,6 +6800,10 @@ msgstr "<table class=\"manual-table\"><tr><th>Rooliprofiili</th><th>Mitä se ant
 #. Paragraph text in the Manual: People Workspace
 msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr><td><b>Private Conversation</b></td><td>One person talks with the other alone (Matthew 18:15).</td></tr><tr><td><b>With Witnesses</b></td><td>One or two others go along (Matthew 18:16).</td></tr><tr><td><b>Before the Church</b></td><td>The leaders tell the matter to the church (Matthew 18:17).</td></tr><tr><td><b>Restoration</b></td><td>The person repents and the church receives them back (2 Corinthians 2:6-8).</td></tr></table>"
 msgstr "<table class=\"manual-table\"><tr><th>Aste</th><th>Merkitys</th></tr><tr><td><b>Kahdenkeskinen keskustelu</b></td><td>Yksi henkilö puhuu toisen kanssa kahden kesken (Matt. 18:15).</td></tr><tr><td><b>Todistajien kanssa</b></td><td>Yksi tai kaksi muuta lähtee mukaan (Matt. 18:16).</td></tr><tr><td><b>Seurakunnan edessä</b></td><td>Vetäjät kertovat asian seurakunnalle (Matt. 18:17).</td></tr><tr><td><b>Yhteyteen palauttaminen</b></td><td>Henkilö tekee parannuksen, ja seurakunta ottaa hänet takaisin vastaan (2. Kor. 2:6-8).</td></tr></table>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Osavaltio</th><th>Työntekijän lomake</th><th>Hyvä tietää</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Ei mitään sananpalvelijan pastorin palkasta.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Ei vaadita sananpalvelijalta. Jos pidätät, työntekijä valitsee lomakkeella prosentin.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Ei mitään sananpalvelijalta.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Vain jos seurakunta ja sananpalvelija sopivat siitä.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 tai DR 0004</td><td>Verokannat muuttuivat vuodelle 2027. Coloradon perhevapaaohjelma (FAMLI) koskee seurakuntia ja pappeja.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Seurakunnat pidättävät myös Connecticutin palkallisen vapaan maksun.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Palkallinen vapaa koskee seurakuntia, joissa on vähintään 10 työntekijää.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Uusimmat löytämämme taulukot ovat vuodelta 2018. Pyydä ajantasaiset verovirastosta.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Ei vaadita sananpalvelijalta, mutta seurakunta voi päättää pidättää. Verokannat voivat muuttua kesken vuoden.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Kysy osavaltiolta muista vähennyksistä, jos teillä on työntekijöitä, jotka eivät ole sananpalvelijoita.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Taulukot voivat muuttua kesken vuoden.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Jos sananpalvelija pyysi liittovaltion veroa, Illinois voi haluta myös oman veronsa. Kysy osavaltiolta.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Vapaaehtoinen sananpalvelijalle. Jos pidätät, piirikunnan vero tulee lisäksi.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Ei vaadita sananpalvelijalta.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Yleensä vapaaehtoinen sananpalvelijalle, kuten liittovaltion vero.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Vain jos seurakunta ja sananpalvelija sopivat siitä. Kaupungeilla, piirikunnilla ja kouluilla voi olla oma veronsa.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Ei mitään sananpalvelijan pastorin palkasta.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Seurakunnat pidättävät myös Mainen palkallisen vapaan maksun.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Piirikunnan vero sisältyy taulukoihin. Perhevapaan maksut alkavat tammikuussa 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Ei sananpalvelijan pastorin palkasta.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Joillakin kaupungeilla, myös Detroitilla, on oma tuloveronsa.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesotan palkallinen vapaa koskee seurakuntia.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Ei mitään sananpalvelijalta.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louisilla ja Kansas Citylla on oma ansiotuloveronsa.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Vähintään 1,5 % koskee työnantajia, joilla on 25 työntekijää tai enemmän.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Ei vaadita papeilta.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Kirjoita työntekijän lomakkeeseen Form W-4 ”For New Mexico”.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York Cityllä ja Yonkersilla on oma veronsa.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Vain jos seurakunta ja sananpalvelija sopivat siitä. Pidätysprosentti on hieman veroprosenttia suurempi.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Ei vaadita sananpalvelijalta, mutta hän voi pyytää sitä.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>Osavaltion mukaan työsuhteisen pastorin palkasta pidätetään vero. Kaupungeilla ja koulupiireillä voi olla oma veronsa.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Ei mitään sananpalvelijan pastorin palkasta.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Seurakunnat pidättävät myös palkallisen vapaan maksun.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Ei mitään</td><td>Tasavero 3,07 %. Osavaltio verottaa asumislisän. Myös paikallisverot pidätetään.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Vain jos sananpalvelija pyytää sitä.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Ei mitään sananpalvelijan pastorin palkasta.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Seurakunta toimittaa ilmoituksen joka neljännekseltä, vaikka ei olisi pidättänyt mitään.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermontissa on myös lastenhoitomaksu (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Jos pidätät sananpalvelijalta liittovaltion veroa, pidätä myös Virginian vero.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Joillakin kaupungeilla, myös Charlestonilla, on palvelumaksu.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Ei mitään sananpalvelijan pastorin palkasta. Lähetä Form W-2 osavaltiolle, vaikka et olisi pidättänyt mitään.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -7030,13 +7191,13 @@ msgstr "Tiedote kuuluu yhteen tilaisuuteen, ja sen valitseminen hoitaa suurimman
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Kortti käynnistyy itsestään, kun jokin näistä tapahtuu henkilölle. Henkilöllä on yksi avoin kortti prosessissa kerrallaan."
 
-#. Paragraph text in the Manual: People Workspace
-msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
-msgstr "Myös toisen sovelluksen lähettämä kortti voi olla tilassa <b>Peruttu</b>. Sellainen kortti on tyhjä, koska henkilö perui yhteydenottopyyntönsä tai hänen henkilötietonsa poistettiin."
-
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
 msgstr "Kortti, jonka vieras täytti verkkosivustolla tai paperilla tai jonka toinen sovellus lähetti. Churchit etsii tai lisää henkilön ja aloittaa hänen seurantansa."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Myös toisen sovelluksen lähettämä kortti voi olla tilassa <b>Peruttu</b>. Sellainen kortti on tyhjä, koska henkilö perui yhteydenottopyyntönsä tai hänen henkilötietonsa poistettiin."
 
 #. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
@@ -7085,6 +7246,9 @@ msgstr "Seurakunta tai tytärseurakunta."
 #. Description of a DocType
 msgid "A church position printed in the leadership section of Bulletins."
 msgstr "Seurakunnan vastuutehtävä, joka tulostetaan Seurakuntatiedotteiden johto-osioon."
+
+msgid "A church takes no Social Security or Medicare from a minister."
+msgstr "Seurakunta ei peri sananpalvelijalta Social Security- eikä Medicare-maksua."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "A church that ticks Contact People Only With Their Consent can ask people every two years whether they still want its emails. To set this up, a System Manager duplicates the <b>Consent Renewal</b> notification and turns the copy on (see Shipped notifications). Two years after a person last said yes to email, the copy emails them a <b>Yes, keep in touch</b> link, which works without a login."
@@ -7204,6 +7368,9 @@ msgstr "Seurantaprosessi: vaiheet, joiden läpi henkilö etenee, ja kuka hoitaa 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "A fund belongs to one church until you tick <b>Shared with All Churches</b> on it. Every church can then give to it and spend from it, which suits something like a joint building fund. Its balance and transactions are joint too."
 msgstr "Rahasto kuuluu yhdelle seurakunnalle, kunnes valitset siitä <b>Jaettu kaikille seurakunnille</b>. Silloin jokainen seurakunta voi antaa siihen ja käyttää sitä, esimerkiksi yhteiseen rakennusrahastoon. Sen saldo ja kirjaukset ovat yhteisiä."
+
+msgid "A gift, a bonus, missed pay or a correction. Type a minus to take back too much pay."
+msgstr "Lahja, bonus, maksamatta jäänyt palkka tai oikaisu. Kirjoita miinusmerkki, kun perit takaisin liikaa maksettua palkkaa."
 
 #. Description of a DocType
 msgid "A giving campaign that people pledge to, such as a building campaign. It counts the gifts made to its fund between its start and end dates."
@@ -7385,6 +7552,11 @@ msgstr "Viesti, jonka seurakunta lähettää monelle ihmiselle kerralla sähköp
 msgid "A milestone in a person's life, such as their birth, salvation, baptism, wedding or death."
 msgstr "Merkkipaalu ihmisen elämässä, kuten syntymä, uskoontulo, kaste, häät tai kuolema."
 
+#. Description of the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "A minister is ordained, licensed or commissioned, and does a minister's work."
+msgstr "Sananpalvelija on vihitty, lisensoitu tai tehtävään asetettu ja tekee sananpalvelijan työtä."
+
 #. Description of a DocType
 msgid "A ministry of the church (e.g. Nursing Home Outreach, Youth Group, Nursery, Choir, Bible Study)."
 msgstr "Seurakunnan työala (esim. Vanhainkotityö, Nuortenryhmä, Pienten lasten hoito, Kuoro, Raamattutunti)."
@@ -7425,6 +7597,10 @@ msgstr "Uudessa seurakuntatiedotteessa on aluksi:"
 
 msgid "A new chat starts in Ask, so Flow asks the person before each change. The person can switch a chat to Auto, where a second AI model approves changes, or to Auto-approve."
 msgstr "Uusi keskustelu alkaa Ask-tilassa, jolloin Flow kysyy henkilöltä ennen jokaista muutosta. Henkilö voi vaihtaa keskustelun Auto-tilaan, jossa toinen tekoälymalli hyväksyy muutokset, tai Auto-approve-tilaan."
+
+#, python-brace-format
+msgid "A new hire report is on the Payments and Forms list, due by {0}."
+msgstr "Ilmoitus uudesta työntekijästä on Maksut ja lomakkeet -luettelossa, eräpäivä {0}."
 
 msgid "A new passage is on your list."
 msgstr "Uusi raamatunkohta on listallasi."
@@ -7621,6 +7797,10 @@ msgstr "Julkaistulla saarnalla on verkkosivustolla myös <b>Esitä</b>-painike, 
 
 msgid "A push notification needs a text."
 msgstr "Push-ilmoitus tarvitsee tekstin."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros."
+msgstr "Neljännestä, jolla ei ole yhtään palkka-ajoa, ei näy luettelossa. Toimita lomake sille neljännekselle nollilla, ellei IRS ole sanonut seurakunnalle muuta."
 
 msgid "A quiet week."
 msgstr "Rauhallinen viikko."
@@ -8290,6 +8470,9 @@ msgstr "Lisää tunniste"
 msgid "Add Tags"
 msgstr "Lisää tunnisteita"
 
+msgid "Add Worker"
+msgstr "Lisää työntekijä"
+
 #. Label of an action in the Onboarding Step 'Beliefs'
 msgid "Add a Belief"
 msgstr "Lisää uskonkohta"
@@ -8767,6 +8950,10 @@ msgstr "Kun olet tallentanut, palaa tälle välilehdelle ja aseta käyttäjälle
 msgid "After you sign in, a card at the bottom of the page offers the app:"
 msgstr "Kun käyttäjä on kirjautunut sisään, sivun alareunan kortti tarjoaa sovellusta:"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "After you submit a run, <b>What to Do Now</b> shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once."
+msgstr "Kun olet vahvistanut ajon, <b>Mitä tehdä nyt</b> näyttää IRS:n maksun ja sen eräpäivän: seuraavan kuun 15. päivä tai seuraava arkipäivä. Jos kahdella ajolla on sama eräpäivä, tee molemmista yksi maksu ja kirjaa se kerran."
+
 #. Label of the age (Int) field in DocType 'Cit Person'
 msgid "Age"
 msgstr "Ikä"
@@ -8819,6 +9006,10 @@ msgstr "Suostumuksen antamisaika"
 msgid "Agreed On cannot be in the future."
 msgstr "Suostumuksen antamisaika ei voi olla tulevaisuudessa."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington and Wyoming take no income tax from wages, so there Churchit doesn't ask."
+msgstr "Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washington ja Wyoming eivät verota palkkoja, joten siellä Churchit ei kysy sitä."
+
 #. Label of the is_alert (Check) field in DocType 'Cit Person Note'
 msgid "Alert"
 msgstr "Hälytys"
@@ -8833,6 +9024,11 @@ msgstr "Koko päivä"
 
 msgid "All Locations"
 msgstr "Kaikki sijainnit"
+
+#. Label of the section_break_2 (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "All Rates"
+msgstr "Kaikki verokannat"
 
 msgid "All announcements"
 msgstr "Kaikki ilmoitusasiat"
@@ -8902,6 +9098,10 @@ msgstr "Salli ilmoitukset, niin kuulet seurakunnasta tällä laitteella."
 #. Description of the 'Allow Sign-Ups' (Check) field in DocType 'Cit Event'
 msgid "Allow people to sign up for this event via the portal."
 msgstr "Anna ihmisten ilmoittautua tähän tilaisuuteen portaalin kautta."
+
+#. Label of the old_allowances (Int) field in DocType 'Cit US Tax Answers'
+msgid "Allowances"
+msgstr "Vähennysyksiköt"
 
 msgid "Alms Request"
 msgstr "Avustuspyyntö"
@@ -9224,6 +9424,11 @@ msgstr "Vuosittainen talousarvio kulun tyypeittäin."
 msgid "Anonymous"
 msgstr "Nimetön"
 
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Another Way"
+msgstr "Muulla tavalla"
+
 msgid "Another address"
 msgstr "Toinen osoite"
 
@@ -9260,6 +9465,9 @@ msgstr "Vastauksen nimi"
 
 msgid "Answer Questions"
 msgstr "Vastaa kysymyksiin"
+
+msgid "Answer Them"
+msgstr "Vastaa niihin"
 
 #. Label of the question_type (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -9405,6 +9613,10 @@ msgstr "Hyväksytyt ja suoritetut huonevaraukset näkyvät tässä viikoittain."
 #. Label of the approved_for_list (Check) field in DocType 'Cit Prayer Request'
 msgid "Approved for List"
 msgstr "Hyväksytty listalle"
+
+#, python-brace-format
+msgid "Approved {0}"
+msgstr "Hyväksytty {0}"
 
 #. Label of the approvers (Table MultiSelect) field in DocType 'Cit Room'
 msgid "Approvers"
@@ -10041,6 +10253,9 @@ msgstr "Iskua minuutissa."
 msgid "Because most churches already have a website, a new site starts with the public website off, unless you ticked <b>Show a Public Website</b> in the setup wizard. To open it later, clear <b>Turn Off the Public Website</b> in the Website Pages section of <b>Churchit Features</b> and save. While the box is ticked, a visitor who isn't signed in sees only the login page. Members can still sign in and use the member portal and the pages that are on, such as Calendar, Give and Bulletins."
 msgstr "Uusi sivusto alkaa niin, että julkinen verkkosivusto on pois päältä, koska useimmilla seurakunnilla on jo verkkosivusto, ellet rastittanut asennusohjatussa toiminnossa kohtaa <b>Näytä julkinen verkkosivusto</b>. Jos haluat avata sen myöhemmin, tyhjennä <b>Seurakunnan ominaisuuksien</b> Verkkosivut-osiossa <b>Julkinen verkkosivusto pois päältä</b> ja tallenna. Kun ruutu on rastitettu, kirjautumaton vierailija näkee vain kirjautumissivun. Jäsenet kirjautuvat sisään ja pitävät jäsenportaalin sekä käytössä olevat sivut, kuten Kalenteri, Anna lahja ja Seurakuntatiedotteet."
 
+msgid "Before"
+msgstr "Ennen"
+
 msgid "Before You Continue"
 msgstr "Ennen kuin jatkat"
 
@@ -10056,6 +10271,9 @@ msgstr "Ennen kuin työntekijät käyttävät tekoälyä, Seurakunnan ylläpitä
 #. Option for the 'Stage' (Select) field in DocType 'Cit Discipline Step'
 msgid "Before the Church"
 msgstr "Seurakunnan edessä"
+
+msgid "Before the first pay run:"
+msgstr "Ennen ensimmäistä palkka-ajoa:"
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Before you can send, a System Manager must set up an outgoing Email Account for emails, or the <b>SMS Settings</b> for texts. Until that's done, you'll see a message about it at the top of the form."
@@ -10752,6 +10970,9 @@ msgstr "Muuta sävyä"
 msgid "Change attendance"
 msgstr "Muuta osallistumista"
 
+msgid "Change from a Later Day"
+msgstr "Muuta myöhemmästä päivästä"
+
 msgid "Change my sign-up"
 msgstr "Muuta ilmoittautumistani"
 
@@ -10853,6 +11074,9 @@ msgstr "Taustaselvityksen tyyppi"
 msgid "Check and update your contact details."
 msgstr "Tarkista ja päivitä yhteystietosi."
 
+msgid "Check for New Rates"
+msgstr "Tarkista uudet verokannat"
+
 #. Description of the 'disabled' field in DocType 'Address'
 msgid "Check if this address is obsolete."
 msgstr "Valitse, jos tämä osoite on vanhentunut."
@@ -10887,6 +11111,10 @@ msgstr "Tarkista mallit"
 
 msgid "Check the list, then save the filters to keep them."
 msgstr "Tarkista lista ja tallenna suodattimet säilyttääksesi ne."
+
+#, python-brace-format
+msgid "Check the three amounts under {0}."
+msgstr "Tarkista kohdan {0} kolme summaa."
 
 msgid "Check the timeline before you act."
 msgstr "Tarkista aikajana ennen toimintaa."
@@ -11188,6 +11416,9 @@ msgstr "Valitse vähintään yksi henkilö."
 
 msgid "Choose dates from today on."
 msgstr "Valitse päivät tästä päivästä alkaen."
+
+msgid "Choose each pay item from the list."
+msgstr "Valitse jokainen palkkanimike luettelosta."
 
 msgid "Choose email or phone."
 msgstr "Valitse sähköposti tai puhelin."
@@ -11754,6 +11985,10 @@ msgid "Churchit can use AI (artificial intelligence) to help your staff draft an
 msgstr "Churchit voi käyttää tekoälyä (keinoälyä) työntekijöidesi apuna: sähköpostin luonnostelussa, raportin tiivistämisessä, uuden rukouspyynnön tyypin ehdottamisessa tai kysymykseen ”ketkä eivät ole tulleet kahteen kuukauteen?” vastaamisessa. Tekoäly on <b>pois käytöstä</b>, kunnes seurakuntasi päättää ottaa sen käyttöön. Tämä osa selittää selkein sanoin, mitä tekoäly voi tehdä seurakuntasi tiedoilla ja miten pysyt hallinnassa. Toinen osa, Tekoälyn käyttöönotto Järjestelmän ylläpitäjille, sisältää tekniset vaiheet."
 
 #, python-brace-format
+msgid "Churchit can't work out the tax for {0}."
+msgstr "Churchit ei voi laskea veroa: {0}."
+
+#, python-brace-format
 msgid "Churchit can't work out the tax for {0}. Choose Record Only."
 msgstr "Churchit ei osaa laskea veroa tälle maalle: {0}. Valitse Vain kirjaus."
 
@@ -11776,6 +12011,13 @@ msgstr "Churchit ei hylännyt tätä pyyntöä."
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit ei anna vero- eikä lakineuvoja. Tarkista, mitä laki vaatii seurakunnaltasi."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
+msgstr "Churchit ei anna vero- eikä lakineuvontaa. IRS ei kirjoita näitä neljää sääntöä auki, joten ne ovat meidän tulkintamme laista. Kysy seurakuntien verotusta tuntevalta, jos jokin niistä on sinulle tärkeä:"
+
+msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
+msgstr "Churchit ei laske veroa tälle työnantajalle. Lisää työntekijä koko lomakkeella."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit doesn't check a label. It's your own statement, and the form shows who set it and when. Set it on the Flow Model form in the desk (open each model from the AI Access panel). Set the label of the embedding model too, because it receives the text of each knowledge source."
 msgstr "Churchit ei tarkista merkintää: se on oma ilmoituksesi, ja lomake näyttää, kuka sen asetti ja milloin. Aseta se työpöydällä Flow-malli-lomakkeella (avaa jokainen malli Tekoälyn käyttöoikeudet -paneelista). Aseta myös upotusmallin merkintä, koska se saa jokaisen tietolähteen tekstin."
@@ -11793,8 +12035,12 @@ msgid "Churchit doesn't log these texts. STOP replies work the same way as for a
 msgstr "Churchit ei kirjaa näitä tekstiviestejä lokiin. STOP-vastaukset toimivat kuten kaikissa tekstiviesteissä (katso Viestintä-käsikirjan <a href=\"/desk/manual%3A-communications\">Tekstivastaukset ja STOP</a>)."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit doesn't work out the tax, and it sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
-msgstr "Churchit ei laske veroa eikä lähetä rahaa. Maksat työntekijöille ja verohallinnolle pankistasi tai virallisella verkkosivulla, kuten tähänkin asti."
+msgid "Churchit doesn't work out state income tax. You look the amount up on the state's own website and type it once. Churchit uses it on every payday and reminds you to look it up again."
+msgstr "Churchit ei laske osavaltion tuloveroa. Selvität summan osavaltion omalta verkkosivulta ja kirjoitat sen kerran. Churchit käyttää sitä joka palkkapäivänä ja muistuttaa selvittämään sen uudelleen."
+
+#, python-brace-format
+msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
+msgstr "Churchit täytti nämä virallisen sivun tiedoista: {0}. Vertaa muutamaa ja käytä niitä sitten."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
@@ -11807,6 +12053,10 @@ msgstr "Churchitillä on opas tekoälysovelluksille: miten seurakuntarajaus toim
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
 msgstr "Churchitissa ei ole omaa keskustelua. Työntekijöiden väliseen keskusteluun Järjestelmän ylläpitäjä voi asentaa samalle sivustolle <a href=\"https://github.com/frappe/raven\">Ravenin</a>, ilmaisen Frappe-sovelluksen. Viestintä-sivupalkissa on silloin <b>Työntekijöiden keskustelu</b> -linkki. Vain henkilö, jolla on <b>Raven User</b> -rooli, voi käyttää Raveniä. Jäsenet eivät voi: viestiäkseen ryhmälle vetäjä käyttää jäsenportaalin <b>Viesti ryhmälle</b> -toimintoa."
+
+#, python-brace-format
+msgid "Churchit has no tax rates for {0} yet."
+msgstr "Churchitilla ei ole vielä vuoden {0} verokantoja."
 
 msgid "Churchit is too old to update"
 msgstr "Churchit on liian vanha päivitettäväksi"
@@ -11826,6 +12076,11 @@ msgstr "Churchit pitää omaa rahastopääkirjaansa. Jos seurakuntasi käyttää
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit lists who is due, from how often each worker is paid and when they were last paid. If some workers are paid every week and the pastor once a month, the pastor is on the last payday of the month. Someone you forgot stays on the list until their next pay is due."
 msgstr "Churchit listaa ne, joille on nyt maksettava, sen mukaan, kuinka usein kullekin työntekijälle maksetaan ja milloin hänelle viimeksi maksettiin. Jos joillekin maksetaan joka viikko ja pastorille kerran kuussa, pastori on mukana kuun viimeisenä palkkapäivänä. Unohtunut henkilö pysyy listalla, kunnes hänen seuraava palkkansa on maksettava."
+
+#. Description of the 'Get New Rates' (Check) field in DocType 'Cit Payroll
+#. Settings'
+msgid "Churchit looks online each day for new tax rates, while an employer uses them. It sends nothing about your church."
+msgstr "Churchit etsii verkosta joka päivä uusia verokantoja niin kauan kuin jokin työnantaja käyttää niitä. Se ei lähetä mitään tietoja seurakunnastasi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit makes a login with the Church User role, links it to the person, and emails them an invitation. If a login with that email already exists, Churchit links it instead, unless another person already has that login or it belongs to a church you can't see. You see the button only if you can change the person, and only while they have an email and no login. It needs an outgoing email account."
@@ -11862,6 +12117,10 @@ msgstr "Churchit kieltäytyy yhdistämästä kahta henkilöä, joilla molemmilla
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit refuses to save a source that reads a blocked DocType, even when another app tries to add one during an update."
 msgstr "Churchit kieltäytyy tallentamasta lähdettä, joka lukee estettyä DocTypea, myös silloin, kun toinen sovellus yrittää lisätä sellaisen päivityksessä."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts."
+msgstr "Churchit muistuttaa Seurakunnan palkkojen muokkaajia viisi päivää ennen eräpäivää. Jos asia on päivän myöhässä, myös Seurakunnan talous ja Seurakunnan ylläpitäjät saavat tiedon, ilman nimiä ja summia."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit runs sample tasks the same way the real features run them: a list from words, an email draft with a name placeholder, an email whose text tries to trick the AI, and prayer request suggestions with and without a risk. It also checks that Churchit refuses requests such as \"write my sermon\"."
@@ -11913,6 +12172,10 @@ msgstr "Churchit ei lähetä rahaa. Maksa pankistasi tai virallisella verkkosivu
 msgid "Churchit sends no money. Pay from your bank."
 msgstr "Churchit ei lähetä rahaa. Maksa pankistasi."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today."
+msgstr "Churchit ei lähetä rahaa. Maksat työntekijöille ja verohallinnolle pankistasi tai virallisella verkkosivulla, kuten tähänkin asti."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Churchit ships a <b>Meeting Minutes Published</b> notification that emails the minutes to the Church Managers when they're published. It's off to begin with. If you want to use it, a System Manager duplicates it and turns the copy on (see <a href=\"/desk/manual%3A-communications\">Shipped notifications</a> in the Communications manual)."
 msgstr "Churchit toimittaa mukana <b>Kokouspöytäkirja julkaistu</b> -ilmoituksen, joka lähettää pöytäkirjan sähköpostilla Seurakunnan ylläpitäjille, kun se julkaistaan. Se on pois käytöstä. Jos haluat käyttää sitä, Järjestelmän ylläpitäjä kopioi sen ja ottaa kopion käyttöön (ks. <a href=\"/desk/manual%3A-communications\">Mukana toimitetut ilmoitukset</a> Viestinnän käsikirjassa)."
@@ -11943,9 +12206,16 @@ msgstr "Churchitin päivitys pysähtyi"
 msgid "Churchit won't accept an end before the start, an Online Meeting Link that doesn't start with https:// or that has a space in it, sign-ups that close before they open, a Repeat Until before the Start Date, a Minimum Age above the Maximum Age, or a Minimum Grade above the Maximum Grade."
 msgstr "Churchit hylkää päättymisen ennen alkua, Verkkokokouksen linkin, joka ei ala tekstillä https:// tai jossa on välilyönti, ilmoittautumiset, jotka päättyvät ennen kuin ne alkavat, Toista asti -päivän ennen Aloituspäivää, Vähimmäisiän, joka on suurempi kuin Enimmäisikä, ja Vähimmäisluokan, joka on suurempi kuin Enimmäisluokka."
 
+msgid "Churchit works out no tax for this worker. You type each amount and who it is owed to on the pay run."
+msgstr "Churchit ei laske veroa tälle työntekijälle. Kirjoitat palkka-ajoon jokaisen summan ja sen, kenelle se maksetaan."
+
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit laskee veron maalle {0} valuutassa {1}, mutta rahastosi ovat valuutassa {2}. Valitse Vain kirjaus."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
+msgstr "Churchit laskee vain sananpalvelijoiden veron. Muulle henkilöstölle kirjoita palkkapalvelun tai kirjanpitäjän antama vero jokaiseen palkka-ajoon kuten ennenkin."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -12523,6 +12793,10 @@ msgid "Cit Payroll Employer"
 msgstr "Työnantaja"
 
 #. Name of a DocType
+msgid "Cit Payroll Settings"
+msgstr "Palkka-asetukset"
+
+#. Name of a DocType
 msgid "Cit Payroll Worker"
 msgstr "Työntekijä"
 
@@ -12735,6 +13009,10 @@ msgid "Cit Tax Table"
 msgstr "Verotaulukko"
 
 #. Name of a DocType
+msgid "Cit US Tax Answers"
+msgstr "Yhdysvaltain verovastaukset"
+
+#. Name of a DocType
 msgid "Cit Vendor"
 msgstr "Maksunsaaja"
 
@@ -12813,6 +13091,9 @@ msgstr "Napsauta <b>Näytä</b> ja sitten <b>Talousarvio ja toteuma</b> verratak
 #. Request'
 msgid "Click Create Expense once the alms are given, or link an expense you made."
 msgstr "Napsauta Luo kulu, kun avustus on annettu, tai liitä tekemäsi kulu."
+
+msgid "Click a name to type one-time pay, or to see how the amounts were worked out."
+msgstr "Napsauta nimeä, niin voit syöttää kertapalkkion tai nähdä, miten summat laskettiin."
 
 msgid "Click a name to type the amounts from your payroll company or accountant."
 msgstr "Napsauta nimeä ja kirjoita summat palkanlaskentayritykseltä tai tilitoimistolta saaduista tiedoista."
@@ -13228,6 +13509,9 @@ msgstr "Sisältö"
 msgid "Context the caregiver should have before the first visit."
 msgstr "Taustatiedot, jotka auttajan on hyvä tietää ennen ensimmäistä käyntiä."
 
+msgid "Continue"
+msgstr "Jatka"
+
 msgid "Continue to Desk"
 msgstr "Jatka työpöydälle"
 
@@ -13508,6 +13792,10 @@ msgstr "Luodaan esimerkkitietoja..."
 msgid "Credit"
 msgstr "Kredit"
 
+#. Label of the credits (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Credits for a Year"
+msgstr "Hyvitykset vuodessa"
+
 #. Label of the currency (Link) field in DocType 'Cit Giving Settings'
 #. Label of the currency (Link) field in DocType 'Cit Online Donation'
 msgid "Currency"
@@ -13710,6 +13998,10 @@ msgstr "Päätä {0} varaukselle {1}, {2} - {3}"
 msgid "Decided By"
 msgstr "Päättänyt"
 
+#. Label of the decided_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "Decided On"
+msgstr "Päätetty"
+
 msgid "Decline"
 msgstr "Kieltäydy"
 
@@ -13729,6 +14021,15 @@ msgstr "Kieltäydytäänkö tästä ilmoittautumisesta ja annetaanko sen paikat 
 #. Assignment'
 msgid "Declined"
 msgstr "Kieltäydytty"
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Declined It (Approved Form 4361)"
+msgstr "Kieltäytyi siitä (hyväksytty Form 4361)"
+
+#. Label of the deductions (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Deductions for a Year"
+msgstr "Vähennykset vuodessa"
 
 #. Label of the is_default (Check) field in DocType 'Cit Giving Gateway'
 msgid "Default"
@@ -14225,6 +14526,14 @@ msgstr "E"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Each AI model in Flow has a <b>Privacy Label</b> that a System Manager sets from the terms of its provider (see Choose an AI provider for Flow). Churchit uses the label to decide which records may go to that model. From least to most private: Unknown, May train, No training, Zero retention, Local."
 msgstr "Jokaisella Flow'n tekoälymallilla on <b>Yksityisyysmerkintä</b>, jonka Järjestelmän ylläpitäjä asettaa palveluntarjoajan ehtojen mukaan (ks. Valitse tekoälyn palveluntarjoaja Flow'lle). Churchit käyttää merkintää päättäessään, mitkä tietueet saavat mennä kyseiselle mallille. Vähiten yksityisestä yksityisimpään: Tuntematon, Voi kouluttaa, Ei koulutusta, Ei säilytystä, Paikallinen."
+
+#. Option for the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Each Month"
+msgstr "Joka kuukausi"
+
+msgid "Each Payday"
+msgstr "Joka palkkapäivä"
 
 #. Description of a step in the Form Tour 'Prayer'
 msgid "Each Prayer logs one person's prayer. Link the Person praying.<br><br><b>Select the Person to continue.</b>"
@@ -14939,6 +15248,9 @@ msgstr "Jokainen seurakunta voi nähdä ja käyttää tätä tietuetta. Jätä p
 msgid "Every church looks up every person and family unless you tick this."
 msgstr "Jokainen seurakunta hakee jokaisen henkilön ja perheen, ellet valitse tätä."
 
+msgid "Every church on this site uses the same tax rates. Ask someone who runs payroll for all of them."
+msgstr "Kaikki tämän sivuston seurakunnat käyttävät samoja verokantoja. Pyydä apua joltakulta, joka hoitaa niiden kaikkien palkkoja."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Every church shares the same expense types, but the fund that a type names may not be shared. If a branch is told that the fund belongs to another church, either share that fund or give the branch its own expense type with a fund it can use."
 msgstr "Kulun tyypit ovat jaettuja jokaiselle seurakunnalle, mutta rahasto, jonka yksi nimeää, ei välttämättä ole. Jos tytärseurakunnalle kerrotaan, että rahasto kuuluu toiselle seurakunnalle, jaa kyseinen rahasto tai anna tytärseurakunnalle oma kulun tyyppi rahastolla, jota se voi käyttää."
@@ -15190,6 +15502,11 @@ msgstr "Vie enintään {0} laulua kerrallaan."
 msgid "Extra Pages"
 msgstr "Lisäsivut"
 
+#. Label of the extra_withholding (Currency) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Extra Withholding Each Payday"
+msgstr "Lisäpidätys joka palkkapäivänä"
+
 #. Option for the 'Key' (Select) field in DocType 'Cit Event Schedule'
 #. Option for the 'Default Key' (Select) field in DocType 'Cit Song'
 #. Option for the 'Key' (Select) field in DocType 'Cit Song Arrangement'
@@ -15283,6 +15600,9 @@ msgstr "Ominaisuudet, jotka eivät lähetä seurakunnan tietuetta, eivät jätä
 msgid "February"
 msgstr "Helmikuu"
 
+msgid "Federal Income Tax"
+msgstr "Liittovaltion tulovero"
+
 #. Label of the fee_percent (Percent) field in DocType 'Cit Giving Gateway'
 msgid "Fee Percent"
 msgstr "Maksuprosentti"
@@ -15321,8 +15641,19 @@ msgstr "Tiedosto"
 msgid "File added."
 msgstr "Tiedosto lisätty."
 
+msgid "File it on the new hire website of the state. Some states want it sooner than this."
+msgstr "Tee ilmoitus osavaltion uusien työntekijöiden verkkosivulla. Jotkin osavaltiot haluavat sen tätä aiemmin."
+
+#, python-brace-format
+msgid "File {0}"
+msgstr "Toimita {0}"
+
 msgid "Filed"
 msgstr "Toimitettu"
+
+#. Label of the us_filed_941 (Check) field in DocType 'Cit Payroll Employer'
+msgid "Filed Form 941 Before"
+msgstr "Form 941 toimitettu aiemmin"
 
 msgid "Filed On"
 msgstr "Toimituspäivä"
@@ -15343,6 +15674,10 @@ msgstr "Palkkatiedostot ovat yksityisiä. Lataa tiedosto uudelleen niin, että Y
 msgid "Files shared in your groups"
 msgstr "Ryhmissäsi jaetut tiedostot"
 
+#. Label of the filing_status (Select) field in DocType 'Cit US Tax Answers'
+msgid "Filing Status"
+msgstr "Veroilmoitusluokka"
+
 msgid "Fill In the Card"
 msgstr "Täytä kortti"
 
@@ -15354,6 +15689,12 @@ msgstr "Täytä mallipohjasta"
 
 msgid "Fill in a Connection Card"
 msgstr "Täytä yhteydenottokortti"
+
+msgid "Fill in the Form W-4 to see the tax."
+msgstr "Täytä Form W-4 -tiedot, niin näet veron."
+
+msgid "Fill in the pay and the taxes to see what the worker takes home."
+msgstr "Täytä palkka ja verot, niin näet, mitä työntekijälle jää käteen."
 
 msgid "Fill the Last 52 Weeks"
 msgstr "Täytä viimeiset 52 viikkoa"
@@ -15662,6 +16003,10 @@ msgstr "Valintakysymykselle: vaihtoehdot, yksi kullakin rivillä."
 msgid "For a booklet, print double-sided, flip on the short edge, keep the sheets in order and fold them in half."
 msgstr "Vihkoa varten tulosta kaksipuolisena, käännä lyhyen reunan mukaan, pidä arkit järjestyksessä ja taita ne kahtia."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
+msgstr "Yhdysvalloissa toimivalle seurakunnalle Churchit laskee pastorin palkkalaskelman: asumislisän, liittovaltion tuloveron ja nettopalkan. Se kertoo myös, milloin maksaa IRS:lle ja milloin toimittaa Form 941."
+
 #. Description of the 'Sensitive' (Check) field in DocType 'Cit Missionary'
 msgid "For a closed country. Off the website and map; off bulletins unless allowed."
 msgstr "Suljetun maan lähetystyöntekijälle. Pois verkkosivustolta ja kartalta, ja pois seurakuntatiedotteista, ellei sitä sallita."
@@ -15704,12 +16049,20 @@ msgstr "Esimerkiksi: jäsenet, jotka eivät ole osallistuneet 2 kuukauteen eivä
 msgid "For its own AI features, Churchit marks this text as information, not instructions. With any other AI app, read each change before you approve it, and stop the app if it wants to do something you didn't ask for."
 msgstr "Churchit merkitsee tällaisen tekstin omille tekoälyominaisuuksilleen tiedoksi, ei ohjeeksi. Minkä tahansa muun tekoälysovelluksen kanssa lue jokainen muutos ennen hyväksymistä ja pysäytä sovellus, kun se haluaa tehdä jotain, mitä et pyytänyt."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
+msgstr "Yhdysvalloissa toimiville pastoreille Churchit laskee myös liittovaltion tuloveron. Muualla syötät veron itse."
+
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Samana pysyvälle palkalle. Rivit säilytetään työntekijän tiedoissa. Poista valinta, jos summa tulee vain kerran."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "For people with a portal login, the emails have a <b>See your sign-up</b> link. Churchit sends them only when the site has an outgoing email account. Anyone who said no to Event Registrations doesn't get a reminder."
 msgstr "Sähköposteissa on <b>Katso ilmoittautumisesi</b> -linkki henkilölle, jolla on portaalin tunnus. Churchit lähettää ne vain, kun sivustolla on lähtevän sähköpostin tili. Henkilö, joka sanoi ei Tilaisuuden ilmoittautumisille, ei saa muistutusta."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For someone who starts, the list also has a <b>New Hire Report</b>. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner."
+msgstr "Uuden työntekijän kohdalla luettelossa on myös <b>Ilmoitus uudesta työntekijästä</b>. Tee se osavaltiosi verkkosivulla. Päivä on myöhäisin, jonka liittovaltion laki sallii, ja jotkin osavaltiot haluavat ilmoituksen aiemmin."
 
 #. Description of the 'Expense Type for the Church's Share' (Link) field in
 #. DocType 'Cit Payroll Employer'
@@ -15733,6 +16086,19 @@ msgstr "Kohde: {0}"
 msgid "Form"
 msgstr "Lomake"
 
+#. Label of the form_4361_approved_on (Date) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form 4361 Approved On"
+msgstr "Form 4361 hyväksytty"
+
+#, python-brace-format
+msgid "Form 941 for {0}"
+msgstr "Form 941, {0}"
+
+#. Label of the form_key (Data) field in DocType 'Cit Payroll Due Item'
+msgid "Form Key"
+msgstr "Lomakkeen avain"
+
 #. Label of a Sidebar Item
 msgid "Form Responses"
 msgstr "Lomakevastaukset"
@@ -15740,6 +16106,11 @@ msgstr "Lomakevastaukset"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Lomake lähetetty"
+
+#. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Form W-4"
+msgstr "Form W-4"
 
 #, python-brace-format
 msgid "Form response {0} was charged again after it was paid. Refund the extra charge."
@@ -15890,6 +16261,10 @@ msgstr "Tästä lähtien vain Järjestelmän ylläpitäjä voi antaa nämä teht
 
 msgid "From the church"
 msgstr "Seurakunnalta"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the Payments and Forms list with its date. Churchit doesn't fill in the form yet, but the Payroll Register has the numbers for it. Set <b>One Row for Each</b> to <b>Quarter</b>:"
+msgstr "Ensimmäisestä pidättämästänne liittovaltion verosta alkaen seurakunta toimittaa lomakkeen Form 941 joka neljännekseltä. Se on päivämäärineen Maksut ja lomakkeet -luettelossa. Churchit ei vielä täytä lomaketta, mutta Palkkaluettelossa on sen luvut. Aseta <b>Ryhmittely</b>-kohtaan <b>Neljännes</b>:"
 
 #. Description of the 'Life Stage' (Select) field in DocType 'Cit Person'
 msgid "From the household role in the Family, or else from the age."
@@ -16061,6 +16436,10 @@ msgstr "Luo avaimet ennen kuin otat ilmoitukset käyttöön."
 #. Label of the geolocation (Geolocation) field in DocType 'Cit Location'
 msgid "Geolocation"
 msgstr "Koordinaatit"
+
+#. Label of the get_new_rates (Check) field in DocType 'Cit Payroll Settings'
+msgid "Get New Rates"
+msgstr "Hae uudet verokannat"
 
 msgid "Get in touch"
 msgstr "Ota yhteyttä"
@@ -16484,6 +16863,9 @@ msgstr "Antaminen vierailijana"
 msgid "Guest is a visitor added at the station. Volunteer is someone who serves at the Event. A volunteer gets no pickup code and starts no follow-up card."
 msgstr "Vieras: pisteellä lisätty vierailija. Vapaaehtoinen: joku, joka palvelee Tilaisuudessa. Vapaaehtoinen ei saa hakukoodia eikä käynnistä seurantakorttia."
 
+msgid "Guest speakers and contractors don't go here. Pay them with an Expense."
+msgstr "Vierailevat puhujat ja urakoitsijat eivät kuulu tänne. Maksa heille Kuluna."
+
 msgid "Guests and members write prayer requests, connection cards, forms and emails. This text can hold instructions meant for the AI. Keep the AI app's setting that asks you before every change turned on, and read each change before you approve it."
 msgstr "Vieraat ja jäsenet kirjoittavat rukouspyyntöjä, yhteydenottokortteja, lomakkeita ja sähköposteja. Tämä teksti voi sisältää tekoälylle tarkoitettuja ohjeita. Pidä tekoälysovelluksen asetus, joka kysyy sinulta ennen jokaista muutosta, käytössä ja lue jokainen muutos ennen kuin hyväksyt sen."
 
@@ -16512,6 +16894,11 @@ msgstr "Monisteen aukot"
 
 msgid "Has a payroll role by hand"
 msgstr "Palkkarooli annettu käsin"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Head of Household"
+msgstr "Perheen päämies"
 
 #. Description of the 'Family Role' (Data) field in DocType 'Cit Breeze Import'
 msgid "Head of Household becomes the Primary Contact of the Family. Head of Household, Spouse and Adult are added as an Adult, and Child as a Child of the household. Unassigned or blank sets no role."
@@ -16781,9 +17168,16 @@ msgstr "Kotitalouden yhteenveto"
 msgid "Households"
 msgstr "Kotitaloudet"
 
+msgid "Housing stays out of taxable pay only if the church approved it before the payday."
+msgstr "Asumislisä jää pois verotettavasta palkasta vain, jos seurakunta hyväksyi sen ennen palkkapäivää."
+
 #. Label of the method (Select) field in DocType 'Cit Communication Consent'
 msgid "How"
 msgstr "Miten"
+
+#. Description of a DocType
+msgid "How Churchit gets the yearly tax rates. Every church on the site shares these settings."
+msgstr "Miten Churchit saa vuosittaiset verokannat. Kaikki sivuston seurakunnat käyttävät samoja asetuksia."
 
 #. Label of the how_heard (Data) field in DocType 'Cit Connection Card'
 #. Label of a field in the connection-card Web Form
@@ -16892,6 +17286,14 @@ msgstr "Miten tämä henkilö liittyy seurakuntaan. Uusi Jäsenyys-elämäntapah
 msgid "How this person was first added: in the desk, by a Data Import, at the Check-In Station or from a Connection Card. Blank for people added before Churchit recorded it."
 msgstr "Miten tämä henkilö lisättiin ensimmäisen kerran: työpöydällä, Tietojen tuonnilla, Saapumiskirjauspisteellä tai Yhteydenottokortista. Tyhjä henkilöille, jotka lisättiin ennen kuin Churchit kirjasi sen."
 
+#. Label of the note (Small Text) field in DocType 'Cit Payroll Due Item'
+msgid "How to Do It"
+msgstr "Näin se tehdään"
+
+#. Label of the state_tax_note (Data) field in DocType 'Cit US Tax Answers'
+msgid "How to Work Out the State Tax"
+msgstr "Näin osavaltion vero lasketaan"
+
 msgid "How we may reach you"
 msgstr "Miten voimme tavoittaa"
 
@@ -16965,6 +17367,9 @@ msgstr "III"
 msgid "IP address or hostname of the Zebra printer (see the printer's network configuration label)."
 msgstr "Zebra-tulostimen IP-osoite tai isäntänimi (ks. tulostimen verkkoasetustarra)."
 
+msgid "IRS Publication 517"
+msgstr "IRS Publication 517"
+
 #. Option for the 'Suffix' (Select) field in DocType 'Cit People Import'
 #. Option for the 'Suffix' (Select) field in DocType 'Cit Person'
 #. Option for the 'Name Suffix' (Select) field in DocType 'Cit Planning Center
@@ -16995,6 +17400,10 @@ msgstr "Jos Churchit ei pysty päättelemään, esimerkiksi alle 18-vuotiaalle v
 msgid "If Churchit links the wrong person, because someone else has the same name, clear <b>Restricted Person</b> and type more than the name, such as \"John Smith, the father\"."
 msgstr "Jos Churchit linkittää väärän henkilön, koska jollakulla toisella on sama nimi, tyhjennä <b>Rajoitettu henkilö</b> ja kirjoita muutakin kuin nimi, esimerkiksi ”Matti Virtanen, isä”."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
+msgstr "Jos Churchit laskee veronne, ikkuna kysyy kaiken kerralla (ks. Lisää pastori). Muuten:"
+
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
 msgstr "Jos varaus menee päällekkäin saman huoneen toisen varauksen kanssa, se ei tallennu, ellei molemmissa ole rastitettu Voi jakaa huoneen tai ellet rastita Pyydä silti. Jos huoneella on kysymyksiä, ne avautuvat valintaikkunaan, ja vastaukset tallentuvat kohtaan <b>Vastaukset</b>.<br><br><b>Jatka valitsemalla huone.</b>"
@@ -17006,6 +17415,10 @@ msgstr "Tytärseurakunta, joka jättää <b>Virallisen nimen</b>, <b>Y-tunnuksen
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
 msgstr "Jos seurakunta on Churchitissa kahteen kertaan, avaa poistuva tietue, napsauta <b>...</b> ja sitten <b>Nimeä uudelleen</b>. Kirjoita säilytettävän seurakunnan ID kenttään <b>Uusi nimi</b>, valitse <b>Yhdistä nykyiseen</b> ja napsauta <b>Nimeä uudelleen</b>. Poistuvan seurakunnan henkilöt, tilaisuudet, rahastot ja muut tietueet siirtyvät silloin säilytettävälle seurakunnalle. Tätä ei voi kumota."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
+msgstr "Jos palkkapäivä tulee ja sen vuosi puuttuu, palkka-ajo pysähtyy. Napsauta <b>Tee verotaulukko</b> ja kopioi ikkunaan luvut julkaisusta IRS Publication 15-T. Ikkuna näyttää, mistä kukin löytyy."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17098,6 +17511,10 @@ msgstr "Säilytettävä perhe, jolla ei ole Ensisijaista yhteyshenkilöä, ottaa
 #. Paragraph text in the Manual: Finances Workspace
 msgid "If the gateway charged a wrong amount, or charged a record that's already paid, Churchit records nothing and alerts the Church Finance users. Each day it also alerts them about payments that a gateway charged but that aren't recorded."
 msgstr "Kun maksunvälitys veloitti väärän summan tai veloitti tietueen, joka on jo maksettu, Churchit ei kirjaa mitään ja hälyttää Seurakunnan talous -käyttäjiä. Se hälyttää heitä joka päivä myös maksuista, jotka maksunvälitys veloitti mutta joita ei ole kirjattu."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits."
+msgstr "Jos palkka poikkeaa tavallisesta, Churchit kysyy kyseisen palkkapäivän osavaltion veron, koska tavallinen summa ei enää sovi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If the person already has an open card on the workflow, a second one doesn't start. For a shared event or form, the person's own church does the follow-up."
@@ -17460,6 +17877,10 @@ msgstr "Sisällytä tytärseurakunnat"
 msgid "Include branch churches in your lists, reports and dashboards?"
 msgstr "Sisällytetäänkö tytärseurakunnat listoihisi, raportteihisi ja koontinäyttöihisi?"
 
+#, python-brace-format
+msgid "Includes {0}."
+msgstr "Sisältää: {0}."
+
 msgid "Income"
 msgstr "Tulot"
 
@@ -17786,6 +18207,12 @@ msgstr "Laji"
 #, python-brace-format
 msgid "Kind for {0}"
 msgstr "Laji ({0})"
+
+#. Label of the kind_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+#. Label of the kind (Select) field in DocType 'Cit US Tax Answers'
+msgid "Kind of Worker"
+msgstr "Työntekijän laji"
 
 #. Option for the 'Minimum Grade' (Select) field in DocType 'Cit Event'
 #. Option for the 'Maximum Grade' (Select) field in DocType 'Cit Event'
@@ -18296,6 +18723,10 @@ msgstr "Rajaa kirjautuminen seurakuntaan {0}"
 msgid "Limited"
 msgstr "Rajoitettu"
 
+#. Description of the 'Allowances' (Int) field in DocType 'Cit US Tax Answers'
+msgid "Line 5 of the form."
+msgstr "Lomakkeen rivi 5."
+
 #, python-brace-format
 msgid "Line {0} of the text file needs a chapter, verse and text."
 msgstr "Tekstitiedoston rivi {0} tarvitsee luvun, jakeen ja tekstin."
@@ -18497,6 +18928,14 @@ msgstr "Pituusaste"
 msgid "Look Up Addresses for the Map"
 msgstr "Hae osoitteet karttaa varten"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Look the amount up again each January, after a raise, and when the worker gives you a new form. The pay run reminds you."
+msgstr "Selvitä summa uudelleen joka tammikuu, palkankorotuksen jälkeen ja kun työntekijä antaa uuden lomakkeen. Palkka-ajo muistuttaa siitä."
+
+#, python-brace-format
+msgid "Look up {0}"
+msgstr "Selvitä: {0}"
+
 msgid "Looking ahead"
 msgstr "Tulevaa"
 
@@ -18583,6 +19022,9 @@ msgstr "Tee diat ChordProsta"
 #. Label of an action in the Onboarding Step 'Pay Runs'
 msgid "Make a Pay Run"
 msgstr "Tee palkka-ajo"
+
+msgid "Make a Tax Table"
+msgstr "Tee verotaulukko"
 
 msgid "Make a calendar link"
 msgstr "Luo kalenterilinkki"
@@ -18774,6 +19216,19 @@ msgstr "Merkitty ei vielä vastatuksi."
 #, python-brace-format
 msgid "Marked {0} inactive."
 msgstr "{0} merkittiin passiiviseksi."
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married"
+msgstr "Naimisissa"
+
+msgid "Married Filing Jointly"
+msgstr "Naimisissa, yhteinen veroilmoitus"
+
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Married Filing Jointly or Qualifying Surviving Spouse"
+msgstr "Naimisissa, yhteinen veroilmoitus, tai oikeutettu leski"
 
 #. Title of a step in the Form Tour 'Giving Settings'
 msgid "Master Switch"
@@ -19190,6 +19645,9 @@ msgstr "Vähimmäismäärä osallistujia"
 msgid "Minimum Grade"
 msgstr "Alin luokka-aste"
 
+msgid "Minister for Tax Purposes"
+msgstr "Sananpalvelija verotuksessa"
+
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_ministries (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -19450,6 +19908,11 @@ msgstr "Kuukausittain samana viikonpäivänä"
 msgid "More"
 msgstr "Lisää"
 
+#. Label of the more_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "More W-4 Answers"
+msgstr "Lisää W-4-vastauksia"
+
 msgid "More about us"
 msgstr "Lisää meistä"
 
@@ -19471,6 +19934,11 @@ msgstr "Useimmat seurakunnan tilaisuudet toistuvat: sunnuntain jumalanpalvelus j
 #, python-brace-format
 msgid "Most recently preached: {0}"
 msgstr "Viimeksi pidetty: {0}"
+
+#. Description of the 'The Church Pays the IRS' (Select) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Most small churches pay each month. Choose Another Way if the IRS told you to pay more often, or to file Form 944 once a year."
+msgstr "Useimmat pienet seurakunnat maksavat joka kuukausi. Valitse Muulla tavalla, jos IRS on käskenyt maksaa useammin tai toimittaa lomakkeen Form 944 kerran vuodessa."
 
 #, python-brace-format
 msgid "Most times a month as {0}"
@@ -19690,6 +20158,10 @@ msgstr "Uusi seuranta"
 msgid "New Form"
 msgstr "Uusi lomake"
 
+#, python-brace-format
+msgid "New Hire Report for {0}"
+msgstr "Ilmoitus uudesta työntekijästä: {0}"
+
 #. Label of a Sidebar Item
 #. Label of a chart in the People Workspace
 msgid "New Members"
@@ -19753,6 +20225,10 @@ msgstr "Uusi täällä? {0}"
 msgid "New phone: {0}"
 msgstr "Uusi puhelin: {0}"
 
+#, python-brace-format
+msgid "New tax rates: {0}. Payroll uses them from the next pay run on."
+msgstr "Uudet verokannat: {0}. Palkanlaskenta käyttää niitä seuraavasta palkka-ajosta alkaen."
+
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Oletko uusi Churchitin käyttäjä tai kaipaatko kertausta? Tämä sivu selittää sanat ja toimet, jotka toimivat kaikkialla sovelluksessa. Jokaisella moduulilla, kuten Henkilöt tai Talous, on oma käsikirjansa: valitse yksi sivupalkista tai napsauta <b>Käsikirja</b> kyseisen moduulin sivupalkissa heti <b>Etusivun</b> alla. Lomakkeella yläosan ohjekuvake avaa kyseisen lomakkeen käsikirjan."
@@ -19760,6 +20236,10 @@ msgstr "Oletko uusi Churchitin käyttäjä tai kaipaatko kertausta? Tämä sivu 
 #. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
 msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
 msgstr "Uusi, kunnes Churchit löytää tai lisää henkilön. Roskaposti, kun lomakkeen piilotettu Verkkosivusto-ruutu täytettiin, minkä tekevät vain robotit. Roskaposti-kortti säilytetään, mutta sitä ei käsitellä. Peruttu-kortti on tyhjä, koska henkilö perui yhteydenottopyyntönsä tai hänen henkilötietonsa poistettiin."
+
+#, python-brace-format
+msgid "New: {0}"
+msgstr "Uusi: {0}"
 
 msgid "Newest first"
 msgstr "Uusin ensin"
@@ -19860,6 +20340,10 @@ msgstr "Ei kuvaa"
 msgid "No Regular Pay This Time"
 msgstr "Ei vakiopalkkaa tällä kertaa"
 
+#. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
+msgid "No State Tax Withheld"
+msgstr "Ei osavaltion veron pidätystä"
+
 msgid "No Statements Made"
 msgstr "Yhteenvetoja ei luotu"
 
@@ -19930,6 +20414,9 @@ msgstr "Tälle lahjalle ei löytynyt valmista maksua."
 msgid "No contributions were recorded for this period."
 msgstr "Tälle jaksolle ei kirjattu lahjoituksia."
 
+msgid "No date yet"
+msgstr "Ei vielä päivämäärää"
+
 msgid "No dates blocked."
 msgstr "Ei estettyjä päiviä."
 
@@ -19958,6 +20445,9 @@ msgstr "Sähköpostia ei lähde, ennen kuin sivustolla on lähtevä Sähköposti
 
 msgid "No family on file"
 msgstr "Perhettä ei ole tiedoissa"
+
+msgid "No federal tax is withheld, because the worker did not ask for it."
+msgstr "Liittovaltion veroa ei pidätetä, koska työntekijä ei pyytänyt sitä."
 
 msgid "No files yet"
 msgstr "Ei vielä tiedostoja"
@@ -20115,6 +20605,10 @@ msgstr "Mikään kytkin ei estä työntekijöitä liittämästä seurakunnan tie
 
 msgid "No training"
 msgstr "Ei koulutusta"
+
+#, python-brace-format
+msgid "No {0}"
+msgstr "Ei: {0}"
 
 msgid "Nobody can run payroll until you give someone the Church Payroll Editor role profile."
 msgstr "Kukaan ei voi ajaa palkkoja ennen kuin annat jollekulle rooliprofiilin Seurakunnan palkkojen muokkaaja."
@@ -20436,9 +20930,17 @@ msgstr "Marraskuu"
 msgid "Now"
 msgstr "Nyt"
 
+#, python-brace-format
+msgid "Now {0}"
+msgstr "Nyt {0}"
+
 #. Label of the recipients (Int) field in DocType 'Cit Email'
 msgid "Number Sent"
 msgstr "Lähetettyjen määrä"
+
+#. Label of the numbers (HTML) field in DocType 'Cit Tax Table'
+msgid "Numbers"
+msgstr "Luvut"
 
 msgid "Numbers every page except the cover."
 msgstr "Numeroi kaikki sivut kantta lukuun ottamatta."
@@ -20497,6 +20999,11 @@ msgstr "Toimituksen pitäjä"
 #, python-brace-format
 msgid "Officiant: {0}"
 msgstr "Toimituksen pitäjä: {0}"
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Often none. Some states want it once you withhold federal tax."
+msgstr "Usein ei mitään. Jotkin osavaltiot haluavat sen, kun pidätät liittovaltion veroa."
 
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
@@ -20638,6 +21145,9 @@ msgstr "Kerran"
 msgid "One address on a Person, Family or Missionary. The type says what kind of address it is; \"Mailing\" says whether the church sends mail there."
 msgstr "Yksi osoite Henkilöllä, Perheellä tai Lähetystyöntekijällä. Tyyppi kertoo, minkälainen osoite on, ja ”Postitus” kertoo, lähettääkö seurakunta sinne postia."
 
+msgid "One allowance on a Form W-4 from before 2020"
+msgstr "Yksi vähennysyksikkö ennen vuotta 2020 käytetyssä Form W-4 -lomakkeessa"
+
 #. Description of a DocType
 msgid "One answer to a Question Set published as a form, from the website."
 msgstr "Yksi vastaus Kysymyssarjaan, joka on julkaistu lomakkeena verkkosivustolta."
@@ -20712,6 +21222,10 @@ msgstr "Yksi prosessin vaiheista. Jätä tyhjäksi, jos toimi koskee jokaista va
 msgid "One payday of one employer. Submitting it makes the pay slips final and takes the money out of the funds."
 msgstr "Yhden työnantajan yksi palkkapäivä. Vahvistaminen tekee palkkalaskelmista lopullisia ja ottaa rahat rahastoista."
 
+#, python-brace-format
+msgid "One payment of {0}. It includes {1}."
+msgstr "Yksi maksu: {0}. Se sisältää: {1}."
+
 #. Description of a DocType
 msgid "One payment to make or one form to file for payroll. Record the payment to mark it as done."
 msgstr "Yksi palkkoihin liittyvä maksu tai toimitettava lomake. Kirjaa maksu, niin se merkitään tehdyksi."
@@ -20783,6 +21297,9 @@ msgstr "Yksi tekstiviesti jaettuun puhelinnumeroon tavoittaa myös {0}."
 #. Description of a DocType
 msgid "One way a song is played: its key, tempo and ChordPro chart."
 msgstr "Yksi tapa soittaa laulu: sen sävellaji, tempo ja ChordPro-kaavio."
+
+msgid "One-Time Pay and Corrections"
+msgstr "Kertapalkkiot ja oikaisut"
 
 #. Label of a Sidebar Item
 msgid "Online Donations"
@@ -21011,9 +21528,20 @@ msgstr "Vain paikallisille tai nollasäilytysmalleille"
 msgid "Only if it is not the employer's usual one."
 msgstr "Vain jos se on muu kuin työnantajan tavallinen kulun tyyppi."
 
+#. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Only if the pastor asks for it on a signed Form W-4."
+msgstr "Vain jos pastori pyytää sitä allekirjoitetulla lomakkeella Form W-4."
+
+msgid "Only if there is none for this worker."
+msgstr "Vain jos tälle työntekijälle ei ole yhtään."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Only leaders with the Church Discipline role, such as the pastor, the elders and the deacons, see Discipline Cases."
 msgstr "Vain vetäjät, joilla on rooli Kirkkokuri, kuten pastori, vanhimmat ja diakonit, näkevät Kirkkokuriasiat."
+
+msgid "Only needed when the rates of Churchit are late or wrong."
+msgstr "Tarvitaan vain, kun Churchitin verokannat ovat myöhässä tai väärin."
 
 msgid "Only one Church record is allowed. Enable Multi-Church in Church Features to add branches."
 msgstr "Vain yksi Seurakunta-tietue on sallittu. Ota Useita seurakuntia käyttöön Seurakunnan ominaisuuksissa, jos haluat lisätä tytärseurakuntia."
@@ -21297,6 +21825,9 @@ msgstr "Avaa linkki, tarkista lista ja tallenna se älylistana toiminnolla Talle
 msgid "Open the member app from your home screen."
 msgstr "Avaa jäsensovellus aloitusnäytöltä."
 
+msgid "Open the official tables"
+msgstr "Avaa viralliset taulukot"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Open the page under <b>Web Pages</b>. The home page is made of blocks (see The home page). On the other pages, the content is in <b>Main Section (HTML)</b>, a template that reads your published records, so the page stays up to date by itself. If you'd rather write a page by hand, change <b>Content Type</b> to Rich Text or Markdown. Styles for one page go in the <b>Custom CSS</b> tab, while the look of the whole site is the Website Theme."
 msgstr "Avaa sivu kohdassa <b>Verkkosivut</b>. Etusivu koostuu lohkoista (ks. Etusivu). Muilla sivuilla sisältö on kohdassa <b>Pääosio (HTML)</b>. Se on mallipohja, joka lukee julkaisemiasi tietueita, joten sivu pysyy ajan tasalla itsestään. Jos haluat kirjoittaa sivun käsin, muuta <b>Sisältötyypiksi</b> muotoiltu teksti tai Markdown. Laita yhden sivun tyylit <b>Mukautettu CSS</b> -välilehdelle. Koko sivuston ulkoasu on Verkkosivuston teema."
@@ -21372,6 +21903,9 @@ msgstr "Liitä tämä tilaisuus halutessasi Työalaan. Pakollinen, jos tämän t
 msgid "Or update online:"
 msgstr "Tai päivitä verkossa:"
 
+msgid "Ordained, licensed or commissioned, and doing a minister's work. If not, choose Other Staff."
+msgstr "Vihitty, lisensoitu tai tehtävään asetettu ja tekee sananpalvelijan työtä. Jos ei, valitse Muu henkilöstö."
+
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_order_of_worship (Check) field in DocType 'Cit Bulletin
 #. Sections'
@@ -21400,10 +21934,17 @@ msgstr "Toinen seurakunta (nimi)"
 msgid "Other Email"
 msgstr "Muu sähköposti"
 
+#. Label of the other_income (Currency) field in DocType 'Cit US Tax Answers'
+msgid "Other Income for a Year"
+msgstr "Muut tulot vuodessa"
+
 #. Label of the other_names_section (Section Break) field in DocType 'Cit
 #. Person'
 msgid "Other Names"
 msgstr "Muut nimet"
+
+msgid "Other Numbers"
+msgstr "Muut luvut"
 
 #. Label of the other_person (Link) field in DocType 'Cit Possible Duplicate'
 msgid "Other Person"
@@ -21419,12 +21960,20 @@ msgstr "Toisen henkilön nimi"
 msgid "Other Phone Number"
 msgstr "Muu puhelinnumero"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Other Staff"
+msgstr "Muu henkilöstö"
+
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Settings'
 #. Label of the other_ways_to_give (Text Editor) field in DocType 'Cit Giving
 #. Wording'
 msgid "Other Ways to Give"
 msgstr "Muut tavat antaa"
+
+msgid "Other Withheld"
+msgstr "Muut pidätykset"
 
 #. Description of the 'Related Documents' (Table) field in DocType 'Cit
 #. Missionary'
@@ -21632,6 +22181,11 @@ msgstr "Liitä tai sanele karkeat muistiinpanot. Mitään ei tallenneta, ennen k
 msgid "Pastor"
 msgstr "Pastori"
 
+#. Option for the 'Kind of Worker' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Pastor or Other Minister"
+msgstr "Pastori tai muu sananpalvelija"
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "Pastoral Care Watch List"
@@ -21824,6 +22378,13 @@ msgstr "Palkka-ajoista maksettavaa"
 msgid "Payroll Register"
 msgstr "Palkkaluettelo"
 
+#. Label of a Sidebar Item
+msgid "Payroll Settings"
+msgstr "Palkka-asetukset"
+
+msgid "Payroll Settings apply to every church. Only someone who works across every church can change them."
+msgstr "Palkka-asetukset koskevat kaikkia seurakuntia. Vain kaikkien seurakuntien asioita hoitava voi muuttaa niitä."
+
 #. Title of the Form Tour 'Payroll Worker'
 msgid "Payroll Worker"
 msgstr "Työntekijä"
@@ -21840,6 +22401,11 @@ msgstr "Palkat-ominaisuus on pois käytöstä, kunnes Järjestelmän ylläpitäj
 #. Success message of the Module Onboarding 'Church Payroll'
 msgid "Payroll is set up. Each pay run takes the money out of the funds and lists what is still to pay."
 msgstr "Palkat on otettu käyttöön. Jokainen palkka-ajo ottaa rahat rahastoista ja listaa, mitä on vielä maksettava."
+
+#. Option for the 'The Pastor's Own Social Security' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Pays It"
+msgstr "Maksaa sen"
 
 #. Option for the 'Status' (Select) field in DocType 'Cit Alms Request'
 #. Option for the 'Status' (Select) field in DocType 'Cit Online Donation'
@@ -23167,6 +23733,11 @@ msgctxt "Chart label: quarter and year"
 msgid "Q{0} {1}"
 msgstr "Q{0} {1}"
 
+#. Description of the 'Religious Order, Form 4029, Visa or Overseas Work'
+#. (Check) field in DocType 'Cit US Tax Answers'
+msgid "Rare. You then type this worker's tax yourself on each pay run."
+msgstr "Harvinaista. Silloin syötät tämän työntekijän veron itse jokaiseen palkka-ajoon."
+
 #. Label of the rates (JSON) field in DocType 'Cit Tax Table'
 msgid "Rates"
 msgstr "Verokannat"
@@ -23631,6 +24202,10 @@ msgstr "Luovuta"
 #. Label of the released_by (Link) field in DocType 'Cit Event Check-In'
 msgid "Released By"
 msgstr "Luovuttanut"
+
+#. Label of the is_rare_case (Check) field in DocType 'Cit US Tax Answers'
+msgid "Religious Order, Form 4029, Visa or Overseas Work"
+msgstr "Sääntökunta, Form 4029, viisumi tai työ ulkomailla"
 
 msgid "Reload"
 msgstr "Lataa uudelleen"
@@ -24745,6 +25320,9 @@ msgstr "Lähetä uudelleen yhteenvedoille, jotka on jo lähetetty sähköpostill
 msgid "Send by"
 msgstr "Lähetystapa"
 
+msgid "Send it the way they ask for it."
+msgstr "Lähetä se heidän pyytämällään tavalla."
+
 #. Description of the Onboarding Step 'Church Emails'
 msgid "Send one email or text to everyone whose Status is Active, to the active members only, to a Group, to a smart list or to people you choose. Each person gets their own copy, and an email has a link to unsubscribe. The list of who receives it is worked out when you send it."
 msgstr "Lähetä yksi sähköposti tai tekstiviesti kaikille, joiden Tila on Aktiivinen, vain aktiivisille jäsenille, Ryhmälle, älylistalle tai valitsemillesi henkilöille. Jokainen henkilö saa oman kopionsa, ja sähköpostissa on tilauksen peruutuslinkki. Vastaanottajien lista selvitetään, kun lähetät viestin."
@@ -25538,6 +26116,16 @@ msgstr "Alkaen"
 msgid "Since a Frappe 16 update in October 2026, Frappe turns on AI access (MCP) for every site. Churchit turned it off on this site and keeps it off until you turn on AI in Church AI Settings."
 msgstr "Frappe 16 -päivityksestä lokakuussa 2026 lähtien Frappe ottaa tekoälyn käytön (MCP) käyttöön jokaisella sivustolla. Churchit otti sen pois käytöstä tällä sivustolla ja pitää sen pois käytöstä, kunnes otat tekoälyn käyttöön Seurakunnan tekoälyasetuksissa."
 
+#. Option for the 'Filing Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single or Married Filing Separately"
+msgstr "Naimaton tai naimisissa, erillinen veroilmoitus"
+
+#. Option for the 'Marital Status' (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Single, or Married at the Higher Single Rate"
+msgstr "Naimaton, tai naimisissa korkeammalla naimattoman verokannalla"
+
 #. Label of the site_key (Password) field in DocType 'Cit Connected Site'
 msgid "Site Key"
 msgstr "Sivuston avain"
@@ -25634,6 +26222,9 @@ msgstr "Siis:"
 msgid "Social Post"
 msgstr "Sosiaalisen median julkaisu"
 
+msgid "Social Security and Medicare"
+msgstr "Social Security ja Medicare"
+
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Jotkin vastaukset ovat henkilölle, joka ei ole tässä ilmoittautumisessa."
 
@@ -25643,6 +26234,10 @@ msgstr "Jotkin sovellukset vain lähettävät kortteja eivätkä yhdistä jäsen
 
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Jotkin tämän raportin seurakunnat pitävät tietueensa poissa Churchitin tekoälyominaisuuksista. Valitse Seurakunta-suodattimessa seurakunta, joka ei tee niin."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Some cities, counties and school districts have their own tax. Add it to Regular Pay as <b>Local Tax</b>, with the office that gets it in <b>Owed To</b>."
+msgstr "Joillakin kaupungeilla, piirikunnilla ja koulupiireillä on oma veronsa. Lisää se kohtaan Vakiopalkka nimikkeellä <b>Local Tax</b> ja merkitse sen saava virasto kohtaan <b>Maksun saaja</b>."
 
 msgid "Some events are open only to members who sign in."
 msgstr "Jotkin tilaisuudet ovat avoinna vain jäsenille, jotka kirjautuvat sisään."
@@ -25805,6 +26400,9 @@ msgstr "Puoliso"
 msgid "Sr."
 msgstr "Sr."
 
+msgid "Staff"
+msgstr "Henkilöstö"
+
 #. Label of a Sidebar Item
 msgid "Staff Chat"
 msgstr "Työntekijöiden keskustelu"
@@ -25876,6 +26474,9 @@ msgstr "Alkaa ensimmäisestä henkilöstä, jolle se menee."
 #. Label of the state (Data) field in DocType 'Cit People Import'
 msgid "State"
 msgstr "Osavaltio"
+
+msgid "State Tax"
+msgstr "Osavaltion vero"
 
 #. Label of the state (Data) field in DocType 'Cit Payroll Worker'
 msgid "State or Province"
@@ -25974,6 +26575,21 @@ msgstr "Pidetään yhteyttä"
 #. Label of the step (Data) field in DocType 'Cit Pathway Step'
 msgid "Step"
 msgstr "Vaihe"
+
+#. Description of the 'Other Income for a Year' (Currency) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Step 4(a) of the form."
+msgstr "Lomakkeen vaihe 4(a)."
+
+#. Description of the 'Deductions for a Year' (Currency) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Step 4(b) of the form."
+msgstr "Lomakkeen vaihe 4(b)."
+
+#. Description of the 'Extra Withholding Each Payday' (Currency) field in
+#. DocType 'Cit US Tax Answers'
+msgid "Step 4(c) of the form, or line 6 of a form from before 2020."
+msgstr "Lomakkeen vaihe 4(c) tai ennen vuotta 2020 käytetyn lomakkeen rivi 6."
 
 #. Option for the 'When' (Select) field in DocType 'Cit Follow-up Action'
 #. Option for the 'Event' (Select) field in DocType 'Cit Follow-up Action Run'
@@ -26091,6 +26707,9 @@ msgstr "Tilaa"
 msgid "Subscribe to the podcast"
 msgstr "Tilaa podcast"
 
+msgid "Such as Christmas gift"
+msgstr "Esimerkiksi joululahja"
+
 msgid "Such as John 3:16-18"
 msgstr "Esimerkiksi John 3:16-18"
 
@@ -26098,6 +26717,16 @@ msgstr "Esimerkiksi John 3:16-18"
 #. Item'
 msgid "Such as John 3:16-18."
 msgstr "Esimerkiksi John 3:16-18."
+
+#. Description of the 'Decided By' (Data) field in DocType 'Cit US Tax Answers'
+msgid "Such as the elders' meeting."
+msgstr "Esimerkiksi vanhimmiston kokous."
+
+#. Description of the 'How to Work Out the State Tax' (Data) field in DocType
+#. 'Cit US Tax Answers'
+#, python-format
+msgid "Such as: 2.0% of pay, Form A-4. The pay run shows it beside the amount."
+msgstr "Esimerkiksi: 2,0 % palkasta, Form A-4. Palkka-ajo näyttää sen summan vieressä."
 
 #. Label of the suffix (Select) field in DocType 'Cit People Import'
 #. Label of the suffix (Select) field in DocType 'Cit Person'
@@ -26260,6 +26889,12 @@ msgstr "Vähennä tämä seuraavasta maksusta saajalle {0}"
 msgid "Take-Home Pay"
 msgstr "Nettopalkka"
 
+msgid "Taken off, everyone else"
+msgstr "Vähennetään, kaikki muut"
+
+msgid "Taken off, married filing jointly"
+msgstr "Vähennetään, naimisissa ja yhteinen veroilmoitus"
+
 msgid "Tap Share, then Add to Home Screen."
 msgstr "Napauta Jaa ja sitten Lisää Koti-valikkoon."
 
@@ -26327,15 +26962,43 @@ msgstr "Verotunnuksen loppuosa: {0}"
 msgid "Tax ID: {0}"
 msgstr "Y-tunnus: {0}"
 
+#. Label of the tax_table (Link) field in DocType 'Cit Pay Run'
+msgid "Tax Table"
+msgstr "Verotaulukko"
+
+#, python-brace-format
+msgid "Tax Table {0}"
+msgstr "Verotaulukko {0}"
+
+#. Label of a Sidebar Item
+msgid "Tax Tables"
+msgstr "Verotaulukot"
+
+msgid "Tax Year"
+msgstr "Verovuosi"
+
 #. Label of the tax_year_starts_on (Date) field in DocType 'Cit Payroll
 #. Employer'
 #. Title of a step in the Form Tour 'Payroll Employer'
 msgid "Tax Year Starts On"
 msgstr "Verovuosi alkaa"
 
+#, python-brace-format
+msgid "Tax rates: {0}."
+msgstr "Verokannat: {0}."
+
 #. Label of the taxable_base (Currency) field in DocType 'Cit Pay Slip Line'
 msgid "Taxable Base"
 msgstr "Veron peruste"
+
+#. Label of the taxable_pay (Currency) field in DocType 'Cit Pay Slip'
+msgid "Taxable Pay"
+msgstr "Verotettava palkka"
+
+#. Label of the tax_section (Section Break) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Taxes"
+msgstr "Verot"
 
 #. Group in Cit Ministry's connections
 msgid "Team"
@@ -26817,6 +27480,10 @@ msgstr "Seurakunnan yhteystietoluettelo jättää pois jokaisen ryhmän, jossa <
 msgid "The Church Manager and Church Finance roles alone don't give access to pay. A System Manager can still read pay in the database."
 msgstr "Roolit Seurakunnan ylläpitäjä ja Seurakunnan talous eivät yksinään anna pääsyä palkkoihin. Järjestelmän ylläpitäjä voi silti lukea palkkoja tietokannasta."
 
+#. Label of the us_pays_irs (Select) field in DocType 'Cit Payroll Employer'
+msgid "The Church Pays the IRS"
+msgstr "Seurakunta maksaa IRS:lle"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Church record holds your church's details: its name and abbreviation, address, phone and email, about text, mission statement, verse, image, and settings such as the default Bible translation. Churchit uses them on the website, the bulletin, the Church Directory, giving statements and emails. The setup wizard asks for your church's name, email and phone, and makes the abbreviation from the name's initials. Once that's done, open the Church to fill in the rest. If you want to know what each field means, click <b>...</b>, then <b>Take the Tour</b>, on the Church form."
 msgstr "Seurakunta-tietue sisältää seurakuntasi tiedot: nimen ja lyhenteen, osoitteen, puhelimen ja sähköpostin, Tietoja-tekstin, missiolauseen, jakeen, kuvan ja asetukset, kuten oletuksena olevan Raamatunkäännöksen. Churchit käyttää niitä verkkosivustolla, seurakuntatiedotteessa, Seurakunnan yhteystietoluettelossa, lahjoitusyhteenvedoissa ja sähköposteissa. Asetusten ohjattu toiminto kysyy seurakuntasi nimen, sähköpostin ja puhelimen ja tekee lyhenteen nimen alkukirjaimista. Avaa Seurakunta sen jälkeen täyttääksesi loput. Jos haluat nähdä, mitä kukin kenttä tarkoittaa, napsauta Seurakunta-lomakkeella <b>...</b> ja sitten <b>Aloita kierros</b>."
@@ -26888,6 +27555,9 @@ msgstr "Verkkosivuston Etsi ryhmä -sivu listaa ryhmät, joihin vierailijat voiv
 msgid "The Follow-up Cards list opens with the open cards, soonest due first. Clear the Status filter to see closed cards. If a Connection Card started the card, its reason shows the interests the guest ticked and their message."
 msgstr "Seurantakortit-lista aukeaa avoimiin kortteihin, lähin määräpäivä ensin. Poista Tila-suodatin nähdäksesi suljetut kortit. Kortti, jonka Yhteydenottokortti käynnisti, näyttää syynä vieraan valitsemat kiinnostuksen kohteet ja vieraan viestin."
 
+msgid "The Form W-4 can't be signed on a day to come."
+msgstr "Lomakkeen Form W-4 allekirjoituspäivä ei voi olla tulevaisuudessa."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Foundations module holds what your church is and believes: the Church record with its name, address and settings, your statement of beliefs, and the weekly numbers of church life. It also explains how Churchit works when one organization has more than one church, how to send records to other systems, and how Churchit uses AI when your church turns it on."
 msgstr "Perusteet-moduuli sisältää sen, mitä seurakuntasi on ja mihin se uskoo: Seurakunta-tietueen nimineen, osoitteineen ja asetuksineen, uskonkohtasi ja seurakuntaelämän viikoittaiset luvut. Se selittää myös, miten Churchit toimii, kun yhdellä organisaatiolla on useampi kuin yksi seurakunta, miten tietueita lähetetään muihin järjestelmiin ja miten Churchit käyttää tekoälyä, kun seurakuntasi ottaa sen käyttöön."
@@ -26934,6 +27604,10 @@ msgstr "Kotitalouden Ensisijaisesta yhteyshenkilöstä tulee perheen Ensisijaine
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
 msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
 msgstr "Vastauksen tunnus toisessa sovelluksessa, esimerkiksi Evangelizeit, joka lähetti tämän kortin."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr "IRS asettaa uudet verokannat joka vuosi. Churchit hakee ne itse joulukuussa, ja <b>Verotaulukot</b> (Asetukset-kansiossa) näyttää, mitkä vuodet ovat mukana. Voit ottaa tämän pois käytöstä kohdassa <b>Palkka-asetukset</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -26984,6 +27658,14 @@ msgstr "Hallinto-moduuli auttaa seurakunnan rakennusten ja toimiston hoitamisess
 #. Paragraph text in the Manual: Operations Workspace
 msgid "The Operations workspace starts with the work that's waiting for you. <b>Open Tasks</b> shows how many tasks aren't Completed. <b>Booking Requests</b> shows how many room bookings are waiting for a decision (Requested or Conflict) and opens them as a table. <b>Tasks Board</b> shows the open tasks as cards, with a column for each status."
 msgstr "Hallinnon työtila alkaa työstä, joka odottaa. <b>Avoimet tehtävät</b> näyttää, montako tehtävää ei ole Suoritettu. <b>Varauspyynnöt</b> näyttää, montako huonevarausta odottaa päätöstä (Pyydetty tai Ristiriita), ja avaa ne taulukkona. <b>Tehtävätaulu</b> näyttää avoimet tehtävät kortteina, sarakkeena kullekin tilalle."
+
+#. Label of the own_social_security (Select) field in DocType 'Cit US Tax
+#. Answers'
+msgid "The Pastor's Own Social Security"
+msgstr "Pastorin oma Social Security"
+
+msgid "The Payroll Register has the numbers. Wait until after the last payday of the quarter."
+msgstr "Luvut ovat Palkkaluettelossa. Odota, kunnes neljänneksen viimeinen palkkapäivä on ohi."
 
 msgid "The Payroll Register is not made in the background, because other users could open the copy. Untick Export in Background and download it again."
 msgstr "Palkkaluetteloa ei luoda taustalla, koska muut käyttäjät voisivat avata kopion. Poista valinta kohdasta Export in Background (vie taustalla) ja lataa se uudelleen."
@@ -27154,6 +27836,10 @@ msgstr "Vastaus jättää pois: {0}."
 msgid "The answers could not be read."
 msgstr "Vastauksia ei voitu lukea."
 
+#. Description of the 'From Date' (Date) field in DocType 'Cit US Tax Answers'
+msgid "The answers count for each payday from this day on."
+msgstr "Vastaukset koskevat jokaista palkkapäivää tästä päivästä alkaen."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The app can also end the connection itself. The site then shows <b>Stopped by the app</b>, and the people who can approve it get a notice."
 msgstr "Sovellus voi myös itse päättää yhteyden. Sivustolla näkyy silloin <b>Sovelluksen pysäyttämä</b>, ja sen hyväksymiseen oikeutetut saavat ilmoituksen."
@@ -27208,9 +27894,18 @@ msgstr "Lahjoitusten tuonnin erä, joka teki tämän Kolehdin."
 msgid "The birth date a member gives on the Personal Details page. Saving it records or changes the Birth life event."
 msgstr "Syntymäpäivä, jonka jäsen antaa Omat tiedot -sivulla. Sen tallennus kirjaa tai muuttaa Syntymä-elämäntapahtuman."
 
+#. Description of the 'Two Jobs' (Check) field in DocType 'Cit US Tax Answers'
+msgid "The box in Step 2(c) of the form."
+msgstr "Lomakkeen vaiheen 2(c) ruutu."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The boxes under <b>I Would Like To</b> come from the Connection Card Interest list. At first these are Join a group, Serve on a team, Learn about salvation, Learn about baptism, Learn about membership and Talk with a pastor. You can rename or delete them, or add your own. To start a workflow when a guest ticks one, add a Connection Card trigger with that interest to the workflow."
 msgstr "<b>Haluaisin</b>-kohdan ruudut tulevat Yhteydenottokortin kiinnostuksen kohteet -listasta: Liity ryhmään, Palvele tiimissä, Opi pelastuksesta, Opi kasteesta, Opi jäsenyydestä ja Keskustele pastorin kanssa aluksi. Voit nimetä ne uudelleen, poistaa ne tai lisätä omia. Jos haluat käynnistää prosessin, kun vieras valitsee jonkin, lisää prosessiin Yhteydenottokortti-käynnistin kyseisellä kiinnostuksen kohteella."
+
+#. Description of the 'All Rates' (Section Break) field in DocType 'Cit Tax
+#. Table'
+msgid "The calculation reads these. The numbers above come from them."
+msgstr "Laskenta lukee nämä. Yllä olevat luvut tulevat näistä."
 
 msgid "The call is not valid."
 msgstr "Kutsu ei ole kelvollinen."
@@ -27280,6 +27975,10 @@ msgstr "Lapsi ei saa myöskään uutta tunnusta: et voi kutsua lasta portaaliin,
 #. Description of the 'Child' (Link) field in DocType 'Cit Pickup Restriction'
 msgid "The child that the restricted person may not collect."
 msgstr "Lapsi, jota rajoitettu henkilö ei saa hakea."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The church also registers with the state, sends it the tax and files the state's returns. The state's website tells you when."
+msgstr "Seurakunta myös rekisteröityy osavaltioon, maksaa sille veron ja toimittaa osavaltion veroilmoitukset. Osavaltion verkkosivu kertoo, milloin."
 
 #. Description of a DocType
 msgid "The church as an employer: its country, who works out the tax, and the expense types that pay comes from."
@@ -27362,6 +28061,11 @@ msgstr "Seurakunta, joka jakoi tämän tietueen. Se palaa tälle, jos jakaminen 
 
 msgid "The church uses AI now."
 msgstr "Seurakunta käyttää nyt tekoälyä."
+
+#. Description of the 'The Pastor's Own Social Security' (Select) field in
+#. DocType 'Cit US Tax Answers'
+msgid "The church withholds none either way."
+msgstr "Seurakunta ei pidätä sitä kummassakaan tapauksessa."
 
 #. Description of the 'Legal Name' (Data) field in DocType 'Cit Payroll
 #. Employer'
@@ -27465,6 +28169,11 @@ msgstr "Päivää ennen tehtävän eräpäivää jokainen siihen osoitettu henki
 msgid "The day the Status changed to Inactive."
 msgstr "Päivä, jona Tilaksi tuli Passiivinen."
 
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Pay Slip Line'
+#. Description of the 'Approved On' (Date) field in DocType 'Cit Regular Pay'
+msgid "The day the church approved this amount, if the tax depends on it."
+msgstr "Päivä, jona seurakunta hyväksyi tämän summan, jos vero riippuu siitä."
+
 #. Description of the 'Date' (Datetime) field in DocType 'Cit Collection'
 msgid "The day the gifts were received. Giving statements count gifts by this day."
 msgstr "Päivä, jona lahjat saatiin. Lahjoitusyhteenvedot laskevat lahjat tämän päivän mukaan."
@@ -27556,6 +28265,14 @@ msgstr "Perhe valitsee, ketkä tulevat, valitsee tilaisuuden, kun niitä on usea
 #. Description of a step in the Form Tour 'Family'
 msgid "The family's name, usually the last name and the first name of the Primary Contact, such as 'Doe - John'. If the Primary Contact changes, so does the first name after the dash."
 msgstr "Perheen nimi, yleensä ensisijaisen yhteyshenkilön sukunimi ja etunimi, esimerkiksi ”Doe - John”. Jos ensisijainen yhteyshenkilö vaihtuu, myös yhdysmerkin jälkeinen etunimi vaihtuu."
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}."
+msgstr "Liittovaltion vero on laskettu IRS:n vuoden {0} taulukoista näille: {1}."
+
+#, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for: {1}. It includes {2} more on each payday, as the worker asked."
+msgstr "Liittovaltion vero on laskettu IRS:n vuoden {0} taulukoista näille: {1}. Siihen sisältyy {2} lisää joka palkkapäivänä työntekijän pyynnöstä."
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The feed holds the published events from one month ago to six months ahead, with their address, description and online meeting link. It covers the church that the page shows, but not its branch churches."
@@ -28052,6 +28769,10 @@ msgstr "Numero, jota käytetään, kun seurakunta soittaa tai lähettää teksti
 msgid "The office has not answered yet. You will get a message when it does."
 msgstr "Toimisto ei ole vielä vastannut. Saat viestin, kun se vastaa."
 
+#, python-brace-format
+msgid "The official page did not give the tables for {0}. Type each amount from them."
+msgstr "Virallinen sivu ei antanut vuoden {0} taulukoita. Kirjoita jokainen summa niistä."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The official registered name of the church, if it's different from the common name. It shows in the header of each church card on the public Locations page and on the home page."
 msgstr "Seurakunnan virallinen rekisteröity nimi, jos se poikkeaa yleisesti käytetystä. Se näkyy jokaisen seurakuntakortin yläosassa julkisella Sijainnit-sivulla ja etusivulla."
@@ -28119,6 +28840,10 @@ msgstr "Tämän postilaatikon salasana. Gmail, Google Workspace ja Yahoo hyväks
 #. Paragraph text in the Manual: People Workspace
 msgid "The pastor, the elders and the deacons get the Church Discipline role profile from their positions. When a person with a login holds a <b>Pastor</b>, <b>Elder</b> or <b>Deacon</b> position in the <b>Positions</b> table of their Person, their login gets the profile. When the position ends, the login loses the profile. This also gives the desk to a leader who is only a member, and it opens on the Discipline Case list."
 msgstr "Pastori, vanhimmat ja diakonit saavat rooliprofiilin Kirkkokuri vastuutehtäviensä kautta. Kun käyttäjätunnuksen omaavalla henkilöllä on Henkilö-tietueensa <b>Vastuutehtävät</b>-taulukossa tehtävä <b>Pastori</b>, <b>Vanhin</b> tai <b>Diakoni</b>, hänen tunnuksensa saa profiilin. Kun tehtävä päättyy, tunnus menettää profiilin. Tämä antaa työpöydän myös vetäjälle, joka on vain jäsen, ja se avautuu Kirkkokuriasia-listaan."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "The pay run shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add <b>One-Time Pay and Corrections</b>, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay. Add it to a regular payday: on a pay run of its own, the federal tax can come out too low."
+msgstr "Palkka-ajo näyttää kunkin työntekijän veron sarakkeissa. Napsauta nimeä, niin näet, miksi summat ovat sellaiset. Siellä voit myös lisätä <b>Kertapalkkiot ja oikaisut</b>, esimerkiksi joululahjan. Seurakunnan lahja pastorille verotetaan kuten muu palkka. Lisää se tavalliseen palkkapäivään: omassa palkka-ajossaan liittovaltion vero voi jäädä liian pieneksi."
 
 #. Description of the 'Taxable Base' (Currency) field in DocType 'Cit Pay Slip
 #. Line'
@@ -28428,6 +29153,9 @@ msgstr "Alkuperäinen verkkosivu Miten käytämme tekoälyä kertoo seurakunnall
 msgid "The state of a prayer request: for example Requested or Answered."
 msgstr "Rukouspyynnön tila: esimerkiksi Pyydetty tai Vastattu."
 
+msgid "The state tax is the amount that somebody looked up and typed."
+msgstr "Osavaltion vero on summa, jonka joku on selvittänyt ja kirjoittanut."
+
 #, python-brace-format
 msgid "The suggestion adds: {0}."
 msgstr "Ehdotus lisää: {0}."
@@ -28491,6 +29219,11 @@ msgstr "Laulun nimi. Pakollinen."
 #. Description of the 'Pledged Amount' (Currency) field in DocType 'Cit Pledge'
 msgid "The total amount promised for the whole campaign."
 msgstr "Koko kampanjaa varten luvattu kokonaissumma."
+
+#. Description of the 'Credits for a Year' (Currency) field in DocType 'Cit US
+#. Tax Answers'
+msgid "The total of Step 3 of the form."
+msgstr "Lomakkeen vaiheen 3 yhteissumma."
 
 #. Description of a DocType
 msgid "The total that one collection gave to one fund."
@@ -28660,6 +29393,10 @@ msgid "There is a Correction for this payday. Cancel that one first."
 msgstr "Tälle palkkapäivälle on oikaisu. Peruuta se ensin."
 
 #, python-brace-format
+msgid "There is a final pay slip of {0}, so the answers of that day stay. Add new answers from {1} or later."
+msgstr "Päivältä {0} on lopullinen palkkalaskelma, joten sen päivän vastaukset säilyvät. Lisää uudet vastaukset päivästä {1} tai sitä myöhemmästä."
+
+#, python-brace-format
 msgid "There is already a belief called {0}. Give this belief another name."
 msgstr "Uskonkohta nimeltä {0} on jo olemassa. Anna tälle uskonkohdalle toinen nimi."
 
@@ -28684,24 +29421,16 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Lähetystyöntekijä nimeltä {0} on jo olemassa. Anna tälle lähetystyöntekijälle toinen nimi."
 
 #, python-brace-format
-msgid "There is already a pay run for this payday: {0}. Open that one."
-msgstr "Tälle palkkapäivälle on jo palkka-ajo: {0}. Avaa se."
-
-#, python-brace-format
 msgid "There is already a pathway called {0}. Give this pathway another name."
 msgstr "Polku nimeltä {0} on jo olemassa. Anna tälle polulle toinen nimi."
 
 #, python-brace-format
+msgid "There is already a pay run for this payday: {0}. Open that one."
+msgstr "Tälle palkkapäivälle on jo palkka-ajo: {0}. Avaa se."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Huone nimeltä {0} on jo olemassa. Anna tälle huoneelle toinen nimi."
-
-#, python-brace-format
-msgid "There is already an Opening run for this month: {0}. Open that one."
-msgstr "Tälle kuukaudelle on jo avausajo: {0}. Avaa se."
-
-#, python-brace-format
-msgid "There is already an employer called {0}."
-msgstr "Työnantaja nimeltä {0} on jo olemassa."
 
 #, python-brace-format
 msgid "There is already a sermon series called {0}. Give this series another name."
@@ -28710,6 +29439,14 @@ msgstr "Saarnasarja nimeltä {0} on jo olemassa. Anna tälle sarjalle toinen nim
 #, python-brace-format
 msgid "There is already a vendor called {0}. Give this vendor another name."
 msgstr "Maksunsaaja nimeltä {0} on jo olemassa. Anna tälle maksunsaajalle toinen nimi."
+
+#, python-brace-format
+msgid "There is already an Opening run for this month: {0}. Open that one."
+msgstr "Tälle kuukaudelle on jo avausajo: {0}. Avaa se."
+
+#, python-brace-format
+msgid "There is already an employer called {0}."
+msgstr "Työnantaja nimeltä {0} on jo olemassa."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Seurakuntaa ei vielä ole. Luo ensin seurakunta-tietue."
@@ -28723,6 +29460,9 @@ msgstr "Sinusta ei ole sähköpostiosoitetta tiedoissa, joten et voi valita säh
 #, python-brace-format
 msgid "There is no guide on that topic. The topics are: {0}."
 msgstr "Tästä aiheesta ei ole opasta. Aiheet ovat: {0}."
+
+msgid "There is no pay this time, so there is no pay slip."
+msgstr "Tällä kertaa ei ole palkkaa, joten palkkalaskelmaa ei ole."
 
 #, python-brace-format
 msgid "There is nothing to print. {0} was not paid on this payday."
@@ -28751,6 +29491,10 @@ msgstr "Nämä summat ovat lopullisia. Jos jokin on väärin, korjaa se seuraava
 #, python-brace-format
 msgid "These are not questions of this Question Set: {0}"
 msgstr "Nämä eivät ole tämän Kysymyssarjan kysymyksiä: {0}"
+
+#, python-brace-format
+msgid "These are the same rates as in {0}. Use them all the same?"
+msgstr "Nämä verokannat ovat samat kuin taulukossa {0}. Käytetäänkö niitä silti?"
 
 #, python-brace-format
 msgid "These dates overlap {0}. Budget reports show one budget at a time, so spending is split across them."
@@ -28832,6 +29576,12 @@ msgstr "Kolmas"
 
 msgid "This Payday"
 msgstr "Tämä palkkapäivä"
+
+msgid "This Run"
+msgstr "Tämä ajo"
+
+msgid "This Table"
+msgstr "Tämä taulukko"
 
 msgid "This Year"
 msgstr "Tämä vuosi"
@@ -29312,6 +30062,10 @@ msgid "This will permanently delete <strong>ALL</strong> records in:"
 msgstr "Tämä poistaa pysyvästi <strong>KAIKKI</strong> tietueet seuraavista:"
 
 #, python-brace-format
+msgid "This worker already has tax answers from {0}. Change those."
+msgstr "Tällä työntekijällä on jo verovastaukset päivästä {0} alkaen. Muuta niitä."
+
+#, python-brace-format
 msgid "This {0} belongs to another church."
 msgstr "Tämä {0} kuuluu toiselle seurakunnalle."
 
@@ -29374,6 +30128,11 @@ msgstr "Valitse korjaukset, jotka tallennetaan. Jokainen henkilö tallennetaan s
 
 msgid "Tick everyone who came. The rest are marked absent."
 msgstr "Rastita kaikki, jotka tulivat. Muut merkitään poissaoleviksi."
+
+#. Description of the 'Filed Form 941 Before' (Check) field in DocType 'Cit
+#. Payroll Employer'
+msgid "Tick it if the church has filed this quarterly form at any time."
+msgstr "Rastita, jos seurakunta on joskus toimittanut tämän neljännesvuosilomakkeen."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Tick people in the Person list or a saved list, then open <b>Actions</b>:"
@@ -29883,6 +30642,13 @@ msgstr "Budjetoitu yhteensä"
 msgid "Total Cost"
 msgstr "Kokonaiskustannus"
 
+msgid "Total Due"
+msgstr "Maksettava yhteensä"
+
+#, python-brace-format
+msgid "Total Due includes {0}."
+msgstr "Maksettava yhteensä sisältää: {0}."
+
 #. Label of the total_expenses (Currency) field in DocType 'Cit Ministry'
 msgid "Total Expenses"
 msgstr "Kulut yhteensä"
@@ -30076,6 +30842,10 @@ msgstr "Ottaa julkisen /give-verkkosivun antamislomakkeen käyttöön tai pois k
 msgid "Twice a Month"
 msgstr "Kahdesti kuussa"
 
+#. Label of the has_two_jobs (Check) field in DocType 'Cit US Tax Answers'
+msgid "Two Jobs"
+msgstr "Kaksi työtä"
+
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Two boxes on the Details tab control what the public sees:"
 msgstr "Kaksi Lisätiedot-välilehden ruutua ohjaa, mitä yleisö näkee:"
@@ -30163,6 +30933,9 @@ msgstr "Kirjoita vain hänen verotunnuksensa neljä viimeistä numeroa. Säilyt�
 msgid "Type only the last {0} digits of the tax ID."
 msgstr "Kirjoita vain verotunnuksen {0} viimeistä numeroa."
 
+msgid "Type the day the Form W-4 was signed, and the filing status on it."
+msgstr "Kirjoita päivä, jona Form W-4 allekirjoitettiin, ja siinä oleva veroilmoitusluokka."
+
 msgid "Type the day you paid or filed it first."
 msgstr "Kirjoita ensin päivä, jona maksoit tai toimitit sen."
 
@@ -30189,6 +30962,14 @@ msgstr "Tyyppi:"
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
 msgstr "Syötetty tälle palkkapäivälle"
+
+#. Label of the us_state (Autocomplete) field in DocType 'Cit Payroll Employer'
+msgid "US State"
+msgstr "Yhdysvaltain osavaltio"
+
+#. Label of a Sidebar Item
+msgid "US Tax Answers"
+msgstr "Yhdysvaltain verovastaukset"
 
 #, python-brace-format
 msgid "Un-published {0}"
@@ -30226,6 +31007,11 @@ msgstr "Kumoa"
 
 msgid "Undo check-in"
 msgstr "Peruuta saapumiskirjaus"
+
+#. Label of the us_section (Section Break) field in DocType 'Cit Payroll
+#. Employer'
+msgid "United States"
+msgstr "Yhdysvallat"
 
 #. Option for the 'Family Role' (Select) field in DocType 'Cit Rock RMS Import'
 #. Option for the 'Gender' (Select) field in DocType 'Cit Rock RMS Import'
@@ -30426,6 +31212,9 @@ msgstr "Käytä tekoälyä Churchitissä"
 msgid "Use Category"
 msgstr "Käytä luokkaa"
 
+msgid "Use EFTPS, IRS Direct Pay or the IRS business tax account."
+msgstr "Käytä palvelua EFTPS tai IRS Direct Pay tai IRS:n yritysten verotiliä."
+
 #. Title of a step in the Form Tour 'Email Domain Setup'
 msgid "Use IMAP"
 msgstr "Käytä IMAP-menettelyä"
@@ -30445,6 +31234,9 @@ msgstr "Käytä TLS:ää"
 
 msgid "Use These Lines on Every Payday"
 msgstr "Käytä näitä rivejä joka palkkapäivänä"
+
+msgid "Use These Rates"
+msgstr "Käytä näitä verokantoja"
 
 msgid "Use This Mapping"
 msgstr "Käytä tätä kohdistusta"
@@ -30500,6 +31292,9 @@ msgstr "Käytä suositeltua listaa"
 
 msgid "Use the pickup code on the name tag to collect your children."
 msgstr "Käytä nimitarran hakukoodia lastesi hakemiseen."
+
+msgid "Use the state's own website."
+msgstr "Käytä osavaltion omaa verkkosivua."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Use this for gifts made on Stripe's own pages, such as recurring gifts. Churchit already has the gifts from your Give page."
@@ -30712,6 +31507,10 @@ msgstr "Vapaaehtoisten ilmoittautumiset"
 msgid "Volunteers who can't come can ask someone else to take their place. On the Serving page, or on the page the request email opens, they click <b>Ask someone else</b> and choose a person. The list shows only people in that position who are free then."
 msgstr "Vapaaehtoinen, joka ei pääse, voi pyytää jotakuta muuta ottamaan paikkansa. Palvelu-sivulla tai sivulla, jonka pyyntösähköposti avaa, hän napsauttaa <b>Pyydä toista</b> ja valitsee henkilön. Lista näyttää vain tehtävän henkilöt, jotka ovat silloin vapaita."
 
+#. Label of the w4_signed_on (Date) field in DocType 'Cit US Tax Answers'
+msgid "W-4 Signed On"
+msgstr "W-4 allekirjoitettu"
+
 #. Description of a step in the Form Tour 'Payroll Employer'
 msgid "Wages and salaries leave the fund of this expense type, such as Salaries and Wages.<br><br><b>Select an Expense Type to continue.</b>"
 msgstr "Palkat maksetaan tämän kulun tyypin rahastosta, esimerkiksi Palkat ja palkkiot.<br><br><b>Valitse kulun tyyppi jatkaaksesi.</b>"
@@ -30799,6 +31598,10 @@ msgstr "Katso suorana"
 
 msgid "Watch the video"
 msgstr "Katso video"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "We checked these pages and rules in December 2026. States change them, so confirm yours."
+msgstr "Tarkistimme nämä sivut ja säännöt joulukuussa 2026. Osavaltiot muuttavat niitä, joten varmista omanne."
 
 msgid "We commend them to your fellowship and care, and pray that the Lord may bless your ministry together. Please receive them with the love of Christ."
 msgstr "Suosittelemme heidät yhteyteenne ja huolenpitoonne ja rukoilemme, että Herra siunaa yhteistä palvelustanne. Ottakaa heidät vastaan Kristuksen rakkaudella."
@@ -30989,6 +31792,10 @@ msgstr "Hyvin tehty! Seurakuntasi käyttöönotto etenee hyvin."
 msgid "What AI suggested for a new prayer request or care request: its type, its urgency, the flags it found and, for a prayer request, wording for the whole church. Only Church Pastoral Care, Church Managers and System Managers can read it. AI never changes the request; a person decides."
 msgstr "Mitä tekoäly ehdotti uudelle rukouspyynnölle tai huolenpitopyynnölle: sen tyypin, kiireellisyyden, löytämät huomiomerkinnät ja rukouspyynnölle sanamuodon koko seurakunnalle. Vain Seurakunnan sielunhoito, Seurakunnan ylläpitäjät ja Järjestelmän ylläpitäjät lukevat sen. Tekoäly ei koskaan muuta pyyntöä; ihminen päättää."
 
+#. Description of a DocType
+msgid "What Churchit has to know to work out the tax of one worker in the United States. A change is a new record with a later From Date, so an old payday keeps its answers."
+msgstr "Mitä Churchitin on tiedettävä laskeakseen yhden työntekijän veron Yhdysvalloissa. Muutos on uusi tietue, jossa on myöhempi Päivästä-päivä, joten vanha palkkapäivä säilyttää vastauksensa."
+
 #. Title of a step in the Form Tour 'Care Request'
 msgid "What Is Needed"
 msgstr "Mitä tarvitaan"
@@ -31016,6 +31823,9 @@ msgstr "Ratkaisevaa on palkkakauden viimeinen päivä, ei palkkapäivä. Jos mak
 
 msgid "What happened, for whoever reads this card later."
 msgstr "Mitä tapahtui, jotta kortin myöhemmin lukeva tietää."
+
+msgid "What is owed changed while this page was open. Reload it and try again."
+msgstr "Maksettava muuttui, kun tämä sivu oli auki. Lataa sivu uudelleen ja yritä uudestaan."
 
 msgid "What is the need?"
 msgstr "Mikä on tarve?"
@@ -31352,6 +32162,10 @@ msgstr "Milloin seurakunta sai omaisuuden. Hyödyllinen poistoja ja vakuutustiet
 msgid "When the gateway confirms a payment, Churchit checks what the gateway charged against the Online Donation:"
 msgstr "Kun maksunvälitys vahvistaa maksun, Churchit vertaa maksunvälityksen veloittamaa Verkkolahjoitukseen:"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the pastor gives you a new Form W-4, open the worker, then <b>US Tax Answers</b>. Click <b>Change from a Later Day</b>, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers."
+msgstr "Kun pastori antaa uuden lomakkeen Form W-4, avaa työntekijä ja sitten <b>Yhdysvaltain verovastaukset</b>. Napsauta <b>Muuta myöhemmästä päivästä</b>, kirjoita päivä, josta uudet vastaukset ovat voimassa, muuta ne ja tallenna. Sitä aiemmat palkkapäivät säilyttävät vanhat vastaukset."
+
 #. Description of the 'Recorded On' (Datetime) field in DocType 'Cit
 #. Communication Consent'
 msgid "When the person said so."
@@ -31512,6 +32326,11 @@ msgstr "Missä verokannat on julkaistu."
 #. Description of the 'License' (Data) field in DocType 'Cit Bible Translation'
 msgid "Where the translation's terms of use are published."
 msgstr "Paikka, jossa käännöksen käyttöehdot on julkaistu."
+
+#. Description of the 'US State' (Autocomplete) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Where the workers do their work."
+msgstr "Missä työntekijät tekevät työnsä."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Where these details show:"
@@ -31739,6 +32558,9 @@ msgstr "Miksi"
 msgid "Why It Failed"
 msgstr "Miksi epäonnistui"
 
+msgid "Why These Amounts"
+msgstr "Miksi nämä summat"
+
 #. Description of the 'Override Reason' (Small Text) field in DocType 'Cit
 #. Event Check-In'
 msgid "Why a Church Manager released the person to someone a Pickup Restriction names."
@@ -31790,6 +32612,11 @@ msgstr "Peruttu"
 #. Option for the 'Kind' (Select) field in DocType 'Cit Regular Pay'
 msgid "Withheld"
 msgstr "Pidätys"
+
+#. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
+#. Answers'
+msgid "Withhold Federal Income Tax"
+msgstr "Pidätä liittovaltion tulovero"
 
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
@@ -32127,6 +32954,9 @@ msgstr "Voit korjata rivin, jos se on väärin."
 msgid "You can do the same on the payment's own page. Open it from the <b>Payments and Forms</b> list."
 msgstr "Voit tehdä saman maksun omalla sivulla. Avaa se listalta <b>Maksut ja lomakkeet</b>."
 
+msgid "You can enter the rates of last year, this year or next year."
+msgstr "Voit syöttää viime vuoden, tämän vuoden tai ensi vuoden verokannat."
+
 msgid "You can only open a group you belong to."
 msgstr "Voit avata vain ryhmän, johon kuulut."
 
@@ -32219,6 +33049,9 @@ msgstr "Et vedä ryhmää"
 
 msgid "You find it in the letter or on the website of whoever gets the money."
 msgstr "Löydät sen kirjeestä tai maksun saajan verkkosivulta."
+
+msgid "You have the newest rates that Churchit published."
+msgstr "Sinulla on uusimmat Churchitin julkaisemat verokannat."
 
 #, python-brace-format
 msgid "You joined {0}."
@@ -32635,6 +33468,9 @@ msgstr "toinen ilmoittautuminen"
 msgid "another {0} record"
 msgstr "toinen {0}-tietue"
 
+msgid "answer the tax questions first."
+msgstr "vastaa ensin verokysymyksiin."
+
 msgid "attendance"
 msgstr "osallistuminen"
 
@@ -32678,6 +33514,10 @@ msgstr "ei sisällä"
 
 msgid "email address"
 msgstr "sähköpostiosoite"
+
+#, python-brace-format
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
+msgstr "päätä rivi {0} tämän työntekijän Vakiopalkassa. Churchit laskee sananpalvelijan veron."
 
 #, python-brace-format
 msgid "for {0}"
@@ -32804,6 +33644,22 @@ msgstr "samankaltainen etunimi"
 msgid "status"
 msgstr "tila"
 
+#, python-brace-format
+msgid "take off the line {0}. Churchit works out the tax of a minister."
+msgstr "poista rivi {0}. Churchit laskee sananpalvelijan veron."
+
+msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
+msgstr "Local Tax on tavallinen summa, mutta palkka ei ole tavallinen. Tarkista se."
+
+msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
+msgstr "liittovaltion vero voi jäädä liian pieneksi, koska vakiopalkka ei ole tässä palkkalaskelmassa. Lisää lahja mieluummin tavalliseen palkkapäivään."
+
+msgid "the housing is taxed like other pay, because no approval before this payday is recorded."
+msgstr "asumislisä verotetaan kuten muu palkka, koska hyväksyntää ennen tätä palkkapäivää ei ole kirjattu."
+
+msgid "the pay is not the usual one. Type the state tax for this payday."
+msgstr "palkka ei ole tavallinen. Kirjoita tämän palkkapäivän osavaltion vero."
+
 msgid "the pay period is longer than usual. Check the amounts."
 msgstr "palkkakausi on tavallista pidempi. Tarkista summat."
 
@@ -32811,15 +33667,32 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "palkkakausi on tavallista lyhyempi. Tarkista summat."
 
 #, python-brace-format
+msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
+msgstr "osavaltion vero selvitettiin viimeksi {0}. Vuosi, palkka tai verovastaukset ovat muuttuneet sen jälkeen."
+
+#, python-brace-format
 msgid "the {0} {1}"
 msgstr "{0} {1}"
+
+msgid "there is no pay yet. Open the worker and add their regular pay."
+msgstr "palkkaa ei vielä ole. Avaa työntekijä ja lisää hänen vakiopalkkansa."
 
 #, python-brace-format
 msgid "these lines were last checked in {0}. Tax tables can change in {1}."
 msgstr "nämä rivit tarkistettiin viimeksi vuonna {0}. Verotaulukot voivat muuttua alkupuolella {1}."
 
+msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
+msgstr "tämä on seurakunnan ensimmäinen liittovaltion vero. Tästä lähtien se toimittaa lomakkeen Form 941 joka neljännekseltä."
+
 msgid "type the amounts."
 msgstr "kirjoita summat."
+
+msgid "type the state tax, or tick No State Tax."
+msgstr "kirjoita osavaltion vero tai rastita Ei: Osavaltion vero."
+
+#, python-brace-format
+msgid "type who gets the {0}, in Owed To."
+msgstr "kirjoita kohtaan Maksun saaja, kenelle tämä maksetaan: {0}."
 
 msgid "via Data Import"
 msgstr "tietojen tuonnin kautta"
@@ -32850,6 +33723,10 @@ msgstr "{0} (valittu)"
 #, python-brace-format
 msgid "{0} ({1})"
 msgstr "{0} ({1})"
+
+#, python-brace-format
+msgid "{0} ({1}) is not a pay item. Choose one from the list."
+msgstr "{0} ({1}) ei ole palkkanimike. Valitse yksi luettelosta."
 
 #, python-brace-format
 msgid "{0} ({1}, required)"
@@ -32970,6 +33847,10 @@ msgstr "{0} kuuluu toiseen seurakuntaan, joten vain kyseinen seurakunta voi lis�
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add positions to it."
 msgstr "{0} kuuluu toiseen seurakuntaan, joten vain kyseinen seurakunta voi lisätä sille tehtäviä."
+
+#, python-brace-format
+msgid "{0} belongs to another church, so only that church can add tax answers."
+msgstr "{0} kuuluu toiselle seurakunnalle, joten vain se seurakunta voi lisätä verovastauksia."
 
 #, python-brace-format
 msgid "{0} belongs to another church, so only that church can add workers to it."
@@ -33339,6 +34220,10 @@ msgid "{0} is a single-person role currently held by {1}."
 msgstr "{0} on yhden henkilön vastuutehtävä, jota hoitaa tällä hetkellä {1}."
 
 #, python-brace-format
+msgid "{0} is added."
+msgstr "{0} on lisätty."
+
+#, python-brace-format
 msgid "{0} is already assigned to this position at this event."
 msgstr "Henkilö {0} on jo osoitettu tähän tehtävään tässä tilaisuudessa."
 
@@ -33393,6 +34278,10 @@ msgstr "{0} on täynnä."
 #, python-brace-format
 msgid "{0} is full. Raise its capacity, or deny the request."
 msgstr "{0} on täynnä. Nosta sen paikkamäärää tai epää pyyntö."
+
+#, python-brace-format
+msgid "{0} is housing that the church approved before the payday, so it is not taxed."
+msgstr "{0} on asumislisä, jonka seurakunta hyväksyi ennen palkkapäivää, joten sitä ei veroteta."
 
 msgid "{0} is in the child's household, so Churchit made them the Restricted Person."
 msgstr "{0} kuuluu lapsen kotitalouteen, joten Churchit asetti hänet Rajoitetuksi henkilöksi."
@@ -33682,6 +34571,10 @@ msgid "{0} of {1}"
 msgstr "{0} / {1}"
 
 #, python-brace-format
+msgid "{0} of {1} numbers differ from {2}."
+msgstr "{0}/{1} lukua eroaa taulukosta {2}."
+
+#, python-brace-format
 msgid "{0} of {1} signed up so far"
 msgstr "{0} / {1} ilmoittautunut tähän mennessä"
 
@@ -33894,6 +34787,10 @@ msgstr "{0} {1} on kohdistettu useampaan kuin yhteen tiliin: {2} ja {3}."
 msgid "{0} {1} not found"
 msgstr "{0} {1} ei löydy"
 
+#, python-brace-format
+msgid "{0} {1}, entered by hand"
+msgstr "{0} {1}, syötetty käsin"
+
 #, python-brace-format, python-format
 msgid "{0}% learned"
 msgstr "{0} % opittu"
@@ -33901,6 +34798,10 @@ msgstr "{0} % opittu"
 #, python-brace-format, python-format
 msgid "{0}% of the period elapsed"
 msgstr "{0} % jaksosta on kulunut"
+
+#, python-brace-format, python-format
+msgid "{0}% starts at"
+msgstr "{0} % alkaa summasta"
 
 #, python-brace-format
 msgid "{0}, 1 book"
@@ -33947,8 +34848,24 @@ msgid "{0}, {1} perfect runs"
 msgstr "{0}, {1} virheetöntä suoritusta"
 
 #, python-brace-format
+msgid "{0}, {1}: the amount must be higher than {2}."
+msgstr "{0}, {1}: summan on oltava suurempi kuin {2}."
+
+#, python-brace-format
+msgid "{0}. A large change: check it."
+msgstr "{0}. Suuri muutos: tarkista se."
+
+#, python-brace-format
 msgid "{0}: Presentation"
 msgstr "{0}: esitys"
+
+#, python-brace-format
+msgid "{0}: Standard Withholding"
+msgstr "{0}: tavallinen pidätys"
+
+#, python-brace-format
+msgid "{0}: Step 2 Box Checked"
+msgstr "{0}: vaiheen 2 ruutu rastitettu"
 
 #, python-brace-format
 msgid "{0}: card {1}"
