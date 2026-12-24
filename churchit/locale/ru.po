@@ -1785,6 +1785,10 @@ msgstr "- Не вводите строки в журнале вручную: о�
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Перетащите отметку в точное место на карте."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Каждая церковь сама выбирает названия своих записей, таких как служения, получатели платежей и серии проповедей, поэтому у двух церквей может быть по серии проповедей с названием «Пасха». У одной церкви не может быть двух таких серий, а общая серия не может повторять название, которое использует любая из церквей. ID может заканчиваться значением поля <b>Аббревиатура</b> этой церкви, например «Пасха - BC», но название показывается так, как вы его ввели."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Каждая копия показывается в хронологии формы человека в том виде, в каком он ее получил. Рассылка церкви перечисляет свои копии в собственной хронологии."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Откройте <b>Проверки благонадежности</b> и нажмите <b>Добавить проверку благонадежности</b>.<br>2. Выберите человека и тип проверки благонадежности: проверка на судимость, реестр сексуальных преступников, справка об отсутствии жестокого обращения с детьми, водительская история, обучение безопасности детей или ваш собственный тип.<br>3. Запишите поставщика и его номер ссылки и прикрепите отчет, если он у вас есть.<br>4. Переведите <b>Статус</b> из <b>Запрошено</b> в <b>В ожидании</b>, затем в <b>Пройдено</b> или <b>Не пройдено</b>. Для результата нужна дата <b>Завершено</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Откройте <b>Положения вероучения</b> и нажмите <b>Добавить положение вероучения</b>.<br>2. Введите <b>Заголовок</b> и <b>Текст положения</b>. Каждый заголовок должен быть уникальным.<br>3. Введите <b>Ссылки на Библию</b>, например Romans 3:23; Ephesians 2:8-9. Они показываются под текстом положения на сайте.<br>4. Установите флажок <b>Опубликовать</b>, чтобы показать положение на сайте, и сохраните."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Откройте <b>Положения вероучения</b> и нажмите <b>Добавить положение вероучения</b>.<br>2. Введите <b>Заголовок</b> и <b>Текст положения</b>. Каждый заголовок должен быть уникальным в пределах одной церкви.<br>3. Введите <b>Ссылки на Библию</b>, например Romans 3:23; Ephesians 2:8-9. Они показываются под текстом положения на сайте.<br>4. Установите флажок <b>Опубликовать</b>, чтобы показать положение на сайте, и сохраните."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Введите <b>ID клиента</b> и <b>Секрет клиента</b>, которые вам дает другая система. Для Keycloak введите адрес realm в <b>Базовый URL</b>. Для «Другое» введите <b>Имя поставщика</b> одним словом, например authentik, <b>URL авторизации</b>, <b>URL токена доступа</b> и <b>Конечную точку API</b> и задайте <b>URL перенаправления</b> /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Введите <b>Заголовок</b>. У двух проповедей не может быть одинакового заголовка. Чтобы сказать проповедь еще раз, добавьте новую дату в историю презентаций или добавьте год либо серию в новый заголовок."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Введите <b>Заголовок</b>. У двух проповедей одной церкви не может быть одинакового заголовка. Чтобы сказать проповедь еще раз, добавьте новую дату в историю презентаций или добавьте год либо серию в новый заголовок."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -27401,6 +27405,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Другие статусы: <b>Отменен</b> освобождает помещение, и установить его может любой, кто может изменять бронирование. <b>Завершено</b> отмечает бронирование, которое закончилось. Бронирование со статусом «Отказано» может снова открыть только утверждающий."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Положение вероучения с названием {0} уже есть. Дайте этому положению другое название."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Процесс сопровождения с названием {0} уже есть. Дайте этому процессу другое название."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Фонд с названием {0} уже есть. Дайте этому фонду другое название."
 
@@ -27417,8 +27429,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Миссионер с именем {0} уже есть. Дайте этому миссионеру другое имя."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Путь с названием {0} уже есть. Дайте этому пути другое название."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Помещение с названием {0} уже есть. Дайте этому помещению другое название."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Серия проповедей с названием {0} уже есть. Дайте этой серии другое название."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Получатель платежа с названием {0} уже есть. Дайте этому получателю другое название."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Церкви пока нет. Сначала создайте запись церкви."

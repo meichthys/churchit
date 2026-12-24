@@ -39,7 +39,7 @@ from churchit.church_scope import church_query_filters
 from churchit.cit_people import celebrations, history, notes, smart_lists
 from churchit.cit_people.doctype.cit_group_join_request.cit_group_join_request import REQUESTED
 from churchit.cit_people.doctype.cit_marital_status.cit_marital_status import MARRIED
-from churchit.cit_people.followup import CARD, OPEN
+from churchit.cit_people.followup import CARD, OPEN, WORKFLOW
 from churchit.cit_people.group_leaders import get_leader_roles
 from churchit.cit_people.group_meetings import MEETING_WEEKS
 from churchit.cit_people.membership import ACTIVE, MEMBER
@@ -542,7 +542,8 @@ def get_open_follow_ups(person: str) -> list[dict]:
 		order_by="due_on asc",
 		limit=PAGE,
 	)
-	return [with_url(CARD, card) for card in cards]
+	titles = get_titles(WORKFLOW, [card.workflow for card in cards])
+	return [with_url(CARD, {**card, "workflow": titles.get(card.workflow, card.workflow)}) for card in cards]
 
 
 def get_records(person: str) -> dict:

@@ -1785,6 +1785,10 @@ msgstr "- Jangan mengetik baris di Buku Besar secara manual: saldo mengikuti bar
 msgid "- Drag the pin to the exact spot on the map."
 msgstr "- Seret penanda ke titik yang tepat di peta."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- Each church picks its own names for records such as ministries, vendors and sermon series, so two churches can each have a sermon series called Easter. One church can't have two, and a shared one can't repeat a name that any church uses. An ID can end with the church's <b>Abbreviation</b>, such as Easter - BC, but the name shows as you typed it."
+msgstr "- Setiap gereja memilih sendiri nama catatannya, seperti pelayanan, vendor, dan seri khotbah, sehingga dua gereja masing-masing bisa punya seri khotbah bernama Paskah. Satu gereja tidak bisa punya dua, dan seri yang dibagikan tidak boleh mengulang nama yang dipakai gereja mana pun. ID bisa diakhiri dengan <b>Singkatan</b> gereja, seperti Paskah - BC, tetapi namanya tampil seperti yang Anda ketik."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- Each copy shows on the timeline of the person's Person form, just as they got it. The Church Email lists its copies in its own timeline."
 msgstr "- Setiap salinan tampil di linimasa formulir Jemaat orang itu, seperti yang diterimanya. Email Gereja menampilkan daftar salinannya di linimasanya sendiri."
@@ -2880,8 +2884,8 @@ msgid "1. Open <b>Background Checks</b> and click <b>Add Background Check</b>.<b
 msgstr "1. Buka <b>Pemeriksaan Latar Belakang</b> dan klik <b>Tambahkan Pemeriksaan Latar Belakang</b>.<br>2. Pilih orangnya dan Jenis Pemeriksaan Latar Belakang: Catatan Kriminal, Daftar Pelaku Kejahatan Seksual, Surat Bebas Catatan Kekerasan Anak, Catatan Mengemudi, Pelatihan Perlindungan Anak, atau jenis Anda sendiri.<br>3. Catat penyedianya dan nomor referensinya, dan lampirkan laporannya jika ada.<br>4. Ubah <b>Status</b> dari <b>Diajukan</b> ke <b>Tertunda</b> lalu ke <b>Lolos</b> atau <b>Tidak Lolos</b>. Hasil memerlukan tanggal <b>Selesai Pada</b>."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
-msgstr "1. Buka <b>Pokok Iman</b> dan klik <b>Tambahkan Pokok Iman</b>.<br>2. Ketik <b>Judul</b> dan <b>Pernyataan Iman</b>. Setiap judul harus unik.<br>3. Ketik <b>Referensi Alkitab</b>, mis. Romans 3:23; Ephesians 2:8-9. Referensi tampil di bawah pernyataan di situs web.<br>4. Centang <b>Terbitkan</b> untuk menampilkannya di situs web, lalu simpan."
+msgid "1. Open <b>Beliefs</b> and click <b>Add Belief</b>.<br>2. Type the <b>Title</b> and the <b>Belief Statement</b>. No two beliefs in the same church can have the same title.<br>3. Type the <b>Bible References</b>, such as Romans 3:23; Ephesians 2:8-9. They show under the statement on the website.<br>4. Tick <b>Publish</b> to show it on the website, and save."
+msgstr "1. Buka <b>Pokok Iman</b> dan klik <b>Tambahkan Pokok Iman</b>.<br>2. Ketik <b>Judul</b> dan <b>Pernyataan Iman</b>. Setiap judul harus unik di dalam satu gereja.<br>3. Ketik <b>Referensi Alkitab</b>, mis. Romans 3:23; Ephesians 2:8-9. Referensi tampil di bawah pernyataan di situs web.<br>4. Centang <b>Terbitkan</b> untuk menampilkannya di situs web, lalu simpan."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "1. Open <b>Bible Memory Items</b> and click <b>Assign a Passage</b>.<br>2. Type the passage and choose its translation. You can only choose a translation that you can read.<br>3. Pick a <a href=\"/desk/manual%3A-people\">Group</a>, a <b>User</b>, or both, and click <b>Assign</b>."
@@ -3210,8 +3214,8 @@ msgid "2. Type the <b>Client ID</b> and <b>Client Secret</b> the other system gi
 msgstr "2. Ketik <b>ID Klien</b> dan <b>Rahasia Klien</b> yang diberikan sistem lain itu. Untuk Keycloak, ketik alamat realm di <b>URL Dasar</b>. Untuk Disesuaikan (Custom), ketik <b>Nama Penyedia</b> satu kata, misalnya authentik, <b>URL Otorisasi</b>, <b>URL Token Akses</b> dan <b>Titik Akhir API</b>, lalu atur <b>URL Pengalihan</b> menjadi /api/method/frappe.integrations.oauth2_logins.custom/authentik."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "2. Type the <b>Title</b>. Two sermons can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
-msgstr "2. Ketik <b>Judul</b>. Dua khotbah tidak boleh memiliki judul yang sama. Untuk menyampaikan khotbah lagi, tambahkan tanggal baru ke Riwayat Penyampaian-nya, atau tambahkan tahun atau serinya ke judul baru."
+msgid "2. Type the <b>Title</b>. Two sermons in the same church can't have the same title. If you preach a sermon again, add the new date to its Presentation History, or add the year or the series to the new title."
+msgstr "2. Ketik <b>Judul</b>. Dua khotbah di gereja yang sama tidak boleh memiliki judul yang sama. Untuk menyampaikan khotbah lagi, tambahkan tanggal baru ke Riwayat Penyampaian-nya, atau tambahkan tahun atau serinya ke judul baru."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "2. Type the title, the <b>CCLI</b> number if you know it, and the <b>Authors</b> (the writers of the words and the music)."
@@ -27401,6 +27405,14 @@ msgid "There are two other statuses. <b>Cancelled</b> frees the room, and anyone
 msgstr "Status lainnya: <b>Dibatalkan</b> mengosongkan ruangan, dan siapa saja yang boleh mengubah pemesanan dapat mengaturnya. <b>Selesai</b> menandai pemesanan yang sudah lewat. Pemesanan yang Tidak Disetujui hanya dapat dibuka kembali oleh penyetuju."
 
 #, python-brace-format
+msgid "There is already a belief called {0}. Give this belief another name."
+msgstr "Sudah ada pokok iman bernama {0}. Beri pokok iman ini nama lain."
+
+#, python-brace-format
+msgid "There is already a follow-up workflow called {0}. Give this workflow another name."
+msgstr "Sudah ada alur tindak lanjut bernama {0}. Beri alur ini nama lain."
+
+#, python-brace-format
 msgid "There is already a fund called {0}. Give this fund another name."
 msgstr "Sudah ada dana bernama {0}. Beri nama lain untuk dana ini."
 
@@ -27417,8 +27429,20 @@ msgid "There is already a missionary called {0}. Give this missionary another na
 msgstr "Sudah ada misionaris bernama {0}. Beri misionaris ini nama lain."
 
 #, python-brace-format
+msgid "There is already a pathway called {0}. Give this pathway another name."
+msgstr "Sudah ada jalur pertumbuhan bernama {0}. Beri jalur ini nama lain."
+
+#, python-brace-format
 msgid "There is already a room called {0}. Give this room another name."
 msgstr "Sudah ada ruangan bernama {0}. Beri ruangan ini nama lain."
+
+#, python-brace-format
+msgid "There is already a sermon series called {0}. Give this series another name."
+msgstr "Sudah ada seri khotbah bernama {0}. Beri seri ini nama lain."
+
+#, python-brace-format
+msgid "There is already a vendor called {0}. Give this vendor another name."
+msgstr "Sudah ada vendor bernama {0}. Beri vendor ini nama lain."
 
 msgid "There is no church yet. Create the church record first."
 msgstr "Belum ada gereja. Buat data gereja terlebih dahulu."
