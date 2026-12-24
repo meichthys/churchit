@@ -3173,6 +3173,23 @@ stays where it is.
 Payroll Register. `get_year_lines` checks the right to read the worker itself, because Frappe's print page
 renders the slip that the browser sends.
 
+**Packs that work out the tax.** `cit_payroll_us/pack.py` is the only one. A slip that it calculates stores just what
+somebody typed for that payday, and `get_lines` works out the rest on each read, so the submit freezes the newest
+numbers. The name of a pay item says how it is taxed (`cit_payroll_us/items.py`), never a switch on the screen. The tax
+answers of a worker are dated records: a final slip was worked out with those of its payday, so a change is a new
+record. `withholding.py` uses `Decimal` and rounds once, like the IRS tables that `test_withholding` compares it with.
+
+**Tax tables.** The rates of a year are a file in the pack's `rates` folder, with worked examples in it. `TaxRates`
+(`tax_tables.py`) loads the files on install and migrate, and each day looks for a newer one on `version-16`. The
+highest revision for a payday wins. A church can make its own table, which a published one replaces later. A run
+without a table for its payday stops. Follow `.github/payroll-yearly-update.md` each December.
+
+**What is due.** `RecordOnly.get_due_items` names what one run leaves to pay. A form about more than one run, or about a
+worker, is a `packs.Form` with a key: `due_items.update_forms` adds, changes or takes off its one open item whenever a run
+is submitted or canceled, or a worker is saved. A pack with `combines_payments` shows the open payments to one payee with
+one due date as one. The two Notifications (`reminders.py`) name no worker, payee or amount, because the mail stays
+where people without a payroll role can read it.
+
 **Who can see pay.** Only Church Payroll and Church Payroll Editor have rights on the pay records, with no
 share or email right (see "Confidential records"). The positions give the two roles while `enable_payroll`
 is on (`position_profiles.SWITCHED_PROFILES`), and only a System Manager switches it, in the window that

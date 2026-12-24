@@ -1,0 +1,86 @@
+---
+title: Pastors in the United States
+emoji: 🇺🇸
+sidebar_position: 8
+---
+For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941.
+
+Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each [pay run](pay-runs.md#type-a-pay-slip), as before.
+
+## Turn it on
+
+1. Open your [employer](employers.md) and set **Tax Amounts** to **Calculate**.
+
+2. Choose the **State**.
+
+3. Leave **The Church Pays the IRS** at **Each Month**, as most small churches do. If the IRS told you to pay more often, or to file Form 944 once a year, choose **Another Way**. Churchit then shows no dates for the IRS.
+
+4. If the church has ever filed Form 941, tick **Filed Form 941 Before**. Then save.
+
+## Add a pastor
+
+1. Open **Workers** and click **Add Payroll Worker**. To fill in the name and address, choose the person in **Copy from a Person**.
+
+2. In **Kind of Worker**, choose **Pastor or Other Minister**. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting.
+
+3. In **Regular Pay**, type the amounts for each payday. For the housing allowance, type in **Approved On** the day when the church approved it.
+
+4. If the pastor gave you a signed Form W-4 and asks for federal tax to be withheld, tick **Withhold Federal Income Tax** and copy the answers from the form.
+
+5. Tick **No State Tax Withheld**, or add the [state tax](us-state-tax.md).
+
+6. Look at **Each Payday** at the bottom, then click **Add Worker**.
+
+:::note[Example]
+A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elders approved the housing on December 14. On the Form W-4, the pastor is married and asks for $850 more on each payday, to cover their own Social Security. In 2027, the church withholds $973.33, and the pastor takes home $5,026.67.
+:::
+
+**Good to know**
+
+- **Housing.** The church has to approve the housing allowance before the payday. An allowance that's approved later is taxed like other pay, and the pay run says so. The pastor reports the part that they didn't spend on their home.
+
+- **Parsonage.** If the pastor lives in the church's house, add a row **Parsonage Value** with what the rent would be. It's printed on the pay slip and changes no amount.
+
+- **Social Security.** A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it.
+
+- **Retirement.** What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in **Owed To**.
+
+- **Rare cases.** Tick **Religious Order, Form 4029, Visa or Overseas Work** if it fits. You then type this worker's tax yourself.
+
+## Run a payday
+
+The [pay run](pay-runs.md) shows the tax of each worker in columns. Click a name to see why the amounts are what they are. There you can also add **One-Time Pay and Corrections**, such as a Christmas gift. A gift from the church to the pastor is taxed like other pay.
+
+If the pay is not the usual one, Churchit asks for the state tax of that payday, because the usual amount no longer fits.
+
+## Pay the IRS and file Form 941
+
+After you submit a run, **What to Do Now** shows the IRS payment with its due date: the 15th of the next month, or the next business day. If two runs have the same due date, make one payment for both and record it once.
+
+From the first federal tax that you withhold on, the church files Form 941 for each quarter. It's on the [Payments and Forms](payments-and-forms.md) list with its date. The [Payroll Register](payroll-register.md) has the numbers for it. Churchit doesn't fill in the form yet.
+
+For someone who starts, the list also has a **New Hire Report**. File it on your state's website. The date is the latest that federal law allows, and some states want it sooner.
+
+Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts.
+
+## Change the tax answers
+
+When the pastor gives you a new Form W-4, open the worker, then **US Tax Answers**. Click **Change from a Later Day**, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers.
+
+## Tax tables
+
+The IRS sets new rates each year. Churchit gets them by itself in December, and **Tax Tables** (in the Setup folder) shows which years are there. In **Payroll Settings** you can turn this off.
+
+If a payday comes and its year is missing, the pay run stops. Click **Make a Tax Table** and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is.
+
+## Please confirm
+
+Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:
+
+- An approved Form 4361 changes nothing on the church's side, only on the pastor's own tax return.
+
+- A church that pays only pastors, withholds nothing and never filed Form 941 doesn't have to file it.
+
+- A pastor who also does ordinary work for the church, for less than half of their time, is treated as a minister for all of it.
+
+- Pastors go on new hire reports, like other workers.

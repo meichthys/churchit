@@ -12,6 +12,8 @@ A worker is someone whom the church pays, such as the pastor, a secretary or a c
 
 ## Add a worker
 
+If Churchit works out your tax, a window asks for everything at once (see [Add a pastor](us-pastors.md#add-a-pastor)). Otherwise:
+
 1. Open **Workers** and click **Add Payroll Worker**.
 
 2. To fill in the name and address, click **Copy from a Person** and choose the person. If you don't see the button or the person there, type the name and address yourself.
