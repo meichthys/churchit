@@ -51,6 +51,8 @@ TAKEN = (
 	{"is_adult": None},
 	{"is_adult": 0, "church_news": 1},
 	{"a_key_of_next_year": "x"},
+	{"source_app": "x" * 40, "last_name": "x" * 129, "language": "x" * 10, "consent_wording": "x" * 2000},
+	{"wants": ["x" * 40], "address": "x" * 500, "message": "x" * 2000, "how_heard": "x" * 140},
 )
 REFUSED = (
 	{"is_adult": "yes"},
@@ -72,6 +74,7 @@ REFUSED = (
 	{"how_heard": "x" * 141},
 	{"language": "x" * 11},
 	{"wants": ["Summer Camp"]},
+	{"wants": "pray"},
 	{"church": "no-such-church"},
 	{"consented_at": None},
 	{"consented_at": "monday"},
@@ -124,7 +127,7 @@ def get_age_problems(provider) -> list[str]:
 
 
 def get_church_problems(provider) -> list[str]:
-	"""The contact line goes on a public page, so it never names a church that is not public."""
+	"""The contact line goes on a public page, so a church that is not public has none."""
 	churches = get_answer(provider, "get_churches")
 	if not isinstance(churches, list) or not churches:
 		return [f"get_churches gives {churches!r}, and this check needs a church"]
@@ -139,8 +142,8 @@ def get_church_problems(provider) -> list[str]:
 		line = get_answer(provider, "get_contact_line", church["name"])
 		if not isinstance(line, str | None):
 			problems.append(f"the contact line is {line!r}")
-		if not church["is_public"] and church["title"] in str(line):
-			problems.append(f"the contact line names {church['name']}")
+		elif line and not church["is_public"]:
+			problems.append(f"{church['name']} is not public, and it has a contact line")
 		if church is churches[0] and get_answer(provider, "get_contact_line", None) != line:
 			problems.append("the contact line of None is not the one of the main church")
 
@@ -186,6 +189,15 @@ def get_record_problems(provider) -> list[str]:
 		if (answer := get_answer(provider, name, argument)) not in right:
 			problems.append(f"{problem}: {answer!r}")
 
+	# The record of a fake is in no table, and an answer with a mistake names none.
+	row = record if isinstance(record, dict) else {}
+	doctype, name = str(row.get("doctype")), str(row.get("name"))
+	if frappe.db.exists("DocType", doctype):
+		if not frappe.db.exists(doctype, name):
+			problems.append(f"there is no {doctype} {name}")
+		elif contact["first_name"] in frappe.get_doc(doctype, name).as_json():
+			problems.append("a withdrawn record keeps the first name")
+
 	return problems
 
 
@@ -195,16 +207,18 @@ def get_login_problems(provider) -> list[str]:
 	for login, signed_in in ((STRANGER, "Guest"), (None, "Administrator")):
 		frappe.set_user(signed_in)
 		for name, arguments, answer in STRANGER_ANSWERS:
-			if getattr(provider, name, None) and (found := get_answer(provider, name, login, *arguments)) != answer:
+			found = get_answer(provider, name, login, *arguments) if getattr(provider, name, None) else answer
+			if found != answer:
 				problems.append(f"{name} of the login {login!r} is {found!r}, not {answer!r}")
 
 	return problems
 
 
 def get_answer(provider, name: str, *args):
-	"""The answer or the error. Four more things count as an error. After a commit, a fault leaves half of the work behind.
+	"""The answer or the error. Five more things count as an error. After a commit, a fault leaves half of the work behind.
 	A rollback takes away what the app that asks stored before. With another signed-in user, the page of a guest would go
-	on as that user. And while it calls a website, a page of the other app waits."""
+	on as that user. While it calls a website, a page of the other app waits. And a job that is queued before the commit
+	looks for a record that is not there yet."""
 	real = frappe.db.rollback
 
 	def roll_back(*, save_point=None, chain=False):
@@ -218,6 +232,7 @@ def get_answer(provider, name: str, *args):
 		patch.object(frappe.db, "rollback", roll_back),
 		patch("frappe.set_user", side_effect=AssertionError("it changes the signed-in user")),
 		patch("requests.Session.request", side_effect=AssertionError("it calls a website")),
+		patch("rq.Queue.enqueue_call", side_effect=AssertionError("it queues a job before the commit")),
 	):
 		try:
 			return getattr(provider, name)(*args)
