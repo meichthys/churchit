@@ -1,0 +1,15 @@
+The IRS sets new payroll tax rates each December and changes some forms each year. Someone must put the new numbers into Churchit before the first payday of January. Until then, payroll stops in each US church where Churchit works out the tax, unless the church enters the new rates itself.
+
+## Each December
+
+- [ ] Run `python -m churchit.cit_payroll_us.rates.make_rates <year>` when the IRS publishes the new [Publication 15-T](https://www.irs.gov/publications/p15t). The 2027 edition came out on December 9, 2026.
+- [ ] Copy a few worked examples for the new year from the [IRS Tax Withholding Estimator](https://github.com/IRS-Public/tax-withholding-estimator) into the file. A site refuses a file without them.
+- [ ] Run the tests in `churchit/cit_payroll_us/test_withholding.py`.
+- [ ] Read the new [Form W-4](https://www.irs.gov/forms-pubs/about-form-w-4) and check that Churchit asks the same questions.
+- [ ] Merge the rate file into `develop`, and get it onto `version-16` before January 1. Churches read it from `version-16` each day.
+- [ ] Add the federal holidays to `churchit/cit_payroll_us/due_dates.py` if Congress made a new one.
+- [ ] Open each link in the state tax guide of the manual, and correct the rules that changed.
+
+## If the update is late
+
+A church can enter the new rates itself with Make a Tax Table. The published file takes over when it arrives.

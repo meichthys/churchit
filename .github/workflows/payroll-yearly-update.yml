@@ -1,0 +1,24 @@
+# Opens the list of yearly payroll work each December 1, because an issue does not repeat by itself.
+name: payroll-yearly-update
+
+on:
+  schedule:
+    - cron: "0 12 1 12 *"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  open-issue:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - run: >
+          gh issue create
+          --title "Payroll: put the $(($(date +%Y) + 1)) tax rates into Churchit"
+          --body-file .github/payroll-yearly-update.md
+        env:
+          GH_TOKEN: ${{ github.token }}
