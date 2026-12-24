@@ -438,13 +438,17 @@ def delete_late_additions() -> None:
 
 	The transaction that empties a card cannot see such an email, comment or file. What staff add more than ten
 	minutes later stays, because the church can go on with the person. But when a card has something from that
-	moment, all that was added since goes with it.
+	moment, all that was added since goes with it. A notice from that moment goes alone: Frappe writes the one of an
+	assignment, which names the person, in a job of its own. An Alert is the notice of the withdrawal.
 	"""
 	emptied = {"status": CARD_WITHDRAWN, "modified": (">", add_days(now_datetime(), -2))}
 	# church-scope: the cards that were just emptied, whichever church holds them
 	for card in frappe.get_all(CONNECTION_CARD, filters=emptied, fields=["name", "modified"]):
 		records = get_made_records(CONNECTION_CARD, card.name)
 		late = {"creation": ("<", add_to_date(card.modified, minutes=10))}
+		for doctype, name in records:
+			notices = {"document_type": doctype, "document_name": name, "type": ("!=", "Alert")}
+			frappe.db.delete("Notification Log", {**notices, **late})
 		if any(
 			frappe.db.exists(added, {doctype_field: doctype, name_field: name, **late})
 			for doctype, name in records

@@ -3183,7 +3183,8 @@ lists. What Frappe and the staff keep about these records goes as well: their hi
 emails, to-dos, notices, logs (`COPIES`), AI suggestions and Flow chats. While Flow's server cannot be
 reached, a card with such chats is not emptied, and the other app calls again. An email or a comment that
 staff save at the same moment comes to the emptied card, so the daily `privacy.delete_late_additions`
-erases such a card again. What they add more than ten minutes later stays. `test_privacy_cards`
+erases such a card again, and deletes the notice of an assignment that Frappe's own job wrote after the
+withdrawal. What they add more than ten minutes later stays. `test_privacy_cards`
 searches the whole database for what the person wrote, and plants a row in each table that can name the
 card. A new table fails there until `empty_card` deletes its rows or `STAYS` says why they stay.
 

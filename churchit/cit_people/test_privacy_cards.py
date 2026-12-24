@@ -428,6 +428,22 @@ class TestWholeDatabase(CardPrivacyTestCase):
 
 		self.assertEqual(find(TEXT), {"Email Queue": {"message"}})
 
+	def test_the_notice_of_an_assignment_from_that_moment_goes_the_next_day(self):
+		"""Frappe writes it in a job, which can run after the withdrawal."""
+		_card, follow_up = self.receive_and_process()
+		people_provider.withdraw_contact(REFERENCE)
+		notice = {"for_user": "Administrator", "type": "Assignment", "subject": NOTE}
+		about = {"document_type": FOLLOW_UP_CARD, "document_name": follow_up}
+		now, later = (
+			frappe.get_doc({"doctype": "Notification Log", **notice, **about}).insert() for _ in range(2)
+		)
+		later.db_set("creation", add_to_date(now_datetime(), minutes=11))
+
+		privacy.delete_late_additions()
+
+		self.assertFalse(frappe.db.exists("Notification Log", now.name))
+		self.assertTrue(frappe.db.exists("Notification Log", later.name))
+
 	def test_what_staff_add_later_stays(self):
 		"""The church can go on with the person. A request that nobody took back keeps all, and so does the notice
 		of the withdrawal, which opens the card when the church has no person from it."""
