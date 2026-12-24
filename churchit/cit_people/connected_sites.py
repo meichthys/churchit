@@ -1,7 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Apps on other websites, such as EvangelizeIT, that ask to connect to this church site.
+"""Apps on other websites, such as Evangelizeit, that ask to connect to this church site.
 
 The app's server registers its site (`register_site`) and gets a site key that only that answer gives
 out; it signs every later call with the key. A member signs in on Frappe's own Allow screen, and the app
@@ -63,6 +63,8 @@ from churchit.cit_setup.doctype.cit_ai_settings.cit_ai_settings import can_loose
 CARD = "Cit Connection Card"
 # It marks a church website for the app that asks, and stays 1 for good.
 INTERFACE = 1
+# Evangelizeit was once spelled EvangelizeIT, and a site that is not updated yet still sends that.
+NEW_NAMES = {"EvangelizeIT": "Evangelizeit"}
 # The church roles whose holders may connect their account to an app: not the check-in kiosk.
 CONNECT_ROLES = (
 	"Church User",
@@ -137,6 +139,7 @@ def register_site(app: str, redirect_uri: str) -> dict:
 	if not is_app_name(app):
 		refuse(InvalidCall)
 
+	app = NEW_NAMES.get(app, app)
 	redirect = get_redirect(redirect_uri)
 	host = redirect["host"].lower()
 	client = frappe.get_doc(

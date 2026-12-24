@@ -6271,8 +6271,8 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your
 msgstr "<span class=\"manual-callout manual-callout-note\">Contoh</span><br>Gereja Anda dulu memakai Planning Center. Anda mengekspor data jemaat sebagai berkas CSV, membuat Impor Data dengan jenis Impor Planning Center, lalu mengunggah berkasnya. Pratayang meminta Anda memetakan Name Prefix \"Mr.\" ke Mr. Setelah impor, 350 jemaat dan 140 keluarga ada di Churchit, dan Kemungkinan Duplikat menampilkan 4 pasangan yang perlu diperiksa."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
-msgstr "<span class=\"manual-callout manual-callout-note\">Contoh</span><br>Anggota gereja Anda membagikan Injil dengan EvangelizeIT, yang berjalan di <code>evangelize.example.org</code>. Ruth, seorang Pengelola Gereja, membuka EvangelizeIT dan menghubungkan situs web gereja Anda. Churchit menanyakan apakah akan mengizinkannya, ia mengklik <b>Mengizinkan</b>, dan situs itu disetujui. Ketika teman seorang anggota meminta kunjungan, anggota itu melakukan kontak pertama, lalu kartu teman itu muncul di <b>Kartu Perkenalan</b>."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with Evangelizeit, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens Evangelizeit and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">Contoh</span><br>Anggota gereja Anda membagikan Injil dengan Evangelizeit, yang berjalan di <code>evangelize.example.org</code>. Ruth, seorang Pengelola Gereja, membuka Evangelizeit dan menghubungkan situs web gereja Anda. Churchit menanyakan apakah akan mengizinkannya, ia mengklik <b>Mengizinkan</b>, dan situs itu disetujui. Ketika teman seorang anggota meminta kunjungan, anggota itu melakukan kontak pertama, lalu kartu teman itu muncul di <b>Kartu Perkenalan</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
@@ -6682,6 +6682,10 @@ msgid "A card starts automatically when one of these happens to a person. They h
 msgstr "Kartu dimulai dengan sendirinya saat salah satu hal ini terjadi pada seseorang. Seseorang hanya memiliki satu kartu terbuka di satu alur pada satu waktu."
 
 #. Description of a DocType
+msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr "Kartu yang diisi tamu di situs web atau di kertas, atau yang dikirim aplikasi lain. Churchit menemukan atau menambahkan orang itu dan memulai tindak lanjutnya."
+
+#. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
 msgstr "Kategori Peristiwa Hidup (Kelahiran, Kematian, Baptisan, Pernikahan, dll.)"
 
@@ -6762,8 +6766,8 @@ msgid "A connected AI app can see and change everything that its user can see an
 msgstr "Aplikasi AI yang terhubung bisa melihat dan mengubah semua yang bisa dilihat dan diubah penggunanya. Aplikasi AI yang dihosting mengirim semua yang dibacanya ke perusahaan yang menjalankannya."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
-msgstr "Situs terhubung adalah aplikasi di situs web lain, seperti EvangelizeIT, yang diberi akses oleh gereja Anda. Setelah Anda menyetujuinya, aplikasi itu dapat mengirim kepada gereja Anda orang-orang yang meminta untuk dihubungi, dan setiap orang masuk sebagai Kartu Perkenalan."
+msgid "A connected site is an app on another website, such as Evangelizeit, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "Situs terhubung adalah aplikasi di situs web lain, seperti Evangelizeit, yang diberi akses oleh gereja Anda. Setelah Anda menyetujuinya, aplikasi itu dapat mengirim kepada gereja Anda orang-orang yang meminta untuk dihubungi, dan setiap orang masuk sebagai Kartu Perkenalan."
 
 #, python-brace-format
 msgid "A connected site that is {0} cannot change to {1}."
@@ -8948,8 +8952,8 @@ msgstr "Aplikasi yang terbuka untuk semua pengguna Desk"
 
 #. Description of the 'Take Connections from Apps on Other Sites' (Check) field
 #. in DocType 'Cit People Settings'
-msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
-msgstr "Aplikasi seperti EvangelizeIT di situs web lain dapat meminta untuk terhubung. Manajer Sistem, atau Pengelola Gereja yang dapat melihat semua gereja, menyetujui setiap aplikasi. Jika ini nonaktif, aplikasi tidak dapat terhubung atau mengirim jawaban, tetapi Churchit tetap menarik kembali jawaban yang ditarik oleh seorang teman."
+msgid "Apps such as Evangelizeit on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "Aplikasi seperti Evangelizeit di situs web lain dapat meminta untuk terhubung. Manajer Sistem, atau Pengelola Gereja yang dapat melihat semua gereja, menyetujui setiap aplikasi. Jika ini nonaktif, aplikasi tidak dapat terhubung atau mengirim jawaban, tetapi Churchit tetap menarik kembali jawaban yang ditarik oleh seorang teman."
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -14124,8 +14128,8 @@ msgid "Established {0}"
 msgstr "Berdiri sejak {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
-msgstr "EvangelizeIT adalah aplikasi pendamping yang membantu anggota membagikan Injil kepada teman-teman mereka. Saat terhubung ke Churchit, aplikasi ini menyerahkan setiap teman yang meminta dihubungi kepada gereja Anda sebagai Kartu Perkenalan, secara bawaan setelah anggota yang mengenalnya melakukan kontak pertama. <b>Dari Mana Anda Mengetahui Gereja Kami?</b> diawali dengan \"EvangelizeIT:\" dan menyebut halaman tempat teman itu menjawab. <b>ID Balasan</b> mengaitkan kartu dengan balasan di EvangelizeIT, sehingga satu balasan tidak pernah membuat dua kartu."
+msgid "Evangelizeit is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"Evangelizeit:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in Evangelizeit, so one reply never makes two cards."
+msgstr "Evangelizeit adalah aplikasi pendamping yang membantu anggota membagikan Injil kepada teman-teman mereka. Saat terhubung ke Churchit, aplikasi ini menyerahkan setiap teman yang meminta dihubungi kepada gereja Anda sebagai Kartu Perkenalan, secara bawaan setelah anggota yang mengenalnya melakukan kontak pertama. <b>Dari Mana Anda Mengetahui Gereja Kami?</b> diawali dengan \"Evangelizeit:\" dan menyebut halaman tempat teman itu menjawab. <b>ID Balasan</b> mengaitkan kartu dengan balasan di Evangelizeit, sehingga satu balasan tidak pernah membuat dua kartu."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -24449,7 +24453,7 @@ msgstr "Beberapa aplikasi email, seperti Apple Mail, memuat setiap email saat em
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Some of these cards have no last name. Churchit never links a card like that to someone in People. It adds a new Visitor instead, and the follow-up card asks you to get the last name."
-msgstr "Kartu dari EvangelizeIT dapat tidak memiliki nama belakang. Churchit lalu tidak pernah menautkan kartu ke seseorang di Jemaat: Churchit menambahkan Pengunjung baru, dan kartu tindak lanjut meminta Anda menanyakan nama belakangnya."
+msgstr "Kartu dari Evangelizeit dapat tidak memiliki nama belakang. Churchit lalu tidak pernah menautkan kartu ke seseorang di Jemaat: Churchit menambahkan Pengunjung baru, dan kartu tindak lanjut meminta Anda menanyakan nama belakangnya."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Some organizations have more than one congregation: a main church with branch or satellite churches, or several campuses. Churchit can keep them all in one site. Each church then has its own people, events, giving and settings, and each church's staff see only their own church's records, unless something is shared. People and families are the exception: by default every church can look them up (see One people directory)."
@@ -25653,8 +25657,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Household Primary Contact menjadi Kontak Utama keluarga. Orang yang diisi Child menjadi Anak, dan yang lain menjadi Dewasa."
 
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
-msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
-msgstr "ID balasan di aplikasi lain, seperti EvangelizeIT, yang mengirim kartu ini."
+msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
+msgstr "ID balasan di aplikasi lain, seperti Evangelizeit, yang mengirim kartu ini."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -29430,10 +29434,6 @@ msgstr "Yang Tidak Dapat Dicegah Sakelar Mana Pun"
 #. Title of a step in the Form Tour 'Event Sign-Up'
 msgid "What They Are Bringing"
 msgstr "Apa yang Mereka Bawa"
-
-#. Description of a DocType
-msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
-msgstr "Apa yang diisi tamu pada formulir Kartu Perkenalan. Churchit menemukan atau menambahkan orang itu dan memulai tindak lanjutnya."
 
 #. Description of a DocType
 msgid "What a person or a household promises to give to a Pledge Campaign. The Pledge Progress report compares it with their gifts."

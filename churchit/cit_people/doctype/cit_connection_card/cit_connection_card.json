@@ -2,7 +2,7 @@
  "actions": [],
  "autoname": "CONN-.#####",
  "creation": "2026-10-17 21:00:00.000000",
- "description": "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up.",
+ "description": "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -254,7 +254,7 @@
    "set_only_once": 1
   },
   {
-   "description": "The app that sent this card, such as EvangelizeIT.",
+   "description": "The app that sent this card, such as Evangelizeit.",
    "fieldname": "source_app",
    "fieldtype": "Data",
    "label": "From App",
@@ -262,7 +262,7 @@
    "read_only": 1
   },
   {
-   "description": "The ID of the reply in another app, such as EvangelizeIT, that sent this card.",
+   "description": "The ID of the reply in another app, such as Evangelizeit, that sent this card.",
    "fieldname": "reference",
    "fieldtype": "Data",
    "label": "Reply ID",
@@ -283,7 +283,7 @@
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-23 02:41:00.693838",
+ "modified": "2026-12-23 19:02:00.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Connection Card",

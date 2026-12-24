@@ -6273,8 +6273,8 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your
 msgstr "<span class=\"manual-callout manual-callout-note\">範例</span><br>您的教會以前使用 Planning Center。您將人員匯出為 CSV 檔案，建立一筆類型為 Planning Center 匯入的資料匯入，並上傳檔案。預覽會要求您將稱謂「Mr.」對應到先生。匯入後，Churchit 中有 350 位人員和 140 個家庭，疑似重複列出 4 對待查核。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
-msgstr "<span class=\"manual-callout manual-callout-note\">範例</span><br>您的會友用 EvangelizeIT 傳福音，它運行於 <code>evangelize.example.org</code>。教會管理員 Ruth 開啟 EvangelizeIT，連結您的教會網站。Churchit 詢問是否允許，她點選<b>允許</b>，該網站即獲核准。當會友的朋友要求探訪時，會友先做第一次聯絡，之後朋友的卡片會出現在<b>聯絡卡</b>中。"
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with Evangelizeit, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens Evangelizeit and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">範例</span><br>您的會友用 Evangelizeit 傳福音，它運行於 <code>evangelize.example.org</code>。教會管理員 Ruth 開啟 Evangelizeit，連結您的教會網站。Churchit 詢問是否允許，她點選<b>允許</b>，該網站即獲核准。當會友的朋友要求探訪時，會友先做第一次聯絡，之後朋友的卡片會出現在<b>聯絡卡</b>中。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
@@ -6684,6 +6684,10 @@ msgid "A card starts automatically when one of these happens to a person. They h
 msgstr "當下列其中一件事發生在某人身上時，會自動啟動一張卡片。一個人在同一個流程上同時只有一張未結案的卡片。"
 
 #. Description of a DocType
+msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr "訪客在網站或紙本上填寫的卡片，或由其他應用程式傳送的卡片。Churchit 會找出或新增該人員，並開始跟進。"
+
+#. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
 msgstr "人生大事的類別（出生、過世、受洗、婚禮等）"
 
@@ -6764,8 +6768,8 @@ msgid "A connected AI app can see and change everything that its user can see an
 msgstr "已連結的 AI 應用程式可以查看並變更其使用者能查看和變更的一切。託管的 AI 應用程式會將它讀取的一切傳送給營運它的公司。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
-msgstr "已連結網站是另一個網站上的應用程式（例如 EvangelizeIT），並且您的教會已允許它連入。一旦您核准它，該應用程式就可以把要求教會聯絡他們的人傳給您的教會，每一位都會以聯絡卡的形式送達。"
+msgid "A connected site is an app on another website, such as Evangelizeit, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "已連結網站是另一個網站上的應用程式（例如 Evangelizeit），並且您的教會已允許它連入。一旦您核准它，該應用程式就可以把要求教會聯絡他們的人傳給您的教會，每一位都會以聯絡卡的形式送達。"
 
 #, python-brace-format
 msgid "A connected site that is {0} cannot change to {1}."
@@ -8950,8 +8954,8 @@ msgstr "開放給每位 Desk 使用者的應用程式"
 
 #. Description of the 'Take Connections from Apps on Other Sites' (Check) field
 #. in DocType 'Cit People Settings'
-msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
-msgstr "另一個網站上的應用程式（例如 EvangelizeIT）可以申請連結。由系統管理員，或能查看所有教會的教會管理員逐一核准。關閉此項後，應用程式無法連結或傳送回覆，但當朋友撤回回覆時，Churchit 仍會撤回。"
+msgid "Apps such as Evangelizeit on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "另一個網站上的應用程式（例如 Evangelizeit）可以申請連結。由系統管理員，或能查看所有教會的教會管理員逐一核准。關閉此項後，應用程式無法連結或傳送回覆，但當朋友撤回回覆時，Churchit 仍會撤回。"
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -14126,8 +14130,8 @@ msgid "Established {0}"
 msgstr "創立於 {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
-msgstr "EvangelizeIT 是一個幫助會友向朋友傳福音的配套應用程式。連結到 Churchit 後，它會將每位要求聯絡的朋友以聯絡卡的形式交給您的教會，預設是在認識對方的會友完成第一次聯絡之後。<b>您如何得知我們？</b>以「EvangelizeIT:」開頭，並寫出朋友回覆時所在的頁面。<b>回覆編號</b>將卡片與 EvangelizeIT 中的回覆對應起來，因此一則回覆絕不會產生兩張卡片。"
+msgid "Evangelizeit is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"Evangelizeit:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in Evangelizeit, so one reply never makes two cards."
+msgstr "Evangelizeit 是一個幫助會友向朋友傳福音的配套應用程式。連結到 Churchit 後，它會將每位要求聯絡的朋友以聯絡卡的形式交給您的教會，預設是在認識對方的會友完成第一次聯絡之後。<b>您如何得知我們？</b>以「Evangelizeit:」開頭，並寫出朋友回覆時所在的頁面。<b>回覆編號</b>將卡片與 Evangelizeit 中的回覆對應起來，因此一則回覆絕不會產生兩張卡片。"
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -25655,8 +25659,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "家庭主要聯絡人會成為家庭的主要聯絡人。設為孩子的人是孩子，其他人是成人。"
 
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
-msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
-msgstr "傳送此卡片的另一個應用程式（例如 EvangelizeIT）中該回覆的編號。"
+msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
+msgstr "傳送此卡片的另一個應用程式（例如 Evangelizeit）中該回覆的編號。"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -29432,10 +29436,6 @@ msgstr "開關擋不住的事"
 #. Title of a step in the Form Tour 'Event Sign-Up'
 msgid "What They Are Bringing"
 msgstr "自備物品"
-
-#. Description of a DocType
-msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
-msgstr "訪客在聯絡卡表單填寫的內容。Churchit 會找出或新增該人員，並開始跟進。"
 
 #. Description of a DocType
 msgid "What a person or a household promises to give to a Pledge Campaign. The Pledge Progress report compares it with their gifts."

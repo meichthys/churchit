@@ -1,6 +1,7 @@
 // Adds a visual indicator to form fields that are shown on the website.
 // The indicator is a small badge appended to the field's label area, linking
-// to the page that shows it. The whole map is fetched once per session.
+// to the page that shows it. The whole map is fetched once per session, and again
+// after a save of the settings that turn pages on and off.
 
 (function () {
 	const INDICATOR_CLASS = "published-field-indicator";
@@ -29,6 +30,15 @@
 				});
 		}
 		return _published;
+	}
+
+	// Church Features turns pages on and off, and People Settings the Member Directory.
+	for (const doctype of ["Cit Features", "Cit People Settings"]) {
+		frappe.ui.form.on(doctype, {
+			after_save() {
+				_published = null;
+			},
+		});
 	}
 
 	function describe(open_to_all, members_only, link_holders) {

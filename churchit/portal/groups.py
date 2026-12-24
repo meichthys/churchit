@@ -28,8 +28,7 @@ from churchit.cit_people.group_api import get_open_join_requests, joinable_publi
 from churchit.cit_people.group_leaders import get_leaders, get_led_groups, require_leader
 from churchit.cit_people.group_meetings import get_group_meetings, get_meets, get_roster
 from churchit.cit_people.membership import living_people_filter
-from churchit.cit_website.pages import get_hidden_pages, is_page_off
-from churchit.portal.access import require_page, require_person
+from churchit.portal.access import get_switches, require_page, require_person
 from churchit.utils import LONG_DATE_FORMAT
 
 GROUP_FIELDS = ["name", "group_name", "description", "meets"]
@@ -71,8 +70,9 @@ def get_group(group: str) -> dict:
 	meetings = get_upcoming_meetings(group)
 	result["next_meeting"] = meetings[0] if meetings else None
 	result["later_meetings"] = meetings[1:]
-	result["show_files"] = not is_page_off("group-files", get_hidden_pages())
-	result["files"] = get_files_of([group]) if result["show_files"] else []
+	is_on = get_switches()
+	result["show_files"] = is_on("group-files")
+	result["files"] = get_files_of([group]) if is_on("group-files") else []
 	result["members"] = get_member_roster(group, person)
 	return result
 

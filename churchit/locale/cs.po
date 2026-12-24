@@ -6271,8 +6271,8 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your
 msgstr "<span class=\"manual-callout manual-callout-note\">Příklad</span><br>Váš sbor používal Planning Center. Exportujete lidi jako soubor CSV, vytvoříte import dat s typem Import z Planning Center a nahrajete soubor. Náhled vás požádá, abyste přiřadili Name Prefix „Mr.“ k hodnotě Pan. Po importu je v Churchit 350 lidí a 140 rodin a Možné duplikáty uvádějí 4 dvojice ke kontrole."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
-msgstr "<span class=\"manual-callout manual-callout-note\">Příklad</span><br>Vaši členové sdílejí evangelium pomocí EvangelizeIT, která běží na adrese <code>evangelize.example.org</code>. Ruth, správkyně sboru, otevře EvangelizeIT a připojí web vašeho sboru. Churchit se zeptá, zda to povolit, ona klikne na <b>Povolit</b> a web je schválen. Když přítel některého člena požádá o návštěvu, člen naváže první kontakt a přítelova karta se pak objeví v <b>Kontaktní karty</b>."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with Evangelizeit, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens Evangelizeit and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">Příklad</span><br>Vaši členové sdílejí evangelium pomocí Evangelizeit, která běží na adrese <code>evangelize.example.org</code>. Ruth, správkyně sboru, otevře Evangelizeit a připojí web vašeho sboru. Churchit se zeptá, zda to povolit, ona klikne na <b>Povolit</b> a web je schválen. Když přítel některého člena požádá o návštěvu, člen naváže první kontakt a přítelova karta se pak objeví v <b>Kontaktní karty</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
@@ -6682,6 +6682,10 @@ msgid "A card starts automatically when one of these happens to a person. They h
 msgstr "Karta se spustí sama, když se osobě stane jedna z těchto věcí. Osoba má v jednom postupu najednou jednu otevřenou kartu."
 
 #. Description of a DocType
+msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr "Karta, kterou host vyplnil na webu nebo na papíře, nebo kterou poslala jiná aplikace. Churchit najde nebo přidá osobu a zahájí její následný kontakt."
+
+#. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
 msgstr "Kategorie Životního milníku (narození, úmrtí, křest, svatba atd.)"
 
@@ -6762,8 +6766,8 @@ msgid "A connected AI app can see and change everything that its user can see an
 msgstr "Připojená AI aplikace může vidět a měnit všechno, co může vidět a měnit její uživatel. Hostovaná AI aplikace posílá všechno, co přečte, společnosti, která ji provozuje."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
-msgstr "Připojený web je aplikace na jiném webu, například EvangelizeIT, kterou váš sbor pustil dovnitř. Jakmile ji schválíte, může aplikace posílat vašemu sboru lidi, kteří požádali, abyste se jim ozvali, a každý dorazí jako Kontaktní karta."
+msgid "A connected site is an app on another website, such as Evangelizeit, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "Připojený web je aplikace na jiném webu, například Evangelizeit, kterou váš sbor pustil dovnitř. Jakmile ji schválíte, může aplikace posílat vašemu sboru lidi, kteří požádali, abyste se jim ozvali, a každý dorazí jako Kontaktní karta."
 
 #, python-brace-format
 msgid "A connected site that is {0} cannot change to {1}."
@@ -8948,8 +8952,8 @@ msgstr "Aplikace otevřené každému uživateli pracovní plochy"
 
 #. Description of the 'Take Connections from Apps on Other Sites' (Check) field
 #. in DocType 'Cit People Settings'
-msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
-msgstr "Aplikace jako EvangelizeIT na jiném webu mohou požádat o připojení. Každou schvaluje systémový správce nebo správce sboru, který vidí všechny sbory. Když je tato volba vypnutá, aplikace se nemohou připojit ani posílat odpovědi, ale Churchit stále bere zpět odpověď, kterou přítel odvolá."
+msgid "Apps such as Evangelizeit on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "Aplikace jako Evangelizeit na jiném webu mohou požádat o připojení. Každou schvaluje systémový správce nebo správce sboru, který vidí všechny sbory. Když je tato volba vypnutá, aplikace se nemohou připojit ani posílat odpovědi, ale Churchit stále bere zpět odpověď, kterou přítel odvolá."
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -14124,8 +14128,8 @@ msgid "Established {0}"
 msgstr "Založeno {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
-msgstr "EvangelizeIT je doprovodná aplikace, která pomáhá členům sdílet evangelium s přáteli. Když je připojena k Churchit, předává každého přítele, který požádá o kontakt, vašemu sboru jako Kontaktní kartu, ve výchozím nastavení až poté, co člen, který ho zná, navázal první kontakt. <b>Jak jste se o nás dozvěděli?</b> začíná textem „EvangelizeIT:“ a uvádí stránku, na které přítel odpověděl. <b>ID odpovědi</b> spojuje kartu s odpovědí v EvangelizeIT, takže z jedné odpovědi nikdy nevzniknou dvě karty."
+msgid "Evangelizeit is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"Evangelizeit:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in Evangelizeit, so one reply never makes two cards."
+msgstr "Evangelizeit je doprovodná aplikace, která pomáhá členům sdílet evangelium s přáteli. Když je připojena k Churchit, předává každého přítele, který požádá o kontakt, vašemu sboru jako Kontaktní kartu, ve výchozím nastavení až poté, co člen, který ho zná, navázal první kontakt. <b>Jak jste se o nás dozvěděli?</b> začíná textem „Evangelizeit:“ a uvádí stránku, na které přítel odpověděl. <b>ID odpovědi</b> spojuje kartu s odpovědí v Evangelizeit, takže z jedné odpovědi nikdy nevzniknou dvě karty."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -25653,8 +25657,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Hlavní kontakt domácnosti se stane Hlavním kontaktem rodiny. Osoba s nastaveným Dítě je Dítě a ostatní jsou Dospělí."
 
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
-msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
-msgstr "ID odpovědi v jiné aplikaci, například EvangelizeIT, která tuto kartu poslala."
+msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
+msgstr "ID odpovědi v jiné aplikaci, například Evangelizeit, která tuto kartu poslala."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -29430,10 +29434,6 @@ msgstr "Co žádný vypínač nezastaví"
 #. Title of a step in the Form Tour 'Event Sign-Up'
 msgid "What They Are Bringing"
 msgstr "Co přinesou"
-
-#. Description of a DocType
-msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
-msgstr "Co host vyplnil ve formuláři Kontaktní karty. Churchit najde nebo přidá osobu a zahájí její následný kontakt."
 
 #. Description of a DocType
 msgid "What a person or a household promises to give to a Pledge Campaign. The Pledge Progress report compares it with their gifts."

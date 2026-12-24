@@ -6271,8 +6271,8 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your
 msgstr "<span class=\"manual-callout manual-callout-note\">Esimerkki</span><br>Seurakuntasi käytti Planning Centeriä. Viet henkilöt CSV-tiedostona, teet Tietojen tuonnin tyypillä Planning Center -tuonti ja lataat tiedoston. Esikatselu pyytää kohdistamaan nimen etuliitteen ”Mr.” arvoon Herra. Tuonnin jälkeen Churchitissä on 350 henkilöä ja 140 perhettä, ja Mahdolliset kaksoiskappaleet listaa 4 tarkistettavaa paria."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
-msgstr "<span class=\"manual-callout manual-callout-note\">Esimerkki</span><br>Jäsenenne jakavat evankeliumia EvangelizeIT-sovelluksella, joka toimii osoitteessa <code>evangelize.example.org</code>. Ruth, joka on Seurakunnan ylläpitäjä, avaa EvangelizeIT-sovelluksen ja yhdistää seurakuntanne verkkosivuston. Churchit kysyy, sallitaanko se, hän napsauttaa <b>Sallia</b>, ja sivusto on hyväksytty. Kun jäsenen ystävä pyytää vierailua, jäsen ottaa ensimmäisen yhteyden, ja ystävän kortti näkyy sitten kohdassa <b>Yhteydenottokortit</b>."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with Evangelizeit, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens Evangelizeit and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">Esimerkki</span><br>Jäsenenne jakavat evankeliumia Evangelizeit-sovelluksella, joka toimii osoitteessa <code>evangelize.example.org</code>. Ruth, joka on Seurakunnan ylläpitäjä, avaa Evangelizeit-sovelluksen ja yhdistää seurakuntanne verkkosivuston. Churchit kysyy, sallitaanko se, hän napsauttaa <b>Sallia</b>, ja sivusto on hyväksytty. Kun jäsenen ystävä pyytää vierailua, jäsen ottaa ensimmäisen yhteyden, ja ystävän kortti näkyy sitten kohdassa <b>Yhteydenottokortit</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
@@ -6682,6 +6682,10 @@ msgid "A card starts automatically when one of these happens to a person. They h
 msgstr "Kortti käynnistyy itsestään, kun jokin näistä tapahtuu henkilölle. Henkilöllä on yksi avoin kortti prosessissa kerrallaan."
 
 #. Description of a DocType
+msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr "Kortti, jonka vieras täytti verkkosivustolla tai paperilla tai jonka toinen sovellus lähetti. Churchit etsii tai lisää henkilön ja aloittaa hänen seurantansa."
+
+#. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
 msgstr "Elämäntapahtuman luokka (syntymä, kuolema, kaste, häät jne.)"
 
@@ -6762,8 +6766,8 @@ msgid "A connected AI app can see and change everything that its user can see an
 msgstr "Yhdistetty tekoälysovellus voi nähdä ja muuttaa kaiken, minkä sen käyttäjä voi nähdä ja muuttaa. Isännöity tekoälysovellus lähettää kaiken lukemansa sen ylläpitäjäyritykselle."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
-msgstr "Yhdistetty sivusto on toisella sivustolla oleva sovellus, esimerkiksi EvangelizeIT, jonka seurakuntasi on päästänyt sisään. Kun hyväksyt sen, sovellus voi lähettää seurakunnallesi henkilöt, jotka ovat pyytäneet teiltä yhteydenottoa, ja jokainen saapuu Yhteydenottokorttina."
+msgid "A connected site is an app on another website, such as Evangelizeit, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "Yhdistetty sivusto on toisella sivustolla oleva sovellus, esimerkiksi Evangelizeit, jonka seurakuntasi on päästänyt sisään. Kun hyväksyt sen, sovellus voi lähettää seurakunnallesi henkilöt, jotka ovat pyytäneet teiltä yhteydenottoa, ja jokainen saapuu Yhteydenottokorttina."
 
 #, python-brace-format
 msgid "A connected site that is {0} cannot change to {1}."
@@ -8948,8 +8952,8 @@ msgstr "Kaikille työpöydän käyttäjille avoimet sovellukset"
 
 #. Description of the 'Take Connections from Apps on Other Sites' (Check) field
 #. in DocType 'Cit People Settings'
-msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
-msgstr "Toisella sivustolla olevat sovellukset, kuten EvangelizeIT, voivat pyytää yhdistämistä. Järjestelmän ylläpitäjä tai Seurakunnan ylläpitäjä, joka näkee kaikki seurakunnat, hyväksyy jokaisen erikseen. Kun tämä on pois käytöstä, sovellukset eivät voi yhdistää eivätkä lähettää vastauksia, mutta Churchit ottaa silti takaisin vastauksen, jonka ystävä peruu."
+msgid "Apps such as Evangelizeit on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "Toisella sivustolla olevat sovellukset, kuten Evangelizeit, voivat pyytää yhdistämistä. Järjestelmän ylläpitäjä tai Seurakunnan ylläpitäjä, joka näkee kaikki seurakunnat, hyväksyy jokaisen erikseen. Kun tämä on pois käytöstä, sovellukset eivät voi yhdistää eivätkä lähettää vastauksia, mutta Churchit ottaa silti takaisin vastauksen, jonka ystävä peruu."
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -14124,8 +14128,8 @@ msgid "Established {0}"
 msgstr "Perustettu {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
-msgstr "EvangelizeIT on rinnakkaissovellus, joka auttaa jäseniä jakamaan evankeliumia ystävilleen. Kun se on yhdistetty Churchitiin, se välittää jokaisen yhteydenottoa pyytävän ystävän seurakunnallesi Yhteydenottokorttina, oletuksena sen jälkeen, kun ystävän tunteva jäsen on ottanut ensimmäisen yhteyden. <b>Mistä kuulit meistä?</b> alkaa sanalla \"EvangelizeIT:\" ja nimeää sivun, jolla ystävä vastasi. <b>Vastauksen tunnus</b> liittää kortin EvangelizeIT-sovelluksen vastaukseen, joten yhdestä vastauksesta ei koskaan tule kahta korttia."
+msgid "Evangelizeit is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"Evangelizeit:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in Evangelizeit, so one reply never makes two cards."
+msgstr "Evangelizeit on rinnakkaissovellus, joka auttaa jäseniä jakamaan evankeliumia ystävilleen. Kun se on yhdistetty Churchitiin, se välittää jokaisen yhteydenottoa pyytävän ystävän seurakunnallesi Yhteydenottokorttina, oletuksena sen jälkeen, kun ystävän tunteva jäsen on ottanut ensimmäisen yhteyden. <b>Mistä kuulit meistä?</b> alkaa sanalla \"Evangelizeit:\" ja nimeää sivun, jolla ystävä vastasi. <b>Vastauksen tunnus</b> liittää kortin Evangelizeit-sovelluksen vastaukseen, joten yhdestä vastauksesta ei koskaan tule kahta korttia."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -25653,8 +25657,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Kotitalouden Ensisijaisesta yhteyshenkilöstä tulee perheen Ensisijainen yhteyshenkilö. Henkilö, jolle Lapsi on asetettu, on Lapsi, ja muut ovat Aikuisia."
 
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
-msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
-msgstr "Vastauksen tunnus toisessa sovelluksessa, esimerkiksi EvangelizeIT, joka lähetti tämän kortin."
+msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
+msgstr "Vastauksen tunnus toisessa sovelluksessa, esimerkiksi Evangelizeit, joka lähetti tämän kortin."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -29430,10 +29434,6 @@ msgstr "Mitä mikään kytkin ei estä"
 #. Title of a step in the Form Tour 'Event Sign-Up'
 msgid "What They Are Bringing"
 msgstr "Mitä hän tuo"
-
-#. Description of a DocType
-msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
-msgstr "Mitä vieras täytti Yhteydenottokortti-lomakkeelle. Churchit etsii tai lisää henkilön ja aloittaa hänen seurantansa."
 
 #. Description of a DocType
 msgid "What a person or a household promises to give to a Pledge Campaign. The Pledge Progress report compares it with their gifts."

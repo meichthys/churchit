@@ -6271,8 +6271,8 @@ msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your
 msgstr "<span class=\"manual-callout manual-callout-note\">Eksempel</span><br>Din kirke brugte Planning Center. Du eksporterer personerne som en CSV-fil, opretter en Dataimport med typen Planning Center-import og uploader filen. Forhåndsvisningen beder dig knytte præfikset \"Mr.\" til hr. Efter importen er 350 personer og 140 familier i Churchit, og Mulige dubletter viser 4 par, der skal tjekkes."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with EvangelizeIT, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens EvangelizeIT and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
-msgstr "<span class=\"manual-callout manual-callout-note\">Eksempel</span><br>Dine medlemmer deler evangeliet med EvangelizeIT, som kører på <code>evangelize.example.org</code>. Ruth, der er kirkeadministrator, åbner EvangelizeIT og forbinder jeres kirkes websted. Churchit spørger, om det skal tillades, hun klikker på <b>Tillad</b>, og webstedet er godkendt. Når et medlems ven beder om et besøg, tager medlemmet den første kontakt, og vennens kort vises derefter i <b>Kontaktkort</b>."
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Your members share the gospel with Evangelizeit, which runs at <code>evangelize.example.org</code>. Ruth, a Church Manager, opens Evangelizeit and connects your church website. Churchit asks whether to allow it, she clicks <b>Allow</b>, and the site is approved. When a member's friend asks for a visit, the member makes the first contact, and the friend's card then appears in <b>Connection Cards</b>."
+msgstr "<span class=\"manual-callout manual-callout-note\">Eksempel</span><br>Dine medlemmer deler evangeliet med Evangelizeit, som kører på <code>evangelize.example.org</code>. Ruth, der er kirkeadministrator, åbner Evangelizeit og forbinder jeres kirkes websted. Churchit spørger, om det skal tillades, hun klikker på <b>Tillad</b>, og webstedet er godkendt. Når et medlems ven beder om et besøg, tager medlemmet den første kontakt, og vennens kort vises derefter i <b>Kontaktkort</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-tip\">Find a gift from its payment</span><br>To find a gift from its payment record, type the reference in the <b>Transaction Reference</b> filter of the Online Donations list."
@@ -6682,6 +6682,10 @@ msgid "A card starts automatically when one of these happens to a person. They h
 msgstr "Et kort starter af sig selv, når en af disse ting sker for en person. En person har ét åbent kort i en proces ad gangen."
 
 #. Description of a DocType
+msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
+msgstr "Et kort, som en gæst udfyldte på webstedet eller på papir, eller som en anden app sendte. Churchit finder eller tilføjer personen og starter deres opfølgning."
+
+#. Description of a DocType
 msgid "A category for Life Event (Birth, Death, Baptism, Wedding, etc.)"
 msgstr "En kategori for livshændelser (fødsel, dødsfald, dåb, bryllup osv.)"
 
@@ -6762,8 +6766,8 @@ msgid "A connected AI app can see and change everything that its user can see an
 msgstr "En forbundet AI-app kan se og ændre alt, hvad dens bruger kan se og ændre. En hostet AI-app sender alt, hvad den læser, til det selskab, der driver den."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "A connected site is an app on another website, such as EvangelizeIT, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
-msgstr "Et forbundet websted er en app på et andet websted, f.eks. EvangelizeIT, som jeres kirke har lukket ind. Når du har godkendt den, kan appen sende jeres kirke de personer, der har bedt om at høre fra jer, og hver enkelt kommer ind som et Kontaktkort."
+msgid "A connected site is an app on another website, such as Evangelizeit, that your church has let in. Once you approve it, the app can send your church the people who asked to hear from you, and each one arrives as a Connection Card."
+msgstr "Et forbundet websted er en app på et andet websted, f.eks. Evangelizeit, som jeres kirke har lukket ind. Når du har godkendt den, kan appen sende jeres kirke de personer, der har bedt om at høre fra jer, og hver enkelt kommer ind som et Kontaktkort."
 
 #, python-brace-format
 msgid "A connected site that is {0} cannot change to {1}."
@@ -8948,8 +8952,8 @@ msgstr "Apps åbne for alle brugere af skrivebordet"
 
 #. Description of the 'Take Connections from Apps on Other Sites' (Check) field
 #. in DocType 'Cit People Settings'
-msgid "Apps such as EvangelizeIT on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
-msgstr "Apps som EvangelizeIT på et andet websted kan bede om at oprette forbindelse. En systemadministrator eller en kirkeadministrator, der kan se alle kirker, godkender hver enkelt. Når dette er slået fra, kan apps ikke oprette forbindelse eller sende svar, men Churchit tager stadig et svar tilbage, som en ven trækker tilbage."
+msgid "Apps such as Evangelizeit on another website can ask to connect. A System Manager, or a Church Manager who can see every church, approves each one. When this is off, apps cannot connect or send replies, but Churchit still takes back a reply that a friend withdraws."
+msgstr "Apps som Evangelizeit på et andet websted kan bede om at oprette forbindelse. En systemadministrator eller en kirkeadministrator, der kan se alle kirker, godkender hver enkelt. Når dette er slået fra, kan apps ikke oprette forbindelse eller sende svar, men Churchit tager stadig et svar tilbage, som en ven trækker tilbage."
 
 #, python-brace-format
 msgid "Apps that registered before this update may be open to every desk user. Check the AI Access panel in {0} before you open MCP."
@@ -14124,8 +14128,8 @@ msgid "Established {0}"
 msgstr "Grundlagt {0}"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "EvangelizeIT is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"EvangelizeIT:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in EvangelizeIT, so one reply never makes two cards."
-msgstr "EvangelizeIT er en ledsagerapp, der hjælper medlemmer med at dele evangeliet med deres venner. Når den er forbundet til Churchit, giver den hver ven, der beder om kontakt, videre til jeres kirke som et Kontaktkort, som standard efter at det medlem, der kender vennen, har taget den første kontakt. <b>Hvordan hørte du om os?</b> begynder med \"EvangelizeIT:\" og nævner den side, vennen svarede på. <b>Svar-ID</b> knytter kortet til svaret i EvangelizeIT, så et svar aldrig giver to kort."
+msgid "Evangelizeit is a companion app that helps members share the gospel with their friends. When it's connected to Churchit, it hands each friend who asks for contact to your church as a Connection Card, by default after the member who knows them has made the first contact. <b>How Did You Hear About Us?</b> starts with \"Evangelizeit:\" and names the page the friend answered on. <b>Reply ID</b> ties the card to the reply in Evangelizeit, so one reply never makes two cards."
+msgstr "Evangelizeit er en ledsagerapp, der hjælper medlemmer med at dele evangeliet med deres venner. Når den er forbundet til Churchit, giver den hver ven, der beder om kontakt, videre til jeres kirke som et Kontaktkort, som standard efter at det medlem, der kender vennen, har taget den første kontakt. <b>Hvordan hørte du om os?</b> begynder med \"Evangelizeit:\" og nævner den side, vennen svarede på. <b>Svar-ID</b> knytter kortet til svaret i Evangelizeit, så et svar aldrig giver to kort."
 
 #. Label of the event (Link) field in DocType 'Cit Bulletin'
 #. Label of the event (Link) field in DocType 'Cit Collection'
@@ -25653,8 +25657,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Husstandens primære kontakt bliver familiens Primære kontakt. En person med Barn angivet er et Barn, og de andre er Voksne."
 
 #. Description of the 'Reply ID' (Data) field in DocType 'Cit Connection Card'
-msgid "The ID of the reply in another app, such as EvangelizeIT, that sent this card."
-msgstr "ID'et på svaret i en anden app, f.eks. EvangelizeIT, der sendte dette kort."
+msgid "The ID of the reply in another app, such as Evangelizeit, that sent this card."
+msgstr "ID'et på svaret i en anden app, f.eks. Evangelizeit, der sendte dette kort."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -29430,10 +29434,6 @@ msgstr "Det ingen kontakt stopper"
 #. Title of a step in the Form Tour 'Event Sign-Up'
 msgid "What They Are Bringing"
 msgstr "Hvad personen medbringer"
-
-#. Description of a DocType
-msgid "What a guest filled in on the Connection Card form. Churchit finds or adds the person and starts their follow-up."
-msgstr "Det, en gæst udfyldte på formularen til kontaktkort. Churchit finder eller tilføjer personen og starter deres opfølgning."
 
 #. Description of a DocType
 msgid "What a person or a household promises to give to a Pledge Campaign. The Pledge Progress report compares it with their gifts."

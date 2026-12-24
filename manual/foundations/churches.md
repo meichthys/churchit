@@ -28,7 +28,7 @@ Where these details show:
 
 - **Giving statements**: the Legal Name, the Tax ID and the address.
 
-- **Other apps**: an app such as EvangelizeIT shows guests the name, phone and email of a church only when **Publish** is ticked on it.
+- **Other apps**: an app such as Evangelizeit shows guests the name, phone and email of a church only when **Publish** is ticked on it.
 
 If a branch church leaves **Legal Name**, **Tax ID**, **Default Bible Translation** or **Website** blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own.
 

@@ -19,13 +19,8 @@ from churchit.cit_ministries.member_attendance import get_upcoming_sign_ups
 from churchit.cit_ministries.member_ministry_team import get_own_assignments
 from churchit.cit_ministries.pre_check_in import get_events
 from churchit.cit_prayers.prayer_access import get_community_filters, get_open_request_filters
-from churchit.cit_website.pages import (
-	can_open_members_only_pages,
-	get_hidden_pages,
-	get_members_only_pages,
-	is_page_off,
-)
-from churchit.portal.access import require_page, require_person
+from churchit.cit_website.pages import can_open_members_only_pages, get_members_only_pages
+from churchit.portal.access import get_switches, require_person
 from churchit.portal.groups import get_portal_groups
 from churchit.portal.household import get_check_in_people, get_member_rows
 from churchit.utils import LONG_DATE_FORMAT
@@ -50,7 +45,7 @@ def get_home() -> dict:
 
 	return {
 		"person": person,
-		"check_in": get_check_in(person),
+		"check_in": get_check_in(person) if is_on("household") else None,
 		"needs_answer": get_requests_to_answer(person) if is_on("ministry-team") else [],
 		"week": group_by_day(this_week),
 		"ahead": [format_entry(entry) for entry in later],
@@ -59,12 +54,6 @@ def get_home() -> dict:
 		"members_only_pages": get_members_pages(),
 		"prayer_requests": get_prayer_requests() if is_on("community-prayer-requests") else [],
 	}
-
-
-def get_switches() -> Callable[[str], bool]:
-	"""A function that tells whether a page is on for the member, from one read of the hidden pages."""
-	hidden = get_hidden_pages()
-	return lambda page: not is_page_off(page, hidden)
 
 
 def get_entries(person: str, is_on: Callable[[str], bool]) -> list[dict]:
@@ -181,11 +170,6 @@ def get_requests_to_answer(person: str) -> list[dict]:
 
 def get_check_in(person: str) -> dict | None:
 	"""Who the member may check in now, while an Event is open for it. None when none is open."""
-	try:
-		require_page("household")
-	except frappe.PermissionError:
-		return None
-
 	events = get_events()
 	if not events:
 		return None

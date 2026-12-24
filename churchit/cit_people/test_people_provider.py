@@ -55,7 +55,7 @@ def make_contact(**values) -> dict:
 	"""A contact as another app hands it over: a friend who agreed on the page, with no church news."""
 	return {
 		"reference": str(uuid.uuid4()),
-		"source_app": "EvangelizeIT",
+		"source_app": "Evangelizeit",
 		"first_name": "_Test Friend",
 		"last_name": None,
 		"email": None,
@@ -63,7 +63,7 @@ def make_contact(**values) -> dict:
 		"address": None,
 		"message": None,
 		"wants": ["pray"],
-		"how_heard": "EvangelizeIT: The Romans Road",
+		"how_heard": "Evangelizeit: The Romans Road",
 		"church": None,
 		"language": "en",
 		"church_news": False,
@@ -161,7 +161,7 @@ class TestReceiveContact(PeopleProviderTestCase):
 		self.assertEqual(card.first_name, "_Test Friend")
 		self.assertEqual(card.last_name, "Rivers")
 		self.assertEqual(card.email, "_test_provider_fields@example.com")
-		self.assertEqual(card.how_heard, "EvangelizeIT: The Romans Road")
+		self.assertEqual(card.how_heard, "Evangelizeit: The Romans Road")
 		self.assertTrue(card.message.startswith("_Test Please call after six."))
 		self.assertEqual(card.consent_method, "Web Form")
 		self.assertEqual(card.consent_wording, "_Test consent text, version 1")
@@ -175,7 +175,7 @@ class TestReceiveContact(PeopleProviderTestCase):
 			(None, None),
 		):
 			card = self.receive(language=code)
-			self.assertEqual((card.source_app, card.answer_language), ("EvangelizeIT", language))
+			self.assertEqual((card.source_app, card.answer_language), ("Evangelizeit", language))
 
 	def test_a_reply_kind_named_like_an_interest_becomes_that_interest(self):
 		ensure("Cit Connection Card Interest", {"interest": "Please pray for me"})

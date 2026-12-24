@@ -12,11 +12,13 @@ import frappe
 
 from churchit.cit_people.member_access import PERSONAL_DETAILS_EDITABLE, PERSONAL_DETAILS_READ_ONLY
 from churchit.cit_website.pages import (
+	SHIPPED_PAGES,
 	get_switched_off_pages,
 	is_page_off,
 	is_public_website_on,
 	sends_guests_to_login,
 )
+from churchit.cit_website.portal_page_code import get_page_code
 
 # Code that reads records on every page (navbar brand, footer, PWA manifest).
 # No route owns it, so it is scanned as one "every page" source.
@@ -29,54 +31,39 @@ LINK_HOLDERS = "link holders"
 
 SITE_WIDE_SOURCE = {"title": "Every page (navbar, footer, app name)", "route": "", "access": PUBLIC}
 
+
+def get_portal_source(page: str) -> dict:
+	"""The source of a *page* of the member app, named as Church Features names its switch. Home is ""."""
+	label = SHIPPED_PAGES[page][0] if page in SHIPPED_PAGES else frappe.unscrub(page) or "Home"
+	return {"title": f"Member Portal: {label}", "route": f"portal/{page}".rstrip("/"), "access": MEMBERS}
+
+
 # Pages that show an Event's schedule, where a row shows the title of the record it links to: the
-# digital bulletin and the member app's Serving page.
+# digital bulletin and the member app's Ministry Team page.
 SCHEDULE_SOURCES = (
 	{"title": "Bulletins", "route": "bulletins", "access": MEMBERS},
-	{"title": "Member Portal: Serving", "route": "portal/ministry-team", "access": MEMBERS},
+	get_portal_source("ministry-team"),
 )
 
 # The member app's My Details page: portal.account reads the Person fields of PERSONAL_DETAILS_EDITABLE
 # and PERSONAL_DETAILS_READ_ONLY by names held in a variable, which the scan cannot see.
-PERSONAL_DETAILS_SOURCE = {
-	"title": "Member Portal: Account",
-	"route": "portal/personal-details",
-	"access": MEMBERS,
-}
+PERSONAL_DETAILS_SOURCE = get_portal_source("personal-details")
+
+# The member app's Preferences page: it shows the address and the number that the church writes to, which
+# cit_communications.preferences reads through helpers of contacts.py that the scan cannot follow.
+PREFERENCES_SOURCE = get_portal_source("preferences")
 
 # The member app's My Household page: portal.household reads the roster from the Family document, and the
 # scan does not know which doctype the rows of a table hold.
-HOUSEHOLD_SOURCE = {
-	"title": "Member Portal: Household",
-	"route": "portal/household",
-	"access": MEMBERS,
-}
+HOUSEHOLD_SOURCE = get_portal_source("household")
 
 # The member app's Memorize page: portal.faith.get_practice sends word_mistakes through
 # Bible Memory Item.load_word_mistakes, which the scan cannot follow.
-MEMORIZE_SOURCE = {
-	"title": "Member Portal: Memorize",
-	"route": "portal/memorize",
-	"access": MEMBERS,
-}
+MEMORIZE_SOURCE = get_portal_source("memorize")
 
 # The Connection Card form asks "Under 18?": its Python puts the Adult Age in the label, and the scan
 # reads only the fields of a Web Form.
 CONNECTION_CARD_SOURCE = {"title": "Connection Card", "route": "connection-card", "access": PUBLIC}
-
-# The member app's endpoints (churchit/portal), each module by the app page it serves at /portal/<route>.
-# A module not listed is badged at /portal itself.
-PORTAL_MODULE_PAGES = {
-	"household": "household",
-	"account": "personal-details",
-	"events": "event-sign-up",
-	"serving": "ministry-team",
-	"groups": "groups",
-	"directory": "directory",
-	"care": "community-prayer-requests",
-	"faith": "memorize",
-	"giving": "pledge",
-}
 
 # A page that sends every guest to the login screen is the portal, not the public site.
 # A redirect gated on anything else (giving allows anonymous gifts) still serves guests.
@@ -118,7 +105,8 @@ def published_field_map(use_cache=False):
 
 	Each source is a ``{"title", "route", "access"}`` dict naming the page, form
 	or API that shows the field, so the desk badge can say where it appears and
-	whether anyone sees it or only a signed-in member. With *use_cache* the scan
+	whether anyone sees it or only a signed-in member. A source of the member app
+	also holds ``needs`` (see `portal_api_sources`). With *use_cache* the scan
 	is read from the cache, which `clear_published_field_cache` empties.
 	"""
 	published = defaultdict(lambda: defaultdict(list))
@@ -130,14 +118,18 @@ def published_field_map(use_cache=False):
 def get_reachable_field_map() -> dict:
 	"""`published_field_map` as visitors reach it now, for the desk badge.
 
-	A page that is off shows no field. While the public website is off, a page that sends guests to the
-	login page shows its fields only to signed-in members.
+	A page that is off shows no field, nor does a part of a page that needs another page that is off.
+	While the public website is off, a page that sends guests to the login page shows its fields only to
+	signed-in members.
 	"""
 	published = published_field_map(use_cache=True)
 	routes = {
 		source["route"] for fields in published.values() for sources in fields.values() for source in sources
 	}
 	off_pages = get_switched_off_pages()
+	# The Member Directory has a second switch, in People Settings.
+	if not frappe.db.get_single_value("Cit People Settings", "member_directory"):
+		off_pages.add("directory")
 	off_routes = {
 		route for route in routes if any(is_page_off(page, off_pages) for page in page_routes(route))
 	}
@@ -150,13 +142,16 @@ def get_reachable_field_map() -> dict:
 	reachable = {}
 	for doctype, fields in published.items():
 		for fieldname, sources in fields.items():
-			shown = [
-				{**source, "access": MEMBERS}
-				if source["access"] == PUBLIC and source["route"] in closed_routes
-				else source
-				for source in sources
-				if source["route"] not in off_routes
-			]
+			shown = []
+			for source in sources:
+				route, access = source["route"], source["access"]
+				if route in off_routes or off_pages.intersection(source.get("needs", ())):
+					continue
+				if access == PUBLIC and route in closed_routes:
+					access = MEMBERS
+				reached = {"title": source["title"], "route": route, "access": access}
+				if reached not in shown:
+					shown.append(reached)
 			if shown:
 				reachable.setdefault(doctype, {})[fieldname] = shown
 	return reachable
@@ -166,9 +161,10 @@ def page_routes(route: str) -> set[str]:
 	"""The routes a scanned source may be served at.
 
 	The scan names a www/ page after its python file with dashes, so it calls /sermon_presentation
-	sermon-presentation and /podcast.xml podcast.
+	sermon-presentation and /podcast.xml podcast. A page of the member app, at /portal/<page>, follows
+	the switch of <page>.
 	"""
-	return {route, route.replace("-", "_"), f"{route}.xml"} - {"", ".xml"}
+	return {route, route.replace("-", "_"), f"{route}.xml", route.removeprefix("portal/")} - {"", ".xml"}
 
 
 def published_entries(use_cache=False):
@@ -200,6 +196,8 @@ def scanned_entries():
 	yield from web_form_entries()
 	for fieldname in (*PERSONAL_DETAILS_EDITABLE, *PERSONAL_DETAILS_READ_ONLY):
 		yield PERSONAL_DETAILS_SOURCE, "Cit Person", fieldname
+	for fieldname in ("emails", "phones"):
+		yield PREFERENCES_SOURCE, "Cit Person", fieldname
 	for fieldname in ("member", "household_role"):
 		yield HOUSEHOLD_SOURCE, "Cit Family Members", fieldname
 	yield MEMORIZE_SOURCE, "Cit Bible Memory Item", "word_mistakes"
@@ -326,21 +324,15 @@ def guest_api_sources():
 
 
 def portal_api_sources():
-	"""Each module of the member app's API (churchit/portal): what the app shows to signed-in members.
+	"""Each page of the member app, from the endpoints in churchit/portal, which take no guest.
 
-	The app reads records only through these endpoints, so they stand for its pages. They take no guest.
+	`needs` holds the other pages that must be on too, for a part that a page shows only then.
 	"""
 	portal_dir = Path(frappe.get_app_path("churchit")) / "portal"
 	for entry in sorted(portal_dir.glob("*.py")):
-		if entry.name.startswith(("test_", "__")):
-			continue
-		page = PORTAL_MODULE_PAGES.get(entry.stem)
-		source = {
-			"title": f"Member Portal: {frappe.unscrub(entry.stem)}",
-			"route": f"portal/{page}" if page else "portal",
-			"access": MEMBERS,
-		}
-		yield source, entry.read_text()
+		if not entry.name.startswith(("test_", "__")):
+			for (page, needs), code in get_page_code(entry.stem).items():
+				yield {**get_portal_source(page), "needs": sorted(needs)}, code
 
 
 def web_form_entries():
