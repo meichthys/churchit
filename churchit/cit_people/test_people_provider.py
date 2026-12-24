@@ -491,6 +491,19 @@ class TestWithdrawContact(PeopleProviderTestCase):
 		self.assertTrue(allowed(person.name, EMAIL, CHURCH_NEWS))
 		self.assertFalse(allowed(person.name, SMS, CHURCH_NEWS))
 
+	def test_withdrawing_keeps_the_church_news_that_the_person_said_yes_to_again(self):
+		"""The later yes is not from the card, whether it names Church News or no purpose."""
+		phones = {CHURCH_NEWS: "+1 555 010 4494", None: "+1 555 010 4495"}
+		for purpose, phone in phones.items():
+			email = f"_test_provider_again_{phone[-1]}@example.com"
+			card = self.process(self.receive(email=email, phone=phone, church_news=True))
+			record([card.person], EMAIL, GIVEN, purpose)
+
+			self.withdraw(card.reference)
+
+			self.assertTrue(allowed(card.person, EMAIL, CHURCH_NEWS), purpose)
+			self.assertFalse(allowed(card.person, SMS, CHURCH_NEWS), purpose)
+
 	def test_withdrawing_at_once_stops_a_church_news_that_another_clock_dated_ahead(self):
 		consented_at = str(add_to_date(now_datetime(), minutes=4))
 		email = "_test_provider_ahead@example.com"
