@@ -492,10 +492,12 @@ def get_contact_statuses() -> dict:
 	"""The statuses of up to 100 contacts that the signed app sent, by their reference. Reads only.
 
 	Returns {"statuses": {reference: "waiting", "done", "gone" or "unknown"}}. It leaves out a card that another
-	app sent.
+	app sent, which tells the app that there is one. So a site that was never approved gets no answer.
 	"""
 	site, body = get_signed_site()
 	references = get_texts(body, "references", people_provider.is_reference)
+	if not site.approved_on:
+		refuse_status(site.status)
 	# church-scope: which app sent these cards, whatever church each one is in
 	cards = frappe.get_all(
 		CARD, filters={"reference": ("in", references)}, fields=["reference", "connected_site"]

@@ -1315,9 +1315,12 @@ class TestStatusesAndWithdrawal(ConnectedSitesTestCase):
 		"""Any guest can register a site and sign calls with its key."""
 		stranger = self.register()
 		for reference in (self.reference, self.local_reference, new_reference()):
-			body = {"reference": reference}
-			response = self.call(stranger.site, "withdraw_contact", body, key=stranger.key)
-			self.assertRefused(response, SiteWaiting)
+			for function, body in (
+				("withdraw_contact", {"reference": reference}),
+				("get_contact_statuses", {"references": [reference]}),
+			):
+				response = self.call(stranger.site, function, body, key=stranger.key)
+				self.assertRefused(response, SiteWaiting)
 		self.assertEqual(frappe.db.get_value(CARD, self.card, "status"), NEW)
 
 	def test_a_withdrawal_without_a_reference_is_refused(self):
