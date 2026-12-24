@@ -952,6 +952,10 @@ msgstr "- <b>Порядок богослужіння</b>: програма за�
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Інший дорослий</b>: дорослий, який там живе, але не має влади над дітьми, наприклад бабуся чи дідусь, дорослий син або квартирант."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- <b>Other apps</b>: an app such as Evangelizeit shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr "- <b>Інші застосунки</b>: застосунок, наприклад Evangelizeit, показує гостям назву, телефон і електронну пошту церкви, лише коли в її формі встановлено позначку <b>Опублікувати</b>."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
 msgstr "- <b>Номери сторінок</b>: нумерує кожну сторінку, крім обкладинки."
@@ -1468,6 +1472,10 @@ msgstr "- Подія <b>Весілля</b> заповнює <b>Річницю</b
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
 msgstr "- Сторінка Builder отримує свою адресу раніше за власні сторінки Churchit. Перш ніж вибрати адресу, відкрийте її в приватному вікні й використовуйте лише тоді, коли вона показує «Сторінку не знайдено». Не використовуйте адресу, наведену в розділі «Веб-сторінки» в «Можливостях церкви», навіть коли ту сторінку вимкнено."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A Connection Card from another app, such as Evangelizeit, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
+msgstr "- Картка знайомства з іншого застосунку, наприклад Evangelizeit, не видаляється. Churchit очищує її та позначає як <b>Відкликано</b>, щоб застосунок бачив, що прохання закрито."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A Flow chat, the Church Office agent and an outside AI app work with each user's permissions, on every church. While a church keeps away from AI, keep outside AI apps (MCP) off."
@@ -4848,6 +4856,10 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Місткість і список очікування</span>"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from other apps</span>"
+msgstr "<span class=\"h3\">Картки з інших застосунків</span>"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">Картки від дітей і підлітків</span>"
 
@@ -5682,6 +5694,10 @@ msgstr "<span class=\"h3\">Список тих, кому зроблено чек
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">The Church form</span>"
 msgstr "<span class=\"h3\">Форма церкви</span>"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "<span class=\"h3\">The ID of a church</span>"
+msgstr "<span class=\"h3\">ID церкви</span>"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">The Prayer List in the member portal</span>"
@@ -6680,6 +6696,10 @@ msgstr "Бюлетень належить одному заходу, і вибі
 #. Workflow'
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Картка запускається сама, коли з особою трапляється одне з цього. Особа має одну відкриту картку в процесі водночас."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Картка, яку надіслав інший застосунок, може мати ще й статус <b>Відкликано</b>. Така картка порожня, тому що особа відкликала своє прохання або її персональні дані було видалено."
 
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
@@ -8636,6 +8656,10 @@ msgstr "Відповідь на одне запитання з Опитувал�
 msgid "An app name or a scope cannot hold < or >."
 msgstr "Назва застосунку чи область доступу не може містити < або >."
 
+#. Description of a DocType
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "Застосунок на іншому вебсайті, який попросив під’єднатися до цього сайту церкви. Після схвалення він може надсилати цій церкві відповіді людей, які попросили про зв’язок. Його схвалює менеджер системи або адміністратор церкви, який бачить усі церкви."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "Застосунок, який підключає особа, працює від імені цієї особи."
@@ -8769,6 +8793,10 @@ msgstr "Анонімно"
 msgid "Another address"
 msgstr "Інша адреса"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr "Інший застосунок також може надсилати вашій церкві картки знайомства. Поле <b>Із застосунку</b> показує, який застосунок надіслав картку, а <b>Мова</b> показує, якою мовою особа відповідала. Мову вказано й у картці супроводу, тож той, хто зв’язуватиметься з особою, це знатиме."
+
 msgid "Another app sent this reply."
 msgstr "Цю відповідь надіслав інший застосунок."
 
@@ -8836,6 +8864,10 @@ msgstr "Відповіді"
 #, python-brace-format
 msgid "Answers for {0}"
 msgstr "Відповіді для {0}"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
+msgstr "Попросити про під’єднання може будь-який застосунок, і назву він обирає сам. Тому орієнтуйтеся на поле <b>Адреса застосунку</b> і схвалюйте лише знайомий вам вебсайт. Якщо не певні, запитайте особу, вказану в полі <b>Хто попросив</b>."
 
 msgid "Any data you created after installation will <strong>also be deleted</strong>."
 msgstr "Усі дані, які ви створили після встановлення, <strong>також буде видалено</strong>."
@@ -12247,6 +12279,9 @@ msgstr "Закрито"
 msgid "Closed when the check-in was undone."
 msgstr "Закрито, коли чек-ін було скасовано."
 
+msgid "Closed when the person withdrew their request for contact."
+msgstr "Закрито, коли особа відкликала своє прохання про зв’язок."
+
 msgid "Closed when the person's personal data was removed."
 msgstr "Закрито, коли персональні дані особи було видалено."
 
@@ -13634,6 +13669,10 @@ msgstr "Кожен чек-ін має <b>Вид</b>: <b>Звичайний</b>, 
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
 msgstr "Кожна церква дає своїм приміщенням власні назви, тож у двох церков може бути приміщення «Зал богослужінь». В одній церкві не може бути двох приміщень з однаковою назвою. Розділи <b>Бронювання</b> та <b>Наряди на роботи</b> угорі приміщення показують його бронювання й наряди на роботи, у яких воно вказано. Ви не можете видалити приміщення, яке вказано в бронюванні чи завданні."
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
+msgstr "Кожна церква має ID, наприклад CHR-01, який використовують інші застосунки та посилання на календар. Він ніколи не змінюється, а ID видаленої церкви не використовується знову. Щоб виправити назву церкви, змініть поле <b>Назва</b> в її формі."
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
@@ -15161,6 +15200,10 @@ msgstr "Друг"
 msgid "From"
 msgstr "Від"
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+msgid "From App"
+msgstr "Із застосунку"
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 msgid "From Connected Site"
 msgstr "З під’єднаного сайту"
@@ -16271,9 +16314,17 @@ msgstr "Якщо бронювання перетинається з іншим �
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "Дочірня церква, яка залишає порожніми <b>Юридичну назву</b>, <b>Податковий ID</b>, <b>Біблійний переклад за замовчуванням</b> або <b>Веб-сайт</b>, використовує дані головної церкви. Залиште юридичну назву й податковий ID порожніми для філії, коли головна церква є зареєстрованою благодійною організацією, що видає квитанції. Назва, адреса й контактний рядок на всьому, що друкує філія, завжди її власні."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr "Якщо церкву внесено в Churchit двічі, відкрийте запис, який треба прибрати, натисніть <b>...</b>, а потім <b>Перейменувати</b>. У полі <b>Нове ім'я</b> введіть ID церкви, яку треба залишити, поставте позначку <b>Об'єднати з наявним</b> і натисніть <b>Перейменувати</b>. Після цього люди, заходи, фонди та інші записи перейдуть до церкви, яку ви залишаєте. Це не можна скасувати."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
 msgstr "Коли особа просить церкву забути її, Адміністратор церкви або Менеджер системи відкриває особу й натискає <b>...</b>, потім <b>Видалити персональні дані</b>. Запис залишається з іменем «Анонімізовано» та прізвищем, щоб її пожертви й відвідуваність і далі враховувалися у звітах."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
+msgstr "Якщо особа відкликає своє прохання в іншому застосунку, Churchit забирає назад лише те, що дала картка: згоду на новини церкви електронною поштою, SMS або обома способами. Інші згоди особи залишаються без змін. Churchit також очищує картку, а картки супроводу, які вона запустила, закриває й очищує. Коментарі, файли, листи та завдання в цих картках теж видаляються."
 
 #. Paragraph text in the Help Workspace
 msgid "If a reference isn't in the Bible, it's outlined in red with the reason, such as \"Mark 16 has 20 verses\", and you can't save the record until you fix it. Point at a reference to read its words in your church's default translation. If a sermon slide or a Bible Memory passage names its own translation, you'll see that one."
@@ -16342,6 +16393,10 @@ msgstr "Якщо хтось, хто не є погоджувачем, зміню
 #. Room Booking'
 msgid "If the Room Is Taken"
 msgstr "Якщо приміщення зайняте"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "Якщо застосунок на іншому вебсайті, <b>З під’єднаного сайту</b> показує, який саме сайт надіслав картку. Див. «Під’єднані сайти»."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If the download fails, check the id and click <b>Download Again</b>. If a free translation has no text yet, click <b>Download</b> to get it now."
@@ -17049,6 +17104,10 @@ msgstr "Цільова сторінка"
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
 msgstr "Мова"
+
+#, python-brace-format
+msgid "Language: {0}"
+msgstr "Мова: {0}"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
 msgid "Lapsed Giver"
@@ -18924,6 +18983,10 @@ msgstr "Новий телефон: {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Ви новачок у Churchit або вам потрібне нагадування? Ця сторінка пояснює слова й дії, що працюють усюди в застосунку. Кожен модуль, як-от «Люди» чи «Фінанси», має власний посібник: виберіть його на бічній панелі або натисніть <b>Посібник</b>, одразу під <b>Головна</b>, на бічній панелі цього модуля. У формі піктограма довідки вгорі відкриває посібник до цієї форми."
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "«Новий», доки Churchit не знайде або не додасть особу. «Спам», коли заповнено приховане поле «Веб-сайт» форми, що роблять лише роботи. Картку «Спам» зберігають, але не обробляють. Картка зі статусом «Відкликано» порожня, тому що особа відкликала своє прохання або її персональні дані було видалено."
 
 msgid "Newest first"
 msgstr "Найновіші першими"
@@ -24441,6 +24504,10 @@ msgstr "Допис для соцмереж"
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Деякі відповіді призначені для того, кого немає в цій реєстрації."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr "Деякі застосунки лише надсилають картки й не під’єднують членів. У цьому списку для них немає рядків."
+
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Деякі церкви в цьому звіті тримають свої записи подалі від функцій ШІ churchit. У фільтрі «Церква» виберіть церкву, яка так не робить."
 
@@ -24470,6 +24537,15 @@ msgstr "Деякі налаштування обслуговують кожну 
 #. Paragraph text in the Manual: People Workspace
 msgid "Some useful filters:"
 msgstr "Деякі корисні фільтри:"
+
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr "Хтось попросив вашу церкву зв’язатися з ним, а супровід не розпочався. Прочитайте картку цієї особи та зв’яжіться з нею."
+
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr "Хтось відкликав своє прохання про зв’язок, тому картка цієї особи тепер порожня."
+
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
+msgstr "Хтось відкликав своє прохання про зв’язок. Якщо ваша церква знає цю особу лише через це прохання, видаліть також її персональні дані."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Someone at a church with branches sees only their own church at first. To bring the branches in, choose <b>Include Branch Churches</b> in the user menu. While the branches are included:"
@@ -24511,6 +24587,10 @@ msgstr "Щось пішло не так. Зверніться до стійки 
 
 msgid "Something went wrong. Please try again."
 msgstr "Щось пішло не так. Будь ласка, спробуйте ще раз."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
+msgstr "Іноді за такою карткою супровід не починається, наприклад тому, що особа вже має відкриту картку супроводу. Тоді адміністратори церкви та редактори людей цієї церкви отримують сповіщення з проханням прочитати картку та зв’язатися з особою."
 
 msgid "Song"
 msgstr "Пісня"
@@ -25485,6 +25565,9 @@ msgstr "Активний молитовний список не перевіря
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr "Звіт «Активний молитовний список» показує відкриті потреби з їхнім текстом і тим, хто може їх бачити, спершу термінові. Він пропускає потреби, дата завершення яких минула. Без фільтра він показує потреби «Уся церква» та «Молитовна команда». Щоб побачити приватні потреби, виберіть «Приватна» у фільтрі <b>Поділено з</b>. Натисніть <b>Друк</b>, щоб дати копію молитовній команді."
 
+msgid "The Adult Age must be 1 or more."
+msgstr "Вік дорослого має бути 1 або більше."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
 msgstr "Дорослі домогосподарства завжди можуть забирати його дітей після чек-іну. Щоб дозволити забирати їх іншій особі, наприклад бабусі чи дідусеві, тітці або сусідові, відкрийте сім’ю й натисніть <b>+</b> біля <b>Уповноважена особа для забирання</b> у «Зв’язках» (або відкрийте <b>Уповноважені особи для забирання</b> у теці «Опіка»). Задайте <b>Особу</b>, <b>Стосунок</b> і будь-які <b>Нотатки</b>, наприклад «Лише в неділю». Особа має мати запис особи. Нею може бути інший дорослий домогосподарства."
@@ -25886,6 +25969,10 @@ msgstr "Застосунок на іншому вебсайті, який над
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "Працівники відкривають застосунок на робочому місці, а члени на порталі для членів. Торкніться піктограми й утримуйте її на телефоні (або клацніть правою кнопкою на комп’ютері), щоб одразу перейти до сторінки «Календар», «Молитовна потреба», «Пожертвувати» чи «Проповіді»."
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+msgid "The app that sent this card, such as Evangelizeit."
+msgstr "Застосунок, який надіслав цю картку, наприклад Evangelizeit."
+
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
 msgstr "Аранжування {0} не має схеми ChordPro."
@@ -26071,6 +26158,9 @@ msgstr "Система церкви може використовувати ШІ
 #. Connected Site'
 msgid "The churches that can get replies from this app."
 msgstr "Церкви, які можуть отримувати відповіді з цього застосунку."
+
+msgid "The clock of the app's server is wrong."
+msgstr "Годинник сервера застосунку показує неправильний час."
 
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
@@ -26444,6 +26534,10 @@ msgstr "Кіоск не може додавати відвідувачів, ро
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr "Кіоск не знаходить домогосподарство дитини, на яку діє активне <a href=\"/desk/manual%3A-people\">обмеження на забирання</a>, бо особа з обмеженням може знати номер телефону цього домогосподарства. Така сім’я робить чек-ін на станції чек-іну або з пропуском із порталу для членів."
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+msgid "The language in which the person answered."
+msgstr "Мова, якою особа відповідала."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26685,6 +26779,10 @@ msgstr "Нотатка містить посилання."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Нотатки неопублікованої проповіді та кожен транскрипт це записи церкви. Щоб їх надіслати, модель ШІ не повинна зберігати копію ваших даних (див. <a href=\"/desk/manual%3A-foundations\">посібник «Основи»</a>). Одна особа може використовувати «Вивчення зі ШІ» 20 разів на годину."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as Evangelizeit, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Примітка залежить від позначки <b>Молодше віку дорослого</b> на картці. Churchit ставить її, коли за вашими записами особа молодша за цей вік: за датою народження, а якщо її немає, за етапом життя «Дитина». Позначка ставиться й тоді, коли інший застосунок, наприклад Evangelizeit, надсилає людину, яка сказала, що вона молодша. Коли ви вводите паперову картку від дитини чи підлітка, поставте позначку до збереження, щоб примітка була й у картці супроводу."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Номер вашої церковної ліцензії CCLI Church Copyright License. У презентації на останньому слайді пісні він показується разом із номером CCLI пісні."
@@ -26801,6 +26899,10 @@ msgstr "Особа або сім’я, яка отримає матеріаль�
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr "Людина, відповідальна за опіку над цим членом. Його запит на опіку під час збереження призначається цьому опікунові, тож нікому не треба передавати його вручну.<br><br><b>Виберіть опікуна, щоб продовжити.</b>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr "Особа залишається в розділі «Люди», тому що ваша церква може знати її ще й інакше. Адміністратори церкви та редактори людей церкви отримують сповіщення. Якщо ваша церква знає цю особу лише через це прохання, видаліть також її персональні дані."
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
 msgstr "Особа, з якою зіставлено цю картку, або відвідувач, доданий для неї. Churchit ніколи не змінює наявну особу за карткою."
@@ -26808,6 +26910,10 @@ msgstr "Особа, з якою зіставлено цю картку, або �
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "Особа, якій адресовано цю довідку."
+
+#, python-brace-format
+msgid "The person withdrew the request that made Connection Card {0}."
+msgstr "Особа відкликала прохання, з якого створено картку знайомства {0}."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27440,6 +27546,9 @@ msgstr "Цю дію не можна скасувати."
 
 msgid "This card has no email that AI drafted."
 msgstr "На цій картці немає листа, який склав ШІ."
+
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Ця картка порожня, тому що особа відкликала своє прохання або її персональні дані було видалено."
 
 msgid "This card photo has its connection card already."
 msgstr "Для цього фото картки вже є картка знайомства."
@@ -31614,6 +31723,10 @@ msgstr "Додано гімнів: {0}."
 #, python-brace-format
 msgid "{0} hymns skipped: a song with the same title is listed."
 msgstr "Пропущено гімнів: {0}. Пісня з такою самою назвою вже є в списку."
+
+#, python-brace-format
+msgid "{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} instead, and then enter them on {1}."
+msgstr "{0} є дочірньою церквою для {1}, тому запишіть потрібні вам відомості про {0}, натомість приєднайте {0} до {1}, а потім внесіть ці відомості в {1}."
 
 #, python-brace-format
 msgid "{0} is a child of this family."

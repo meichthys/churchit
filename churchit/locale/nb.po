@@ -952,6 +952,10 @@ msgstr "- <b>Gudstjenesteprogram</b>: programmet til arrangementet, med tidspunk
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Annen voksen</b>: en voksen som bor der, men ikke har myndighet over barna, for eksempel en besteforelder, en voksen sønn eller en leieboer."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- <b>Other apps</b>: an app such as Evangelizeit shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr "- <b>Andre apper</b>: en app som Evangelizeit viser gjester navnet, telefonen og e-posten til en menighet bare når det er huket av for <b>Publiser</b> på den menigheten."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
 msgstr "- <b>Sidetall</b>: nummererer hver side unntatt omslaget."
@@ -1468,6 +1472,10 @@ msgstr "- En <b>Bryllup</b>-hendelse fyller ut <b>Bryllupsdag</b> og <b>Antall �
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
 msgstr "- En Builder-side får adressen sin foran Churchits egne sider. Før du velger en adresse, åpner du den i et privat vindu, og bruker den bare hvis det vises «Siden ble ikke funnet». Ikke bruk en adresse som står under Nettsider i Menighetens funksjoner, heller ikke når den siden er slått av."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A Connection Card from another app, such as Evangelizeit, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
+msgstr "- Et kontaktkort fra en annen app, som Evangelizeit, slettes ikke. Churchit tømmer det og merker det <b>Trukket tilbake</b>, slik at appen kan se at forespørselen er avsluttet."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A Flow chat, the Church Office agent and an outside AI app work with each user's permissions, on every church. While a church keeps away from AI, keep outside AI apps (MCP) off."
@@ -4848,6 +4856,10 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Kapasitet og ventelisten</span>"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from other apps</span>"
+msgstr "<span class=\"h3\">Kort fra andre apper</span>"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">Kort fra unge</span>"
 
@@ -5682,6 +5694,10 @@ msgstr "<span class=\"h3\">Listen over innsjekkede</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">The Church form</span>"
 msgstr "<span class=\"h3\">Menighet-skjemaet</span>"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "<span class=\"h3\">The ID of a church</span>"
+msgstr "<span class=\"h3\">ID-en til en menighet</span>"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">The Prayer List in the member portal</span>"
@@ -6680,6 +6696,10 @@ msgstr "Et menighetsblad hører til ett arrangement, og valget av det gjør det 
 #. Workflow'
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Et kort starter av seg selv når noe av dette skjer med en person. En person har ett åpent kort i en prosess om gangen."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Et kort som en annen app har sendt, kan også være <b>Trukket tilbake</b>. Det kortet er tomt, fordi personen har trukket tilbake forespørselen sin eller personopplysningene er fjernet."
 
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
@@ -8636,6 +8656,10 @@ msgstr "Et svar på ett spørsmål i et spørreskjema, lagret på oppføringen s
 msgid "An app name or a scope cannot hold < or >."
 msgstr "Et appnavn eller et omfang kan ikke inneholde < eller >."
 
+#. Description of a DocType
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "En app på et annet nettsted som har bedt om å koble til nettstedet til denne menigheten. Etter godkjenning kan den sende denne menigheten svarene fra personer som har bedt om kontakt. En systemansvarlig eller en menighetsadministrator som kan se alle menigheter, godkjenner den."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "En app som en person kobler til, arbeider som den personen."
@@ -8769,6 +8793,10 @@ msgstr "Anonym"
 msgid "Another address"
 msgstr "En annen adresse"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr "En annen app kan også sende kontaktkort til menigheten din. <b>Fra app</b> viser hvilken app som sendte kortet, og <b>Språk</b> er språket personen svarte på. Oppfølgingskortet oppgir også språket, slik at den som kontakter personen, vet det."
+
 msgid "Another app sent this reply."
 msgstr "En annen app har sendt dette svaret."
 
@@ -8836,6 +8864,10 @@ msgstr "Svar"
 #, python-brace-format
 msgid "Answers for {0}"
 msgstr "Svar for {0}"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
+msgstr "Alle apper kan be om å koble til, og appen velger navnet sitt selv. Gå derfor etter feltet <b>Appens adresse</b>, og godkjenn bare et nettsted du kjenner. Hvis du er usikker, kan du spørre personen i <b>Forespurt av</b>."
 
 msgid "Any data you created after installation will <strong>also be deleted</strong>."
 msgstr "Alle data du opprettet etter installasjonen, blir <strong>også slettet</strong>."
@@ -12247,6 +12279,9 @@ msgstr "Lukket den"
 msgid "Closed when the check-in was undone."
 msgstr "Lukket da innsjekkingen ble angret."
 
+msgid "Closed when the person withdrew their request for contact."
+msgstr "Lukket da personen trakk tilbake forespørselen sin om kontakt."
+
 msgid "Closed when the person's personal data was removed."
 msgstr "Lukket da personopplysningene til personen ble fjernet."
 
@@ -13634,6 +13669,10 @@ msgstr "Hver innsjekking har en <b>Art</b>: <b>Vanlig</b>, <b>Gjest</b> (en bes�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
 msgstr "Hver menighet gir lokalene sine egne navn, så to menigheter kan hver ha et lokale som heter Kirkesalen. Én menighet kan ikke ha to lokaler med samme navn. Seksjonene <b>Bookinger</b> og <b>Arbeidsordrer</b> øverst i et lokale viser bookingene og arbeidsordrene som nevner det. Du kan ikke slette et lokale som en booking eller en oppgave nevner."
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
+msgstr "Hver menighet har en ID, for eksempel CHR-01, som andre apper og kalenderlenker bruker. Den endres aldri, og ID-en til en slettet menighet brukes ikke igjen. Hvis du vil rette navnet på en menighet, endrer du <b>Navn</b> i skjemaet til menigheten."
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
@@ -15161,6 +15200,10 @@ msgstr "Venn"
 msgid "From"
 msgstr "Fra"
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+msgid "From App"
+msgstr "Fra app"
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 msgid "From Connected Site"
 msgstr "Fra tilkoblet nettsted"
@@ -16271,9 +16314,17 @@ msgstr "Kolliderer en booking med en annen for samme lokale, lagres den ikke med
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "En filialmenighet som lar <b>Juridisk navn</b>, <b>Skatte-ID</b>, <b>Standard bibeloversettelse</b> eller <b>Nettsted</b> stå tomt, bruker overordnet menighets. La Juridisk navn og Skatte-ID stå tomme på en filial når hovedmenigheten er den registrerte organisasjonen som utsteder kvitteringene. Navnet, adressen og kontaktlinjen på alt en filial skriver ut, er alltid dens egne."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr "Hvis en menighet står to ganger i Churchit, åpner du oppføringen som skal bort, klikker på <b>...</b> og deretter på <b>Endre navn</b>. Skriv ID-en til menigheten du vil beholde, i <b>Nytt navn</b>, huk av for <b>Slå sammen med eksisterende</b> og klikk på <b>Endre navn</b>. Personene, arrangementene, fondene og de andre oppføringene flyttes da til menigheten du beholder. Dette kan ikke angres."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
 msgstr "Når en person ber menigheten om å glemme dem, åpner en menighetsadministrator eller en systemansvarlig personen og klikker på <b>...</b> og så på <b>Fjern personopplysninger</b>. Oppføringen blir stående, med fornavnet Anonymisert og etternavnet, slik at gavene og oppmøtet til personen fortsatt teller i rapporter."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
+msgstr "Hvis en person trekker tilbake forespørselen sin i den andre appen, tar Churchit bare tilbake det kortet ga: ja til Menighetsnyheter på e-post, som SMS eller begge deler. De andre samtykkene til personen blir stående som de er. Churchit tømmer også kortet, og lukker og tømmer oppfølgingskortene som kortet startet. Kommentarene, filene, e-postene og gjøremålene på disse kortene slettes også."
 
 #. Paragraph text in the Help Workspace
 msgid "If a reference isn't in the Bible, it's outlined in red with the reason, such as \"Mark 16 has 20 verses\", and you can't save the record until you fix it. Point at a reference to read its words in your church's default translation. If a sermon slide or a Bible Memory passage names its own translation, you'll see that one."
@@ -16342,6 +16393,10 @@ msgstr "Hvis noen som ikke er godkjenner, endrer lokalet, starten eller slutten 
 #. Room Booking'
 msgid "If the Room Is Taken"
 msgstr "Hvis lokalet er opptatt"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "Hvis appen er på et annet nettsted, viser <b>Fra tilkoblet nettsted</b> hvilket som sendte kortet. Se Tilkoblede nettsteder."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If the download fails, check the id and click <b>Download Again</b>. If a free translation has no text yet, click <b>Download</b> to get it now."
@@ -17049,6 +17104,10 @@ msgstr "Landingsside"
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
 msgstr "Språk"
+
+#, python-brace-format
+msgid "Language: {0}"
+msgstr "Språk: {0}"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
 msgid "Lapsed Giver"
@@ -18924,6 +18983,10 @@ msgstr "Nytt telefonnummer: {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Ny i Churchit, eller trenger du en oppfriskning? Denne siden forklarer ordene og grepene som fungerer overalt i appen. Hver modul, som Personer eller Økonomi, har sin egen håndbok: velg en i sidepanelet, eller klikk på <b>Håndbok</b>, rett under <b>Hjem</b>, i sidepanelet til den modulen. På et skjema åpner hjelpeikonet øverst håndboken for det skjemaet."
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Ny til Churchit finner eller legger til personen. Spam når det skjulte feltet Nettsted i skjemaet ble fylt ut, noe bare roboter gjør. Et spamkort beholdes, men behandles ikke. Et kort med status Trukket tilbake er tomt, fordi personen har trukket tilbake forespørselen sin eller personopplysningene er fjernet."
 
 msgid "Newest first"
 msgstr "Nyeste først"
@@ -24441,6 +24504,10 @@ msgstr "Innlegg for sosiale medier"
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Noen svar gjelder en som ikke er med i denne påmeldingen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr "Noen apper sender bare kort og kobler ingen medlemmer. De har ingen rader i denne listen."
+
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Noen menigheter i denne rapporten holder oppføringene sine unna Churchits KI-funksjoner. I filteret Menighet velger du en menighet som ikke gjør det."
 
@@ -24470,6 +24537,15 @@ msgstr "Noen innstillinger gjelder alle menigheter: <b>Menighetens funksjoner</b
 #. Paragraph text in the Manual: People Workspace
 msgid "Some useful filters:"
 msgstr "Noen filtre som er nyttige:"
+
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr "Noen har bedt om å bli kontaktet av menigheten din, og ingen oppfølging er startet. Les kortet til vedkommende og ta kontakt."
+
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr "Noen har trukket tilbake forespørselen sin om kontakt, så kortet til vedkommende er nå tomt."
+
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
+msgstr "Noen har trukket tilbake forespørselen sin om kontakt. Hvis menigheten din bare kjenner vedkommende på grunn av denne forespørselen, fjerner du også personopplysningene til vedkommende."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Someone at a church with branches sees only their own church at first. To bring the branches in, choose <b>Include Branch Churches</b> in the user menu. While the branches are included:"
@@ -24511,6 +24587,10 @@ msgstr "Noe gikk galt. Spør i velkomstskranken."
 
 msgid "Something went wrong. Please try again."
 msgstr "Noe gikk galt. Prøv igjen."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
+msgstr "Noen ganger starter det ingen oppfølging for et slikt kort, for eksempel fordi personen allerede har et åpent oppfølgingskort. Menighetsadministratorene og Menighetens personredaktører i den menigheten får da et varsel som ber dem lese kortet og kontakte personen."
 
 msgid "Song"
 msgstr "Sang"
@@ -25485,6 +25565,9 @@ msgstr "Aktiv bønneliste sjekker ikke Godkjent for listen. Godkjenn eller utela
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr "Rapporten Aktiv bønneliste viser de åpne ønskene med teksten og hvem som kan se dem, de som haster først. Den utelater ønsker der sluttdatoen er passert. Uten filter viser den ønskene for Hele menigheten og Forbønnsteam. For å se de private ønskene velger du Privat i filteret <b>Delt med</b>. Klikk på <b>Skriv ut</b> for å gi en kopi til forbønnsteamet."
 
+msgid "The Adult Age must be 1 or more."
+msgstr "Voksenalder må være 1 eller mer."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
 msgstr "De voksne i en husstand kan alltid hente barna etter innsjekking. For å la en annen person hente dem, for eksempel en besteforelder, en tante eller en nabo, åpner du familien og klikker på <b>+</b> ved siden av <b>Godkjent henter</b> i Koblinger (eller åpner <b>Godkjente hentere</b> i mappen Omsorg). Angi <b>Person</b>, <b>Relasjon</b> og eventuelle <b>Notater</b>, for eksempel «Bare søndager». Personen må ha en personoppføring. En annen voksen i husstanden kan være det."
@@ -25886,6 +25969,10 @@ msgstr "Appen på et annet nettsted som sendte dette kortet."
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "Ansatte åpner appen på skrivebordet, og medlemmer i medlemsportalen. Trykk og hold på ikonet på en telefon (eller høyreklikk på det på en datamaskin) for å gå rett til siden Kalender, Bønneønske, Gi eller Prekener."
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+msgid "The app that sent this card, such as Evangelizeit."
+msgstr "Appen som sendte dette kortet, for eksempel Evangelizeit."
+
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
 msgstr "Sangversjonen {0} har ikke noe ChordPro-ark."
@@ -26071,6 +26158,9 @@ msgstr "Menighetens system kan bruke KI for å hjelpe ansatte: oversikter, notat
 #. Connected Site'
 msgid "The churches that can get replies from this app."
 msgstr "Menighetene som kan få svar fra denne appen."
+
+msgid "The clock of the app's server is wrong."
+msgstr "Klokken på serveren til appen går feil."
 
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
@@ -26444,6 +26534,10 @@ msgstr "Terminalen kan ikke legge til besøkende, sjekke ut folk eller åpne noe
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr "Terminalen finner ikke husstanden til et barn som har et aktivt <a href=\"/desk/manual%3A-people\">henteforbud</a>, fordi personen med forbud kan kjenne telefonnummeret. Denne familien sjekker inn på Innsjekkingsstasjonen, eller med et adgangskort fra medlemsportalen."
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+msgid "The language in which the person answered."
+msgstr "Språket personen svarte på."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26685,6 +26779,10 @@ msgstr "Notatet skriver en lenke."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Notatene til en preken som ikke er publisert, og hver transkripsjon, er menighetens oppføringer. For å sende dem må KI-modellen ikke beholde noen kopi av dataene dine (se <a href=\"/desk/manual%3A-foundations\">håndboken for Grunnlag</a>). En person kan bruke Studer med KI 20 ganger i timen."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as Evangelizeit, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Merknaden kommer fra avmerkingsboksen <b>Under voksenalder</b> på kortet. Churchit huker av den når oppføringene dine viser at personen er yngre: ut fra fødselsdatoen eller, hvis den mangler, ut fra Livsfase Barn. Churchit huker også av når en annen app, som Evangelizeit, sender noen som har sagt at vedkommende er yngre. Når du skriver inn et papirkort fra en ung person, huker du av boksen før du lagrer, slik at oppfølgingskortet også får merknaden."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "Nummeret på menighetens CCLI Church Copyright License. I en presentasjon viser siste lysbilde i en sang det sammen med sangens CCLI-nummer."
@@ -26801,6 +26899,10 @@ msgstr "Personen eller familien som skal motta hjelpen."
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr "Personen med ansvar for omsorgen for dette medlemmet. En omsorgsforespørsel fra medlemmet tildeles denne omsorgsgiveren ved lagring, så ingen trenger å sende den videre for hånd.<br><br><b>Velg en omsorgsgiver for å fortsette.</b>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr "Personen blir stående i Personer, fordi menigheten din kanskje også kjenner vedkommende på en annen måte. Menighetsadministratorene og Menighetens personredaktører får et varsel. Hvis menigheten din bare kjenner personen på grunn av denne forespørselen, fjerner du også personopplysningene til vedkommende."
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
 msgstr "Personen dette kortet ble koblet til, eller den besøkende som ble lagt til for det. Churchit endrer aldri en eksisterende person ut fra et kort."
@@ -26808,6 +26910,10 @@ msgstr "Personen dette kortet ble koblet til, eller den besøkende som ble lagt 
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "Personen denne oversikten er adressert til."
+
+#, python-brace-format
+msgid "The person withdrew the request that made Connection Card {0}."
+msgstr "Personen har trukket tilbake forespørselen som opprettet Kontaktkort {0}."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27440,6 +27546,9 @@ msgstr "Dette kan ikke angres."
 
 msgid "This card has no email that AI drafted."
 msgstr "Dette kortet har ingen e-post som KI laget som utkast."
+
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Dette kortet er tomt, fordi personen har trukket tilbake forespørselen sin eller personopplysningene er fjernet."
 
 msgid "This card photo has its connection card already."
 msgstr "Dette kortbildet har allerede kontaktkortet sitt."
@@ -31614,6 +31723,10 @@ msgstr "{0} salmer lagt til."
 #, python-brace-format
 msgid "{0} hymns skipped: a song with the same title is listed."
 msgstr "{0} salmer ble hoppet over: en sang med samme tittel finnes allerede."
+
+#, python-brace-format
+msgid "{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} instead, and then enter them on {1}."
+msgstr "{0} er en filialmenighet under {1}, så skriv ned opplysningene om {0} som du trenger, slå heller {0} sammen med {1}, og legg dem deretter inn på {1}."
 
 #, python-brace-format
 msgid "{0} is a child of this family."

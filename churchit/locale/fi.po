@@ -952,6 +952,10 @@ msgstr "- <b>Jumalanpalveluksen kulku</b>: tilaisuuden ohjelma aikoineen ja link
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Muu aikuinen</b>: aikuinen, joka asuu siellä mutta jolla ei ole valtaa lapsiin, kuten isovanhempi, aikuinen poika tai vuokralainen."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- <b>Other apps</b>: an app such as Evangelizeit shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr "- <b>Muut sovellukset</b>: sovellus, kuten Evangelizeit, näyttää vieraille seurakunnan nimen, puhelinnumeron ja sähköpostin vain, kun <b>Julkaise</b> on valittuna kyseisellä seurakunnalla."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
 msgstr "- <b>Sivunumerot</b>: numeroi jokaisen sivun paitsi kannen."
@@ -1468,6 +1472,10 @@ msgstr "- <b>Häät</b>-tapahtuma täyttää kentät <b>Vuosipäivä</b> ja <b>A
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
 msgstr "- Builder-sivu saa osoitteensa ennen Churchitin omia sivuja. Ennen kuin valitset osoitteen, avaa se yksityisessä ikkunassa ja käytä sitä vain, jos näkyy ”Sivua ei löydy”. Älä käytä osoitetta, joka on lueteltu Seurakunnan ominaisuuksien kohdassa Verkkosivut, vaikka kyseinen sivu olisi pois päältä."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A Connection Card from another app, such as Evangelizeit, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
+msgstr "- Toisesta sovelluksesta, kuten Evangelizeit-sovelluksesta, tullutta Yhteydenottokorttia ei poisteta. Churchit tyhjentää sen ja asettaa sen tilaan <b>Peruttu</b>, jotta sovellus näkee, että pyyntö on suljettu."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A Flow chat, the Church Office agent and an outside AI app work with each user's permissions, on every church. While a church keeps away from AI, keep outside AI apps (MCP) off."
@@ -4848,6 +4856,10 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">Paikkamäärä ja jonotuslista</span>"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from other apps</span>"
+msgstr "<span class=\"h3\">Kortit muista sovelluksista</span>"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">Nuorten kortit</span>"
 
@@ -5682,6 +5694,10 @@ msgstr "<span class=\"h3\">Saapuneet-lista</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">The Church form</span>"
 msgstr "<span class=\"h3\">Seurakunta-lomake</span>"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "<span class=\"h3\">The ID of a church</span>"
+msgstr "<span class=\"h3\">Seurakunnan ID</span>"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">The Prayer List in the member portal</span>"
@@ -6680,6 +6696,10 @@ msgstr "Tiedote kuuluu yhteen tilaisuuteen, ja sen valitseminen hoitaa suurimman
 #. Workflow'
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "Kortti käynnistyy itsestään, kun jokin näistä tapahtuu henkilölle. Henkilöllä on yksi avoin kortti prosessissa kerrallaan."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Myös toisen sovelluksen lähettämä kortti voi olla tilassa <b>Peruttu</b>. Sellainen kortti on tyhjä, koska henkilö perui yhteydenottopyyntönsä tai hänen henkilötietonsa poistettiin."
 
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
@@ -8636,6 +8656,10 @@ msgstr "Vastaus yhteen kysymyssarjan kysymykseen, tallennettuna tietueeseen, jok
 msgid "An app name or a scope cannot hold < or >."
 msgstr "Sovelluksen nimi tai käyttöoikeusalue ei voi sisältää merkkejä < tai >."
 
+#. Description of a DocType
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "Toisella sivustolla oleva sovellus, joka on pyytänyt saada muodostaa yhteyden tähän seurakunnan sivustoon. Hyväksymisen jälkeen se voi lähettää tälle seurakunnalle yhteydenottoa pyytäneiden henkilöiden vastaukset. Sen hyväksyy Järjestelmän ylläpitäjä tai Seurakunnan ylläpitäjä, joka näkee kaikki seurakunnat."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "Sovellus, jonka henkilö yhdistää, toimii kyseisenä henkilönä."
@@ -8769,6 +8793,10 @@ msgstr "Nimetön"
 msgid "Another address"
 msgstr "Toinen osoite"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr "Myös toinen sovellus voi lähettää seurakunnallenne Yhteydenottokortteja. <b>Lähettänyt sovellus</b> kertoo, mikä sovellus lähetti kortin, ja <b>Kieli</b> on kieli, jolla henkilö vastasi. Myös seurantakortissa mainitaan kieli, joten henkilöön yhteyttä ottava tietää sen."
+
 msgid "Another app sent this reply."
 msgstr "Toinen sovellus on lähettänyt tämän vastauksen."
 
@@ -8836,6 +8864,10 @@ msgstr "Vastaukset"
 #, python-brace-format
 msgid "Answers for {0}"
 msgstr "Vastaukset: {0}"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
+msgstr "Mikä tahansa sovellus voi pyytää yhdistämistä, ja se valitsee itse nimensä. Katso siksi kenttää <b>Sovelluksen osoite</b> ja hyväksy vain sivusto, jonka tunnet. Jos et ole varma, kysy henkilöltä, joka näkyy kentässä <b>Pyytäjä</b>."
 
 msgid "Any data you created after installation will <strong>also be deleted</strong>."
 msgstr "Myös kaikki asennuksen jälkeen luomasi tiedot <strong>poistetaan</strong>."
@@ -12247,6 +12279,9 @@ msgstr "Sulkemispäivä"
 msgid "Closed when the check-in was undone."
 msgstr "Suljettu, kun saapumiskirjaus kumottiin."
 
+msgid "Closed when the person withdrew their request for contact."
+msgstr "Suljettu, kun henkilö perui yhteydenottopyyntönsä."
+
 msgid "Closed when the person's personal data was removed."
 msgstr "Suljettu, kun henkilön henkilötiedot poistettiin."
 
@@ -13634,6 +13669,10 @@ msgstr "Jokaisella saapumiskirjauksella on <b>Laji</b>: <b>Tavallinen</b>, <b>Vi
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
 msgstr "Jokainen seurakunta antaa huoneilleen omat nimensä, joten kahdella seurakunnalla voi kummallakin olla huone nimeltä Kirkkosali. Yhdellä seurakunnalla ei voi olla kahta samannimistä huonetta. Huoneen yläreunan <b>Varaukset</b>- ja <b>Työtilaukset</b>-osiot näyttävät sen varaukset ja työtilaukset, joissa se mainitaan. Huonetta, jonka mainitsee varaus tai tehtävä, ei voi poistaa."
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
+msgstr "Jokaisella seurakunnalla on ID, esimerkiksi CHR-01, jota muut sovellukset ja kalenterilinkit käyttävät. Se ei koskaan muutu, eikä poistetun seurakunnan ID:tä käytetä uudelleen. Jos haluat korjata seurakunnan nimen, muuta sen lomakkeen kenttää <b>Nimi</b>."
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
@@ -15161,6 +15200,10 @@ msgstr "Ystävä"
 msgid "From"
 msgstr "Keneltä"
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+msgid "From App"
+msgstr "Lähettänyt sovellus"
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 msgid "From Connected Site"
 msgstr "Lähettänyt yhdistetty sivusto"
@@ -16271,9 +16314,17 @@ msgstr "Jos varaus menee päällekkäin saman huoneen toisen varauksen kanssa, s
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "Tytärseurakunta, joka jättää <b>Virallisen nimen</b>, <b>Y-tunnuksen</b>, <b>Oletuksena olevan Raamatunkäännöksen</b> tai <b>Verkkosivuston</b> tyhjäksi, käyttää emoseurakuntansa tietoja. Jätä Virallinen nimi ja Y-tunnus tyhjäksi tytärseurakunnassa, kun emoseurakunta on rekisteröity hyväntekeväisyysjärjestö, joka antaa kuitit. Tytärseurakunnan tulostaman asian nimi, osoite ja yhteystietorivi ovat aina sen omat."
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr "Jos seurakunta on Churchitissa kahteen kertaan, avaa poistuva tietue, napsauta <b>...</b> ja sitten <b>Nimeä uudelleen</b>. Kirjoita säilytettävän seurakunnan ID kenttään <b>Uusi nimi</b>, valitse <b>Yhdistä nykyiseen</b> ja napsauta <b>Nimeä uudelleen</b>. Poistuvan seurakunnan henkilöt, tilaisuudet, rahastot ja muut tietueet siirtyvät silloin säilytettävälle seurakunnalle. Tätä ei voi kumota."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
 msgstr "Kun henkilö pyytää seurakuntaa unohtamaan hänet, Seurakunnan ylläpitäjä tai Järjestelmän ylläpitäjä avaa henkilön ja napsauttaa <b>...</b> ja sitten <b>Poista henkilötiedot</b>. Tietue säilyy etunimellä Anonymisoitu ja sukunimellä, jotta hänen antamisensa ja osallistumisensa lasketaan edelleen raporteissa."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
+msgstr "Jos henkilö peruu yhteydenottopyyntönsä toisessa sovelluksessa, Churchit ottaa takaisin vain sen, mitä kortti antoi: myöntymyksen Seurakunnan uutisiin sähköpostilla, tekstiviestillä tai molemmilla. Henkilön muut suostumukset pysyvät ennallaan. Churchit myös tyhjentää kortin sekä sulkee ja tyhjentää kortin käynnistämät seurantakortit. Myös näiden korttien kommentit, tiedostot, sähköpostit ja tehtävät poistetaan."
 
 #. Paragraph text in the Help Workspace
 msgid "If a reference isn't in the Bible, it's outlined in red with the reason, such as \"Mark 16 has 20 verses\", and you can't save the record until you fix it. Point at a reference to read its words in your church's default translation. If a sermon slide or a Bible Memory passage names its own translation, you'll see that one."
@@ -16342,6 +16393,10 @@ msgstr "Jos joku muu kuin hyväksyjä muuttaa hyväksytyn varauksen huonetta, al
 #. Room Booking'
 msgid "If the Room Is Taken"
 msgstr "Jos huone on varattu"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "Jos sovellus on toisella sivustolla, <b>Lähettänyt yhdistetty sivusto</b> näyttää, mikä niistä lähetti kortin. Katso Yhdistetyt sivustot."
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If the download fails, check the id and click <b>Download Again</b>. If a free translation has no text yet, click <b>Download</b> to get it now."
@@ -17049,6 +17104,10 @@ msgstr "Aloitussivu"
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
 msgstr "Kieli"
+
+#, python-brace-format
+msgid "Language: {0}"
+msgstr "Kieli: {0}"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
 msgid "Lapsed Giver"
@@ -18924,6 +18983,10 @@ msgstr "Uusi puhelin: {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "Oletko uusi Churchitin käyttäjä tai kaipaatko kertausta? Tämä sivu selittää sanat ja toimet, jotka toimivat kaikkialla sovelluksessa. Jokaisella moduulilla, kuten Henkilöt tai Talous, on oma käsikirjansa: valitse yksi sivupalkista tai napsauta <b>Käsikirja</b> kyseisen moduulin sivupalkissa heti <b>Etusivun</b> alla. Lomakkeella yläosan ohjekuvake avaa kyseisen lomakkeen käsikirjan."
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Uusi, kunnes Churchit löytää tai lisää henkilön. Roskaposti, kun lomakkeen piilotettu Verkkosivusto-ruutu täytettiin, minkä tekevät vain robotit. Roskaposti-kortti säilytetään, mutta sitä ei käsitellä. Peruttu-kortti on tyhjä, koska henkilö perui yhteydenottopyyntönsä tai hänen henkilötietonsa poistettiin."
 
 msgid "Newest first"
 msgstr "Uusin ensin"
@@ -24441,6 +24504,10 @@ msgstr "Sosiaalisen median julkaisu"
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Jotkin vastaukset ovat henkilölle, joka ei ole tässä ilmoittautumisessa."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr "Jotkin sovellukset vain lähettävät kortteja eivätkä yhdistä jäseniä. Niillä ei ole rivejä tässä luettelossa."
+
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "Jotkin tämän raportin seurakunnat pitävät tietueensa poissa Churchitin tekoälyominaisuuksista. Valitse Seurakunta-suodattimessa seurakunta, joka ei tee niin."
 
@@ -24470,6 +24537,15 @@ msgstr "Jotkin asetukset palvelevat jokaista seurakuntaa: <b>Seurakunnan ominais
 #. Paragraph text in the Manual: People Workspace
 msgid "Some useful filters:"
 msgstr "Joitakin hyödyllisiä suodattimia:"
+
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr "Eräs henkilö pyysi seurakuntaanne ottamaan häneen yhteyttä, eikä seurantaa käynnistynyt. Lue hänen korttinsa ja ota häneen yhteyttä."
+
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr "Eräs henkilö perui yhteydenottopyyntönsä, joten hänen korttinsa on nyt tyhjä."
+
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
+msgstr "Eräs henkilö perui yhteydenottopyyntönsä. Jos seurakuntanne tuntee hänet vain tämän pyynnön vuoksi, poista myös hänen henkilötietonsa."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Someone at a church with branches sees only their own church at first. To bring the branches in, choose <b>Include Branch Churches</b> in the user menu. While the branches are included:"
@@ -24511,6 +24587,10 @@ msgstr "Jokin meni pieleen. Kysy infopisteestä."
 
 msgid "Something went wrong. Please try again."
 msgstr "Jokin meni pieleen. Yritä uudelleen."
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
+msgstr "Joskus tällaiselle kortille ei käynnisty seurantaa, esimerkiksi siksi, että henkilöllä on jo avoin seurantakortti. Silloin kyseisen seurakunnan ylläpitäjät ja henkilötietojen muokkaajat saavat ilmoituksen, jossa heitä pyydetään lukemaan kortti ja ottamaan henkilöön yhteyttä."
 
 msgid "Song"
 msgstr "Laulu"
@@ -25485,6 +25565,9 @@ msgstr "Aktiivinen rukouslista ei tarkista kohtaa Hyväksytty listalle. Hyväksy
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr "Aktiivinen rukouslista -raportti näyttää avoimet pyynnöt tekstineen ja sen, ketkä saavat nähdä ne, kiireelliset ensin. Se jättää pois pyynnöt, joiden Päättymispäivä on ohi. Ilman suodatinta se näyttää Koko seurakunta- ja Rukoustiimi-pyynnöt. Jos haluat nähdä Yksityiset pyynnöt, valitse Yksityinen <b>Jaettu kenelle</b> -suodattimessa. Napsauta <b>Tulosta</b> antaaksesi kopion rukoustiimille."
 
+msgid "The Adult Age must be 1 or more."
+msgstr "Aikuisuuden ikärajan on oltava vähintään 1."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
 msgstr "Kotitalouden Aikuiset saavat aina hakea sen lapset saapumiskirjauksen jälkeen. Jos haluat antaa toisen henkilön hakea heidät, esimerkiksi isovanhemman, tädin tai naapurin, avaa perhe ja napsauta <b>+</b> kohdan <b>Hakuun valtuutettu</b> vieressä Yhteyksissä (tai avaa <b>Hakuun valtuutetut</b> Huolenpito-kansiossa). Aseta <b>Henkilö</b>, <b>Suhde</b> ja mahdolliset <b>Muistiinpanot</b>, esimerkiksi ”Vain sunnuntaisin”. Henkilöllä täytyy olla Henkilö-tietue. Kotitalouden Muu aikuinen voi olla sellainen."
@@ -25886,6 +25969,10 @@ msgstr "Toisella sivustolla oleva sovellus, joka lähetti tämän kortin."
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "Työntekijät avaavat sovelluksen työpöydällä ja jäsenet jäsenportaalissa. Pidä kuvaketta painettuna puhelimessa (tai napsauta sitä hiiren kakkospainikkeella tietokoneella), niin pääset suoraan Kalenteri-, Rukouspyyntö-, Anna lahja- tai Saarnat-sivulle."
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+msgid "The app that sent this card, such as Evangelizeit."
+msgstr "Sovellus, joka lähetti tämän kortin, esimerkiksi Evangelizeit."
+
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
 msgstr "Sovituksella {0} ei ole ChordPro-sointukaaviota."
@@ -26071,6 +26158,9 @@ msgstr "Seurakunnan järjestelmä voi käyttää tekoälyä työntekijöiden apu
 #. Connected Site'
 msgid "The churches that can get replies from this app."
 msgstr "Seurakunnat, jotka voivat saada vastauksia tästä sovelluksesta."
+
+msgid "The clock of the app's server is wrong."
+msgstr "Sovelluksen palvelimen kello on väärässä ajassa."
 
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
@@ -26444,6 +26534,10 @@ msgstr "Itsepalvelupääte ei voi lisätä vierailijoita, kirjata ihmisiä ulos 
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr "Pääte ei löydä sellaisen lapsen kotitaloutta, jolla on aktiivinen <a href=\"/desk/manual%3A-people\">Hakukielto</a>, koska rajoitettu henkilö voi tietää sen puhelinnumeron. Tämä perhe kirjaa saapumisensa saapumiskirjauspisteessä tai jäsenportaalista saatavalla kortilla."
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+msgid "The language in which the person answered."
+msgstr "Kieli, jolla henkilö vastasi."
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26685,6 +26779,10 @@ msgstr "Muistiinpano kirjoittaa linkin."
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "Julkaisemattoman saarnan muistiinpanot ja jokainen Tekstitys ovat seurakunnan tietueita. Jotta ne voi lähettää, tekoälymallin ei saa säilyttää kopiota tiedoistasi (ks. <a href=\"/desk/manual%3A-foundations\">Perusteet-käsikirja</a>). Henkilö voi käyttää Opiskele tekoälyn kanssa -toimintoa 20 kertaa tunnissa."
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as Evangelizeit, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "Huomautus tulee kortin ruudusta <b>Alle aikuisuuden ikärajan</b>. Churchit valitsee sen, kun seurakunnan tiedot osoittavat, että henkilö on nuorempi: syntymäajan perusteella tai, jos sitä ei ole, sen perusteella, että Elämänvaihe on Lapsi. Churchit valitsee sen myös, kun toinen sovellus, kuten Evangelizeit, lähettää henkilön, joka on kertonut olevansa nuorempi. Kun syötät nuoren paperikortin, valitse ruutu ennen tallentamista, jotta myös seurantakortti saa huomautuksen."
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "CCLI Church Copyright License -lisenssisi numero. Esityksessä laulun viimeinen dia näyttää sen yhdessä laulun CCLI-numeron kanssa."
@@ -26801,6 +26899,10 @@ msgstr "Henkilö tai perhe, joka saisi avustuksen."
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr "Tämän jäsenen huolenpidosta vastaava henkilö. Häneltä tuleva Huolenpitopyyntö osoitetaan tälle auttajalle tallennettaessa, joten kenenkään ei tarvitse ohjata sitä käsin.<br><br><b>Jatka valitsemalla auttaja.</b>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr "Henkilö säilyy kohdassa Henkilöt, koska seurakuntanne voi tuntea hänet muutakin kautta. Seurakunnan ylläpitäjät ja henkilötietojen muokkaajat saavat ilmoituksen. Jos seurakuntanne tuntee henkilön vain tämän pyynnön vuoksi, poista myös hänen henkilötietonsa."
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
 msgstr "Henkilö, johon tämä kortti yhdistettiin, tai sitä varten lisätty Vierailija. Churchit ei koskaan muuta olemassa olevaa henkilöä kortista."
@@ -26808,6 +26910,10 @@ msgstr "Henkilö, johon tämä kortti yhdistettiin, tai sitä varten lisätty Vi
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "Henkilö, jolle tämä yhteenveto osoitetaan."
+
+#, python-brace-format
+msgid "The person withdrew the request that made Connection Card {0}."
+msgstr "Henkilö perui pyynnön, josta syntyi Yhteydenottokortti {0}."
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27440,6 +27546,9 @@ msgstr "Tätä ei voi perua."
 
 msgid "This card has no email that AI drafted."
 msgstr "Tällä kortilla ei ole tekoälyn luonnostelemaa sähköpostia."
+
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "Tämä kortti on tyhjä, koska henkilö perui yhteydenottopyyntönsä tai hänen henkilötietonsa poistettiin."
 
 msgid "This card photo has its connection card already."
 msgstr "Tällä kortin kuvalla on jo yhteydenottokortti."
@@ -31614,6 +31723,10 @@ msgstr "{0} virttä lisättiin."
 #, python-brace-format
 msgid "{0} hymns skipped: a song with the same title is listed."
 msgstr "{0} virttä ohitettiin: laulu, jolla on sama nimi, on jo listalla."
+
+#, python-brace-format
+msgid "{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} instead, and then enter them on {1}."
+msgstr "{0} on seurakunnan {1} tytärseurakunta, joten kirjoita muistiin ne seurakunnan {0} tiedot, joita tarvitset, yhdistä sen sijaan {0} seurakuntaan {1} ja syötä tiedot sitten seurakunnalle {1}."
 
 #, python-brace-format
 msgid "{0} is a child of this family."

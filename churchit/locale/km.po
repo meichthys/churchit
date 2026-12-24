@@ -952,6 +952,10 @@ msgstr "- <b>លំដាប់កម្មវិធីថ្វាយបង្�
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>មនុស្សពេញវ័យផ្សេងទៀត</b>៖ មនុស្សពេញវ័យដែលរស់នៅទីនោះ ប៉ុន្តែគ្មានសិទ្ធិអំណាចលើកុមារ ដូចជាជីដូនជីតា កូនប្រុសធំ ឬអ្នកជួលបន្ទប់។"
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "- <b>Other apps</b>: an app such as Evangelizeit shows guests the name, phone and email of a church only when <b>Publish</b> is ticked on it."
+msgstr "- <b>កម្មវិធីផ្សេងទៀត</b>៖ កម្មវិធីដូចជា Evangelizeit បង្ហាញឈ្មោះ ទូរសព្ទ និងអ៊ីមែលរបស់ក្រុមជំនុំដល់ភ្ញៀវ លុះត្រាតែ <b>ផ្សាយ</b> ត្រូវបានធីកនៅលើក្រុមជំនុំនោះ។"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Page Numbers</b>: numbers each page except the cover."
 msgstr "- <b>លេខទំព័រ</b>៖ ដាក់លេខគ្រប់ទំព័រលើកលែងតែគម្រប។"
@@ -1468,6 +1472,10 @@ msgstr "- ហេតុការណ៍ <b>អាពាហ៍ពិពាហ៍</b
 #. Paragraph text in the Manual: Website Workspace
 msgid "- A Builder page takes its address before Churchit's own pages do. So before you choose an address, open it in a private window, and use it only if you see \"Page not found\". Don't use an address listed under Website Pages in Churchit Features, even when that page is off."
 msgstr "- ទំព័រ Builder យកអាសយដ្ឋានរបស់វាមុនទំព័ររបស់ Churchit ផ្ទាល់។ មុនពេលអ្នកជ្រើសរើសអាសយដ្ឋាន សូមបើកវាក្នុងបង្អួចឯកជន ហើយប្រើវាតែនៅពេលវាបង្ហាញ \"រកមិនឃើញទំព័រ\" ប៉ុណ្ណោះ។ សូមកុំប្រើអាសយដ្ឋានដែលបានរាយក្រោមទំព័រគេហទំព័រក្នុងមុខងារក្រុមជំនុំ ទោះបីទំព័រនោះបិទក៏ដោយ។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "- A Connection Card from another app, such as Evangelizeit, isn't deleted. Churchit empties it and marks it <b>Withdrawn</b>, so the app can see that the request is closed."
+msgstr "- កាតស្គាល់គ្នាពីកម្មវិធីផ្សេង ដូចជា Evangelizeit មិនត្រូវបានលុបទេ។ Churchit សម្អាតមាតិកាក្នុងកាត ហើយសម្គាល់វាថា <b>បានដកវិញ</b> ដើម្បីឱ្យកម្មវិធីនោះដឹងថាសំណើត្រូវបានបិទ។"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- A Flow chat, the Church Office agent and an outside AI app work with each user's permissions, on every church. While a church keeps away from AI, keep outside AI apps (MCP) off."
@@ -4848,6 +4856,10 @@ msgid "<span class=\"h3\">Capacity and the waitlist</span>"
 msgstr "<span class=\"h3\">ចំណុះ និងបញ្ជីរង់ចាំ</span>"
 
 #. Paragraph text in the Manual: People Workspace
+msgid "<span class=\"h3\">Cards from other apps</span>"
+msgstr "<span class=\"h3\">កាតពីកម្មវិធីផ្សេង</span>"
+
+#. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Cards from young people</span>"
 msgstr "<span class=\"h3\">កាតពីមនុស្សវ័យក្មេង</span>"
 
@@ -5682,6 +5694,10 @@ msgstr "<span class=\"h3\">បញ្ជីឆែកអ៊ីនរួច</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">The Church form</span>"
 msgstr "<span class=\"h3\">ទម្រង់ក្រុមជំនុំ</span>"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "<span class=\"h3\">The ID of a church</span>"
+msgstr "<span class=\"h3\">លេខសម្គាល់របស់ក្រុមជំនុំ</span>"
 
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">The Prayer List in the member portal</span>"
@@ -6680,6 +6696,10 @@ msgstr "ព្រឹត្តិប័ត្រមួយជារបស់កា
 #. Workflow'
 msgid "A card starts automatically when one of these happens to a person. They have one open card per workflow at a time."
 msgstr "កាតចាប់ផ្ដើមដោយខ្លួនឯង នៅពេលមួយក្នុងចំណោមទាំងនេះកើតឡើងចំពោះបុគ្គលម្នាក់។ បុគ្គលម្នាក់មានកាតបើកមួយលើលំហូរការងារក្នុងពេលតែមួយ។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "A card that another app sent can also be <b>Withdrawn</b>. That card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "កាតដែលកម្មវិធីផ្សេងបានផ្ញើ ក៏អាចមានស្ថានភាព <b>បានដកវិញ</b> ដែរ។ កាតនោះទទេ ព្រោះបុគ្គលនោះបានដកសំណើទាក់ទងរបស់ខ្លួនវិញ ឬទិន្នន័យផ្ទាល់ខ្លួនរបស់គាត់ត្រូវបានលុប។"
 
 #. Description of a DocType
 msgid "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up."
@@ -8636,6 +8656,10 @@ msgstr "ចម្លើយចំពោះសំណួរមួយនៃសំណ
 msgid "An app name or a scope cannot hold < or >."
 msgstr "ឈ្មោះកម្មវិធី ឬវិសាលភាពសិទ្ធិមិនអាចមាន < ឬ > បានទេ។"
 
+#. Description of a DocType
+msgid "An app on another website that asked to connect to this church site. After approval, it can send this church the replies of people who asked for contact. A System Manager, or a Church Manager who can see every church, approves it."
+msgstr "កម្មវិធីនៅលើគេហទំព័រផ្សេង ដែលបានសុំភ្ជាប់ទៅគេហទំព័រក្រុមជំនុំនេះ។ ក្រោយការអនុម័ត វាអាចផ្ញើការឆ្លើយតបរបស់មនុស្សដែលបានសុំឱ្យទាក់ទង មកក្រុមជំនុំនេះ។ អ្នកគ្រប់គ្រងប្រព័ន្ធ ឬអ្នកគ្រប់គ្រងក្រុមជំនុំដែលអាចមើលឃើញក្រុមជំនុំទាំងអស់ ជាអ្នកអនុម័តវា។"
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "An app that a person connects works as that person."
 msgstr "កម្មវិធីដែលបុគ្គលម្នាក់ភ្ជាប់ ធ្វើការជាបុគ្គលនោះ។"
@@ -8769,6 +8793,10 @@ msgstr "អនាមិក"
 msgid "Another address"
 msgstr "អាសយដ្ឋានផ្សេងទៀត"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Another app can send your church Connection Cards too. <b>From App</b> says which app sent the card, and <b>Language</b> is the language in which the person answered. The follow-up card names the language too, so whoever contacts the person knows it."
+msgstr "កម្មវិធីផ្សេងទៀតក៏អាចផ្ញើកាតស្គាល់គ្នាមកក្រុមជំនុំរបស់អ្នកបានដែរ។ <b>ពីកម្មវិធី</b> ប្រាប់ថាកម្មវិធីណាបានផ្ញើកាត ហើយ <b>ភាសា</b> គឺជាភាសាដែលបុគ្គលនោះបានឆ្លើយ។ កាតតាមដានក៏បញ្ជាក់ភាសាដែរ ដើម្បីឱ្យអ្នកដែលទាក់ទងបុគ្គលនោះបានដឹង។"
+
 msgid "Another app sent this reply."
 msgstr "កម្មវិធីផ្សេងបានផ្ញើការឆ្លើយតបនេះ។"
 
@@ -8836,6 +8864,10 @@ msgstr "ចម្លើយ"
 #, python-brace-format
 msgid "Answers for {0}"
 msgstr "ចម្លើយសម្រាប់ {0}"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Any app can ask to connect, and it chooses its own name. So go by the <b>App Address</b>, and approve only a website that you know. If you're not sure, ask the person in <b>Asked By</b>."
+msgstr "កម្មវិធីណាក៏អាចសុំភ្ជាប់បាន ហើយវាជ្រើសរើសឈ្មោះរបស់វាដោយខ្លួនឯង។ ដូច្នេះ សូមពឹងលើ <b>អាសយដ្ឋានកម្មវិធី</b> ហើយអនុម័តតែគេហទំព័រដែលអ្នកស្គាល់ប៉ុណ្ណោះ។ ប្រសិនបើអ្នកមិនប្រាកដ សូមសួរបុគ្គលនៅក្នុង <b>អ្នកស្នើសុំ</b>។"
 
 msgid "Any data you created after installation will <strong>also be deleted</strong>."
 msgstr "ទិន្នន័យណាដែលអ្នកបានបង្កើតក្រោយការដំឡើង <strong>នឹងត្រូវលុបផងដែរ</strong>។"
@@ -12247,6 +12279,9 @@ msgstr "បិទនៅថ្ងៃ"
 msgid "Closed when the check-in was undone."
 msgstr "បានបិទ នៅពេលការឆែកអ៊ីនត្រូវបានត្រឡប់។"
 
+msgid "Closed when the person withdrew their request for contact."
+msgstr "បានបិទ ពេលបុគ្គលនោះដកសំណើទាក់ទងរបស់ខ្លួនវិញ។"
+
 msgid "Closed when the person's personal data was removed."
 msgstr "បានបិទ នៅពេលទិន្នន័យផ្ទាល់ខ្លួនរបស់បុគ្គលត្រូវបានលុប។"
 
@@ -13634,6 +13669,10 @@ msgstr "ការឆែកអ៊ីននីមួយៗមាន <b>ប្រ�
 #. Paragraph text in the Manual: Operations Workspace
 msgid "Each church gives its rooms their own names, so two churches can each have a room called Sanctuary. Within one church, two rooms can't have the same name. The <b>Bookings</b> and <b>Work Orders</b> sections at the top of a room show its bookings and the work orders that name it. You can't delete a room if a booking or a task names it."
 msgstr "ក្រុមជំនុំនីមួយៗដាក់ឈ្មោះបន្ទប់របស់ខ្លួន ដូច្នេះក្រុមជំនុំពីរអាចមានបន្ទប់ឈ្មោះសាលថ្វាយបង្គំដូចគ្នា។ ក្រុមជំនុំមួយមិនអាចមានបន្ទប់ពីរដែលមានឈ្មោះដូចគ្នាទេ។ ផ្នែក <b>ការកក់</b> និង <b>សំណើការងារជួសជុល</b> នៅខាងលើបន្ទប់បង្ហាញការកក់របស់វា និងសំណើការងារជួសជុលដែលដាក់ឈ្មោះវា។ អ្នកមិនអាចលុបបន្ទប់ដែលការកក់ ឬកិច្ចការដាក់ឈ្មោះបានទេ។"
+
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "Each church has an ID, such as CHR-01, which other apps and calendar links use. It never changes, and the ID of a deleted church isn't used again. To correct a church's name, change <b>Name</b> on its form."
+msgstr "ក្រុមជំនុំនីមួយៗមានលេខសម្គាល់មួយ ដូចជា CHR-01 ដែលកម្មវិធីផ្សេង និងតំណប្រតិទិនប្រើ។ លេខនេះមិនផ្លាស់ប្ដូរទេ ហើយលេខសម្គាល់របស់ក្រុមជំនុំដែលត្រូវបានលុប មិនត្រូវបានប្រើម្ដងទៀតទេ។ ដើម្បីកែឈ្មោះក្រុមជំនុំ សូមប្ដូរ <b>ឈ្មោះ</b> នៅលើទម្រង់របស់វា។"
 
 #. Message shown when a Dashboard Chart has no data
 msgid "Each day Churchit updates the rows of this week and last week. A Church Manager can fill the past year: open Weekly Metrics and click Fill the Last 52 Weeks."
@@ -15161,6 +15200,10 @@ msgstr "មិត្តភក្តិ"
 msgid "From"
 msgstr "ពី"
 
+#. Label of the source_app (Data) field in DocType 'Cit Connection Card'
+msgid "From App"
+msgstr "ពីកម្មវិធី"
+
 #. Label of the connected_site (Link) field in DocType 'Cit Connection Card'
 msgid "From Connected Site"
 msgstr "ពីគេហទំព័រដែលបានភ្ជាប់"
@@ -16271,9 +16314,17 @@ msgstr "បើការកក់ជាន់គ្នាជាមួយការ
 msgid "If a branch church leaves <b>Legal Name</b>, <b>Tax ID</b>, <b>Default Bible Translation</b> or <b>Website</b> blank, it uses its parent church's. So when the main church is the registered charity that issues the receipts, leave Legal Name and Tax ID blank on the branch. The name, address and contact line on anything a branch prints are always its own."
 msgstr "ក្រុមជំនុំសាខាដែលទុក <b>ឈ្មោះស្របច្បាប់</b> <b>លេខសម្គាល់ពន្ធ</b> <b>ការបកប្រែព្រះគម្ពីរលំនាំដើម</b> ឬ <b>គេហទំព័រ</b> ឱ្យទទេ ប្រើរបស់ក្រុមជំនុំមេរបស់វា។ សូមទុកឈ្មោះស្របច្បាប់ និងលេខសម្គាល់ពន្ធឱ្យទទេលើសាខា នៅពេលក្រុមជំនុំមេជាអង្គការសប្បុរសធម៌ដែលបានចុះឈ្មោះ ដែលចេញបង្កាន់ដៃ។ ឈ្មោះ អាសយដ្ឋាន និងបន្ទាត់ទំនាក់ទំនងលើអ្វីៗដែលសាខាបោះពុម្ព តែងតែជារបស់វាផ្ទាល់។"
 
+#. Paragraph text in the Manual: Foundations Workspace
+msgid "If a church is in Churchit twice, open the record that should go, click <b>...</b>, then <b>Rename</b>. Type the ID of the church to keep in <b>New Name</b>, tick <b>Merge with existing</b>, and click <b>Rename</b>. Its people, events, funds and other records then move to the church you keep. You can't undo this."
+msgstr "ប្រសិនបើក្រុមជំនុំមួយត្រូវបានបញ្ចូលពីរដងក្នុង Churchit សូមបើកកំណត់ត្រាដែលត្រូវដកចេញ ចុច <b>...</b> បន្ទាប់មកចុច <b>Rename</b>។ វាយលេខសម្គាល់របស់ក្រុមជំនុំដែលត្រូវរក្សាទុក ក្នុង <b>New Name</b> ធីក <b>Merge with existing</b> ហើយចុច <b>Rename</b>។ បន្ទាប់មក បុគ្គល ការជួបជុំ មូលនិធិ និងកំណត់ត្រាផ្សេងទៀតរបស់វា នឹងផ្លាស់ទៅក្រុមជំនុំដែលអ្នករក្សាទុក។ អ្នកមិនអាចត្រឡប់វិញបានទេ។"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
 msgstr "នៅពេលបុគ្គលម្នាក់សុំឱ្យក្រុមជំនុំភ្លេចខ្លួន អ្នកគ្រប់គ្រងក្រុមជំនុំ ឬអ្នកគ្រប់គ្រងប្រព័ន្ធបើកបុគ្គលនោះ ហើយចុច <b>...</b> បន្ទាប់មក <b>លុបទិន្នន័យផ្ទាល់ខ្លួន</b>។ កំណត់ត្រានៅដដែល ដោយនាមខ្លួនជាអនាមិក និងនាមត្រកូល ដើម្បីឱ្យការថ្វាយ និងវត្តមានរបស់ពួកគេនៅតែរាប់ក្នុងរបាយការណ៍។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If a person withdraws their request in the other app, Churchit takes back only what the card gave: the yes to Church News by email, by text, or both. The person's other consents stay as they are. Churchit also empties the card, and closes and empties the follow-up cards that it started. The comments, files, emails and to-dos on these cards are deleted too."
+msgstr "ប្រសិនបើបុគ្គលម្នាក់ដកសំណើទាក់ទងរបស់ខ្លួនវិញ ក្នុងកម្មវិធីផ្សេង Churchit ដកវិញតែអ្វីដែលកាតបានផ្ដល់ប៉ុណ្ណោះ៖ ការយល់ព្រមទទួលព័ត៌មានក្រុមជំនុំតាមអ៊ីមែល តាមសារជាអក្សរ ឬទាំងពីរ។ ការយល់ព្រមផ្សេងទៀតរបស់បុគ្គលនោះនៅដដែល។ Churchit ក៏សម្អាតមាតិកាក្នុងកាត ហើយបិទ និងសម្អាតកាតតាមដានដែលកាតនោះបានចាប់ផ្ដើមផងដែរ។ មតិយោបល់ ឯកសារ អ៊ីមែល និងកិច្ចការត្រូវធ្វើនៅលើកាតទាំងនេះ ក៏ត្រូវបានលុបដែរ។"
 
 #. Paragraph text in the Help Workspace
 msgid "If a reference isn't in the Bible, it's outlined in red with the reason, such as \"Mark 16 has 20 verses\", and you can't save the record until you fix it. Point at a reference to read its words in your church's default translation. If a sermon slide or a Bible Memory passage names its own translation, you'll see that one."
@@ -16342,6 +16393,10 @@ msgstr "ប្រសិនបើអ្នកដែលមិនមែនជាអ
 #. Room Booking'
 msgid "If the Room Is Taken"
 msgstr "ប្រសិនបើបន្ទប់ត្រូវបានគេយក"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "If the app is on another website, <b>From Connected Site</b> shows which one sent the card. See Connected Sites."
+msgstr "ប្រសិនបើកម្មវិធីនោះស្ថិតនៅលើគេហទំព័រផ្សេង <b>ពីគេហទំព័រដែលបានភ្ជាប់</b> បង្ហាញថាគេហទំព័រណាបានផ្ញើកាត។ សូមមើល គេហទំព័រដែលបានភ្ជាប់។"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "If the download fails, check the id and click <b>Download Again</b>. If a free translation has no text yet, click <b>Download</b> to get it now."
@@ -17049,6 +17104,10 @@ msgstr "ទំព័រចុះចត"
 #. Label of the language (Data) field in DocType 'Cit Bible Translation'
 msgid "Language"
 msgstr "ភាសា"
+
+#, python-brace-format
+msgid "Language: {0}"
+msgstr "ភាសា៖ {0}"
 
 #. Label of the is_lapsed_giver (Check) field in DocType 'Cit Person'
 msgid "Lapsed Giver"
@@ -18924,6 +18983,10 @@ msgstr "ទូរសព្ទថ្មី៖ {0}"
 #. Paragraph text in the Help Workspace
 msgid "New to Churchit, or need a refresher? This page explains the words and moves that work everywhere in the app. Each module, such as People or Finances, has its own manual: pick one from the sidebar, or click <b>Manual</b>, right under <b>Home</b>, in that module's sidebar. On a form, the help icon at the top opens the manual for that form."
 msgstr "ថ្មីចំពោះ Churchit ឬត្រូវការរំលឹកឡើងវិញ? ទំព័រនេះពន្យល់ពាក្យ និងវិធីដែលដំណើរការគ្រប់ទីកន្លែងក្នុងកម្មវិធី។ ម៉ូឌុលនីមួយៗ ដូចជាបុគ្គល ឬហិរញ្ញវត្ថុ មានសៀវភៅណែនាំផ្ទាល់ខ្លួន៖ សូមជ្រើសរើសមួយពីរបារចំហៀង ឬចុច <b>សៀវភៅណែនាំ</b> នៅក្រោម <b>ទំព័រដើម</b> នៅក្នុងរបារចំហៀងរបស់ម៉ូឌុលនោះ។ នៅលើទម្រង់ រូបតំណាងជំនួយនៅខាងលើបើកសៀវភៅណែនាំសម្រាប់ទម្រង់នោះ។"
+
+#. Description of the 'Status' (Select) field in DocType 'Cit Connection Card'
+msgid "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "ថ្មី រហូតដល់ Churchit រកឃើញ ឬបន្ថែមបុគ្គល។ សារឥតបានការ នៅពេលប្រអប់គេហទំព័រដែលលាក់របស់ទម្រង់ត្រូវបានបំពេញ ដែលមានតែរ៉ូបូតទេដែលធ្វើ។ កាតសារឥតបានការត្រូវបានរក្សាទុក ប៉ុន្តែមិនត្រូវបានដំណើរការទេ។ កាត បានដកវិញ គឺទទេ ព្រោះបុគ្គលនោះបានដកសំណើទាក់ទងរបស់ខ្លួនវិញ ឬទិន្នន័យផ្ទាល់ខ្លួនរបស់គាត់ត្រូវបានលុប។"
 
 msgid "Newest first"
 msgstr "ថ្មីបំផុតមកមុន"
@@ -24441,6 +24504,10 @@ msgstr "សារបណ្ដាញសង្គម"
 msgid "Some answers are for someone who is not on this registration."
 msgstr "ចម្លើយខ្លះសម្រាប់នរណាម្នាក់ដែលមិននៅក្នុងការចុះឈ្មោះនេះ។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "Some apps only send cards and link no members. They have no rows in this list."
+msgstr "កម្មវិធីខ្លះគ្រាន់តែផ្ញើកាត ហើយមិនភ្ជាប់សមាជិកណាទេ។ វាគ្មានជួរណាក្នុងបញ្ជីនេះទេ។"
+
 msgid "Some churches in this report keep their records away from churchit's AI features. In the Church filter, pick a church that does not."
 msgstr "ក្រុមជំនុំមួយចំនួនក្នុងរបាយការណ៍នេះរក្សាកំណត់ត្រារបស់ខ្លួនឱ្យឆ្ងាយពីមុខងារ AI របស់ Churchit។ ក្នុងតម្រងក្រុមជំនុំ សូមជ្រើសរើសក្រុមជំនុំដែលមិនធ្វើដូច្នោះ។"
 
@@ -24470,6 +24537,15 @@ msgstr "ការកំណត់ខ្លះបម្រើគ្រប់ក្
 #. Paragraph text in the Manual: People Workspace
 msgid "Some useful filters:"
 msgstr "តម្រងមួយចំនួនដែលមានប្រយោជន៍៖"
+
+msgid "Somebody asked your church to contact them, and no follow-up started. Read their card and contact them."
+msgstr "មាននរណាម្នាក់បានសុំឱ្យក្រុមជំនុំរបស់អ្នកទាក់ទងគាត់ ហើយគ្មានការតាមដានណាបានចាប់ផ្ដើមទេ។ សូមអានកាតរបស់គាត់ ហើយទាក់ទងគាត់។"
+
+msgid "Somebody withdrew their request for contact, so their card is empty now."
+msgstr "មាននរណាម្នាក់បានដកសំណើទាក់ទងរបស់ខ្លួនវិញ ដូច្នេះកាតរបស់គាត់ទទេហើយឥឡូវនេះ។"
+
+msgid "Somebody withdrew their request for contact. If your church knows them only because of this request, remove their personal data too."
+msgstr "មាននរណាម្នាក់បានដកសំណើទាក់ទងរបស់ខ្លួនវិញ។ ប្រសិនបើក្រុមជំនុំរបស់អ្នកស្គាល់គាត់ដោយសារតែសំណើនេះប៉ុណ្ណោះ សូមលុបទិន្នន័យផ្ទាល់ខ្លួនរបស់គាត់ផងដែរ។"
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Someone at a church with branches sees only their own church at first. To bring the branches in, choose <b>Include Branch Churches</b> in the user menu. While the branches are included:"
@@ -24511,6 +24587,10 @@ msgstr "មានអ្វីមួយខុស។ សូមសួរនៅត�
 
 msgid "Something went wrong. Please try again."
 msgstr "មានអ្វីមួយខុស។ សូមព្យាយាមម្ដងទៀត។"
+
+#. Paragraph text in the Manual: People Workspace
+msgid "Sometimes no follow-up starts for such a card, for example because the person already has an open follow-up card. The Church Managers and Church People Editors of that church then get a notice that asks them to read the card and contact the person."
+msgstr "ពេលខ្លះ គ្មានការតាមដានណាចាប់ផ្ដើមសម្រាប់កាតបែបនេះទេ ឧទាហរណ៍ព្រោះបុគ្គលនោះមានកាតតាមដានដែលកំពុងបើករួចហើយ។ ពេលនោះ អ្នកគ្រប់គ្រងក្រុមជំនុំ និងអ្នកកែសម្រួលបុគ្គលក្រុមជំនុំ របស់ក្រុមជំនុំនោះ ទទួលការជូនដំណឹងដែលសុំឱ្យពួកគេអានកាត ហើយទាក់ទងបុគ្គលនោះ។"
 
 msgid "Song"
 msgstr "ចម្រៀង"
@@ -25485,6 +25565,9 @@ msgstr "បញ្ជីអធិស្ឋានសកម្មមិនពិន
 msgid "The Active Prayer List report shows the open requests with their text and who may see them, urgent first. It leaves out requests whose End Date has passed. Unless you set a filter, it shows the Whole Church and Prayer Team requests. To see the Private requests, choose Private in the <b>Shared With</b> filter. Click <b>Print</b> to give a copy to the prayer team."
 msgstr "របាយការណ៍បញ្ជីអធិស្ឋានសកម្មបង្ហាញសំណើដែលកំពុងបើកជាមួយអត្ថបទរបស់វា និងអ្នកដែលអាចឃើញ ដោយបន្ទាន់មុន។ វាមិនរួមបញ្ចូលសំណើដែលកាលបរិច្ឆេទបញ្ចប់បានហួស។ បើគ្មានតម្រង វាបង្ហាញសំណើក្រុមជំនុំទាំងមូល និងក្រុមអធិស្ឋាន។ ដើម្បីមើលសំណើឯកជន សូមជ្រើសរើសឯកជនក្នុងតម្រង <b>បានចែករំលែកជាមួយ</b>។ ចុច <b>បោះពុម្ព</b> ដើម្បីផ្ដល់ច្បាប់ចម្លងដល់ក្រុមអធិស្ឋាន។"
 
+msgid "The Adult Age must be 1 or more."
+msgstr "អាយុមនុស្សពេញវ័យ ត្រូវតែចាប់ពី 1 ឡើងទៅ។"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "The Adults of a household may always collect its children after check-in. To let another person collect them, such as a grandparent, an aunt or a neighbor, open the family and click <b>+</b> next to <b>Authorized Pickup</b> in Connections (or open <b>Authorized Pickups</b> in the Care folder). Set the <b>Person</b>, the <b>Relationship</b> and any <b>Notes</b>, such as \"Sundays only\". The person must have a Person record. An Other Adult of the household can be one."
 msgstr "មនុស្សពេញវ័យនៃក្រុមគ្រួសារអាចមកទទួលកុមាររបស់វាបន្ទាប់ពីឆែកអ៊ីនជានិច្ច។ ដើម្បីអនុញ្ញាតឱ្យអ្នកផ្សេងមកទទួលពួកគេ ដូចជាជីដូនជីតា មីង ឬអ្នកជិតខាង សូមបើកគ្រួសារ ហើយចុច <b>+</b> នៅជាប់ <b>អ្នកមានសិទ្ធិមកទទួលកុមារ</b> ក្នុងការស្គាល់គ្នា (ឬបើក <b>អ្នកមានសិទ្ធិមកទទួលកុមារ</b> ក្នុងថតការថែទាំ)។ កំណត់ <b>បុគ្គល</b> <b>ទំនាក់ទំនង</b> និង <b>កំណត់ចំណាំ</b> ណាមួយ ដូចជា \"ថ្ងៃអាទិត្យតែប៉ុណ្ណោះ\"។ បុគ្គលនោះត្រូវតែមានកំណត់ត្រាបុគ្គល។ មនុស្សពេញវ័យផ្សេងទៀតនៃក្រុមគ្រួសារអាចជាអ្នកនោះ។"
@@ -25886,6 +25969,10 @@ msgstr "កម្មវិធីនៅលើគេហទំព័រផ្សេ
 msgid "The app opens on the desk for staff, and on the member portal for members. Touch and hold the icon on a phone (or right-click it on a computer) to go straight to the Calendar, Prayer Request, Give or Sermons page."
 msgstr "បុគ្គលិកបើកកម្មវិធីលើការិយាល័យ ហើយសមាជិកបើកលើវិបផតថលសមាជិក។ សូមប៉ះ និងសង្កត់រូបតំណាងលើទូរសព្ទ (ឬចុចខាងស្ដាំលើកុំព្យូទ័រ) ដើម្បីទៅត្រង់ទំព័រប្រតិទិន សំណើអធិស្ឋាន ថ្វាយ ឬសេចក្ដីអធិប្បាយ។"
 
+#. Description of the 'From App' (Data) field in DocType 'Cit Connection Card'
+msgid "The app that sent this card, such as Evangelizeit."
+msgstr "កម្មវិធីដែលបានផ្ញើកាតនេះ ដូចជា Evangelizeit។"
+
 #, python-brace-format
 msgid "The arrangement {0} has no ChordPro chart."
 msgstr "ការរៀបចំភ្លេង {0} មិនមានតារាងអាកូដ ChordPro ទេ។"
@@ -26071,6 +26158,9 @@ msgstr "ប្រព័ន្ធរបស់ក្រុមជំនុំអា
 #. Connected Site'
 msgid "The churches that can get replies from this app."
 msgstr "ក្រុមជំនុំដែលអាចទទួលការឆ្លើយតបពីកម្មវិធីនេះ។"
+
+msgid "The clock of the app's server is wrong."
+msgstr "នាឡិការបស់ម៉ាស៊ីនមេរបស់កម្មវិធីខុស។"
 
 #. Description of a step in the Form Tour 'Check-In Settings'
 msgid "The code is shared by everyone checked in together in one go, which is how siblings end up on one pickup tag rather than one each."
@@ -26444,6 +26534,10 @@ msgstr "ឃីអូសមិនអាចបន្ថែមអ្នកមកល
 msgid "The kiosk doesn't find the household of a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, because the restricted person may know its phone number. This family checks in at the Check-In Station, or with a pass from the member portal."
 msgstr "ឃីអូសមិនរកក្រុមគ្រួសាររបស់កុមារដែលមាន<a href=\"/desk/manual%3A-people\">ការហាមឃាត់ការមកទទួលកុមារ</a>កំពុងសកម្មទេ ព្រោះអ្នកត្រូវបានហាមឃាត់អាចស្គាល់លេខទូរសព្ទរបស់ក្រុមគ្រួសារ។ គ្រួសារនេះឆែកអ៊ីននៅស្ថានីយឆែកអ៊ីន ឬដោយប្រើប័ណ្ណពីវិបផតថលសមាជិក។"
 
+#. Description of the 'Language' (Data) field in DocType 'Cit Connection Card'
+msgid "The language in which the person answered."
+msgstr "ភាសាដែលបុគ្គលនោះបានឆ្លើយ។"
+
 #. Description of the 'Valid Until' (Date) field in DocType 'Cit Pickup
 #. Restriction'
 msgid "The last day of the restriction. Leave it empty if it has no end."
@@ -26685,6 +26779,10 @@ msgstr "កំណត់ចំណាំសរសេរតំណ។"
 msgid "The notes of an unpublished sermon, and every Transcript, are church records, so they can be sent only to an AI model that keeps no copy of your data (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). Each person can use Study with AI 20 times an hour."
 msgstr "កំណត់ចំណាំនៃសេចក្ដីអធិប្បាយដែលមិនបានផ្សាយ និងអត្ថបទចម្លងសំឡេងទាំងអស់ ជាកំណត់ត្រារបស់ក្រុមជំនុំ។ ដើម្បីផ្ញើវា ម៉ូដែល AI ត្រូវតែមិនរក្សាច្បាប់ចម្លងទិន្នន័យរបស់អ្នក (មើល<a href=\"/desk/manual%3A-foundations\">សៀវភៅណែនាំមូលដ្ឋាន</a>)។ បុគ្គលម្នាក់អាចប្រើ សិក្សាជាមួយ AI បាន 20 ដងក្នុងមួយម៉ោង។"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The notice comes from the <b>Under the Adult Age</b> box on the card. Churchit ticks it when your records show that the person is younger: by their birth date or, without one, by the Life Stage Child. It also ticks it when another app, such as Evangelizeit, sends someone who said they're younger. When you enter a paper card from a young person, tick the box before you save, so the follow-up card gets the notice too."
+msgstr "សេចក្ដីជូនដំណឹងនេះមកពីប្រអប់ <b>ក្រោមអាយុមនុស្សពេញវ័យ</b> លើកាត។ Churchit ធីកវានៅពេលកំណត់ត្រារបស់អ្នកបង្ហាញថាបុគ្គលនោះក្មេងជាងអាយុនេះ៖ តាមថ្ងៃខែឆ្នាំកំណើត ឬបើគ្មានទេ តាមដំណាក់កាលជីវិត កុមារ។ វាក៏ធីកដែរ នៅពេលកម្មវិធីផ្សេង ដូចជា Evangelizeit ផ្ញើនរណាម្នាក់ដែលបានប្រាប់ថាខ្លួនក្មេងជាងនេះ។ នៅពេលអ្នកបញ្ចូលកាតលើក្រដាសរបស់មនុស្សវ័យក្មេង សូមធីកប្រអប់នេះមុនពេលរក្សាទុក ដើម្បីឱ្យកាតតាមដានមានសេចក្ដីជូនដំណឹងដែរ។"
+
 #. Description of a step in the Form Tour 'Church'
 msgid "The number of your CCLI Church Copyright License. In a presentation, a song's last slide shows it with the song's CCLI number."
 msgstr "លេខអាជ្ញាបណ្ណ CCLI Church Copyright License របស់អ្នក។ ក្នុងការបង្ហាញ ស្លាយចុងក្រោយរបស់ចម្រៀងបង្ហាញវាជាមួយលេខ CCLI របស់ចម្រៀង។"
@@ -26801,6 +26899,10 @@ msgstr "បុគ្គល ឬគ្រួសារដែលនឹងទទួ�
 msgid "The person responsible for this member's care. A Care Request from them is assigned to this caregiver on save, so nobody has to route it by hand.<br><br><b>Pick a Caregiver to continue.</b>"
 msgstr "បុគ្គលដែលទទួលខុសត្រូវលើការថែទាំសមាជិកនេះ។ សំណើសុំការថែទាំពីពួកគេត្រូវបានចាត់តាំងទៅអ្នកថែទាំនេះនៅពេលរក្សាទុក ដូច្នេះគ្មាននរណាត្រូវបញ្ជូនវាដោយដៃទេ។<br><br><b>សូមជ្រើសរើសអ្នកថែទាំ ដើម្បីបន្ត។</b>"
 
+#. Paragraph text in the Manual: People Workspace
+msgid "The person stays in People, because your church may also know them in another way. The Church Managers and Church People Editors get a notice. If your church knows the person only because of this request, remove their personal data too."
+msgstr "បុគ្គលនោះនៅតែមាននៅក្នុងផ្នែក បុគ្គល ព្រោះក្រុមជំនុំរបស់អ្នកអាចស្គាល់គាត់តាមមធ្យោបាយផ្សេងផងដែរ។ អ្នកគ្រប់គ្រងក្រុមជំនុំ និងអ្នកកែសម្រួលបុគ្គលក្រុមជំនុំ ទទួលការជូនដំណឹង។ ប្រសិនបើក្រុមជំនុំរបស់អ្នកស្គាល់បុគ្គលនោះដោយសារតែសំណើនេះប៉ុណ្ណោះ សូមលុបទិន្នន័យផ្ទាល់ខ្លួនរបស់គាត់ផងដែរ។"
+
 #. Description of the 'Person' (Link) field in DocType 'Cit Connection Card'
 msgid "The person this card was matched to, or the Visitor added for it. Churchit never changes an existing person from a card."
 msgstr "បុគ្គលដែលកាតនេះត្រូវបានផ្គូផ្គង ឬអ្នកមកលេងដែលបានបន្ថែមសម្រាប់វា។ Churchit មិនដែលផ្លាស់ប្ដូរបុគ្គលដែលមានស្រាប់ពីកាតទេ។"
@@ -26808,6 +26910,10 @@ msgstr "បុគ្គលដែលកាតនេះត្រូវបានផ
 #. Description of the 'Person' (Link) field in DocType 'Cit Giving Statement'
 msgid "The person this statement is addressed to."
 msgstr "បុគ្គលដែលបញ្ជីសង្ខេបនេះផ្ញើទៅ។"
+
+#, python-brace-format
+msgid "The person withdrew the request that made Connection Card {0}."
+msgstr "បុគ្គលនោះបានដកសំណើទាក់ទងដែលបានបង្កើតកាតស្គាល់គ្នា {0} វិញ។"
 
 #. Description of the 'Status' (Link) field in DocType 'Cit Breeze Import'
 msgid "The person's Breeze status, such as Member or Visitor. If Churchit doesn't know a status, map it to a Membership."
@@ -27440,6 +27546,9 @@ msgstr "មិនអាចត្រឡប់វិញបានទេ។"
 
 msgid "This card has no email that AI drafted."
 msgstr "កាតនេះគ្មានអ៊ីមែលដែល AI សរសេរសេចក្ដីព្រាងទេ។"
+
+msgid "This card is empty, because the person withdrew their request or their personal data was removed."
+msgstr "កាតនេះទទេ ព្រោះបុគ្គលនោះបានដកសំណើទាក់ទងរបស់ខ្លួនវិញ ឬទិន្នន័យផ្ទាល់ខ្លួនរបស់គាត់ត្រូវបានលុប។"
 
 msgid "This card photo has its connection card already."
 msgstr "រូបថតកាតនេះមានកាតស្គាល់គ្នារបស់វារួចហើយ។"
@@ -31614,6 +31723,10 @@ msgstr "បានបន្ថែមទំនុកតម្កើង {0}។"
 #, python-brace-format
 msgid "{0} hymns skipped: a song with the same title is listed."
 msgstr "បានរំលងទំនុកតម្កើង {0}៖ មានចម្រៀងដែលមានចំណងជើងដូចគ្នានៅក្នុងបញ្ជី។"
+
+#, python-brace-format
+msgid "{0} is a branch under {1}, so write down the details of {0} that you need, merge {0} into {1} instead, and then enter them on {1}."
+msgstr "{0} ជាក្រុមជំនុំសាខានៅក្រោម {1} ដូច្នេះ សូមកត់ត្រាព័ត៌មានលម្អិតរបស់ {0} ដែលអ្នកត្រូវការ រួចបញ្ចូល {0} ទៅក្នុង {1} ជំនួសវិញ ហើយបន្ទាប់មកវាយបញ្ចូលព័ត៌មានទាំងនោះនៅលើ {1}។"
 
 #, python-brace-format
 msgid "{0} is a child of this family."
