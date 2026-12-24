@@ -107,7 +107,7 @@ It answers the weekly office questions, makes smart lists, briefs on a person or
 
 The **Private Records** part of AI Settings shows on a site with Flow. Its list **Only for Local or Zero Retention Models** names the kinds of records (DocTypes) that Churchit's AI buttons send only through Private Work, and only to a model labelled Zero retention or Local.
 
-The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log.
+The recommended list is: Alms Request, Authorized Pickup, Background Check, Care Assignment, Care Request, Collection, Connection Card, Connection Card Photo, Counseling Case, Discipline Case, Giving Import, Giving Statement, Meeting Minutes, Member Transfer, Online Donation, Pay Run, Pay Slip, Payment or Form, Payroll Employer, Payroll Worker, Person Note, Pickup Restriction, Pledge, Prayer, Prayer Request and Visitation Log.
 
 This list decides which model each button needs:
 

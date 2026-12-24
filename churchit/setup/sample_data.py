@@ -15,7 +15,7 @@ import frappe
 from frappe import _
 from frappe.model.delete_doc import delete_dynamic_links
 from frappe.model.naming import NamingSeries
-from frappe.utils import add_days, get_last_day, getdate
+from frappe.utils import add_days, add_months, get_last_day, getdate
 from frappe.website.utils import clear_website_cache
 
 from churchit.church_scope import root_church
@@ -28,6 +28,12 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 )
 from churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up import get_seat_limits
+from churchit.cit_payroll.doctype.cit_pay_run.cit_pay_run import save_from_run
+from churchit.cit_payroll.lines import CHURCH_SHARE, PAY, WITHHELD
+from churchit.cit_payroll.packs import RECORD_ONLY
+from churchit.cit_payroll.paydays import get_payday_in_month
+from churchit.cit_payroll.periods import LAST_DAY, MIDDLE, MONTHLY, TWICE_A_MONTH
+from churchit.cit_payroll.roster import Roster
 from churchit.cit_people import summaries
 from churchit.cit_people.doctype.cit_background_check_type.cit_background_check_type import (
 	CHILD_SAFETY_TRAINING,
@@ -126,6 +132,12 @@ _DELETE_STEPS = [
 	(False, "Cit Counseling Case", {}),
 	(False, "Cit Care Request", {}),
 	(False, "Cit Care Assignment", {}),
+	# A recorded payment goes before its pay run, and a run before the Expenses that it made.
+	(True, "Cit Payroll Due Item", {}),
+	(True, "Cit Pay Run", {}),
+	(False, "Cit Pay Slip", {}),
+	(False, "Cit Payroll Worker", {}),
+	(False, "Cit Payroll Employer", {}),
 	(True, "Cit Expense", {}),
 	(False, "Cit Alms Request", {}),
 	(False, "Cit Prayer Request", {}),
@@ -263,6 +275,7 @@ def _create_sample_data():
 	_create_collections(people, funds)
 	_create_demo_giving_history(people, funds)
 	_create_expenses(expense_types)
+	_create_payroll(expense_types)
 	_set_sample_fund_goal(funds)
 	_create_budget(expense_types)
 	_create_pledges(people, funds)
@@ -524,12 +537,16 @@ def _delete_traces(doctype, record, deleted_at):
 
 
 def _delete_submittable_docs(doctype, filters):
-	"""Cancel the submitted docs matching *filters*, then delete them all."""
-	for name in frappe.get_all(
-		doctype, filters={**filters, "docstatus": 1}, order_by="name desc", pluck="name"
-	):
+	"""Cancel the submitted docs matching *filters*, newest first, then delete them all."""
+	# The latest payday goes first, and a Correction before the run that it puts right.
+	order_by = "payday desc, run_type, name desc" if doctype == "Cit Pay Run" else "name desc"
+	for name in frappe.get_all(doctype, filters={**filters, "docstatus": 1}, order_by=order_by, pluck="name"):
 		frappe.get_doc(doctype, name).cancel()
 	_delete_docs(doctype, filters)
+
+
+# Their controllers number these by the year of the payday, as in PAY-2026-0001.
+_YEARLY_SERIES = {"Cit Pay Run": "PAY-____-", "Cit Pay Slip": "SLIP-____-"}
 
 
 def _reset_series(emptied):
@@ -538,6 +555,8 @@ def _reset_series(emptied):
 		autoname = frappe.get_meta(doctype).autoname or ""
 		if ".#" in autoname:
 			frappe.db.delete("Series", {"name": NamingSeries(autoname).get_prefix()})
+		if doctype in _YEARLY_SERIES:
+			frappe.db.delete("Series", {"name": ["like", _YEARLY_SERIES[doctype]]})
 
 
 # Tables that keep rows about the records of another doctype: (doctype, the field that names that doctype).
@@ -706,7 +725,10 @@ def _build_people():
 			"1970-07-14",
 			"+1 202-555-0201",
 			"abraham.hebron@example.com",
-			[{"position": "Elder", "start_date": "2005-01-01"}],
+			[
+				{"position": "Elder", "start_date": "2005-01-01"},
+				{"position": "Treasurer", "start_date": _near_date(-30)},
+			],
 			None,
 		),
 		(
@@ -765,10 +787,7 @@ def _build_people():
 			"1956-05-11",
 			"+1 202-555-0401",
 			"naomi.bethlehem@example.com",
-			[
-				{"position": "Secretary", "start_date": _near_date(-60)},
-				{"position": "Treasurer", "start_date": _near_date(-30)},
-			],
+			[{"position": "Secretary", "start_date": _near_date(-60)}],
 			None,
 		),
 		(
@@ -1532,6 +1551,8 @@ def _create_expense_types(funds):
 		("Office Supplies", funds["General"], False),
 		("Missions Support", funds["Missions"], False),
 		("Benevolence", funds["Benevolence"], False),
+		("Salaries and Wages", funds["General"], False),
+		("Payroll Taxes", funds["General"], False),
 	]
 	children = [
 		("Electric", funds["General"], "Utilities"),
@@ -1573,30 +1594,30 @@ def _create_collections(people, funds):
 	check = _resolve_link("Cit Payment Type", "type", "Check")
 	cash = _resolve_link("Cit Payment Type", "type", "Cash")
 	collections = [
-		# Pays for the year's General fund expenses, so no expense or transfer takes the fund below zero.
+		# Pays for the year's General fund expenses and payroll, so nothing takes the fund below zero.
 		# Dated last week: a collection from an older week queues a recount that outlives a delete.
 		{
 			"date": _near_datetime(-7, "11:30:00"),
 			"notes": "Stewardship Sunday offering for the year's operating costs.",
-			"expected_total": 3000,
+			"expected_total": 12000,
 			"submit": True,
 			"donations": [
 				{
-					"amount": 1500,
+					"amount": 6000,
 					"payment_type": check,
 					"fund": funds["General"],
 					"person": people["Abraham Hebron"],
 					"check_number": "1995",
 				},
 				{
-					"amount": 1000,
+					"amount": 2000,
 					"payment_type": check,
 					"fund": funds["General"],
 					"person": people["Aquila Pontus"],
 					"check_number": "995",
 				},
 				{
-					"amount": 500,
+					"amount": 4000,
 					"payment_type": check,
 					"fund": funds["General"],
 					"person": people["Boaz Bethlehem"],
@@ -1856,6 +1877,8 @@ def _create_budget(expense_types):
 		{"expense_type": expense_types["Maintenance"], "budgeted_amount": 2400},
 		{"expense_type": expense_types["Missions Support"], "budgeted_amount": 6000},
 		{"expense_type": expense_types["Benevolence"], "budgeted_amount": 1800},
+		{"expense_type": expense_types["Salaries and Wages"], "budgeted_amount": 36000},
+		{"expense_type": expense_types["Payroll Taxes"], "budgeted_amount": 2500},
 	]
 
 	doc = frappe.get_doc(
@@ -1867,6 +1890,148 @@ def _create_budget(expense_types):
 		}
 	)
 	doc.insert(ignore_permissions=True)
+
+
+# ---------------------------------------------------------------------------
+# Payroll
+# ---------------------------------------------------------------------------
+
+# (person, how often paid, days since their first day, regular pay as (item, kind, amount, owed to)). A
+# withheld line without an Owed To is one that a payroll company already took.
+_PAYROLL_WORKERS = (
+	(
+		"Aquila Pontus",
+		MONTHLY,
+		2000,
+		(
+			("Ministry Pay", PAY, 1500, None),
+			("Income Tax", WITHHELD, 150, "Tax Office"),
+			("Pension", CHURCH_SHARE, 75, "Pension Fund"),
+		),
+	),
+	# Paid only since she moved here with her letter from the Church at Jerusalem.
+	(
+		"Naomi Bethlehem",
+		TWICE_A_MONTH,
+		70,
+		(
+			("Wages", PAY, 300, None),
+			("Income Tax", WITHHELD, 30, "Tax Office"),
+			("Pension", WITHHELD, 15, "Pension Fund"),
+			("Insurance", WITHHELD, 10, None),
+			("Payroll Tax", CHURCH_SHARE, 15, "Tax Office"),
+			("Pension", CHURCH_SHARE, 15, "Pension Fund"),
+		),
+	),
+	# Paid by the hour, so the lines are typed for each payday.
+	("Thomas Didymus", TWICE_A_MONTH, 700, ()),
+)
+_HOURLY_WORKER = "Thomas Didymus"
+_HOURLY_RATE = 15
+# What the hourly worker worked for each submitted payday, oldest first.
+_HOURS = (24, 28, 22, 30, 26)
+
+
+def _create_payroll(expense_types):
+	"""The church as an employer, its workers and their paydays. The Payroll box stays as the church has it."""
+	church = get_root_church()
+	# A church with an employer runs its own payroll, or already has the sample's.
+	if frappe.db.exists("Cit Payroll Employer", {"church": church}):
+		return
+	country = frappe.db.get_single_value("System Settings", "country") or "United States"
+	employer = frappe.get_doc(
+		{
+			"doctype": "Cit Payroll Employer",
+			"legal_name": frappe.db.get_value("Cit Church", church, "church_name"),
+			"church": church,
+			"country": country,
+			"calculation": RECORD_ONLY,
+			"pay_expense_type": expense_types["Salaries and Wages"],
+			"share_expense_type": expense_types["Payroll Taxes"],
+		}
+	).insert(ignore_permissions=True)
+	workers = _create_payroll_workers(employer.name, country)
+	_create_pay_runs(employer.name, workers[_HOURLY_WORKER])
+
+
+def _create_payroll_workers(employer, country):
+	"""Create the sample workers and return dict mapping person → worker name."""
+	refs = {}
+	for person, frequency, days, lines in _PAYROLL_WORKERS:
+		start_date = _near_date(-days)
+		doc = frappe.get_doc(
+			{
+				"doctype": "Cit Payroll Worker",
+				"legal_name": person,
+				"employer": employer,
+				"country": country,
+				"pay_frequency": frequency,
+				"start_date": start_date,
+				"regular_pay": [{**_as_pay_line(line), "from_date": start_date} for line in lines],
+			}
+		).insert(ignore_permissions=True)
+		refs[person] = doc.name
+	return refs
+
+
+def _create_pay_runs(employer, hourly_worker):
+	"""The paydays of the last two months, and a draft for the next one that waits for the hours."""
+	*paydays, next_payday = _get_sample_paydays()
+	for index, payday in enumerate(paydays):
+		run = _create_pay_run(employer, payday)
+		_type_pay_slip(run, hourly_worker, _get_hourly_lines(_HOURS[index]))
+		run.submit()
+		# The payments of the newest payday are still to do.
+		if payday != paydays[-1]:
+			_record_payments(run.name, add_days(payday, 3))
+	_create_pay_run(employer, next_payday)
+
+
+def _get_sample_paydays():
+	"""The 15th and the last day of each month, off the weekend, from a month end about two months ago up to the
+	first one after today."""
+	paydays = [
+		get_payday_in_month(day, add_months(getdate(), number))
+		for number in range(-2, 2)
+		for day in (MIDDLE, LAST_DAY)
+	]
+	to_come = next(payday for payday in paydays if payday > getdate())
+	return paydays[1 : paydays.index(to_come) + 1]
+
+
+def _create_pay_run(employer, payday):
+	return frappe.get_doc({"doctype": "Cit Pay Run", "employer": employer, "payday": payday}).insert(
+		ignore_permissions=True
+	)
+
+
+def _get_hourly_lines(hours):
+	pay = hours * _HOURLY_RATE
+	return (
+		(f"Wages, {hours} hours", PAY, pay, None),
+		("Income Tax", WITHHELD, pay / 10, "Tax Office"),
+		("Payroll Tax", CHURCH_SHARE, pay / 20, "Tax Office"),
+	)
+
+
+def _type_pay_slip(run, worker, lines):
+	"""Type *lines* on the pay slip of *worker* in the draft *run*."""
+	slip = Roster(run).get_slip(frappe.get_doc("Cit Payroll Worker", worker))
+	slip.set("lines", [{**_as_pay_line(line), "is_typed": 1} for line in lines])
+	save_from_run(slip)
+
+
+def _as_pay_line(line):
+	return dict(zip(("item", "kind", "amount", "owed_to"), line, strict=True))
+
+
+def _record_payments(pay_run, paid_on):
+	# church-scope: the payments of the sample's own pay run
+	for name in frappe.get_all("Cit Payroll Due Item", filters={"pay_run": pay_run}, pluck="name"):
+		item = frappe.get_doc("Cit Payroll Due Item", name)
+		item.done_on = paid_on
+		item.flags.ignore_permissions = True
+		item.submit()
 
 
 # ---------------------------------------------------------------------------

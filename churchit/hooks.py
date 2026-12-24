@@ -309,6 +309,9 @@ jinja = {
 before_install = "churchit.cit_setup.app_clashes.refuse_clashing_installed_apps"
 after_install = "churchit.patches.after_install.execute"
 
+# Remove it once Churchit needs Frappe 16.60.0.
+before_migrate = "churchit.patches.before_migrate.execute"
+
 # Workspaces ship as standard records, so migrate re-imports them and resets the
 # visibility Church Features set. Re-apply it, and add newly shipped dock entries.
 after_migrate = [
@@ -477,6 +480,11 @@ permission_query_conditions = {
 		"churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case.case_query_conditions",
 		"churchit.confidential.reader_query_conditions",
 	],
+	"Cit Pay Run": "churchit.confidential.reader_query_conditions",
+	"Cit Pay Slip": "churchit.confidential.reader_query_conditions",
+	"Cit Payroll Due Item": "churchit.confidential.reader_query_conditions",
+	"Cit Payroll Employer": "churchit.confidential.reader_query_conditions",
+	"Cit Payroll Worker": "churchit.confidential.reader_query_conditions",
 	"Comment": "churchit.annotations.annotation_query_conditions",
 	"Communication": "churchit.annotations.annotation_query_conditions",
 	"Dashboard Chart": "churchit.confidential.subject_query_conditions",
@@ -700,6 +708,7 @@ doc_events = {
 extend_bootinfo = [
 	"churchit.church_scope.extend_bootinfo",
 	"churchit.scripture.extend_bootinfo",
+	"churchit.cit_payroll.packs.extend_bootinfo",
 	"churchit.cit_communications.staff_chat.extend_bootinfo",
 	"churchit.cit_website.pwa.extend_bootinfo",
 	"churchit.ai.switch.extend_bootinfo",

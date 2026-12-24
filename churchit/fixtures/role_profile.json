@@ -238,5 +238,35 @@
     "role": "Church Discipline"
    }
   ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-22 17:54:49.581460",
+  "name": "Church Payroll",
+  "role_profile": "Church Payroll",
+  "roles": [
+   {
+    "parent": "Church Payroll",
+    "parentfield": "roles",
+    "parenttype": "Role Profile",
+    "role": "Church Payroll"
+   }
+  ]
+ },
+ {
+  "docstatus": 0,
+  "doctype": "Role Profile",
+  "modified": "2026-12-22 17:54:49.581460",
+  "name": "Church Payroll Editor",
+  "role_profile": "Church Payroll Editor",
+  "roles": [
+   {
+    "parent": "Church Payroll Editor",
+    "parentfield": "roles",
+    "parenttype": "Role Profile",
+    "role": "Church Payroll Editor"
+   }
+  ]
  }
 ]

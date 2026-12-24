@@ -62,6 +62,15 @@ from churchit.tests.helpers import (
 	set_multi_church,
 	set_private_people,
 )
+from churchit.tests.payroll_helpers import (
+	INCOME_TAX,
+	WAGES,
+	get_slip,
+	make_employer,
+	make_run,
+	make_worker,
+	submit_run,
+)
 
 # The Frappe roles whose settings act on every church.
 FRAPPE_MANAGER_ROLES = {"Website Manager", "Workspace Manager", "Report Manager", "Dashboard Manager"}
@@ -734,6 +743,26 @@ class TestChurchPermissions(FrappeTestCase):
 		}
 
 		assert_scoped(self, "Cit Discipline Case", elder_a, cases[self.branch_a], cases[self.branch_b])
+
+	def test_pay_stays_with_its_church(self):
+		"""Church Manager holds no right on pay, so the treasurer here holds only Church Payroll."""
+		treasurer_a = ensure_user("_test_treasurer_a@example.com", "TreasurerA", roles=("Church Payroll",))
+		make_person("TreasurerA", "Treasurer", church=self.branch_a, user=treasurer_a)
+		records = {}
+		for church in (self.branch_a, self.branch_b):
+			employer = make_employer(f"_Test Payroll Scope {church}", church)
+			worker = make_worker(employer, f"_Test Payroll Scope {church}", WAGES, INCOME_TAX)
+			run = submit_run(make_run(employer, "2026-10-30"))
+			records[church] = {
+				"Cit Payroll Employer": employer.name,
+				"Cit Payroll Worker": worker.name,
+				"Cit Pay Run": run.name,
+				"Cit Pay Slip": get_slip(run, worker).name,
+				"Cit Payroll Due Item": frappe.db.get_value("Cit Payroll Due Item", {"pay_run": run.name}),
+			}
+
+		for doctype, name in records[self.branch_a].items():
+			assert_scoped(self, doctype, treasurer_a, name, records[self.branch_b][doctype])
 
 	def test_ministry_team_records_stay_with_their_church(self):
 		"""Positions follow their ministry, assignments their event, and blocks their person."""

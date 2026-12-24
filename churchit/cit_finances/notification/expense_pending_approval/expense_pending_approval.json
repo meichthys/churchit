@@ -1,6 +1,8 @@
 {
  "attach_print": 0,
  "channel": "Email",
+ "condition": "not doc.pay_run",
+ "condition_type": "Python",
  "creation": "2026-05-29 00:00:00",
  "days_in_advance": 0,
  "docstatus": 0,
@@ -11,7 +13,7 @@
  "idx": 0,
  "is_standard": 1,
  "message": "<p>A new expense is pending approval:</p>\n\n<ul>\n  <li><strong>Amount:</strong> {{ frappe.utils.fmt_money(doc.amount, currency=frappe.db.get_default(\"currency\")) }}</li>\n  <li><strong>Paid To:</strong> {{ (doc.vendor and frappe.db.get_value('Cit Vendor', doc.vendor, 'vendor_name')) or 'Not set' }}</li>\n  <li><strong>Type:</strong> {{ doc.type or 'Not set' }}</li>\n  <li><strong>Fund:</strong> {{ (doc.associated_fund and frappe.db.get_value('Cit Fund', doc.associated_fund, 'fund')) or 'Not set' }}</li>\n  <li><strong>Description:</strong> {{ doc.notes or 'Not set' }}</li>\n</ul>\n\n<p><a href=\"{{ frappe.utils.get_url_to_form(doc.doctype, doc.name) }}\">Review and approve the expense</a></p>",
- "modified": "2026-12-23 00:01:58.255238",
+ "modified": "2026-12-24 00:53:20.943208",
  "modified_by": "Administrator",
  "module": "Cit Finances",
  "name": "Expense Pending Approval",

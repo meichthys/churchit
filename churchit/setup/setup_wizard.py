@@ -23,7 +23,7 @@ from churchit.contacts import DEFAULT_EMAIL_TYPE
 
 # The Churchit Features switches the slide offers: the modules a church may not use. Foundations,
 # Web Site and Summary and Help stay on, because the church record, the website tools and the home
-# page serve every church.
+# page serve every church. Payroll stays off until a System Manager has seen whom it gives access to pay.
 OFFERED_MODULES = (
 	"enable_people",
 	"enable_ministries",

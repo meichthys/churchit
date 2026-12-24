@@ -288,7 +288,7 @@
  "index_web_pages_for_search": 1,
  "is_tree": 1,
  "links": [],
- "modified": "2026-12-23 02:56:42.078724",
+ "modified": "2026-12-24 00:11:20.909293",
  "modified_by": "Administrator",
  "module": "Cit Foundations",
  "name": "Cit Church",
@@ -333,6 +333,16 @@
    "read": 1,
    "report": 1,
    "role": "Church Check-In",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Church Payroll",
+   "select": 1
+  },
+  {
+   "read": 1,
+   "role": "Church Payroll Editor",
    "select": 1
   }
  ],

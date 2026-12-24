@@ -8,7 +8,12 @@ from frappe.query_builder.functions import Coalesce
 from frappe.utils import nowdate
 
 from churchit.church_scope import is_multi_church
-from churchit.cit_people.position_profiles import SYSTEM_MANAGER, sync_holders
+from churchit.cit_people.position_profiles import (
+	SYSTEM_MANAGER,
+	get_position_profiles,
+	list_profiles,
+	sync_holders,
+)
 
 # Position Type fields that restrict who may hold the role.
 RESTRICTION_FIELDS = ("membership_requirement", "gender", "marital_status", "minimum_age", "maximum_age")
@@ -33,24 +38,31 @@ AGED_OUT_MESSAGE = """<p>The daily job ended a position today{% if church_name(d
 
 class CitPositionType(Document):
 	def on_update(self):
-		if self.has_value_changed("role_profile"):
-			before = self.get_doc_before_save()
-			sync_holders(self.name, before.role_profile if before else None)
+		before = self.get_doc_before_save()
+		had = {row.role_profile for row in before.role_profiles} if before else set()
+		has = {row.role_profile for row in self.role_profiles}
+		if had != has:
+			sync_holders(self.name, also_take=had - has)
 
 	def before_rename(self, old: str, new: str, merge: bool = False):
 		"""Refuse a user who is not a System Manager a merge into a type that gives a role profile.
 
 		The merge moves the holders in SQL, past the Person checks that leave the profile to a System Manager.
 		"""
-		profile = merge and frappe.db.get_value("Cit Position Type", new, "role_profile")
-		if profile and SYSTEM_MANAGER not in frappe.get_roles():
+		profiles = merge and get_position_profiles({new}).get(new)
+		if profiles and SYSTEM_MANAGER not in frappe.get_roles():
 			frappe.throw(
 				_(
 					"Only a System Manager can merge a position into {0}, because {0} gives its holders the role "
 					"profile {1}."
-				).format(frappe.bold(new), frappe.bold(profile)),
+				).format(frappe.bold(new), list_profiles(profiles)),
 				frappe.PermissionError,
 			)
+
+	def after_rename(self, old: str, new: str, merge: bool = False):
+		"""Give the holders that a merge moved here this type's role profiles, and take those of the old type."""
+		if merge:
+			sync_holders(new, also_take=get_position_profiles({old}).get(old, set()))
 
 
 @frappe.whitelist(methods=["POST"])

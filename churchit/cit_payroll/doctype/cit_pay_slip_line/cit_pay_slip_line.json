@@ -1,0 +1,89 @@
+{
+ "actions": [],
+ "creation": "2026-12-22 17:54:04.457256",
+ "description": "One line of a pay slip.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-church-payroll",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "kind",
+  "taxable_base",
+  "amount",
+  "column_break_1",
+  "owed_to",
+  "expense_type",
+  "is_typed"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "fieldname": "item",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Kind",
+   "options": "Pay\nWithheld\nChurch's Share\nShown Only",
+   "reqd": 1
+  },
+  {
+   "description": "The pay that this line is worked out from.",
+   "fieldname": "taxable_base",
+   "fieldtype": "Currency",
+   "label": "Taxable Base"
+  },
+  {
+   "columns": 2,
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "fieldname": "owed_to",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Owed To"
+  },
+  {
+   "fieldname": "expense_type",
+   "fieldtype": "Link",
+   "label": "Expense Type",
+   "options": "Cit Expense Type"
+  },
+  {
+   "default": "0",
+   "fieldname": "is_typed",
+   "fieldtype": "Check",
+   "label": "Typed for This Payday"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-22 17:54:04.457256",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Cit Pay Slip Line",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

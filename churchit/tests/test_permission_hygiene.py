@@ -52,6 +52,10 @@ ONE_SIDED_PERMISSION_HOOKS: dict[str, str] = {
 		"refuses only starting or continuing a chat while AI is off; who lists and reads past chats "
 		"stays Flow's own rule"
 	),
+	**dict.fromkeys(
+		("Cit Pay Run", "Cit Pay Slip", "Cit Payroll Due Item", "Cit Payroll Employer", "Cit Payroll Worker"),
+		"limits only a list that is read as another user; the roles already decide who opens one",
+	),
 }
 
 # Functions that read Person Note past its hooks, and why nobody sees a note through them.

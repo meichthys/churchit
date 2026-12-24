@@ -1,7 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Only its own role reaches a confidential record, which is a Discipline Case.
+"""What the two kinds of confidential records share: only their own roles reach a Discipline Case or pay.
 
 Each test asks for a record the way Frappe's own screens and API do, as a user who holds one role.
 """
@@ -26,6 +26,7 @@ from frappe.www.printview import get_html_and_style
 
 from churchit.confidential import DOCTYPES, ROLES, SUBJECT_FIELDS
 from churchit.tests.helpers import RollbackEachTest, ensure_user, force_single_church, make_person
+from churchit.tests.payroll_helpers import INCOME_TAX, WAGES, make_employer, make_run, make_worker, submit_run
 
 CASE = "Cit Discipline Case"
 # Frappe skips Version rows while it runs tests, unless a save asks for them.
@@ -50,7 +51,7 @@ def mention(name: str, is_group: bool = False) -> str:
 
 
 class ConfidentialRecordsTest(RollbackEachTest):
-	"""A Discipline Case, and a user for each role."""
+	"""A Discipline Case and one record of each kind of pay, and a user for each role."""
 
 	@classmethod
 	def setUpClass(cls):
@@ -59,16 +60,30 @@ class ConfidentialRecordsTest(RollbackEachTest):
 		person = make_person(SECRET, "Case").name
 		steps = [{"step_date": "2026-01-10", "stage": "Private Conversation"}]
 		case = frappe.new_doc(CASE, person=person, summary=SECRET, steps=steps)
+		employer = make_employer(SECRET)
+		worker = make_worker(employer, SECRET, WAGES, INCOME_TAX)
+		run = submit_run(make_run(employer, "2026-11-30"))
 		cls.person = person
-		cls.records = {CASE: case.insert(ignore_permissions=True).name}
+		cls.records = {
+			CASE: case.insert(ignore_permissions=True).name,
+			"Cit Pay Run": run.name,
+			"Cit Pay Slip": frappe.db.get_value("Cit Pay Slip", {"pay_run": run.name}),
+			"Cit Payroll Due Item": frappe.db.get_value("Cit Payroll Due Item", {"pay_run": run.name}),
+			"Cit Payroll Employer": employer.name,
+			"Cit Payroll Worker": worker.name,
+		}
 		cls.outsiders = {role: make_holder(role) for role in get_outsider_roles()}
 		cls.system_manager = cls.outsiders["System Manager"]
-		cls.leader = make_holder("Church Discipline")
+		cls.leader, _reader, cls.editor = (make_holder(role) for role in ROLES)
 
 	def tearDown(self):
 		super().tearDown()
 		frappe.local.form_dict = frappe._dict()
 		frappe.local.response = frappe._dict(docs=[])
+
+	def get_insider(self, doctype: str) -> str:
+		"""The user who may do the most with *doctype*."""
+		return self.leader if doctype == CASE else self.editor
 
 	def ask(self, method: Callable, doctype: str, **values) -> None:
 		"""Call a list *method* of Frappe, which takes its arguments from the request."""
@@ -110,10 +125,13 @@ class TestOutsiders(ConfidentialRecordsTest):
 				)
 				self.assertEqual(search.get_link_title(doctype, name), name, f"{doctype} as {role}")
 
-	def test_a_leader_opens_and_makes_a_case(self):
-		frappe.set_user(self.leader)
-		self.assertIn(self.records[CASE], frappe.get_list(CASE, pluck="name"))
-		self.assertTrue(frappe.has_permission(CASE, "create"))
+	def test_a_payroll_role_opens_no_case_and_a_church_leader_no_pay(self):
+		for doctype, name in self.records.items():
+			outsider = self.editor if doctype == CASE else self.leader
+			self.assertFalse(frappe.has_permission(doctype, "read", doc=name, user=outsider), doctype)
+			self.assertTrue(
+				frappe.has_permission(doctype, "read", doc=name, user=self.get_insider(doctype)), doctype
+			)
 
 	def test_a_row_is_refused_without_its_record_and_through_another_doctype(self):
 		"""A row has no permission of its own, so Frappe asks for the doctype that holds it."""
@@ -176,8 +194,9 @@ class TestOutsiders(ConfidentialRecordsTest):
 	def test_a_list_that_is_read_as_an_insider_shows_nothing_to_an_outsider(self):
 		"""Frappe's report Permitted Documents For User reads as the user that its filter names."""
 		for doctype, name in self.records.items():
+			as_insider = {"user": self.get_insider(doctype), "doctype": doctype}
 			run = lambda: query_report.run(  # noqa: E731
-				"Permitted Documents For User", filters={"user": self.leader, "doctype": doctype}
+				"Permitted Documents For User", filters=as_insider
 			)["result"]
 			frappe.set_user("Administrator")
 			self.assertIn(name, [row["name"] for row in run()])
@@ -260,7 +279,7 @@ class TestChartsAndReportsOfTheirOwn(ConfidentialRecordsTest):
 		"""The email of a report runs as the user that its form names, and in the scheduler as Administrator."""
 		reports = [self.make_report(doctype) for doctype in DOCTYPES]
 		reports.append(
-			self.make_report("Cit Event", report_type="Custom Report", reference_report=reports[0].name)
+			self.make_report("Cit Event", report_type="Custom Report", reference_report="Payroll Register")
 		)
 		frappe.set_user(self.system_manager)
 		for report in reports:
@@ -271,7 +290,7 @@ class TestChartsAndReportsOfTheirOwn(ConfidentialRecordsTest):
 		frappe.set_user(self.system_manager)
 		report = self.make_report("Cit Event")
 		email = self.mail(report)
-		report.ref_doctype = CASE
+		report.ref_doctype = "Cit Payroll Worker"
 		with self.assertRaises(frappe.PermissionError):
 			report.save()
 		frappe.db.set_value("Report", report.name, "ref_doctype", report.ref_doctype)
@@ -302,7 +321,7 @@ class TestHandingARecordOn(ConfidentialRecordsTest):
 	def test_nobody_shares_assigns_or_emails_a_record(self):
 		"""Frappe shares a record with an assignee who can't open it. Nobody holds the right to share one."""
 		for doctype, name in self.records.items():
-			frappe.set_user(self.leader)
+			frappe.set_user(self.get_insider(doctype))
 			sharing = {"doctype": doctype, "name": name, "user": self.system_manager}
 			self.refuse_each(
 				{
@@ -327,12 +346,13 @@ class TestHandingARecordOn(ConfidentialRecordsTest):
 		group = frappe.new_doc("User Group", user_group_members=[{"user": manager}])
 		group.insert(set_name="_Test Confidential Group", ignore_permissions=True)
 		for doctype, name in self.records.items():
-			frappe.set_user(self.leader)
+			insider = self.get_insider(doctype)
+			frappe.set_user(insider)
 			record = frappe.get_doc(doctype, name)
 			for text in (mention(manager), mention(group.name, is_group=True)):
 				with self.assertRaisesRegex(frappe.PermissionError, "can be mentioned", msg=doctype):
 					record.add_comment("Comment", text)
-			record.add_comment("Comment", mention(self.leader))
+			record.add_comment("Comment", mention(insider))
 
 	def test_a_comment_stays_with_those_who_open_the_record(self):
 		"""Church Manager holds Website Manager, which reads the comments of other records."""
@@ -348,10 +368,11 @@ class TestHandingARecordOn(ConfidentialRecordsTest):
 
 	def test_the_mail_about_an_assignment_or_a_mention_names_only_the_record(self):
 		"""Every System Manager reads it in Email Queue."""
-		second = make_holder("Church Discipline", "second")
 		for doctype, name in self.records.items():
+			insider = self.get_insider(doctype)
+			second = make_holder("Church Discipline" if doctype == CASE else "Church Payroll", "second")
 			title = frappe.get_doc(doctype, name).get_title()
-			frappe.set_user(self.leader)
+			frappe.set_user(insider)
 			task = {"doctype": doctype, "name": name, "assign_to": [second], "description": SECRET}
 			assign_to.add(task)
 			frappe.get_doc(doctype, name).add_comment("Comment", f"{SECRET} {mention(second)}")
@@ -375,9 +396,15 @@ class TestHandingARecordOn(ConfidentialRecordsTest):
 class TestTraces(ConfidentialRecordsTest):
 	def test_a_record_keeps_no_history(self):
 		"""Every System Manager reads Version rows, so none keeps a copy."""
-		case = frappe.get_doc(CASE, self.records[CASE])
-		case.summary = "Unrepentant after two private meetings"
-		case.save(**SAVE_WITH_HISTORY)
+		changes = {
+			CASE: {"summary": "Unrepentant after two private meetings"},
+			"Cit Payroll Employer": {"tax_year_starts_on": "2026-07-01"},
+			"Cit Payroll Worker": {"city": "Ephesus"},
+		}
+		for doctype, values in changes.items():
+			record = frappe.get_doc(doctype, self.records[doctype])
+			record.update(values)
+			record.save(**SAVE_WITH_HISTORY)
 		self.assertFalse(frappe.db.exists("Version", {"ref_doctype": ("in", list(DOCTYPES))}))
 		self.assertFalse([doctype for doctype in self.records if frappe.get_meta(doctype).track_changes])
 
@@ -393,7 +420,7 @@ class TestTraces(ConfidentialRecordsTest):
 					frappe.set_user(user)
 					if frappe.has_permission(kind, "read"):
 						self.assertNotIn(saved, frappe.get_list(kind, limit=0, pluck="name"), (kind, role))
-				frappe.set_user(self.leader)
+				frappe.set_user(self.get_insider(doctype))
 				if kind != "Report":  # nobody but a manager of reports lists them
 					self.assertTrue(frappe.has_permission(kind, "read", saved), (kind, doctype))
 				frappe.set_user("Administrator")
@@ -417,7 +444,7 @@ class TestTraces(ConfidentialRecordsTest):
 			"ToDo": {
 				"reference_name": name,
 				"description": SECRET,
-				"allocated_to": self.leader,
+				"allocated_to": self.get_insider(doctype),
 			},
 		}
 		self.assertEqual({*kinds, "Comment", "File"}, set(SUBJECT_FIELDS))
@@ -434,9 +461,12 @@ class TestTraces(ConfidentialRecordsTest):
 				frappe.delete_doc("File", first)
 				comment = frappe.get_doc(doctype, name).add_comment("Comment", SECRET)
 				frappe.delete_doc("Comment", comment.name)
-			for doctype, name in self.records.items():
-				frappe.delete_doc(doctype, name)
+			frappe.get_doc("Cit Pay Run", self.records["Cit Pay Run"]).cancel()
+			for doctype in ("Cit Pay Run", "Cit Payroll Worker", "Cit Payroll Employer", CASE):
+				frappe.delete_doc(doctype, self.records[doctype])
 
+		left = {doctype for doctype, name in self.records.items() if frappe.db.exists(doctype, name)}
+		self.assertFalse(left, "the run takes its slips and its due items along")
 		self.assertFalse(frappe.db.exists("File", {"attached_to_name": ("in", list(self.records.values()))}))
 		self.assertFalse(frappe.db.exists("Deleted Document", {"data": ("like", f"%{SECRET}%")}))
 		self.assertFalse(frappe.db.exists("Deleted Document", {"deleted_doctype": ("in", list(DOCTYPES))}))

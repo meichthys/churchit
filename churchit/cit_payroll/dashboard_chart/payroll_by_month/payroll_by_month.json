@@ -1,0 +1,38 @@
+{
+ "based_on": "payday",
+ "chart_name": "Payroll by Month",
+ "chart_type": "Sum",
+ "color": "#2a9d8f",
+ "creation": "2026-12-22 18:11:27.367138",
+ "docstatus": 0,
+ "doctype": "Dashboard Chart",
+ "document_type": "Cit Pay Run",
+ "dynamic_filters_json": "[]",
+ "empty_state_message": "The cost of each month's pay runs appears here after your first payday.",
+ "filters_json": "[[\"Cit Pay Run\", \"docstatus\", \"=\", \"1\", false]]",
+ "group_by_type": "Count",
+ "idx": 0,
+ "is_public": 1,
+ "is_standard": 1,
+ "modified": "2026-12-22 19:34:40.252475",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Payroll by Month",
+ "number_of_groups": 0,
+ "owner": "Administrator",
+ "roles": [
+  {
+   "role": "Church Payroll"
+  },
+  {
+   "role": "Church Payroll Editor"
+  }
+ ],
+ "time_interval": "Monthly",
+ "timeseries": 1,
+ "timespan": "Last Year",
+ "type": "Bar",
+ "use_report_chart": 0,
+ "value_based_on": "total_cost",
+ "y_axis": []
+}

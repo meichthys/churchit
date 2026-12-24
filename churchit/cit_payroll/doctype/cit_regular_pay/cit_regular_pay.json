@@ -1,0 +1,106 @@
+{
+ "actions": [],
+ "creation": "2026-12-22 17:54:04.457256",
+ "description": "One line of a worker's regular pay, from a date on.",
+ "doctype": "DocType",
+ "documentation": "/app/manual%3A-church-payroll",
+ "editable_grid": 1,
+ "engine": "InnoDB",
+ "field_order": [
+  "item",
+  "kind",
+  "amount",
+  "owed_to",
+  "column_break_1",
+  "from_date",
+  "expense_type",
+  "checked_on",
+  "typed_on_run"
+ ],
+ "fields": [
+  {
+   "columns": 3,
+   "description": "As on the pay slip.",
+   "fieldname": "item",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Item",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "default": "Pay",
+   "fieldname": "kind",
+   "fieldtype": "Select",
+   "in_list_view": 1,
+   "label": "Kind",
+   "options": "Pay\nWithheld\nChurch's Share\nShown Only",
+   "reqd": 1
+  },
+  {
+   "columns": 2,
+   "description": "0 ends the line from this date on.",
+   "fieldname": "amount",
+   "fieldtype": "Currency",
+   "in_list_view": 1,
+   "label": "Amount"
+  },
+  {
+   "columns": 2,
+   "description": "Who the church still has to pay. Blank if it is already paid.",
+   "fieldname": "owed_to",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Owed To"
+  },
+  {
+   "fieldname": "column_break_1",
+   "fieldtype": "Column Break"
+  },
+  {
+   "columns": 2,
+   "default": "Today",
+   "fieldname": "from_date",
+   "fieldtype": "Date",
+   "in_list_view": 1,
+   "label": "From Date",
+   "reqd": 1
+  },
+  {
+   "description": "Only if it is not the employer's usual one.",
+   "fieldname": "expense_type",
+   "fieldtype": "Link",
+   "label": "Expense Type",
+   "options": "Cit Expense Type"
+  },
+  {
+   "fieldname": "checked_on",
+   "fieldtype": "Date",
+   "label": "Last Checked",
+   "read_only": 1
+  },
+  {
+   "fieldname": "typed_on_run",
+   "fieldtype": "Data",
+   "hidden": 1,
+   "no_copy": 1,
+   "print_hide": 1,
+   "read_only": 1
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 0,
+ "istable": 1,
+ "links": [],
+ "modified": "2026-12-24 00:34:00.318082",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Cit Regular Pay",
+ "owner": "Administrator",
+ "permissions": [],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "creation",
+ "sort_order": "DESC",
+ "states": []
+}

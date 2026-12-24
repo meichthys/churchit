@@ -182,7 +182,7 @@ class TestRemovalFromMembership(RollbackEachTest):
 		elder_type = ensure(
 			"Cit Position Type",
 			{"position": "_Test Discipline Elder"},
-			{"position": "_Test Discipline Elder", "role_profile": LEADER_ROLE},
+			{"position": "_Test Discipline Elder", "role_profiles": [{"role_profile": LEADER_ROLE}]},
 		)
 		usher_type = ensure("Cit Position Type", {"position": "_Test Discipline Usher"})
 		elder = ensure_user("_test_discipline_removed_elder@example.com", "Removed Elder")

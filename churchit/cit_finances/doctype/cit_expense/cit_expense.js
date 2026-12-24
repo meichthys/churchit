@@ -15,6 +15,7 @@ frappe.ui.form.on("Cit Expense", {
 	},
 
 	refresh(frm) {
+		if (frm.doc.pay_run) show_pay_run(frm);
 		show_projected_balance(frm);
 		const can_suggest =
 			frm.doc.docstatus === 0 &&
@@ -71,6 +72,23 @@ function set_type_query(frm) {
 			const names = funds.map((fund) => fund.name);
 			frm.set_query("type", () => ({ filters: { fund: ["in", names] } }));
 		});
+}
+
+// A pay run makes and cancels its own expenses, so nobody cancels or amends one here.
+function show_pay_run(frm) {
+	Object.assign(frm.perm[0], { cancel: 0, amend: 0 });
+	frm.toolbar.set_primary_action(frm.is_dirty());
+
+	const link = frappe.model.can_read("Cit Pay Run")
+		? frappe.utils.get_form_link(
+				"Cit Pay Run",
+				frm.doc.pay_run,
+				true,
+				__("Open Pay Run"),
+			)
+		: "";
+	const text = __("This expense comes from payroll.");
+	frm.layout.show_message(`<div>${text} ${link}</div>`, "white", true);
 }
 
 // The approver submits a saved draft, so the form shows them the warning that the requester saw on save.

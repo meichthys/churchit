@@ -39,6 +39,10 @@ PRIVATE_ATTACHMENTS = {
 	"Cit Discipline Case": N_(
 		"Files of a discipline case are private. Upload the file again with Private ticked."
 	),
+	**dict.fromkeys(
+		("Cit Pay Run", "Cit Pay Slip", "Cit Payroll Due Item", "Cit Payroll Employer", "Cit Payroll Worker"),
+		N_("Files of payroll are private. Upload the file again with Private ticked."),
+	),
 }
 # The fields of a Person that a member changes on the My Details page, in page order.
 PERSONAL_DETAILS_EDITABLE = (
@@ -62,9 +66,17 @@ PERSONAL_DETAILS_EDITABLE = (
 # Shown to the member, never changed by them. The office keeps the addresses.
 PERSONAL_DETAILS_READ_ONLY = ("addresses",)
 MEMBER_ROLE = "Church User"
-# The roles that give a member one narrow desk job: check-in, follow-up cards or church discipline. A member
-# who holds only these is still a portal member, and Church User's rights still carry the member limits.
-NARROW_DESK_ROLES = frozenset({"Church Check-In", "Church Follow-up", "Church Discipline"})
+# The roles that give a member one narrow desk job: check-in, follow-up cards, church discipline or payroll. A
+# member who holds only these is still a portal member, and Church User's rights still carry the member limits.
+NARROW_DESK_ROLES = frozenset(
+	{
+		"Church Check-In",
+		"Church Follow-up",
+		"Church Discipline",
+		"Church Payroll",
+		"Church Payroll Editor",
+	}
+)
 # What a member may name as the recipient of a prayer or alms request.
 RECIPIENT_DOCTYPES = ("Cit Person", "Cit Family", "Cit Group", "Cit Ministry", "Cit Missionary")
 
@@ -363,7 +375,7 @@ def group_file_query_conditions(user=None, doctype=None) -> str:
 
 
 def refuse_public_files_of_private_records(doc, method=None) -> None:
-	"""A file attached to a Group File or a Discipline Case is private.
+	"""A file attached to a Group File, a Discipline Case or a payroll record is private.
 
 	File's own before_insert has already written a public file to disk by now, so a public one is
 	refused rather than flagged private.

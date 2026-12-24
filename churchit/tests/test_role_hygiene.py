@@ -32,6 +32,8 @@ STAFF_PROFILES = (
 	"Church Check-In Volunteer",
 	"Church Follow-up Team",
 	"Church Discipline",
+	"Church Payroll",
+	"Church Payroll Editor",
 )
 
 

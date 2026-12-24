@@ -29,8 +29,10 @@ Staff and volunteers who work in the desk need a user with a **Role Profile** th
 | **Church Check-In Volunteer** | Uses the [Check-In Station](../ministries/event-check-ins.md) only. |
 | **Church Follow-up Team** | Works on follow-up cards only. |
 | **Church Discipline** | Opens [Discipline Cases](church-discipline.md) only. The pastor, the elders and the deacons get it from their positions. |
+| **Church Payroll** | Opens [pay records](../payroll/who-can-see-pay.md) only, and can't change them. Positions such as Pastor and Elder give it while payroll is on. |
+| **Church Payroll Editor** | Opens pay records, adds workers, changes pay and runs payroll. The Treasurer position gives it while payroll is on. |
 | **Church Branch Manager** | Everything in one branch church, but not the website and the shared reports and dashboards. |
-| **Church Manager** | Everything, including settings, but not Discipline Cases. |
+| **Church Manager** | Everything, including settings, but not Discipline Cases or pay. |
 
 To give someone several jobs, add more than one Role Profile to their user. When people sign in, they land on the page for their work: check-in volunteers on the Check-In Station, follow-up volunteers on Follow-up Cards, and other staff on Summary. Linking a staff login to a Person doesn't change which churches the staff member sees (see the [Foundations manual](../foundations/README.md)).
 

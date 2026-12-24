@@ -66,6 +66,7 @@ GLOBAL_DOCTYPES = {
 	"reference data that reads the same in every church": {
 		"Cit Bible Translation",
 		"Cit Missionary Agency",
+		"Cit Tax Table",
 	},
 	"belongs to one person rather than one church": {
 		"Cit Bible Memory Item",
@@ -89,6 +90,7 @@ GLOBAL_DOCTYPES = {
 PARENT_GUARD_EXCEPTIONS = {
 	"Cit Communication Consent": "its person is set once, so it checks the person's church on every save",
 	"Cit Giving Statement": "it stays in the issuer's church for a giver of another church, so it checks its own church",
+	"Cit Pay Slip": "only its pay run saves it, and the run checks the church of its employer",
 	"Cit Possible Duplicate": "a pair has two people, so it checks a change of either against its church",
 }
 

@@ -226,7 +226,7 @@ class CitCollection(Document):
 		)
 
 
-def warn_of_unlikely_date(doc: Document) -> None:
+def warn_of_unlikely_date(doc: Document, field: str = "date") -> None:
 	"""Warn in orange when a person sets a money record's date more than 30 days ahead or more than a year back.
 
 	A typo year still changes the fund balances, and the money then misses its statement and this
@@ -235,11 +235,11 @@ def warn_of_unlikely_date(doc: Document) -> None:
 	if (
 		frappe.flags.in_import
 		or doc.flags.ignore_permissions
-		or not doc.date
-		or not doc.has_value_changed("date")
+		or not doc.get(field)
+		or not doc.has_value_changed(field)
 	):
 		return
-	date = getdate(doc.date)
+	date = getdate(doc.get(field))
 	if date > add_days(getdate(), 30):
 		message = _("The date {0} is more than 30 days after today.")
 	elif date < add_years(getdate(), -1):

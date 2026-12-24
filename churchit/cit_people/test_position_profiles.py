@@ -14,10 +14,11 @@ from churchit.cit_people.accounts import link_portal_user
 from churchit.cit_people.member_access import is_portal_member
 from churchit.cit_people.merge import merge_people
 from churchit.cit_people.position_profiles import STARTER_PROFILES, sync_all_role_profiles
-from churchit.patches.v2_0 import add_church_discipline
+from churchit.patches.v2_0 import add_church_discipline, move_position_role_profiles
 from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, force_single_church, make_person
 
 PROFILE = "Church Discipline"
+CHECK_IN = "Church Check-In Volunteer"
 LEADER = "_Test Profile Elder"
 USHER = "_Test Profile Usher"
 GREETER = "_Test Profile Greeter"
@@ -43,6 +44,16 @@ def profiles_of(user):
 	return {row.role_profile for row in frappe.get_doc("User", user).role_profiles}
 
 
+def set_profiles(position_type, *profiles):
+	doc = frappe.get_doc("Cit Position Type", position_type)
+	doc.set("role_profiles", [{"role_profile": profile} for profile in profiles])
+	doc.save()
+
+
+def get_profiles(position_type):
+	return {row.role_profile for row in frappe.get_doc("Cit Position Type", position_type).role_profiles}
+
+
 def position(position_type, start_date=None, end_date=None):
 	return {"position": position_type, "start_date": start_date, "end_date": end_date}
 
@@ -52,7 +63,11 @@ class PositionProfilesTestCase(RollbackEachTest):
 	def setUpClass(cls):
 		super().setUpClass()
 		force_single_church()
-		ensure("Cit Position Type", {"position": LEADER}, {"position": LEADER, "role_profile": PROFILE})
+		ensure(
+			"Cit Position Type",
+			{"position": LEADER},
+			{"position": LEADER, "role_profiles": [{"role_profile": PROFILE}]},
+		)
 		ensure("Cit Position Type", {"position": USHER})
 		cls.office = ensure_user(
 			"_test_profile_office@example.com", "Office", roles=("Church Staff", "Church People Editor")
@@ -130,18 +145,36 @@ class TestHoldersGetTheProfile(PositionProfilesTestCase):
 					person.delete()
 				self.assertNotIn(PROFILE, frappe.get_roles(member))
 
-	def test_a_change_to_the_position_types_profile_reaches_its_holders(self):
+	def test_a_change_to_the_position_types_profiles_reaches_its_holders(self):
 		member = make_login("_test_profile_type@example.com")
 		make_person("_Test Profile", "Type", user=member, positions=[position(LEADER)])
-		position_type = frappe.get_doc("Cit Position Type", LEADER)
 
-		position_type.role_profile = None
-		position_type.save()
+		set_profiles(LEADER)
 		self.assertNotIn(PROFILE, frappe.get_roles(member))
 
-		position_type.role_profile = PROFILE
-		position_type.save()
+		set_profiles(LEADER, PROFILE)
 		self.assertIn(PROFILE, frappe.get_roles(member))
+
+	def test_a_merge_of_position_types_takes_the_profiles_of_the_one_that_goes(self):
+		ensure("Cit Position Type", {"position": GREETER})
+		member = make_login("_test_profile_moved@example.com")
+		make_person("_Test Profile", "Moved", user=member, positions=[position(LEADER)])
+
+		frappe.rename_doc("Cit Position Type", LEADER, GREETER, merge=True)
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+
+	def test_a_position_gives_and_takes_each_of_its_profiles(self):
+		member = make_login("_test_profile_two@example.com")
+		person = make_person("_Test Profile", "Two", user=member, positions=[position(LEADER)]).name
+		set_profiles(LEADER, PROFILE, CHECK_IN)
+		self.assertLessEqual({PROFILE, "Church Check-In"}, set(frappe.get_roles(member)))
+
+		set_profiles(LEADER, CHECK_IN)
+		self.assertNotIn(PROFILE, frappe.get_roles(member))
+		self.assertIn("Church Check-In", frappe.get_roles(member))
+
+		self.end_positions(person)
+		self.assertNotIn("Church Check-In", frappe.get_roles(member))
 
 
 class TestOnlyASystemManagerGivesTheProfile(PositionProfilesTestCase):
@@ -293,12 +326,47 @@ class TestStarterProfiles(RollbackEachTest):
 	def test_the_patch_gives_the_starter_positions_their_profile_and_keeps_a_chosen_one(self):
 		ensure("Cit Position Type", {"position": "Pastor"})
 		ensure("Cit Position Type", {"position": "Elder"})
-		frappe.db.set_value("Cit Position Type", "Pastor", "role_profile", None)
-		frappe.db.set_value("Cit Position Type", "Elder", "role_profile", "Church Staff")
+		set_profiles("Pastor")
+		set_profiles("Elder", "Church Staff")
 
 		add_church_discipline.execute()
 
-		self.assertEqual(
-			frappe.db.get_value("Cit Position Type", "Pastor", "role_profile"), STARTER_PROFILES["Pastor"]
-		)
-		self.assertEqual(frappe.db.get_value("Cit Position Type", "Elder", "role_profile"), "Church Staff")
+		self.assertEqual(get_profiles("Pastor"), {STARTER_PROFILES["Pastor"]})
+		self.assertEqual(get_profiles("Elder"), {"Church Staff"})
+
+
+class TestMoveToTheTable(RollbackEachTest):
+	"""An existing site keeps the Role Profile that it chose in the old field, whose column is still there."""
+
+	@classmethod
+	def setUpClass(cls):
+		if not frappe.db.has_column("Cit Position Type", "role_profile"):
+			cls.change_old_column("add column `role_profile` varchar(140)")
+			cls.addClassCleanup(cls.change_old_column, "drop column `role_profile`")
+		super().setUpClass()
+
+	@staticmethod
+	def change_old_column(change):
+		frappe.db.rollback()
+		frappe.db.sql_ddl(f"alter table `tabCit Position Type` {change}")
+		frappe.clear_cache(doctype="Cit Position Type")
+
+	def choose_in_old_field(self, position_type, profile):
+		PositionType = frappe.qb.DocType("Cit Position Type")
+		frappe.qb.update(PositionType).set(PositionType.role_profile, profile).where(
+			PositionType.name == position_type
+		).run()
+
+	def test_the_patch_moves_the_chosen_profile_and_keeps_one_that_is_there(self):
+		for position_type in (USHER, GREETER):
+			ensure("Cit Position Type", {"position": position_type})
+		set_profiles(USHER)
+		self.choose_in_old_field(USHER, CHECK_IN)
+		set_profiles(GREETER, "Church Staff")
+		self.choose_in_old_field(GREETER, PROFILE)
+
+		for _run in range(2):
+			move_position_role_profiles.execute()
+			self.assertEqual(get_profiles(USHER), {CHECK_IN})
+			self.assertEqual(get_profiles(GREETER), {"Church Staff"})
+		self.assertEqual(frappe.db.count("Cit Position Role Profile", {"parent": USHER}), 1)

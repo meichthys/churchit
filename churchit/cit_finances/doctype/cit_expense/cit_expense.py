@@ -19,8 +19,9 @@ from churchit.cit_finances.doctype.cit_fund.cit_fund import (
 
 class CitExpense(Document):
 	def validate(self):
-		# A negative expense would add money to the fund.
-		if flt(self.amount) <= 0:
+		self.refuse_payroll_by_hand()
+		# A negative expense would add money to the fund. Only a pay run that takes pay back does that.
+		if flt(self.amount) <= 0 and not self.flags.from_pay_run:
 			frappe.throw(_("Enter the amount paid. To undo an expense, cancel it."))
 		if self.type:
 			self.associated_fund = frappe.db.get_value("Cit Expense Type", self.type, "fund")
@@ -29,8 +30,16 @@ class CitExpense(Document):
 		self._warn_if_fund_would_go_negative()
 		warn_of_unlikely_date(self)
 
+	def refuse_payroll_by_hand(self):
+		"""Refuse a hand-made copy of an expense that a pay run made, so one payday leaves the funds once."""
+		is_payroll = self.pay_run or (
+			self.amended_from and frappe.db.get_value("Cit Expense", self.amended_from, "pay_run")
+		)
+		if is_payroll and not self.flags.from_pay_run:
+			frappe.throw(_("This expense comes from payroll. Amend the pay run instead."))
+
 	def _warn_if_fund_would_go_negative(self):
-		if self.docstatus != 0 or not self.associated_fund or not self.amount:
+		if self.docstatus != 0 or not self.associated_fund or not self.amount or self.flags.from_pay_run:
 			return
 		warn_of_negative_balance(
 			self.associated_fund,
@@ -44,9 +53,13 @@ class CitExpense(Document):
 		if self.docstatus == 1:
 			frappe.throw(_("Cancel this expense before you delete it."))
 
+	def before_cancel(self):
+		if self.pay_run and not self.flags.from_pay_run:
+			frappe.throw(_("This expense comes from payroll. Cancel the pay run to put its money back."))
+
 	def on_cancel(self):
 		for fund_name in remove_transactions("Cit Expense", self.name):
-			show_fund_change(fund_name, _("{0} fund increased by {1}"), self.amount)
+			self.show_fund_change(fund_name, _("{0} fund increased by {1}"))
 
 		if self.ministry:
 			_update_ministry_total(self.ministry)
@@ -75,14 +88,20 @@ class CitExpense(Document):
 			frappe.throw(_("The Expense Type {0} has no fund. Set its Fund first.").format(self.type))
 
 		add_transaction(fund_name, -self.amount, "Cit Expense", self.name, self.date, notes=self.notes)
-		show_fund_change(fund_name, _("{0} fund decreased by {1}"), self.amount)
-		warn_of_negative_balance(fund_name, _("The {0} fund balance is now {1}."))
+		self.show_fund_change(fund_name, _("{0} fund decreased by {1}"))
+		if not self.flags.from_pay_run:
+			warn_of_negative_balance(fund_name, _("The {0} fund balance is now {1}."))
 
 		if self.ministry:
 			_update_ministry_total(self.ministry)
 
 		if self.amended_from:
 			self.move_alms_requests(self.amended_from, "Approved", "Distributed")
+
+	def show_fund_change(self, fund_name: str, message: str):
+		"""Tell the user what the fund lost or got back. A pay run says it itself, for all its expenses together."""
+		if not self.flags.from_pay_run:
+			show_fund_change(fund_name, message, self.amount)
 
 
 def _update_ministry_total(ministry_name):

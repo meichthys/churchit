@@ -54,10 +54,17 @@ NEVER_TO_AI = (
 	"Cit Meeting Minutes",
 	"Cit Member Transfer",
 	"Cit Online Donation",
+	"Cit Pay Run",
+	"Cit Pay Slip",
+	"Cit Pay Slip Line",
+	"Cit Payroll Due Item",
+	"Cit Payroll Employer",
+	"Cit Payroll Worker",
 	"Cit Person Note",
 	"Cit Pickup Restriction",
 	"Cit Pledge",
 	"Cit Prayer Request",
+	"Cit Regular Pay",
 	"Cit Visitation Log",
 )
 CREATE_SESSION = "frappe.flow.api.create_session"

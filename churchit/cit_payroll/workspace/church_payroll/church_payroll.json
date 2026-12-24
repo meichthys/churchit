@@ -1,0 +1,58 @@
+{
+ "charts": [
+  {
+   "chart_name": "Payroll by Month",
+   "label": "Payroll by Month"
+  }
+ ],
+ "content": "[{\"id\": \"PayrollVrs\", \"type\": \"paragraph\", \"data\": {\"text\": \"<i>\\\"The labourer is worthy of his reward.\\\"</i> (1 Timothy 5:18, KJV)\", \"col\": 12}}, {\"id\": \"PayrollOnb\", \"type\": \"onboarding\", \"data\": {\"onboarding_name\": \"Church Payroll\", \"col\": 12}}, {\"id\": \"PayToDo\", \"type\": \"shortcut\", \"data\": {\"shortcut_name\": \"Payments and Forms\", \"col\": 6}}, {\"id\": \"PayOwed\", \"type\": \"number_card\", \"data\": {\"number_card_name\": \"Payroll Money Owed\", \"col\": 6}}, {\"id\": \"PayMonth\", \"type\": \"chart\", \"data\": {\"chart_name\": \"Payroll by Month\", \"col\": 12}}]",
+ "creation": "2026-12-22 18:11:27.367138",
+ "custom_blocks": [],
+ "docstatus": 0,
+ "doctype": "Workspace",
+ "for_user": "",
+ "hide_custom": 0,
+ "icon": "wallet",
+ "idx": 0,
+ "indicator_color": "",
+ "is_hidden": 0,
+ "label": "Church Payroll",
+ "links": [],
+ "modified": "2026-12-22 18:49:06.872271",
+ "modified_by": "Administrator",
+ "module": "Cit Payroll",
+ "name": "Church Payroll",
+ "number_cards": [
+  {
+   "label": "Payroll Money Owed",
+   "number_card_name": "Payroll Money Owed"
+  }
+ ],
+ "owner": "Administrator",
+ "parent_page": "",
+ "public": 1,
+ "quick_lists": [],
+ "roles": [
+  {
+   "role": "Church Payroll"
+  },
+  {
+   "role": "Church Payroll Editor"
+  }
+ ],
+ "sequence_id": 5.1,
+ "shortcuts": [
+  {
+   "color": "Orange",
+   "doc_view": "List",
+   "format": "{} to do",
+   "label": "Payments and Forms",
+   "link_to": "Cit Payroll Due Item",
+   "stats_filter": "[[\"Cit Payroll Due Item\", \"docstatus\", \"=\", \"0\"]]",
+   "type": "DocType"
+  }
+ ],
+ "standard": 1,
+ "title": "Church Payroll",
+ "type": "Workspace"
+}

@@ -19,7 +19,9 @@ from frappe.permissions import add_user_permission
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_days, background_jobs, get_first_day_of_week, getdate, today
 
+from churchit.church_scope import is_feature_enabled
 from churchit.cit_finances.doctype.cit_giving_statement.cit_giving_statement import generate_statements
+from churchit.cit_payroll import access
 from churchit.cit_people import household
 from churchit.cit_people.dashboard_chart_source.life_events import life_events
 from churchit.cit_people.doctype.cit_discipline_case.cit_discipline_case import REMOVED_FROM_MEMBERSHIP
@@ -43,6 +45,7 @@ from churchit.tests.helpers import (
 	make_person,
 	make_translation,
 )
+from churchit.tests.payroll_helpers import make_run, submit_run, type_amounts
 
 # One or two doctypes per module, enough to prove each section of the loader ran.
 SEEDED_DOCTYPES = (
@@ -79,6 +82,11 @@ SEEDED_DOCTYPES = (
 	"Cit Background Check",
 	"Cit Sermon Handout",
 	"Cit Bulletin",
+	"Cit Payroll Employer",
+	"Cit Payroll Worker",
+	"Cit Pay Run",
+	"Cit Pay Slip",
+	"Cit Payroll Due Item",
 )
 
 
@@ -113,6 +121,10 @@ def get_changes(before: dict, after: dict) -> dict:
 
 
 def add_outgoing_email_account():
+	# A run commits, so an earlier run on this site may have left the account.
+	if frappe.db.exists("Email Account", "_Test Sample Data Outgoing"):
+		return
+
 	frappe.get_doc(
 		{
 			"doctype": "Email Account",
@@ -190,6 +202,7 @@ class TestSampleDataLoader(FrappeTestCase):
 		self.assertEqual(sample_data.get_root_church(), root)
 		sample_data.create_sample_data()
 		self.assertEqual(frappe.db.get_value("Cit Church", root, "church_name"), "_Test Renamed Church")
+		self.assertEqual(frappe.db.count("Cit Payroll Employer"), 1)
 
 	def test_the_starter_church_takes_a_name_from_the_bible_until_the_delete(self):
 		root = self.use_the_starter_names()
@@ -369,6 +382,21 @@ class TestSampleDataLoader(FrappeTestCase):
 			"the demo member needs gifts, or their statement renders empty",
 		)
 
+	def test_the_payroll_has_a_payment_to_make_and_a_payday_that_waits_for_hours(self):
+		submitted = frappe.get_all("Cit Pay Run", {"docstatus": 1}, pluck="payday")
+		self.assertTrue(submitted)
+		self.assertLessEqual(max(submitted), getdate())
+		self.assertEqual(set(frappe.get_all("Cit Payroll Due Item", pluck="docstatus")), {0, 1})
+
+		draft = frappe.get_doc("Cit Pay Run", {"docstatus": 0})
+		draft.run_method("onload")
+		stops = [problem for problem in draft.get_onload().payroll["problems"] if problem["is_stop"]]
+		self.assertEqual([stop["worker_name"] for stop in stops], [sample_data._HOURLY_WORKER])
+
+	def test_someone_who_can_sign_in_is_the_treasurer(self):
+		"""Turning payroll on gives the Treasurer the role that runs it."""
+		self.assertTrue(any(holder["user"] for holder in access.get_holders("Treasurer")))
+
 	def test_the_monthly_people_reports_always_have_a_row(self):
 		"""Fixed dates left these empty for eleven months of the year."""
 		for report in (anniversaries_this_month, positions_ending_this_month):
@@ -484,7 +512,9 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 		cls.own_person = make_person("_Test Own Person").name
 
 		frappe.clear_messages()
+		cls.was_payroll_on = is_feature_enabled("enable_payroll")
 		sample_data.create_sample_data()
+		cls.is_payroll_on = is_feature_enabled("enable_payroll")
 		cls.fund_warnings = [
 			message["message"]
 			for message in frappe.get_message_log()
@@ -583,7 +613,16 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 
 		event_type = frappe.get_all("Cit Event Type", limit=1, pluck="name")[0]
 		frappe.db.set_value("Cit Event Type", event_type, "template_event", event)
+		cls.add_an_earlier_payday()
 		return event_type
+
+	@classmethod
+	def add_an_earlier_payday(cls):
+		"""A payday from before the sample's, typed after them, so it has a later number."""
+		run = make_run(frappe.get_last_doc("Cit Payroll Employer"), str(add_days(today(), -120)))
+		hourly = frappe.get_doc("Cit Payroll Worker", {"legal_name": sample_data._HOURLY_WORKER})
+		type_amounts(run, hourly, ("Wages", "Pay", 100))
+		submit_run(run)
 
 	def test_both_spouses_of_a_sample_household_are_adults(self):
 		"""Setting the primary contact before the spouse link made each wife an Other Adult."""
@@ -621,6 +660,9 @@ class TestSampleDataRoundTrip(FrappeTestCase):
 		next_person = make_person("_Test After Delete").name
 		frappe.db.rollback(save_point="next_person")
 		self.assertEqual(next_person, self.own_person)
+
+	def test_the_load_leaves_the_payroll_box_as_it_was(self):
+		self.assertEqual(self.is_payroll_on, self.was_payroll_on)
 
 	def test_no_sample_record_takes_a_fund_below_zero(self):
 		self.assertEqual(self.fund_warnings, [])

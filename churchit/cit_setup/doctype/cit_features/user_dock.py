@@ -143,6 +143,19 @@ def new_user_dock(user: str):
 	return dock
 
 
+def add_shipped_entry(dock, link_to: str) -> None:
+	"""Put the entry *link_to* of the Churchit dock on a saved arrangement, behind the entry shipped before it."""
+	shipped = [entry["link_to"] for entry in get_app_dock(APP)]
+	places = {row.link_to: index for index, row in enumerate(dock.items, start=1)}
+	earlier = shipped[: shipped.index(link_to)]
+	place = next((places[name] for name in reversed(earlier) if name in places), 0)
+
+	dock.append("items", {"link_type": "Sidebar", "link_to": link_to})
+	dock.items.insert(place, dock.items.pop())
+	for index, row in enumerate(dock.items, start=1):
+		row.idx = index
+
+
 def get_sidebars_of_modules(modules) -> set[str]:
 	if not modules:
 		return set()
@@ -183,12 +196,13 @@ def role_set(user, table: str = "roles") -> set[str]:
 
 def sync_every_user() -> None:
 	"""Lay the empty entries over the dock of every enabled desk user."""
+	hide, by_roles = get_disabled_sidebars(), {}
 	for name in frappe.get_all(
 		"User",
 		filters={"enabled": 1, "user_type": "System User", "name": ("not in", ("Administrator", "Guest"))},
 		pluck="name",
 	):
-		sync_user_dock(name)
+		sync_user_dock(name, hide, by_roles=by_roles)
 
 
 def set_dock_flags(dock, hide, reveal, save=False):

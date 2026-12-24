@@ -14,6 +14,8 @@ The Sample Data page fills the app with a made-up church, so you can try each pa
 
 - **Delete All Data** removes the sample records and every record of those kinds that you added yourself.
 
+The sample church also has a payroll with three workers, a few finished paydays, and one that still waits for its amounts. You see it after a System Manager [turns payroll on](../payroll/who-can-see-pay.md#turn-payroll-on). Abraham Hebron is the treasurer, so use his login to try it.
+
 The sample people come from the Bible, such as Abraham and Sarah or Ruth and Boaz. While your church still has its starting name, My Church, the sample data names it Church at Antioch, and **Delete All Data** gives it its starting name back.
 
 :::danger[Delete All Data]
