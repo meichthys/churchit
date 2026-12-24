@@ -169,10 +169,15 @@ def get_ai_people_line() -> dict:
 def get_open_app_lines() -> list[dict]:
 	"""One line per OAuth Client that every desk user may sign in, with a link to its form.
 
-	Frappe gives a client with no Allowed Roles "Desk User", and an older client "All".
+	Frappe gives a client with no Allowed Roles "Desk User", and an older client "All". The app of a connected site
+	has "All" too, but it is left out: `ibt_people.connect` decides who may connect it, and its tokens do nothing
+	else.
 	"""
 	clients = frappe.get_list(
-		"OAuth Client", fields=["name", "app_name", "allowed_roles.role as role"], limit=0
+		"OAuth Client",
+		filters={"name": ("not in", frappe.get_list("Cit Connected Site", pluck="name", limit=0))},
+		fields=["name", "app_name", "allowed_roles.role as role"],
+		limit=0,
 	)
 	roles = {}
 	for client in clients:

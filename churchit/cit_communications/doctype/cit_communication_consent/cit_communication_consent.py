@@ -93,7 +93,7 @@ def record(
 				"notes": notes,
 			}
 		)
-		.insert(ignore_permissions=True)
+		.insert(ignore_permissions=True, ignore_mandatory=True)
 		.name
 		for person in people
 	]

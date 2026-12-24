@@ -5,6 +5,7 @@ import json
 from unittest.mock import patch
 
 import frappe
+from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 from frappe.utils import add_days, add_to_date, add_years, getdate, now_datetime, set_request, today
 from frappe.website.doctype.web_form.web_form import accept
 from frappe.website.serve import get_response
@@ -21,8 +22,10 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	CHURCH_NEWS,
 	create_communication_purposes,
 )
+from churchit.cit_people.derived import CHILD
 from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
+	CARD_WITHDRAWN,
 	CONNECTION_CARD,
 	NEW,
 	PROCESSED,
@@ -31,7 +34,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
 from churchit.cit_people.matching import is_paired
 from churchit.cit_people.membership import VISITOR
-from churchit.cit_people.privacy import anonymize
+from churchit.cit_people.privacy import anonymize, empty_card
 from churchit.cit_people.test_accounts import share_in_the_directory_by_default
 from churchit.cit_people.test_household import born
 from churchit.connections import get_open_count
@@ -234,10 +237,30 @@ class TestConnectionCardProcessing(ConnectionCardTestCase):
 		card.process()
 		self.assertEqual(frappe.db.count("Cit Person", {"last_name": "Once", "first_name": "_Test Card"}), 1)
 
-	def test_anonymizing_the_person_deletes_their_cards(self):
-		card = self.processed(self.make_card(last_name="Forgotten"))
-		anonymize(card.person)
-		self.assertFalse(frappe.db.exists("Cit Connection Card", card.name))
+	def test_anonymizing_the_person_deletes_their_cards_and_empties_one_that_another_app_sent(self):
+		"""The other app asks for its card by the reference, and hears that the church removed it."""
+		same = {"last_name": "Forgotten", "email": "_test_card_forgotten@example.com"}
+		own = self.processed(self.make_card(**same))
+		sent = self.processed(self.make_card(**same, reference="_test-card-forgotten"))
+		self.assertEqual(own.person, sent.person)
+
+		anonymize(own.person)
+
+		self.assertFalse(frappe.db.exists("Cit Connection Card", own.name))
+		fields = ["status", "reference", "first_name", "full_name", "email", "person"]
+		self.assertEqual(
+			frappe.db.get_value("Cit Connection Card", sent.name, fields),
+			(CARD_WITHDRAWN, "_test-card-forgotten", None, None, None, None),
+		)
+
+	def test_nobody_fills_an_emptied_card_in_again(self):
+		card = self.make_card(reference="_test-card-emptied")
+		empty_card(card.name, "_Test Taken back")
+
+		card.reload()
+		card.first_name = "_Test Card"
+		with self.assertRaisesRegex(frappe.ValidationError, "This card is empty"):
+			card.save()
 
 
 class TestConnectionCardFollowUp(ConnectionCardTestCase):
@@ -320,17 +343,17 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 		self.assertNotIn("last name", reason)
 
 	def test_the_follow_up_of_someone_under_the_adult_age_starts_with_the_notice(self):
+		"""The church knows a person as younger by the birth date, or by the Life Stage Child without one."""
 		frappe.db.set_single_value("Cit People Settings", "adult_age", 16)
-		child = make_person(
-			"_Test Card",
-			"Child",
-			emails=[{"email_address": "_test_card_child@example.com"}],
-			life_events=[born(12)],
-		)
+		people = {}
+		for key, life_events in (("known", [born(12)]), ("child", []), ("grown", [born(20)])):
+			emails = [{"email_address": f"_test_card_{key}@example.com"}]
+			people[key] = make_person("_Test Card", key, emails=emails, life_events=life_events).name
+		frappe.db.set_value("Cit Person", {"name": ("in", list(people.values()))}, "life_stage", CHILD)
 		cards = {
 			"ticked": self.make_card(last_name="Ticked", under_adult_age=1),
-			"known": self.make_card(last_name="Child", email="_test_card_child@example.com"),
-			"adult": self.make_card(last_name="Grown Up"),
+			"new": self.make_card(last_name="New"),
+			**{key: self.make_card(last_name=key, email=f"_test_card_{key}@example.com") for key in people},
 		}
 
 		notices = {}
@@ -341,9 +364,24 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 			)
 			is_first = (reason or "").startswith("This person is under the adult age of 16.")
 			notices[key] = (card.under_adult_age, is_first)
+			self.assertEqual(card.person, people.get(key, card.person))
 
-		self.assertEqual(self.processed(cards["known"]).person, child.name)
-		self.assertEqual(notices, {"ticked": (1, True), "known": (1, True), "adult": (0, False)})
+		noticed, plain = (1, True), (0, False)
+		self.assertEqual(
+			notices, {"ticked": noticed, "new": plain, "known": noticed, "child": noticed, "grown": plain}
+		)
+
+	def test_the_first_contact_reads_the_language_of_the_answer_after_the_notice(self):
+		card = self.processed(
+			self.make_card(under_adult_age=1, answer_language="Español (es)", message="_Test Hola")
+		)
+
+		reason = frappe.db.get_value(
+			"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
+		)
+		notice, *others = reason.splitlines()
+		self.assertTrue(notice.startswith("This person is under the adult age"))
+		self.assertEqual(others, ["Language: Español (es)", "Message: _Test Hola"])
 
 	def test_the_web_form_still_needs_a_last_name(self):
 		with self.assertRaises(frappe.ValidationError):
@@ -615,6 +653,15 @@ class TestConnectionCardHousehold(ConnectionCardTestCase):
 		)
 		sam = frappe.get_doc("Cit Person", {"family": family.name, "first_name": "Sam"})
 		self.assertEqual(getdate(sam.birth_date), getdate(self.child_birth_date))
+
+	def test_a_field_that_the_church_made_mandatory_on_a_person_keeps_nobody_out(self):
+		"""Nobody can fill it in for the people of a card, and nobody sees the error of the job."""
+		make_property_setter("Cit Person", "middle_name", "reqd", 1, "Check")
+
+		card = self.processed(self.make_card(last_name="Mandatory", household_members=self.household()))
+
+		self.assertEqual(card.status, PROCESSED)
+		self.assertEqual(len(self.members(frappe.db.get_value("Cit Person", card.person, "family"))), 4)
 
 	def test_the_people_a_card_adds_share_nothing_in_the_directory(self):
 		"""A guest never saw the choice, whatever People Settings gives a new person."""

@@ -4,6 +4,7 @@
 from unittest.mock import patch
 
 import frappe
+from frappe.custom.doctype.property_setter.property_setter import make_property_setter
 
 from churchit.cit_people.matching import (
 	find_matches,
@@ -235,3 +236,17 @@ class TestAddVisitor(RollbackEachTest):
 
 		self.assertTrue(added)
 		self.assertEqual(frappe.db.get_value("Cit Person", person, "owner"), self.staff)
+
+	def test_a_visitor_needs_a_first_name_and_no_field_that_the_church_made_mandatory(self):
+		"""A job adds the visitor, so nobody sees its error."""
+		make_property_setter("Cit Person", "middle_name", "reqd", 1, "Check")
+
+		person, added = find_or_add_person(
+			{"first_name": "_Test Mandatory", "last_name": LAST_NAME}, self.church, "Form"
+		)
+
+		self.assertTrue(added)
+		self.assertIsNone(frappe.db.get_value("Cit Person", person, "middle_name"))
+		for first_name in (None, "", " ", "<b></b>"):
+			with self.assertRaises(frappe.MandatoryError, msg=first_name):
+				find_or_add_person({"first_name": first_name, "last_name": LAST_NAME}, self.church, "Form")

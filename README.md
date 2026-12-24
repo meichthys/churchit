@@ -87,8 +87,8 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 - Forms: publish a Question Set as a web form for anyone or only members, with an optional price, and follow up each response
 - A guest Connection Card with a QR code (staff can also photograph a paper card and type it from the photo, or let AI draft it when AI is on), a one-time link for a person to update their details without a login, and new portal logins linked to their person
 - A notice on the Connection Card and the follow-up card of someone under the Adult Age in People Settings (18 at first), which suggests talking with a parent or guardian first
-- Other IBTools apps on the same site, such as Evangelizeit, give Churchit the people who ask for contact as Connection Cards, with how and when each person agreed to be contacted. The member app shows the other apps that a member can open
-- An app such as Evangelizeit on another website can connect too. Once a System Manager, or a Church Manager who can see every church, approves the app, it can send Connection Cards and see a member's church and whether they're an adult
+- Other IBTools apps on the same site, such as Evangelizeit, give Churchit the people who ask for contact as Connection Cards, with the language they used and how and when each person agreed to be contacted. The office gets a notice when such a card starts no follow-up. If the person withdraws the request, Churchit empties the card. The member app shows the other apps that a member can open
+- An app such as Evangelizeit on another website can connect too. Once a System Manager, or a Church Manager who can see every church, approves the app, it can send Connection Cards. If a member links their account, it can also see the member's church and whether they're an adult
 - Anonymous prayer request submission (no login required)
 - Publishable beliefs/statement of faith
 - Members-only web pages: tick Members Only on a Web Page, and visitors go to the login page
@@ -306,6 +306,8 @@ pilot -b church setup production
 **To update:** `pilot -b church update`.
 
 On a plain `bench` (without Pilot), the equivalent is `bench get-app https://github.com/meichthys/churchit --branch version-16`, `bench --site <your-site> install-app churchit`, and `bench update` to upgrade.
+
+On a live site, use Frappe 16.55 or later. Before that release, a login with a User Permission for a doctype that is gone could not sign in, and an app that you uninstall leaves such permissions behind.
 
 The member portal at /portal is an app that the build makes (it needs Node and Yarn, as every Frappe app with a front end does). `get-app`, `update` and Frappe Cloud build it for you. If you pull Churchit by hand, run `bench build --app churchit` afterwards: until it runs, /portal and the old member page addresses, which open /portal, answer "Page not found".
 

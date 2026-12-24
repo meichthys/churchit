@@ -182,6 +182,20 @@ def get_age(birth_date, is_deceased: bool, deceased_date) -> int | None:
 	return years_between(birth_date, deceased_date or nowdate())
 
 
+def is_minor(person: str) -> bool | None:
+	"""Whether the church knows *person* as younger than People Settings' adult age; None when it cannot tell.
+
+	A known age counts alone: somebody of 20 can still have the household role Child, which gives the Life Stage.
+	"""
+	values = frappe.db.get_value(
+		"Cit Person", person, ["birth_date", "is_deceased", "deceased_date", "life_stage"], as_dict=True
+	)
+	age = get_age(values.birth_date, values.is_deceased, values.deceased_date)
+	if age is None:
+		return values.life_stage == CHILD or None
+	return age < frappe.db.get_single_value("Cit People Settings", "adult_age")
+
+
 def life_stage_for(role, age):
 	"""Adult or Child from a household *role*, else from *age* against People Settings' adult age; None when neither is known."""
 	if role:

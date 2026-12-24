@@ -27,9 +27,10 @@ from functools import cache
 
 import frappe
 from frappe import N_, _
+from frappe.model.document import Document
 from frappe.query_builder import Criterion
 from frappe.query_builder.functions import Coalesce
-from frappe.utils import cint, cstr, getdate
+from frappe.utils import cint, cstr, getdate, strip_html
 
 from churchit.church_scope import church_filters
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
@@ -462,7 +463,7 @@ def record_possible_duplicates(person: str, matches: list[Match]) -> list[str]:
 				"score": match.score,
 				"reasons": "\n".join(match.reasons),
 			}
-		).insert(ignore_permissions=True)
+		).insert(ignore_permissions=True, ignore_mandatory=True)
 		created.append(duplicate.name)
 	return created
 
@@ -569,8 +570,15 @@ def add_visitor(candidate: dict, church: str | None, source: str) -> str:
 					"shared_from": get_other_holder(person, child_doctype, value_field, value),
 				},
 			)
-	person.insert(ignore_permissions=True)
+	insert_visitor(person)
 	if frappe.session.user == "Guest":
 		system = {"owner": "Administrator", "modified_by": "Administrator"}
 		frappe.db.set_value("Cit Person", person.name, system, update_modified=False)
 	return person.name
+
+
+def insert_visitor(person: Document) -> None:
+	"""Insert the Visitor that a job makes from guest input. Nobody sees the job's error, so a field that the
+	church made mandatory does not stop it. Someone without a first name is still refused."""
+	has_first_name = bool(strip_html(cstr(person.first_name)).strip())
+	person.insert(ignore_permissions=True, ignore_mandatory=has_first_name)

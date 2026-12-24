@@ -43,7 +43,7 @@ from churchit.ai.switch import SETTINGS, get_setting, has_flow, is_ai_on, requir
 from churchit.ai.writing import check_message, check_text
 from churchit.church_scope import church_filters, is_multi_church
 from churchit.cit_people.ai_actions import JSON_ONLY, to_paragraphs
-from churchit.cit_people.followup import CARD, WORKFLOW
+from churchit.cit_people.followup import CARD, OPEN, WORKFLOW
 from churchit.cit_prayers.prayer_access import PRAYER_REQUEST, PRIVATE
 from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import (
 	SUGGESTION_DOCTYPE,
@@ -160,11 +160,12 @@ def is_on() -> bool:
 
 
 def is_suggested(doc: Document) -> bool:
-	"""Never a Private prayer request, and a follow-up card only from a connection card or a form."""
+	"""Never a Private prayer request, and a follow-up card only from a connection card or a form, and only while
+	it is open: one that the person withdrew has nothing on it."""
 	if doc.doctype == PRAYER_REQUEST:
 		return doc.visibility != PRIVATE
 	if doc.doctype == CARD:
-		return doc.source_type in CARD_SOURCES
+		return doc.source_type in CARD_SOURCES and doc.status == OPEN
 	return doc.doctype == CARE_REQUEST
 
 

@@ -3,6 +3,8 @@
 
 """What the website context hook adds to every page."""
 
+import subprocess
+import sys
 from unittest.mock import patch
 
 import frappe
@@ -201,6 +203,46 @@ class TestPalette(FrappeTestCase):
 			context = frappe._dict({"path": path})
 			update_website_context(context)
 			self.assertNotIn("churchit-palette", context.head_html, path)
+
+
+class TestBrokenPalette(FrappeTestCase):
+	"""A palette.py that fails, or does not load, costs a page its colors and never closes the site."""
+
+	MODULE = "churchit.cit_website.palette"
+
+	def setUp(self):
+		frappe.local.website_settings = frappe._dict(website_theme="Churchit")
+		self.addCleanup(forget_website_settings)
+		self.enterContext(patch.dict(frappe.conf, {"disable_website_cache": 1}))
+		frappe.cache.delete_keys("churchit_palette_fault")
+		self.addCleanup(frappe.cache.delete_keys, "churchit_palette_fault")
+		# What a guest sends with a request.
+		self.addCleanup(setattr, frappe.local, "form_dict", frappe.local.form_dict)
+		frappe.local.form_dict = frappe._dict(message="_Test private words")
+
+	def test_the_pages_open_and_one_error_log_says_so(self):
+		for fault, name in (
+			(patch(f"{self.MODULE}.get_website_palette", side_effect=RuntimeError("_Test")), "RuntimeError"),
+			(patch.dict("sys.modules", {self.MODULE: None}), "ModuleNotFoundError"),
+		):
+			with fault, patch("frappe.deferred_insert.deferred_insert") as log:
+				for path in ("about", "about", "_test-no-such-page"):
+					set_request(method="GET", path=path)
+					html = get_response(path).get_data(as_text=True)
+					self.assertIn('<meta name="theme-color" content="#ffffff"', html, path)
+					self.assertNotIn("churchit-palette", html, path)
+
+			log.assert_called_once()
+			row = log.call_args.kwargs["records"]
+			self.assertTrue(row["method"].endswith(name), row["method"])
+			self.assertIn("pwa.py", row["error"])
+			self.assertNotIn("_Test", str(row))
+
+	def test_the_hooks_of_every_request_and_the_member_app_load_without_it(self):
+		modules = "churchit.cit_website.context, churchit.www.member_portal"
+		code = f"import sys, {modules}; print('{self.MODULE}' in sys.modules)"
+		run = subprocess.run([sys.executable, "-c", code], check=True, capture_output=True, text=True)
+		self.assertEqual(run.stdout.strip(), "False")
 
 
 class TestNavbarSwitch(FrappeTestCase):

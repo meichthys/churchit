@@ -19,7 +19,8 @@ location and notes.
 The records that name the person keep the link and lose the copies of the person's name and email addresses in
 their text (titles, fetched names, donor emails). Their notes, connection cards and the pickup restrictions that
 protect them as a child are deleted outright, since everything in them is about the person and nothing in them
-is counted. The change history, comments and
+is counted. A connection card that another app sent stays instead, with nothing on it (`empty_card`), so that app
+still hears that the church removed it. The change history, comments and
 attachments of the person and of the records about them (`RECORDS_ABOUT_THE_PERSON`) are deleted, because they
 hold the old values, and the messages kept on them lose their addresses and text. A record that names the
 person in a field of its own also loses the answers kept on it to a Question Set, and its change history
@@ -52,28 +53,31 @@ from collections.abc import Iterable
 import frappe
 from frappe import _
 from frappe.core.doctype.comment.comment import update_comments_in_parent
-from frappe.model import no_value_fields, table_fields
-from frappe.model.delete_doc import get_linked_docs
+from frappe.model import default_fields, no_value_fields, table_fields
+from frappe.model.delete_doc import delete_dynamic_links, delete_references, get_linked_docs
 from frappe.model.document import Document
 from frappe.model.workflow import get_workflow_name, get_workflow_state_field
 from frappe.query_builder.functions import Coalesce, Lower
-from frappe.utils.global_search import delete_for_document, update_global_search
+from frappe.utils import add_days, add_to_date, now_datetime
+from frappe.utils.global_search import delete_for_document, sync_global_search, update_global_search
 
 from churchit.ai.switch import has_flow
 from churchit.cit_people import weddings
 from churchit.cit_people.contact_cards import forget_card_photos
 from churchit.cit_people.derived import BIRTH, WEDDING
+from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import CARD_WITHDRAWN
 from churchit.cit_people.doctype.cit_person.cit_person import (
 	UNVERIFIED_GENDER,
 	get_display_name,
 	remove_relationships_with,
 )
-from churchit.cit_people.followup import CARD, OPEN, close_quietly
+from churchit.cit_people.followup import ACTION_RUN, CARD, OPEN, close_quietly
 from churchit.cit_people.membership import INACTIVE, living_people_filter
 from churchit.cit_people.person_data_map import LinkedRecord, get_records_naming, linked_records
 from churchit.cit_setup.doctype.cit_ai_suggestion.cit_ai_suggestion import delete_suggestion
 from churchit.contacts import CONTACT_TABLES, stop_sharing_from
 from churchit.questions import clear_answers, get_answer_tables
+from churchit.utils import delete_history
 
 ANONYMIZED = "Anonymized"
 # Person fields that say who the person is. The last name stays, so the record sorts among its family name.
@@ -136,6 +140,52 @@ RECORDS_ABOUT_THE_PERSON = (
 	("Cit Prayer Request", "requestor"),
 	("Cit Visitation Log", "person"),
 )
+CONNECTION_CARD = "Cit Connection Card"
+# What stays on an emptied Connection Card: the reference and the connected site answer the app that sent it, and
+# the church says who may see it. The name of the app says nothing about the person.
+KEPT_ON_AN_EMPTY_CARD = ("reference", "source_app", "church", "connected_site")
+# What stays on a follow-up that such a card started. Its title is the name of the person, who stays as well.
+KEPT_ON_AN_EMPTY_FOLLOW_UP = (
+	"person",
+	"person_name",
+	"workflow",
+	"church",
+	"step",
+	"status",
+	"due_on",
+	"source_type",
+	"source_name",
+	"closed_on",
+)
+# The records that are made from another one and get a history of their own, by the fields that name that one.
+MADE_FROM_A_RECORD = (
+	(CARD, "source_type", "source_name"),
+	("Communication", "reference_doctype", "reference_name"),
+	("ToDo", "reference_type", "reference_name"),
+)
+# Where Frappe keeps copies of a record, by the fields that name it. `delete_dynamic_links` knows the others.
+COPIES = (
+	("Communication", "reference_doctype", "reference_name"),
+	("Email Queue", "reference_doctype", "reference_name"),
+	("Reminder", "reminder_doctype", "reminder_docname"),
+	("Tag Link", "document_type", "document_name"),
+	("Error Log", "reference_doctype", "reference_name"),
+	("Webhook Request Log", "reference_doctype", "reference_document"),
+	("Milestone", "reference_type", "reference_name"),
+	("Automation Run", "reference_doctype", "reference_name"),
+	("Automation Trigger Queue", "ref_doctype", "ref_name"),
+)
+# What staff add to a record beside its fields, by the fields that name the record.
+ADDED_BY_STAFF = (
+	("Communication", "reference_doctype", "reference_name"),
+	("ToDo", "reference_type", "reference_name"),
+	("Comment", "reference_doctype", "reference_name"),
+	("File", "attached_to_doctype", "attached_to_name"),
+	("Reminder", "reminder_doctype", "reminder_docname"),
+	("Tag Link", "document_type", "document_name"),
+)
+# The login of the individual, when they were signed in, must not stay as who made or changed a record.
+NOBODY = {"owner": "Guest", "modified_by": "Guest"}
 # What the registrant typed about themselves on a sign-up, which a linked Person makes a copy.
 SIGN_UP_REGISTRANT_FIELDS = ("registrant_name", "email", "phone")
 # What a message kept on a forgotten record keeps of its address, number and text.
@@ -161,6 +211,7 @@ def anonymize(person: str, emails: Iterable[str] = ()) -> None:
 
 	*emails* adds addresses of the person's that their record may no longer show, such as a deletion request's.
 	"""
+	wait_for_other_removals()
 	doc = frappe.get_doc("Cit Person", person)
 	names, own_emails = get_identity(doc)
 	emails = own_emails | {email.lower() for email in emails}
@@ -187,10 +238,20 @@ def anonymize(person: str, emails: Iterable[str] = ()) -> None:
 	forget_sign_up_details(person, emails)
 	records = linked_records(person)
 	remove_copies(records, histories, names, emails)
+	# `linked_records` does not show the consent of a withdrawal that ended after this transaction began.
+	frappe.db.set_value(
+		"Cit Communication Consent", {"person": person}, "person_name", ANONYMIZED, update_modified=False
+	)
 	for record in records:
 		if get_answer_tables(record.doctype):
 			clear_answers(frappe.get_doc(record.doctype, record.name))
 	doc.add_comment("Info", _("Personal data removed."))
+
+
+def wait_for_other_removals() -> None:
+	"""One removal of a person's data, or withdrawal of a contact, at a time. Each deletes the notices about its
+	cards and so locks the place where another one leaves its own: two at once would end in a deadlock."""
+	frappe.db.get_value("DocType", CONNECTION_CARD, "name", for_update=True)
 
 
 def disable_login(user: str | None) -> None:
@@ -219,14 +280,20 @@ def forget_ai_chats(person: str) -> None:
 		for link in frappe.get_meta(doctype).get("fields", {"fieldtype": "Dynamic Link"}):
 			filters = {link.options: "Cit Person", link.fieldname: person}
 			references[doctype].update(frappe.get_all(doctype, filters=filters, pluck="name"))
-	for doctype, names in references.items():
+	delete_ai_chats(references)
+
+
+def delete_ai_chats(records: dict[str, set[str]]) -> None:
+	"""Delete the AI suggestions on *records*, names by doctype, and the Flow chats whose runs reference one of
+	them, with their runs."""
+	for doctype, names in records.items():
 		for name in names:
 			delete_suggestion(doctype, name)
 	if not has_flow():
 		return
 	sessions = {
 		session
-		for doctype, names in references.items()
+		for doctype, names in records.items()
 		if names
 		for session in frappe.get_all(
 			"Flow Run",
@@ -244,9 +311,15 @@ def forget_records_about(person: str) -> None:
 	Nothing is left in Deleted Documents. A follow-up card that one of them started loses its reason, which can
 	quote the guest's message. The person's open follow-up cards close without their Card Closed
 	actions or triggers, so no tag, group or new card is made for them. The follow-up actions run for the person
-	keep no error, because a failed text's error can hold the phone number and the message.
+	keep no error, because a failed text's error can hold the phone number and the message. A connection card that
+	another app sent is emptied instead, which ends its follow-up too.
 	"""
+	outcome = _("Closed when the person's personal data was removed.")
 	# church-scope: every record about the one person being anonymized, whichever church holds it
+	for card in frappe.get_all(
+		CONNECTION_CARD, filters={"person": person, "reference": ("is", "set")}, pluck="name"
+	):
+		empty_card(card, outcome)
 	for doctype, fieldname in PERSONAL_DOCTYPES:
 		for name in frappe.get_all(doctype, filters={fieldname: person}, pluck="name"):
 			# A follow-up card it started is forgotten below; unlink it so the delete is not refused, and blank
@@ -259,7 +332,7 @@ def forget_records_about(person: str) -> None:
 			)
 			frappe.delete_doc(doctype, name, ignore_permissions=True, delete_permanently=True)
 	for card in frappe.get_all(CARD, filters={"person": person, "status": OPEN}, pluck="name"):
-		close_quietly(card, _("Closed when the person's personal data was removed."))
+		close_quietly(card, outcome)
 	for doctype, fieldname in RECORDS_ABOUT_THE_PERSON:
 		for name in frappe.get_all(doctype, filters={fieldname: person}, pluck="name"):
 			forget(doctype, name)
@@ -268,6 +341,143 @@ def forget_records_about(person: str) -> None:
 		frappe.db.set_value(
 			"Cit Follow-up Action Run", {"card": ("in", cards)}, "error", None, update_modified=False
 		)
+
+
+def empty_card(name: str, outcome: str) -> None:
+	"""Take what somebody wrote off the Connection Card *name*, and off all that was made from it, for good.
+
+	The card stays with KEPT_ON_AN_EMPTY_CARD and the status Withdrawn, so the app that sent it can hear that it
+	is gone. Each follow-up that it started closes with *outcome* and keeps its title. The person whom the card
+	added stays, because the church decides about them.
+	"""
+	records = get_made_records(CONNECTION_CARD, name)
+	follow_ups = {made for doctype, made in records if doctype == CARD}
+	# First, because Flow's server can refuse, and a file does not come back after a rollback.
+	delete_ai_chats({CONNECTION_CARD: {name}, CARD: follow_ups})
+	for follow_up in follow_ups:
+		empty_record(CARD, follow_up, KEPT_ON_AN_EMPTY_FOLLOW_UP)
+		frappe.db.set_value(ACTION_RUN, {"card": follow_up}, {"error": None, **NOBODY}, update_modified=False)
+		if frappe.db.get_value(CARD, follow_up, "status") == OPEN:
+			close_quietly(follow_up, outcome)
+	empty_record(CONNECTION_CARD, name, KEPT_ON_AN_EMPTY_CARD, status=CARD_WITHDRAWN)
+	erase_traces(records)
+
+
+def forget_deleted_cards(reference: str, connected_site: str | None) -> list[frappe._dict]:
+	"""Delete the copy that Frappe keeps of a Connection Card that staff deleted by hand, and the copies of what they
+	deleted from it before, such as its follow-up and the comments on both. Returns what each card held.
+
+	*reference* is a whole UUID, and *connected_site* the app on another website that sent the card, or None for an
+	app on this site. The copy of a card that anybody else sent stays.
+	"""
+	filters = {"deleted_doctype": CONNECTION_CARD, "data": ("like", f'%"reference": "{reference}"%')}
+	fields = ["deleted_name", "data", "creation"]
+	cards = []
+	# A locking read finds the copy of a card that staff deleted while this transaction waited for it.
+	for copy in frappe.db.get_values("Deleted Document", filters, fields, as_dict=True, for_update=True):
+		card = frappe._dict(json.loads(copy.data))
+		if (card.connected_site or None) != (connected_site or None):
+			continue
+		cards.append(card)
+		made = [*get_filters_of_copies(copy), ["deleted_doctype", "=", CARD]]
+		for record in (copy, *frappe.get_all("Deleted Document", filters=made, fields=fields)):
+			delete_history("Deleted Document", get_filters_of_copies(record))
+	return cards
+
+
+def get_filters_of_copies(deleted: frappe._dict) -> list[list]:
+	"""The filters of the Deleted Documents about the record in the row *deleted*: this row, and what staff deleted
+	from the record before.
+
+	Frappe can give its number to another record, before and after, so only what was deleted in its time counts.
+	"""
+	return [
+		["data", "like", f'%"{deleted.deleted_name}"%'],
+		["creation", ">=", json.loads(deleted.data)["creation"]],
+		["creation", "<=", deleted.creation],
+	]
+
+
+def get_made_records(doctype: str, name: str) -> list[tuple[str, str]]:
+	"""The record, and each follow-up, email and to-do that was made from it or from one of these.
+
+	A locking read also finds an email that staff saved after this transaction began, and the next one waits until
+	it ends.
+	"""
+	# church-scope: what was made from one record, whichever church holds it
+	records = [(doctype, name)]
+	for record in records:  # it grows
+		for made, doctype_field, name_field in MADE_FROM_A_RECORD:
+			filters = {doctype_field: record[0], name_field: record[1]}
+			# No index finds a follow-up by its source, so a lock would hold them all.
+			found = frappe.db.get_values(made, filters, pluck=True, for_update=made != CARD)
+			records += [(made, row) for row in found if (made, row) not in records]
+	return records
+
+
+def empty_record(doctype: str, name: str, kept: tuple[str, ...], **values) -> None:
+	"""Empty the tables of a record and each of its fields but *kept*, and set *values*. An open form shows it."""
+	for table in frappe.get_meta(doctype).get_table_fields():
+		frappe.db.delete(table.options, {"parenttype": doctype, "parent": name})
+	empty = frappe.get_doc({"doctype": doctype}).get_valid_dict(ignore_virtual=True)
+	values = {**{field: empty[field] for field in empty if field not in (*default_fields, *kept)}, **values}
+	frappe.get_doc(doctype, name).db_set(values, notify=True)
+
+
+def erase_traces(records: list[tuple[str, str]]) -> None:
+	"""Delete what Frappe and the staff keep about *records*, (doctype, name) pairs: their history, comments,
+	files, emails, to-dos, notices and logs, and who made them. Nothing is left in Deleted Documents."""
+	# A text saved a moment ago still waits for the search bar's index, and would come there after the delete.
+	sync_global_search()
+	# Its tags, likes and assignments, and the last comments that Frappe keeps on it for the list.
+	blank = dict.fromkeys(frappe.db.OPTIONAL_COLUMNS)
+	for doctype, name in reversed(records):  # what was made from a record goes while that record is there
+		forget(doctype, name)
+		delete_copies(doctype, name)
+		delete_dynamic_links(doctype, name)
+		# What staff deleted by hand, such as a comment, and the log of a failed job or save name it in a text. An
+		# older copy is about another record that had its number, which Frappe can give again.
+		created = frappe.db.get_value(doctype, name, "creation")
+		delete_history("Deleted Document", {"data": ("like", f'%"{name}"%'), "creation": (">=", created)})
+		delete_history("Error Log", {"metadata": ("like", f"%{name}%")})
+		delete_for_document(frappe._dict(doctype=doctype, name=name))
+		frappe.db.set_value(doctype, name, {**blank, **NOBODY}, update_modified=False)
+
+
+def delete_late_additions() -> None:
+	"""Daily job: erase what staff saved on a Connection Card or its follow-up in the moment when it was emptied.
+
+	The transaction that empties a card cannot see such an email, comment or file. What staff add more than ten
+	minutes later stays, because the church can go on with the person. But when a card has something from that
+	moment, all that was added since goes with it. A notice from that moment goes alone: Frappe writes the one of an
+	assignment, which names the person, in a job of its own. An Alert is the notice of the withdrawal.
+	"""
+	emptied = {"status": CARD_WITHDRAWN, "modified": (">", add_days(now_datetime(), -2))}
+	# church-scope: the cards that were just emptied, whichever church holds them
+	for card in frappe.get_all(CONNECTION_CARD, filters=emptied, fields=["name", "modified"]):
+		records = get_made_records(CONNECTION_CARD, card.name)
+		late = {"creation": ("<", add_to_date(card.modified, minutes=10))}
+		for doctype, name in records:
+			notices = {"document_type": doctype, "document_name": name, "type": ("!=", "Alert")}
+			frappe.db.delete("Notification Log", {**notices, **late})
+		if any(
+			frappe.db.exists(added, {doctype_field: doctype, name_field: name, **late})
+			for doctype, name in records
+			for added, doctype_field, name_field in ADDED_BY_STAFF
+		):
+			erase_traces(records)
+
+
+def delete_copies(doctype: str, name: str) -> None:
+	"""Delete the rows of COPIES about a record, with their tables. A normal delete would leave a comment that
+	names who deletes."""
+	for copy, doctype_field, name_field in COPIES:
+		if tables := frappe.get_meta(copy).get_table_fields():
+			filters = {doctype_field: doctype, name_field: name}
+			parents = frappe.db.get_values(copy, filters, pluck=True, for_update=True)
+			for table in tables if parents else ():
+				frappe.db.delete(table.options, {"parenttype": copy, "parent": ("in", parents)})
+		delete_references(copy, doctype, name, doctype_field, name_field)
 
 
 def forget_sign_up_details(person: str, emails: set[str]) -> None:
@@ -429,7 +639,11 @@ def forget(doctype: str, name: str, addresses: Iterable[str] = ()) -> None:
 	for file in attachments:
 		frappe.delete_doc("File", file, ignore_permissions=True, delete_permanently=True)
 	frappe.db.delete("Version", {"ref_doctype": doctype, "docname": name})
-	frappe.db.delete("Comment", {"reference_doctype": doctype, "reference_name": name})
+	comments = {"reference_doctype": doctype, "reference_name": name}
+	if edited := frappe.db.get_values("Comment", comments, pluck=True, for_update=True):
+		# An edited comment keeps its old text in a history of its own.
+		frappe.db.delete("Version", {"ref_doctype": "Comment", "docname": ("in", edited)})
+	frappe.db.delete("Comment", comments)
 	frappe.db.set_value(
 		"Communication",
 		{"reference_doctype": doctype, "reference_name": name},

@@ -43,7 +43,7 @@ def make_connected_site(host: str = "_test-app.example.com", status: str = APPRO
 			"grant_type": "Authorization Code",
 			"response_type": "Code",
 			"token_endpoint_auth_method": "None",
-			"allowed_roles": [{"role": "Church User"}],
+			"allowed_roles": [{"role": "All"}],
 		}
 	)
 	client.flags.connected_site_client = True

@@ -19,6 +19,7 @@ from churchit.cit_people.derived import (
 	get_grade_number,
 	get_next_anniversary,
 	get_next_occurrence,
+	is_minor,
 	life_stage_for,
 	refresh_daily,
 )
@@ -163,6 +164,24 @@ class TestLifeStage(FrappeTestCase):
 
 	def test_neither_role_nor_age_leaves_it_unknown(self):
 		self.assertIsNone(life_stage_for(None, None))
+
+
+class TestIsMinor(RollbackEachTest):
+	def test_a_known_age_counts_alone_and_a_child_without_one_is_a_minor(self):
+		"""Somebody of 20 keeps the household role Child, and so the Life Stage, until staff change it."""
+		frappe.db.set_single_value("Cit People Settings", "adult_age", 18)
+		person = make_person("_Test Minor").name
+		for years, life_stage, expected in (
+			(20, CHILD, False),
+			(18, CHILD, False),
+			(17, ADULT, True),
+			(None, CHILD, True),
+			(None, ADULT, None),
+			(None, None, None),
+		):
+			birth_date = years and add_years(nowdate(), -years)
+			frappe.db.set_value("Cit Person", person, {"birth_date": birth_date, "life_stage": life_stage})
+			self.assertIs(is_minor(person), expected, (years, life_stage))
 
 
 class TestGrade(FrappeTestCase):

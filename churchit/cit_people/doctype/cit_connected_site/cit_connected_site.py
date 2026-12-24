@@ -31,7 +31,7 @@ def refuse_change_by_hand() -> None:
 
 
 class CitConnectedSite(Document):
-	"""An app on another website that members connect their church account to (connected_sites.py).
+	"""An app on another website that asked to connect to this church site (connected_sites.py).
 
 	Frappe applies every field of a REST update, so the controller, not the form, guards the row.
 	"""

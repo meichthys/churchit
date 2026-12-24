@@ -147,7 +147,10 @@ def drop_deleted_document(doctype: str, name: str) -> None:
 
 
 def refuse_all_but_a_merge(doc: Document, kept: Document | None) -> None:
-	"""before_rename: let *doc*'s ID change only by a merge into *kept*, of its own church, by someone who may delete it."""
+	"""before_rename: let *doc*'s ID change only by a merge into *kept*, of its own church, by someone who may delete it.
+
+	The Church doctype uses it too, whose records belong to no church.
+	"""
 	if not kept:
 		frappe.throw(
 			_("A {0} keeps its ID. To combine two records of one {0}, merge one into the other.").format(
@@ -155,7 +158,7 @@ def refuse_all_but_a_merge(doc: Document, kept: Document | None) -> None:
 			),
 			title=_("Not Renamed"),
 		)
-	if is_multi_church() and doc.church != kept.church:
+	if is_multi_church() and doc.get(CHURCH_FIELD) != kept.get(CHURCH_FIELD):
 		frappe.throw(
 			_("{0} and {1} belong to different churches, so they cannot be merged.").format(
 				frappe.bold(doc.get_title()), frappe.bold(kept.get_title())

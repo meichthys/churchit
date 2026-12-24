@@ -646,10 +646,10 @@ doc_events = {
 	},
 	"OAuth Client": {
 		"before_insert": "churchit.ai.switch.limit_new_app_to_ai_roles",
-		"validate": "churchit.cit_people.connected_sites.check_oauth_client",
+		"validate": "churchit.cit_people.connected_site_access.check_oauth_client",
 	},
 	"OAuth Bearer Token": {
-		"before_insert": "churchit.cit_people.connected_sites.refuse_other_ibt_tokens",
+		"before_insert": "churchit.cit_people.connected_site_access.refuse_other_ibt_tokens",
 		"after_insert": "churchit.ai.switch.tell_system_managers_of_new_ai_app",
 	},
 	"Personal Data Deletion Request": {
@@ -761,6 +761,7 @@ scheduler_events = {
 		"churchit.cit_people.followup.wake_snoozed_cards",
 		"churchit.cit_people.followup.start_smart_list_cards",
 		"churchit.cit_people.privacy.remove_due_personal_data",
+		"churchit.cit_people.privacy.delete_late_additions",
 		"churchit.cit_people.group_meetings.send_attendance_reminders",
 		"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.send_reminders",
 		"churchit.cit_summary.metrics.record_recent_weeks",
@@ -899,7 +900,7 @@ ignore_links_on_delete = ["Cit Person Group", "Cit Person Ministry Team", "Cit P
 # before_request = ["churchit.utils.before_request"]
 
 # No other site may frame Frappe's OAuth pages, where an approver's Allow approves an app.
-after_request = ["churchit.cit_people.connected_sites.refuse_framing_of_sign_in"]
+after_request = ["churchit.cit_people.connected_site_access.refuse_framing_of_sign_in"]
 
 # Job Events
 # ----------
@@ -923,7 +924,7 @@ user_data_fields = [
 # site (an ibt. scope) can only connect a member.
 auth_hooks = [
 	"churchit.ai.switch.refuse_mcp_to_other_users",
-	"churchit.cit_people.connected_sites.limit_connected_site_tokens",
+	"churchit.cit_people.connected_site_access.limit_connected_site_tokens",
 ]
 
 
