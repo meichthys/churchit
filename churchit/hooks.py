@@ -302,6 +302,9 @@ jinja = {
 	]
 }
 
+# Who works out the pay slips of an employer, by the code of its country (cit_payroll/packs.py).
+churchit_payroll_packs = {"us": "churchit.cit_payroll_us.pack.UnitedStates"}
+
 # Installation
 # ------------
 

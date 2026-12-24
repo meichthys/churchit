@@ -36,13 +36,17 @@ class CitTaxTable(Document):
 			frappe.throw(_("To Date cannot be before From Date."))
 
 
-def get_rates(country: str, payday: date) -> dict | None:
-	"""The rates of *country* that count on *payday*: the highest revision, or None when no table covers the day."""
+def get_table(country: str, payday: date) -> frappe._dict | None:
+	"""The `name`, `title`, `from_date` and `rates` of *country*'s table for *payday*: the highest revision, then the newest one.
+	None when no table covers the day."""
 	# church-scope: tax tables are the same for every church
-	rates = frappe.db.get_value(
+	table = frappe.db.get_value(
 		"Cit Tax Table",
 		{"country": country, "from_date": ("<=", payday), "to_date": (">=", payday)},
-		"rates",
+		["name", "title", "from_date", "rates"],
 		order_by="revision desc, creation desc",
+		as_dict=True,
 	)
-	return json.loads(rates) if rates else None
+	if table:
+		table.rates = json.loads(table.rates)
+	return table

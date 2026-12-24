@@ -6,7 +6,7 @@ import json
 import frappe
 from frappe.utils import getdate
 
-from churchit.cit_payroll.doctype.cit_tax_table.cit_tax_table import get_rates
+from churchit.cit_payroll.doctype.cit_tax_table.cit_tax_table import get_table
 from churchit.tests.helpers import RollbackEachTest, ensure_user
 
 TAX_TABLE = "Cit Tax Table"
@@ -34,20 +34,20 @@ class TestTaxTable(RollbackEachTest):
 		make_tax_table(revision=2)
 		make_tax_table(revision=1)
 
-		self.assertEqual(get_rates("New Zealand", getdate("2090-06-30")), {"rate": 2})
+		self.assertEqual(get_table("New Zealand", getdate("2090-06-30")).rates, {"rate": 2})
 
 	def test_a_table_counts_from_its_first_day_to_its_last(self):
 		"""A payday outside every table gets no rates, never the ones of another year or country."""
 		make_tax_table()
 
 		for day in ("2090-01-01", "2090-12-31"):
-			self.assertEqual(get_rates("New Zealand", getdate(day)), {"rate": 1}, day)
+			self.assertEqual(get_table("New Zealand", getdate(day)).rates, {"rate": 1}, day)
 		for country, day in (
 			("New Zealand", "2089-12-31"),
 			("New Zealand", "2091-01-01"),
 			("Australia", "2090-06-30"),
 		):
-			self.assertIsNone(get_rates(country, getdate(day)), (country, day))
+			self.assertIsNone(get_table(country, getdate(day)), (country, day))
 
 	def test_an_end_before_the_start_is_refused(self):
 		self.assertRaisesRegex(

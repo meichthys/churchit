@@ -13,7 +13,7 @@ from frappe.utils import getdate
 
 from churchit.cit_finances.doctype.cit_giving_settings.cit_giving_settings import get_currency
 from churchit.cit_payroll import tax_tables
-from churchit.cit_payroll.doctype.cit_tax_table.cit_tax_table import get_rates
+from churchit.cit_payroll.doctype.cit_tax_table.cit_tax_table import get_table
 from churchit.cit_payroll.packs import CALCULATE, PACKS_HOOK, RecordOnly
 from churchit.tests.helpers import RollbackEachTest, ensure_user
 from churchit.tests.payroll_helpers import make_employer
@@ -76,8 +76,8 @@ class TestTaxTables(RollbackEachTest):
 		ensure_user(EDITOR, "Editor", ("Church Payroll Editor",))
 
 	def get_rate(self, day=None):
-		rates = get_rates(COUNTRY, getdate(day))
-		return rates and rates["rate"]
+		table = get_table(COUNTRY, getdate(day))
+		return table and table.rates["rate"]
 
 	def make_employer(self):
 		return make_employer("_Test Rates Church", country=COUNTRY, calculation=CALCULATE)

@@ -68,6 +68,9 @@ def get_problems(slips: list[Document], pack: RecordOnly) -> list[dict]:
 			"message": problem.message,
 			"is_stop": problem.is_stop,
 			"can_mark_as_checked": problem.can_mark_as_checked,
+			"needs_tax_table": problem.needs_tax_table,
+			"route": problem.route,
+			"button": problem.button,
 		}
 		for slip in slips
 		for problem in pack.get_problems(slip, slip.flags.worker)

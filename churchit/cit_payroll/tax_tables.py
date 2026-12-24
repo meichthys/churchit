@@ -6,7 +6,7 @@ that enters the rates itself.
 
 A pack that works out tax has a `TaxRates`, which knows the files and the numbers of its country. A file holds the
 `title`, `from_date`, `to_date`, `revision`, `source`, `rates` and worked `examples` of one year. Reading the same
-file again changes nothing, and nothing replaces a table: `cit_tax_table.get_rates` takes the highest revision for a
+file again changes nothing, and nothing replaces a table: `cit_tax_table.get_table` takes the highest revision for a
 payday, then the newest record. So a church's own table counts until Churchit publishes a higher revision.
 """
 
