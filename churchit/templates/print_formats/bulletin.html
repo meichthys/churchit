@@ -92,7 +92,7 @@
       {%- if church_roles %}
       {{ section(_("Church Leadership")) }}
       {%- for role in church_roles %}
-      <div class="role"><span class="entry-title">{{ role.role | e }}:</span> {{ role.people | join(", ") | e }}</div>
+      <div class="role"><span class="entry-title">{{ role.role | e }}:</span> {{ role["people"] | join(", ") | e }}</div>
       {%- endfor %}
       {%- endif %}
 
