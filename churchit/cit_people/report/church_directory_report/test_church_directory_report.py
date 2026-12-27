@@ -212,6 +212,20 @@ class TestChurchDirectoryReport(FrappeTestCase):
 
 		self.assertLess(html.index("_Test Photo Street"), html.index("/files/_test_directory_family.png"))
 
+	def test_family_members_print_beside_the_family_photo(self):
+		family = make_family("_Test Directory Side", "_Test Side Street")
+		frappe.db.set_value("Cit Family", family.name, "photo", "/files/_test_directory_family.png")
+		make_person("_Test", "Directory Side", family=family.name)
+
+		html = self.render(show_photos="1")
+
+		block = html.index("_Test Directory Side Family")
+		self.assertLess(
+			html.index('<div class="member"', block),
+			html.index("/files/_test_directory_family.png", block),
+			"the members print beside the family photo, not below it",
+		)
+
 	def test_hidden_people_are_left_out_everywhere(self):
 		family = make_family("_Test Hidden - Hal", "_Test Hidden Street")
 		born = [{"event_type": "Birth", "date": "1980-05-05"}]
