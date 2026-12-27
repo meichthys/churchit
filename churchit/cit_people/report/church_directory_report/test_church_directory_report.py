@@ -219,9 +219,10 @@ class TestChurchDirectoryReport(FrappeTestCase):
 
 		html = self.render(show_photos="1")
 
+		block = html.index("_Test Directory Side Family")
 		self.assertLess(
-			html.index('<div class="member"'),
-			html.index("/files/_test_directory_family.png"),
+			html.index('<div class="member"', block),
+			html.index("/files/_test_directory_family.png", block),
 			"the members print beside the family photo, not below it",
 		)
 
