@@ -124,7 +124,9 @@ def fill_w2(worker, year: int) -> bytes:
 	box_map = get_map(year).get("w2")
 	if not box_map:
 		frappe.throw(_("Churchit has no Form W-2 map for {0} yet.").format(year))
-	worker_doc = frappe.get_cached_doc("Cit Payroll Worker", worker if isinstance(worker, str) else worker.name)
+	worker_doc = frappe.get_cached_doc(
+		"Cit Payroll Worker", worker if isinstance(worker, str) else worker.name
+	)
 	employer = frappe.get_cached_doc("Cit Payroll Employer", worker_doc.employer)
 	figures = get_w2_figures(worker_doc, year)
 	name = (worker_doc.legal_name or "").split(" ")

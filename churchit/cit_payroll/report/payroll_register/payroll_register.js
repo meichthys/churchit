@@ -46,9 +46,18 @@ frappe.query_reports["Payroll Register"] = {
 			return default_formatter(value, row, column, data);
 		}
 		const name = frappe.utils.escape_html(value);
-		let html = frappe.utils.get_form_link("Cit Payroll Worker", data.worker, true, name);
-		const year = (frappe.query_report.filters || []).find((f) => f.df.fieldname === "from_date")?.default;
-		const y = year ? new Date(year).getFullYear() : new Date().getFullYear();
+		let html = frappe.utils.get_form_link(
+			"Cit Payroll Worker",
+			data.worker,
+			true,
+			name,
+		);
+		const year = (frappe.query_report.filters || []).find(
+			(f) => f.df.fieldname === "from_date",
+		)?.default;
+		const y = year
+			? new Date(year).getFullYear()
+			: new Date().getFullYear();
 		html +=
 			' <a class="btn btn-xs" href="/api/method/churchit.cit_payroll_us.forms.api.download_w2?worker=' +
 			encodeURIComponent(data.worker) +
