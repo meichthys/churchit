@@ -12,9 +12,20 @@
     },
     {
       "dt": "Cit Payroll Employer",
+      "fieldname": "us_ein",
+      "fieldtype": "Data",
+      "insert_after": "us_section",
+      "label": "Employer Identification Number (EIN)",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_ein",
+      "depends_on": "eval:doc.country === 'United States'",
+      "description": "Very sensitive. Protect this number: only the church's payroll people can see it, and it must never go into an email, a report, or an attachment. Churchit uses it to fill in the IRS forms, and never stores the filled forms."
+    },
+    {
+      "dt": "Cit Payroll Employer",
       "fieldname": "us_state",
       "fieldtype": "Autocomplete",
-      "insert_after": "us_section",
+      "insert_after": "us_ein",
       "label": "US State",
       "module": "Cit Payroll US",
       "name": "Cit Payroll Employer-us_state",
