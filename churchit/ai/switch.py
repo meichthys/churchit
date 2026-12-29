@@ -7,7 +7,8 @@ Church AI Settings decides whether churchit uses AI at all. While it is off, eve
 feature refuses and Frappe's MCP server stays closed. The switch never turns MCP on: System Settings
 stays the only owner of enable_mcp. An AI app works with its user's permissions, so churchit limits
 who may sign one in (AI_ROLES) and warns where people decide: the notices to System Managers here,
-the AI Access panel in exposure.py.
+the AI Access panel in exposure.py. Two rules here protect the sign-in of every OAuth app: no app name
+or scope holds markup, and no other site frames Frappe's Allow screen.
 """
 
 from urllib.parse import urlencode
@@ -22,6 +23,7 @@ SETTINGS = "Cit AI Settings"
 AI_APPS_REPORT = "Connected AI Apps"
 AI_ROLES = ("Church Manager", "System Manager", "Church AI User")
 MCP_PATH = "/api/v2/mcp"
+OAUTH_METHODS = "frappe.integrations.oauth2."
 
 
 def is_ai_on() -> bool:
@@ -158,10 +160,8 @@ def get_setting(doctype: str, fieldname: str) -> bool | None:
 	return bool(frappe.db.get_single_value(doctype, fieldname))
 
 
-def tell_system_managers(
-	subject: str, message: str, document_type: str, document_name: str, users: list[str] | None = None
-) -> None:
-	"""Leave each System Manager, or each of *users*, a bell notice. *subject* and *message* are HTML."""
+def tell_system_managers(subject: str, message: str, document_type: str, document_name: str) -> None:
+	"""Leave each System Manager a bell notice. *subject* and *message* are HTML."""
 	notice = {
 		"doctype": "Notification Log",
 		"type": "Alert",
@@ -170,9 +170,7 @@ def tell_system_managers(
 		"document_type": document_type,
 		"document_name": document_name,
 	}
-	if users is None:
-		users = get_info_based_on_role("System Manager", "name", ignore_permissions=True)
-	for user in set(users):
+	for user in set(get_info_based_on_role("System Manager", "name", ignore_permissions=True)):
 		frappe.get_doc({**notice, "for_user": user}).insert(ignore_permissions=True)
 
 
@@ -238,18 +236,35 @@ def get_other_business_apps() -> list[str]:
 	]
 
 
+def refuse_markup_in_app_name(doc, method=None) -> None:
+	"""OAuth Client validate: an app name and a scope stay plain text, because people read both on the Allow
+	screen."""
+	if any(mark in f"{doc.app_name}{doc.scopes}" for mark in "<>"):
+		frappe.throw(_("An app name or a scope cannot hold < or >."))
+
+
+def refuse_framing_of_sign_in(response, request) -> None:
+	"""after_request: no other site may frame Frappe's OAuth pages, where Allow lets an app act for a person.
+
+	It covers /api/method/, /api/v2/method/ and the cmd branch, and the Allow screen of every app.
+	"""
+	command = frappe.form_dict.get("cmd")
+	# API v2 also takes a path that ends in a slash.
+	methods = (command if isinstance(command, str) else "", request.path.rstrip("/").rpartition("/")[2])
+	if response is not None and any(method.startswith(OAUTH_METHODS) for method in methods):
+		response.headers["Content-Security-Policy"] = "frame-ancestors 'none'"
+		response.headers["X-Frame-Options"] = "DENY"
+
+
 def tell_system_managers_of_new_ai_app(doc, method=None) -> None:
 	"""OAuth Bearer Token after_insert: tell each System Manager when a person first connects an app.
 
 	Frappe stores a new token at every hourly refresh, so only the first token of a person and app
 	counts; after a revoke or a delete, a new sign-in counts again. Any OAuth app counts, because
-	churchit cannot tell an AI app from another. A connected site's app is the exception, because
-	connected_sites tells its approvers itself. The notice names the app's OAuth Client and never the
-	token, which is the token's name. The bell notice always comes; the email needs an outgoing email
-	account, and without one it is logged, because the person's sign-in must not fail.
+	churchit cannot tell an AI app from another. The notice names the app's OAuth Client and never
+	the token, which is the token's name. The bell notice always comes; the email needs an outgoing
+	email account, and without one it is logged, because the person's sign-in must not fail.
 	"""
-	if frappe.db.exists("Cit Connected Site", doc.client):
-		return
 	others = {"user": doc.user, "client": doc.client, "status": "Active", "name": ("!=", doc.name)}
 	if frappe.db.exists("OAuth Bearer Token", others):
 		return

@@ -2,7 +2,7 @@
  "actions": [],
  "autoname": "CONN-.#####",
  "creation": "2026-10-17 21:00:00.000000",
- "description": "A card that a guest filled in on the website or on paper, or that another app sent. Churchit finds or adds the person and starts their follow-up.",
+ "description": "A card that a guest filled in on the website or on paper. Churchit finds or adds the person and starts their follow-up.",
  "doctype": "DocType",
  "documentation": "/app/manual%3A-people",
  "engine": "InnoDB",
@@ -14,7 +14,6 @@
   "column_break_name",
   "email",
   "phone",
-  "answer_language",
   "person",
   "section_break_visit",
   "visit",
@@ -26,21 +25,13 @@
   "email_consent",
   "sms_consent",
   "website",
-  "section_break_consent",
-  "consent_method",
-  "consented_at",
-  "column_break_consent",
-  "consent_wording",
   "section_break_household",
   "household_members",
   "section_break_processing",
   "status",
   "column_break_processing",
   "processed_on",
-  "card_photo",
-  "source_app",
-  "reference",
-  "connected_site"
+  "card_photo"
  ],
  "fields": [
   {
@@ -52,7 +43,8 @@
   {
    "fieldname": "last_name",
    "fieldtype": "Data",
-   "label": "Last Name"
+   "label": "Last Name",
+   "reqd": 1
   },
   {
    "fieldname": "full_name",
@@ -85,14 +77,6 @@
    "fieldtype": "Data",
    "label": "Phone",
    "options": "Phone"
-  },
-  {
-   "description": "The language in which the person answered.",
-   "fieldname": "answer_language",
-   "fieldtype": "Data",
-   "label": "Language",
-   "no_copy": 1,
-   "read_only": 1
   },
   {
    "fieldname": "section_break_visit",
@@ -176,14 +160,14 @@
   },
   {
    "default": "New",
-   "description": "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed. A Withdrawn card is empty, because the person withdrew their request or their personal data was removed.",
+   "description": "New until Churchit finds or adds the person. Spam if the form's hidden Website box was filled in, which only robots do. A Spam card is kept but not processed.",
    "fieldname": "status",
    "fieldtype": "Select",
    "in_list_view": 1,
    "in_standard_filter": 1,
    "label": "Status",
    "no_copy": 1,
-   "options": "New\nProcessed\nSpam\nWithdrawn",
+   "options": "New\nProcessed\nSpam",
    "read_only": 1,
    "show_description_on_click": 1
   },
@@ -218,72 +202,11 @@
    "no_copy": 1,
    "options": "Cit Connection Card Photo",
    "set_only_once": 1
-  },
-  {
-   "collapsible": 1,
-   "collapsible_depends_on": "eval:doc.consent_method || doc.consented_at || doc.consent_wording",
-   "description": "How and when the person agreed to be contacted. Each value is set once.",
-   "fieldname": "section_break_consent",
-   "fieldtype": "Section Break",
-   "label": "Consent"
-  },
-  {
-   "description": "On a page (Web Form), on paper, or by telling someone. Blank is Web Form.",
-   "fieldname": "consent_method",
-   "fieldtype": "Select",
-   "label": "How They Agreed",
-   "options": "\nWeb Form\nPaper Form\nVerbal",
-   "set_only_once": 1
-  },
-  {
-   "description": "Blank is the time Churchit processes the card.",
-   "fieldname": "consented_at",
-   "fieldtype": "Datetime",
-   "label": "Agreed On",
-   "set_only_once": 1
-  },
-  {
-   "fieldname": "column_break_consent",
-   "fieldtype": "Column Break"
-  },
-  {
-   "description": "The consent text that the person agreed to, as the page or the card showed it.",
-   "fieldname": "consent_wording",
-   "fieldtype": "Small Text",
-   "label": "Wording",
-   "set_only_once": 1
-  },
-  {
-   "description": "The app that sent this card, such as Evangelizeit.",
-   "fieldname": "source_app",
-   "fieldtype": "Data",
-   "label": "From App",
-   "no_copy": 1,
-   "read_only": 1
-  },
-  {
-   "description": "The ID of the reply in another app, such as Evangelizeit, that sent this card.",
-   "fieldname": "reference",
-   "fieldtype": "Data",
-   "label": "Reply ID",
-   "no_copy": 1,
-   "read_only": 1,
-   "unique": 1
-  },
-  {
-   "description": "The app on another website that sent this card.",
-   "fieldname": "connected_site",
-   "fieldtype": "Link",
-   "in_standard_filter": 1,
-   "label": "From Connected Site",
-   "no_copy": 1,
-   "options": "Cit Connected Site",
-   "read_only": 1
   }
  ],
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-23 19:02:00.000000",
+ "modified": "2026-12-29 18:50:18.000000",
  "modified_by": "Administrator",
  "module": "Cit People",
  "name": "Cit Connection Card",
@@ -365,10 +288,6 @@
   {
    "color": "Gray",
    "title": "Spam"
-  },
-  {
-   "color": "Red",
-   "title": "Withdrawn"
   }
  ],
  "title_field": "full_name",

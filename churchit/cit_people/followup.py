@@ -323,12 +323,9 @@ def run_actions(card: str, run_on: str, step: str) -> None:
 	workflows waiting for it.
 
 	It runs as the user who saved the card, Guest after a connection card, so it writes with
-	ignore_permissions. An action with no step runs at every step. Nothing runs once the person took back the
-	connection card that started *card*, which can happen while this job waits.
+	ignore_permissions. An action with no step runs at every step.
 	"""
 	doc = frappe.get_doc(CARD, card)
-	if frappe.db.exists("Cit Connection Card", {"name": doc.source_name, "status": "Withdrawn"}):
-		return
 	for row in frappe.get_doc(WORKFLOW, doc.workflow).actions:
 		if row.run_on == run_on and not (run_on == STEP_REACHED and row.step and row.step != step):
 			run_action(doc, row, run_on, step)
@@ -453,6 +450,6 @@ def close_quietly(card: str, outcome: str) -> None:
 	doc.status = CLOSED
 	doc.outcome = outcome
 	doc.flags.closed_quietly = True
-	# The card can be blank by then (`privacy.empty_card`), also in a field that the church made mandatory.
+	# A card that a job made can lack a field that the church made mandatory (`add_card`).
 	doc.flags.ignore_mandatory = True
 	doc.save(ignore_permissions=True)

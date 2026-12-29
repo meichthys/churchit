@@ -6,7 +6,7 @@ from unittest.mock import patch
 
 import frappe
 from frappe.custom.doctype.property_setter.property_setter import make_property_setter
-from frappe.utils import add_days, add_to_date, add_years, getdate, now_datetime, set_request, today
+from frappe.utils import add_days, add_years, getdate, set_request, today
 from frappe.website.doctype.web_form.web_form import accept
 from frappe.website.serve import get_response
 
@@ -23,9 +23,7 @@ from churchit.cit_communications.doctype.cit_communication_purpose.cit_communica
 	create_communication_purposes,
 )
 from churchit.cit_people.derived import CHILD
-from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import (
-	CARD_WITHDRAWN,
 	CONNECTION_CARD,
 	NEW,
 	PROCESSED,
@@ -34,7 +32,7 @@ from churchit.cit_people.doctype.cit_connection_card.cit_connection_card import 
 from churchit.cit_people.doctype.cit_people_settings.cit_people_settings import SHARE_DEFAULTS
 from churchit.cit_people.matching import is_paired
 from churchit.cit_people.membership import VISITOR
-from churchit.cit_people.privacy import anonymize, empty_card
+from churchit.cit_people.privacy import anonymize
 from churchit.cit_people.test_accounts import share_in_the_directory_by_default
 from churchit.cit_people.test_household import born
 from churchit.connections import get_open_count
@@ -237,30 +235,10 @@ class TestConnectionCardProcessing(ConnectionCardTestCase):
 		card.process()
 		self.assertEqual(frappe.db.count("Cit Person", {"last_name": "Once", "first_name": "_Test Card"}), 1)
 
-	def test_anonymizing_the_person_deletes_their_cards_and_empties_one_that_another_app_sent(self):
-		"""The other app asks for its card by the reference, and hears that the church removed it."""
-		same = {"last_name": "Forgotten", "email": "_test_card_forgotten@example.com"}
-		own = self.processed(self.make_card(**same))
-		sent = self.processed(self.make_card(**same, reference="_test-card-forgotten"))
-		self.assertEqual(own.person, sent.person)
-
-		anonymize(own.person)
-
-		self.assertFalse(frappe.db.exists("Cit Connection Card", own.name))
-		fields = ["status", "reference", "first_name", "full_name", "email", "person"]
-		self.assertEqual(
-			frappe.db.get_value("Cit Connection Card", sent.name, fields),
-			(CARD_WITHDRAWN, "_test-card-forgotten", None, None, None, None),
-		)
-
-	def test_nobody_fills_an_emptied_card_in_again(self):
-		card = self.make_card(reference="_test-card-emptied")
-		empty_card(card.name, "_Test Taken back")
-
-		card.reload()
-		card.first_name = "_Test Card"
-		with self.assertRaisesRegex(frappe.ValidationError, "This card is empty"):
-			card.save()
+	def test_anonymizing_the_person_deletes_their_cards(self):
+		card = self.processed(self.make_card(last_name="Forgotten"))
+		anonymize(card.person)
+		self.assertFalse(frappe.db.exists("Cit Connection Card", card.name))
 
 
 class TestConnectionCardFollowUp(ConnectionCardTestCase):
@@ -319,29 +297,6 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 		for text in (self.baptism, self.serving, "_Test Please pray"):
 			self.assertIn(text, reason)
 
-	def test_a_card_with_no_last_name_adds_a_visitor_and_asks_for_the_last_name(self):
-		known = make_person(
-			"_Test Card", "Known Family", emails=[{"email_address": "_test_card_no_last@example.com"}]
-		)
-
-		card = self.processed(self.make_card(last_name=None, email="_test_card_no_last@example.com"))
-
-		self.assertEqual(card.status, PROCESSED)
-		self.assertNotEqual(card.person, known.name)
-		self.assertEqual(frappe.db.get_value("Cit Person", card.person, "membership"), VISITOR)
-		reason = frappe.db.get_value(
-			"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
-		)
-		self.assertIn("The card has no last name. Ask for it.", reason)
-
-	def test_a_card_with_a_last_name_asks_for_nothing(self):
-		card = self.processed(self.make_card(last_name="Named", message="_Test Hello"))
-
-		reason = frappe.db.get_value(
-			"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
-		)
-		self.assertNotIn("last name", reason)
-
 	def test_the_follow_up_of_someone_under_the_adult_age_starts_with_the_notice(self):
 		"""The church knows a person as younger by the birth date, or by the Life Stage Child without one."""
 		frappe.db.set_single_value("Cit People Settings", "adult_age", 16)
@@ -370,18 +325,6 @@ class TestConnectionCardFollowUp(ConnectionCardTestCase):
 		self.assertEqual(
 			notices, {"ticked": noticed, "new": plain, "known": noticed, "child": noticed, "grown": plain}
 		)
-
-	def test_the_first_contact_reads_the_language_of_the_answer_after_the_notice(self):
-		card = self.processed(
-			self.make_card(under_adult_age=1, answer_language="Español (es)", message="_Test Hola")
-		)
-
-		reason = frappe.db.get_value(
-			"Cit Follow-up Card", {"workflow": self.any_card, "source_name": card.name}, "reason"
-		)
-		notice, *others = reason.splitlines()
-		self.assertTrue(notice.startswith("This person is under the adult age"))
-		self.assertEqual(others, ["Language: Español (es)", "Message: _Test Hola"])
 
 	def test_the_web_form_still_needs_a_last_name(self):
 		with self.assertRaises(frappe.ValidationError):
@@ -533,66 +476,6 @@ class TestConnectionCardConsent(ConnectionCardTestCase):
 		self.assertEqual(card.person, known.name)
 		self.assertFalse(allowed(known.name, SMS, CHURCH_NEWS))
 		self.assertEqual([row.status for row in self.consents(known.name)], [WITHDRAWN])
-
-	def test_the_consent_fields_say_how_and_when_the_person_agreed(self):
-		agreed_on = add_to_date(now_datetime(), days=-2).replace(microsecond=0)
-		card = self.processed(
-			self.make_card(
-				last_name="Told",
-				email="_test_card_told@example.com",
-				email_consent=1,
-				consent_method="Verbal",
-				consented_at=agreed_on,
-				consent_wording="_Test We may email you church news.",
-			)
-		)
-
-		rows = frappe.get_all(
-			"Cit Communication Consent",
-			filters={"person": card.person},
-			fields=["method", "recorded_on", "notes"],
-		)
-		self.assertEqual(
-			rows,
-			[{"method": "Verbal", "recorded_on": agreed_on, "notes": "_Test We may email you church news."}],
-		)
-
-	def test_the_consent_fields_are_set_once(self):
-		card = self.make_card(last_name="Set Once", consent_method="Verbal")
-
-		card.consent_method = "Paper Form"
-		with self.assertRaises(frappe.CannotChangeConstantError):
-			card.save()
-		card.reload()
-		card.consent_wording = "_Test Added later"
-		with self.assertRaises(frappe.CannotChangeConstantError):
-			card.save()
-
-	def test_an_agreed_on_in_the_future_is_refused(self):
-		with self.assertRaises(frappe.ValidationError):
-			self.make_card(last_name="Future", consented_at=add_days(now_datetime(), 1))
-
-	def test_no_one_changes_the_connected_site_of_a_card(self):
-		"""That site can withdraw the card, so only the call that brings the card names it."""
-		card, site = self.make_card(), make_connected_site().name
-
-		card.connected_site = site
-		self.assertRaises(frappe.PermissionError, card.save)
-		self.assertRaises(frappe.PermissionError, self.make_card, connected_site=site)
-
-		frappe.db.set_value("Cit Connection Card", card.name, "connected_site", site)
-		card.reload()
-		card.save()
-		card.connected_site = None
-		self.assertRaises(frappe.PermissionError, card.save)
-
-	def test_two_cards_never_share_a_reference(self):
-		self.make_card(last_name="First", reference="_test-card-reference")
-		self.make_card(last_name="No Reference")
-		self.make_card(last_name="No Reference Either")
-
-		with self.assertRaises(frappe.UniqueValidationError):
-			self.make_card(last_name="Second", reference="_test-card-reference")
 
 
 class TestConnectionCardHousehold(ConnectionCardTestCase):
