@@ -4,6 +4,7 @@
 churchit.patches.v2_0.rename_to_cit
 # Again, for a site that migrated develop before "Church" was dropped from nine "Cit Church ..." names.
 churchit.patches.v2_0.rename_to_cit #2026-12-04
+churchit.patches.v2_0.remove_app_connections
 
 
 # Patches added in this section will be executed after doctypes are migrated
@@ -14,11 +15,9 @@ churchit.patches.v2_0.show_groups_in_bulletins
 churchit.patches.v2_0.blank_primary_contact_relationship
 churchit.patches.v2_0.add_church_discipline
 churchit.patches.v2_0.use_shipped_bible_texts
-churchit.patches.v2_0.allow_connected_sites
 churchit.patches.v2_0.stop_links_of_restricted_children
 churchit.patches.v2_0.download_bible_texts_again
 churchit.patches.v2_0.link_typed_restricted_names
-churchit.patches.v2_0.write_the_name_evangelizeit
 churchit.patches.v2_0.raise_adult_age_below_one
 churchit.patches.v2_0.put_payments_first
 churchit.patches.v2_0.move_position_role_profiles

@@ -84,10 +84,6 @@ add_to_apps_screen = [
 	}
 ]
 
-# Other IBTools apps on the site, such as Evangelizeit, find Churchit through these hooks, never by its name.
-ibt_people_provider = "churchit.cit_people.people_provider"
-ibt_palette_style = "churchit.cit_website.palette.get_palette_style"
-
 # Includes in <head>
 # ------------------
 
@@ -437,7 +433,6 @@ has_permission = {
 	"Cit Bible Memory Item": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.has_own_item_permission",
 	"Cit Event Sign-Up": "churchit.cit_people.member_access.has_own_record_permission",
 	"Cit Push Subscription": "churchit.cit_communications.push.has_subscription_permission",
-	"Cit Connected Site Member": "churchit.cit_people.connected_sites.has_member_permission",
 	# While AI is off no Flow chat starts or continues (churchit.ai.flow_switch). Never run without Flow.
 	"Flow Agent": "churchit.ai.flow_switch.has_agent_permission",
 	"Flow Session": "churchit.ai.flow_switch.has_session_permission",
@@ -461,9 +456,9 @@ has_permission = {
 # lists only the files of their own groups and the pledges and sign-ups that name them
 # or that they made, and a user lists only their own push subscriptions. Church Staff list only
 # Published minutes, a user who reads only their own prayer or care requests gets no card that
-# counts every request, a leader lists no discipline case about themselves, nobody lists a comment, a file,
-# a message or a tag on a record that they can't read, or what others saved beside a confidential one, and
-# only an approver lists the members linked to connected sites. Church scoping never uses this.
+# counts every request, a leader lists no discipline case about themselves, and nobody lists a comment, a file,
+# a message or a tag on a record that they can't read, or what others saved beside a confidential one. Church
+# scoping never uses this.
 permission_query_conditions = {
 	"Cit Person": "churchit.cit_people.member_access.person_query_conditions",
 	"Cit Family": "churchit.cit_people.member_access.family_query_conditions",
@@ -475,7 +470,6 @@ permission_query_conditions = {
 	"Cit Bible Memory Item": "churchit.cit_study.doctype.cit_bible_memory_item.cit_bible_memory_item.own_items_query_conditions",
 	"Cit Event Sign-Up": "churchit.cit_people.member_access.own_records_query_conditions",
 	"Cit Push Subscription": "churchit.cit_communications.push.subscription_query_conditions",
-	"Cit Connected Site Member": "churchit.cit_people.connected_sites.member_query_conditions",
 	"Flow Agent": "churchit.ai.flow_switch.agent_query_conditions",
 	"Cit Meeting Minutes": "churchit.cit_operations.doctype.cit_meeting_minutes.cit_meeting_minutes.minutes_query_conditions",
 	"Number Card": [
@@ -532,8 +526,7 @@ churchit_people_events = {
 # which shares it) with a user outside that church, a bounce report that reaches
 # the inbox marks the address it names, MCP stays closed while AI is off, a new AI app
 # signs in only people with an AI role, System Managers hear when a person first
-# connects an AI app, a deleted user's links to connected sites go with them, and open
-# website pages hear when a record they show changes.
+# connects an AI app, and open website pages hear when a record they show changes.
 # Frappe reads every public name in this module as a hook, so the shared path is private.
 _live_website_hook = "churchit.cit_website.live.notify_change"
 doc_events = {
@@ -661,10 +654,9 @@ doc_events = {
 	},
 	"OAuth Client": {
 		"before_insert": "churchit.ai.switch.limit_new_app_to_ai_roles",
-		"validate": "churchit.cit_people.connected_site_access.check_oauth_client",
+		"validate": "churchit.ai.switch.refuse_markup_in_app_name",
 	},
 	"OAuth Bearer Token": {
-		"before_insert": "churchit.cit_people.connected_site_access.refuse_other_ibt_tokens",
 		"after_insert": "churchit.ai.switch.tell_system_managers_of_new_ai_app",
 	},
 	"Personal Data Deletion Request": {
@@ -677,10 +669,7 @@ doc_events = {
 			"churchit.cit_communications.push.delete_user_subscriptions",
 			"churchit.cit_setup.doctype.cit_features.user_dock.sync_user_on_roles_change",
 		],
-		"on_trash": [
-			"churchit.cit_communications.push.delete_user_subscriptions",
-			"churchit.cit_people.connected_sites.forget_user",
-		],
+		"on_trash": "churchit.cit_communications.push.delete_user_subscriptions",
 	},
 	"Web Page": {
 		"on_update": [
@@ -777,11 +766,9 @@ scheduler_events = {
 		"churchit.cit_people.followup.wake_snoozed_cards",
 		"churchit.cit_people.followup.start_smart_list_cards",
 		"churchit.cit_people.privacy.remove_due_personal_data",
-		"churchit.cit_people.privacy.delete_late_additions",
 		"churchit.cit_people.group_meetings.send_attendance_reminders",
 		"churchit.cit_ministries.doctype.cit_event_sign_up.cit_event_sign_up.send_reminders",
 		"churchit.cit_summary.metrics.record_recent_weeks",
-		"churchit.cit_people.connected_sites.remove_unused_registrations",
 	],
 	"daily_long": ["churchit.cit_payroll.tax_tables.get_new_rates_daily"],
 	"weekly_long": ["churchit.cit_people.duplicates.scan"],
@@ -826,17 +813,6 @@ override_whitelisted_methods = {
 	# Frappe's portal list API lists every published Web Page to any signed-in user; this one leaves
 	# out members-only pages for a non-member.
 	"frappe.www.list.get_list_data": "churchit.cit_website.pages.get_list_data",
-	# The paths that apps on other websites call (connected sites), which stay when the code moves.
-	"ibt_people.get_site_info": "churchit.cit_people.connected_sites.get_site_info",
-	"ibt_people.register_site": "churchit.cit_people.connected_sites.register_site",
-	"ibt_people.connect": "churchit.cit_people.connected_sites.connect",
-	"ibt_people.get_connection": "churchit.cit_people.connected_sites.get_connection",
-	"ibt_people.get_members": "churchit.cit_people.connected_sites.get_members",
-	"ibt_people.receive_contact": "churchit.cit_people.connected_sites.receive_contact",
-	"ibt_people.get_contact_statuses": "churchit.cit_people.connected_sites.get_contact_statuses",
-	"ibt_people.withdraw_contact": "churchit.cit_people.connected_sites.withdraw_contact",
-	"ibt_people.unlink_member": "churchit.cit_people.connected_sites.unlink_member",
-	"ibt_people.disconnect": "churchit.cit_people.connected_sites.disconnect",
 	# The old paths of the methods that moved with the rename to "Cit ", for one release.
 	**_moved_methods,
 }
@@ -916,8 +892,8 @@ ignore_links_on_delete = ["Cit Person Group", "Cit Person Ministry Team", "Cit P
 # ----------------
 # before_request = ["churchit.utils.before_request"]
 
-# No other site may frame Frappe's OAuth pages, where an approver's Allow approves an app.
-after_request = ["churchit.cit_people.connected_site_access.refuse_framing_of_sign_in"]
+# No other site may frame Frappe's OAuth pages, where Allow lets an app act for a person.
+after_request = ["churchit.ai.switch.refuse_framing_of_sign_in"]
 
 # Job Events
 # ----------
@@ -937,12 +913,8 @@ user_data_fields = [
 # Authentication and authorization
 # --------------------------------
 
-# Frappe's MCP server takes every desk user; only the AI roles may use it. A token of a connected
-# site (an ibt. scope) can only connect a member.
-auth_hooks = [
-	"churchit.ai.switch.refuse_mcp_to_other_users",
-	"churchit.cit_people.connected_site_access.limit_connected_site_tokens",
-]
+# Frappe's MCP server takes every desk user; only the AI roles may use it.
+auth_hooks = ["churchit.ai.switch.refuse_mcp_to_other_users"]
 
 
 # Automatically update python controller files with type annotations for this app.

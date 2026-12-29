@@ -161,7 +161,7 @@ def is_on() -> bool:
 
 def is_suggested(doc: Document) -> bool:
 	"""Never a Private prayer request, and a follow-up card only from a connection card or a form, and only while
-	it is open: one that the person withdrew has nothing on it."""
+	it is open: one that closed, such as when the person's data is removed, gets nothing more."""
 	if doc.doctype == PRAYER_REQUEST:
 		return doc.visibility != PRIVATE
 	if doc.doctype == CARD:

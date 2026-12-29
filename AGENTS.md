@@ -1116,62 +1116,10 @@ to the user (not installed, or Raven's own permission check refuses). Do not add
 Document Notification to a Churchit doctype. Raven does not follow church scoping, so the manual
 gives Raven access by hand.
 
-Connections with the other IBTools apps follow `contracts/README.md` in the IBTools repository `ibit`.
-This app gives: people, palette. It asks for: nothing. The pages Connection Cards and Connected Sites in
-the manual say what moves.
+The IBTools apps don't exchange data with each other. Sharing will come later from Orchestrate IT, outside the apps.
 
-Other IBTools apps on the site, such as Evangelizeit, find Churchit only through `ibt_*` hooks in
-`hooks.py`, and Churchit never checks one of them by its app name. Churchit declares two:
-`ibt_people_provider` names `cit_people/people_provider.py`, through which another app hands over
-a person who asked the church to contact them (a Connection Card that keeps the app's `reference`)
-and asks about its members, and `ibt_palette_style` names `cit_website.palette.get_palette_style`.
-Only server code calls the provider, so nothing in it is whitelisted. Other repositories depend on its
-names, arguments and answers. A change that an older app cannot follow gets a new function name beside
-the old one. `cit_people/test_people_provider.py` runs the check file `tests/people_contract.py` on the
-provider. That file is a copy from `ibit`, so change it there and never here. The member app finds the
-other apps a member may open on Frappe's Apps screen (`add_to_apps_screen`, through
-`portal.nav.get_other_apps`), never by name.
-
-The other app, on this site or on another website, shows a guest only the churches whose `is_public` is
-true (`publish`). The provider's `get_contact_line` is for a public page too, so it answers for no other
-church, and never with the line of another one. `get_leader_churches` goes by the roles that read
-Connection Cards and the login's Church permissions. A card that Frappe shared with a login, as each
-assignment does, makes nobody a leader.
-
-An IBTools app on another website, such as Evangelizeit on a hosted site, connects through
-`cit_people/connected_sites.py` (Manual: People, Connected Sites). The app's server registers with
-the guest call `ibt_people.register_site`. That makes a public OAuth Client with the scopes
-`ibt.member` and `ibt.church`, and a `Cit Connected Site` with a site key in a Password field, which
-only that answer gives out. Any app can register, under a name that it gives itself, so the approver
-decides by its address: show `site_host` wherever you show `app_title`. `is_app_name` refuses a name that
-could look like an address. The app signs every later call with the key (HMAC-SHA256 over the time, a
-nonce, the method, the path, the query and the body hash). Redis takes each nonce once, so calls are
-refused while it is down. The calls are the `ibt_people.*` names in `override_whitelisted_methods`. A
-member links their account on Frappe's own Allow screen, and the app then exchanges the code with
-PKCE and calls `ibt_people.connect` once with the token, which first revokes every Active token of
-that app and member. Without a `member_key` it links nobody: such an app asks only the church office. The
-signature test vector in `cit_people/test_connected_sites.py` is shared with the other repository, so keep
-it passing.
-
-The checks of a call are in `cit_people/connected_site_access.py`. Two of its hooks run at every
-request, so it imports nothing but Frappe: a fault in the people provider must not close the whole site.
-Three OAuth rules there keep such a token from doing anything but `connect`:
-
-- Only `register_site` makes a client with an `ibt.` scope. `check_oauth_client` also refuses `<` and
-  `>` in any app name or scope, because members read both on the Allow screen.
-- An `ibt.` token comes only from the code exchange of a registration, never from a refresh
-  (`refuse_other_ibt_tokens`).
-- An `ibt.` token can only POST `ibt_people.connect`, with no `cmd` (`limit_connected_site_tokens`).
-
-Only an approver (`cit_ai_settings.can_loosen()`) changes a registration, also through REST, and its
-key never changes. A sign-in approves nothing when Frappe can skip the Allow screen (Skip
-Authorization in OAuth Settings, or on the client), so the site waits for an approver. When the
-switch is off, registration, sign-in, cards and facts are refused, but withdrawals, status checks,
-unlinks and disconnects still go through, so a friend's withdrawal always reaches the church.
-Evangelizeit refuses a long title or contact line, or one with `<` or `>`, so send them through
-`clean_text`. `refuse_framing_of_sign_in` stops other sites from framing Frappe's OAuth pages.
-`tell_approvers` sends the notices, and the daily `remove_unused_registrations` removes
-registrations that nobody signed in to and sign-ins that no app finished.
+The member app finds the other apps a member may open on Frappe's Apps screen (`add_to_apps_screen`,
+through `portal.nav.get_other_apps`), never by name.
 
 ## The switch
 
@@ -1197,7 +1145,7 @@ every church or a System Manager. A later change of the person's church and the 
 An AI app that connects over Frappe's MCP server runs as its user, with that user's permissions. It opens no permission hole; it only lets the user act faster. So churchit does not guard doctypes, fields or Frappe methods against AI apps. It controls whether AI is on, who may connect an app, and it warns where people decide.
 
 - **The switch:** AI is off until a Church Manager or System Manager turns on `Cit AI Settings.enabled`. Call `switch.is_ai_on()` before you offer or run an AI feature, and `switch.require_ai(feature)` in an endpoint. While AI is off, `enable_mcp` is cleared (after install, after every migrate and when AI is turned off) and `refuse_mcp_while_ai_off` refuses to set it. Churchit never sets `enable_mcp` to 1. Read the switch with a default of off, because a hook can run before migrate adds the field. On a multi-church site only a Church Manager with no Church restriction (or a System Manager) turns AI on.
-- **Who may connect an app:** Frappe lets a user sign in an OAuth app only when the user holds one of the app's Allowed Roles, and gives an app with none "Desk User", which every desk user holds. Dynamic client registration, which every MCP client uses, saves an app with none. `switch.limit_new_app_to_ai_roles` (doc_events OAuth Client before_insert) gives such an app `switch.AI_ROLES`: Church Manager, System Manager and Church AI User. An app made with roles keeps them, and churchit does not change existing apps: the exposure panel lists each app that every desk user may still sign in. The app of a connected site is no AI app: it has the `ibt.` scopes, which only it may have, and the Allowed Role "All", because `ibt_people.connect` decides who may connect it and says why not (see "Integrations"). So the panel leaves it out. Frappe's MCP server itself takes every desk user, by session, API key or any app's token, so `switch.refuse_mcp_to_other_users` (`auth_hooks`) refuses `/api/v2/mcp` to a signed-in user without one of `AI_ROLES`, at every request. A token outlives a removed role (Frappe checks Allowed Roles only at sign-in, not at refresh) and still reaches the REST API. Only a System Manager creates API keys (Frappe's `generate_keys`), and a key gives its owner's access.
+- **Who may connect an app:** Frappe lets a user sign in an OAuth app only when the user holds one of the app's Allowed Roles, and gives an app with none "Desk User", which every desk user holds. Dynamic client registration, which every MCP client uses, saves an app with none. `switch.limit_new_app_to_ai_roles` (doc_events OAuth Client before_insert) gives such an app `switch.AI_ROLES`: Church Manager, System Manager and Church AI User. An app made with roles keeps them, and churchit does not change existing apps: the exposure panel lists each app that every desk user may still sign in. Frappe's MCP server itself takes every desk user, by session, API key or any app's token, so `switch.refuse_mcp_to_other_users` (`auth_hooks`) refuses `/api/v2/mcp` to a signed-in user without one of `AI_ROLES`, at every request. A token outlives a removed role (Frappe checks Allowed Roles only at sign-in, not at refresh) and still reaches the REST API. Only a System Manager creates API keys (Frappe's `generate_keys`), and a key gives its owner's access.
 - **Warnings:** the Church AI Settings form, its acknowledgment, the exposure panel (`exposure.get_exposure`), the notice of a new connection, Manual: Foundations "AI and your church's data", the How We Use AI page, the README and `skills/churchit/` say what an AI app can see and do, that a hosted model sends what it reads to its company, and that text guests and members write can hold instructions for the AI. Change them together. On Church AI Settings, each warning is a collapsible Section Break titled "Warning: ..." with a one-line description and one HTML field `<name>_html` that `cit_ai_settings.js` (`get_warnings`) fills. A new one goes in `ROUTINE_COLLAPSED`, and `test_cit_ai_settings.TestWarningSections` checks its title, description and script. A section only for Flow gets `depends_on` on `frappe.boot.churchit.ai.flow` and goes in `FLOW_SECTIONS` of that test. A Flow sentence in another section goes in `only_with_flow`. Only the yellow summary in `intro_html` stays open.
 - **Churchit's own AI features draft, a person saves:** a churchit AI feature returns a draft, a label says that AI wrote it, and a person saves it in the desk. This is a rule for churchit's code, not a guard around Frappe.
 - **Reading:** read through `frappe.get_list` or `get_doc` plus `check_permission`, as the user. In AI code do not use `frappe.get_all`, `frappe.db.count`, `frappe.db.sql` or `frappe.qb`. Drop a masked key. Never send it as null or 0.
@@ -1245,7 +1193,8 @@ An AI app that connects over Frappe's MCP server runs as its user, with that use
 - **Privacy label:** `church_privacy_label` on Flow Model is a Custom Field. `flow_models.add_privacy_label_field` creates it with `create_custom_fields` in `after_install` and `after_migrate`, only when `switch.has_flow()`. Never make it a fixture, because a fixture for a doctype that Frappe 16 lacks breaks migrate. `church_privacy_label_by` and `church_privacy_label_on` are stamped in Flow Model `validate` when the label changes. The label is the admin's statement, and nothing checks it. The exposure panel warns about `flow_models.UNSAFE_LABELS` (Unknown and May train). Churchit has no data tiers engine. A churchit AI feature that sends church data to a model names the exact fields it sends, reads the label of the model and wraps text that guests write: `ai/runner.py` does the label and the wrapping (see "AI actions in the desk" and "Rules for a new AI feature").
 - **Flow server (Docker):** `deploy/docker-compose.yml` has the `flow` profile (`flow-configurator` and `flow-server`) and an in-memory `flow-server` volume in every container that runs the image, because Flow's daemon listens on a unix socket there. The `flow-server` command removes the stale `daemon.pid` first, because the image has no `ps` and Flow's restart check runs it. `tests/test_deploy_compose.py` guards the profile, the volume and the dependencies, and on a Flow bench it fails when Flow moves its pid file or the socket's folder (`frappe.flow.daemon.lifecycle`). `deploy/README.md` explains how to turn it on. No published image has Flow, because the image workflow builds only `version-16`. Frappe Cloud is not confirmed.
 - **Docs:** the skill for AI apps is `skills/churchit/`. Add a method, a doctype or a report that an agent should use to the skill in the same change. `tests/test_skill_hygiene.py` fails on a method that is missing or not whitelisted.
-- **Connected apps:** `switch.tell_system_managers_of_new_ai_app` (doc_events OAuth Bearer Token after_insert) leaves each System Manager a bell notice and an email for the first active token of a person and app, so a sign-in after a revoke counts again. An OAuth Bearer Token's name is its access token, so never put a token's name in a notice, a log, a link or a report: name its OAuth Client. A connected site's app gets no such notice, because `connected_sites` tells the approvers itself.
+- **Connected apps:** `switch.tell_system_managers_of_new_ai_app` (doc_events OAuth Bearer Token after_insert) leaves each System Manager a bell notice and an email for the first active token of a person and app, so a sign-in after a revoke counts again. An OAuth Bearer Token's name is its access token, so never put a token's name in a notice, a log, a link or a report: name its OAuth Client.
+- **The sign-in of every OAuth app:** two protections in `ai/switch.py` cover each app, AI or not, also while AI is off. `refuse_markup_in_app_name` (doc_events OAuth Client validate) refuses `<` and `>` in an app's name and scopes, because people read both on Frappe's Allow screen. `refuse_framing_of_sign_in` (`after_request`) stops other sites from framing Frappe's OAuth pages.
 - **Boot:** `frappe.boot.churchit.ai` is `{"on": bool, "flow": bool, "flow_ready": bool, "actions": bool, "private_actions": bool, "no_explain": [report names]}` (`switch.extend_bootinfo`; `actions` and `private_actions` are false for a user whose churches all keep away, `opt_outs.is_user_kept_away`), and `writing.extend_bootinfo` adds `frappe.boot.churchit.ai_writing`. `actions` is true when AI is on, Flow is ready and the user may use churchit/Writer; `private_actions` also needs churchit/Private Work (`runner.get_usable_agents` reads Flow Agent through `frappe.get_list`, so Flow's own list conditions and the Roles on an agent apply). The buttons of the AI actions show only then. The boot does not read the model's label, so a button can show while the server refuses its request. `flow` is `switch.has_flow()`: without it, Church AI Settings hides its Flow sections and drops its Flow sentences. `flow_ready` is true when Flow is present, a chat model is enabled and every churchit agent is synced (`flow_models.is_flow_ready`, which loads no Flow code).
 - **Next release:** a read that a script under `public/js` calls takes GET and POST for one release, because browsers keep the old script for 12 hours. MCP runs a method that takes POST as a write and commits, so at the next release make each of them `methods=["GET"]` (the GET and POST reads in `tests/test_http_method_hygiene.py` that are not in `CORE_SCRIPT_POSTS` or `LONG_LIST_POSTS`).
 - **Test:** `tests/test_ai_hygiene.py` checks the AI endpoints, `tests/test_agent_docs_hygiene.py` checks the docstrings and hints of every whitelisted function, and `tests/test_skill_hygiene.py` checks the skill. `ai/test_switch.py` signs in an app through Frappe's own `validate_client_id`. `ai/test_flow_switch.py` proves the Flow refusals and that the recommended list holds each doctype that the roadmap keeps from AI, and `ai/test_flow_models.py` proves the privacy label and its panel lines, and that the manual names every doctype in `flow_switch.GUEST_DOCTYPES`, `PEOPLE_DOCTYPES` and `FLOW_DATA_DOCTYPES`. Both run on a Flow bench and skip what needs Flow on Frappe 16. `ai/test_guide.py`, `ai/test_drafts.py` and the `test_ai.py` of `cit_people`, `cit_ministries` and `cit_summary` run as church-scoped users and run on Frappe 16 and on a Flow bench. `ai/test_runner.py`, `ai/test_private_doctypes.py`, `ai/test_reports.py`, `ai/test_writing.py`, `cit_people/test_ai_actions.py`, `cit_operations/test_ai.py`, `cit_study/test_ai.py`, `cit_setup/test_ai.py`, `ai/test_card_capture.py`, `cit_summary/test_weekly_note.py`, `cit_website/test_ai.py`, `cit_ministries/test_ai_songs.py`, `cit_finances/test_ai.py` and `cit_people/test_ai_duplicates.py` run on Frappe 16 and on a Flow bench, and their Flow classes (`FlowRunnerTestCase`) skip on Frappe 16. `ai/test_flow_agents.py` and `ai/test_manual_knowledge.py` need Flow and skip without it; the sync tests patch Flow's ingest, so no embedding model is called. Tests never call a chat model. `ai/test_triage.py` (its Flow classes need Flow), `ai/test_opt_outs.py`, `cit_people/test_privacy_ai.py`, `ai/test_model_check.py` and `cit_setup/report/ai_sends/test_ai_sends.py` follow the same rule: the model check runs every recorded case against a mocked run.
@@ -1796,7 +1745,7 @@ loses its color. `test_every_status_has_a_color` and
   `allow_rename` 1 for Merge Into, and their form scripts set `frm.meta.allow_rename = 0` to hide Rename.
   Church keeps it 1 for Frappe's own merge. All three refuse every other rename in `before_rename`
   (`cit_people/merge.refuse_all_but_a_merge`).
-- An ID that another app holds, such as the ID of a church, never comes back. With a series in the
+- An ID that something outside the site holds, such as the ID of a church in a calendar link, never comes back. With a series in the
   DocType, Frappe gives the last number to the next record after a delete. So name the record in the
   controller's `autoname()` and leave Auto Name empty (`CitChurch.autoname`).
 - Set `track_changes` on documents that staff edit, and `ignore_version` on automatic saves, but not
@@ -2063,10 +2012,7 @@ plus `sw`. `bench build` compiles them, and Frappe shows them to a user whose la
   change needs only a migrate or `bench clear-cache`. Never add a row whose key does not start with
   "Cit ": a row such as `Person,Member` would change that word in every app. Each `.po` file also
   translates each doctype name (the msgid `Cit Person`), or that language shows the name with its
-  prefix. `test_doctype_labels` checks the file and the `.po` files. The one exception is the two
-  OAuth scope titles in `connected_sites.SCOPE_TITLES` (`Ibt.Member` and `Ibt.Church`): Frappe's
-  Allow screen shows `_(scope.title())`, and only `en.csv` can give a msgid English text. No other
-  app uses these keys, and `test_doctype_labels` accepts only these two.
+  prefix. `test_doctype_labels` checks the file and the `.po` files.
 - After a change adds or changes strings, run `bench generate-pot-file --app churchit` and
   `bench update-po-files --app churchit`, then `sed -i '/^#:/d' churchit/locale/*.po`, and commit
   them. The `.po` files keep no source locations (`main.pot` keeps them): 40 copies of them would
@@ -2248,7 +2194,7 @@ record builds again from the Person on its next save, such as a Prayer's or an A
 shows 'Anonymized' and the kept last name, as the Person does. A new
 doctype about one person (its subject, not a caregiver or other role) goes in
 `privacy.PERSONAL_DOCTYPES` when anonymizing should delete it, as for Person Note and Connection
-Card. A card that another app sent is emptied instead (see "Connection Cards"). Otherwise it goes in
+Card. Otherwise it goes in
 `privacy.RECORDS_ABOUT_THE_PERSON`, and anonymizing deletes its history, comments and attachments and
 blanks its messages.
 
@@ -3283,82 +3229,18 @@ Form) for the card's person, desk cards included. A tick counts only for an addr
 already on the person's record (`contacts.get_holders`, phones on `digits`), and never overrides a
 withdrawal on record, because guest input cannot prove who ticked it.
 
-A card can also come from another app through `people_provider.receive_contact` (see
-"Integrations"). Its Consent section (`consent_method`, `consented_at`, `consent_wording`, each set
-once) gives the How, Recorded On and Notes of the Given that `record_consent` writes; blank is Web
-Form, at the time of processing. `last_name` is optional on the doctype but required on the web
-form. The matcher links no card without one, so the card's follow-up reason asks for it.
-
-The card also shows the app that sent it (`source_app`) and the language in which the person
-answered (`answer_language`), which the follow-up's reason names for whoever makes the first contact.
-The language is text, its name in Frappe's Language list with the code, and never a Link, because a
-language that Frappe does not know must not refuse the contact. The field is not named `language`:
-Frappe prints and emails a record in the language that a field of that name holds.
-
-`people_provider.CONTACT_RULES` holds the rules of such a contact, for an app on this site and for one
-on another website. `check_contact` refuses a contact that breaks one, with a sentence that names the
-key and never holds the value: a plain `frappe.throw` on this site, because the other app takes every
-other error for a fault, and `ContactRefused` between websites. It ignores a key that it does not know,
-keeps an unknown code of `wants` as text in the message, and gives a contact without a church to the
-main church.
-
-A field that the church made mandatory (Customize Form) is no such rule. Nobody can fill it in for a
-contact, and nobody sees the error of a job. So each record that code makes for a contact is inserted
-with `ignore_mandatory`: the card, the Visitor, the possible duplicates, the follow-up and the consent.
-A Visitor still needs a first name (`matching.insert_visitor`). Whoever saves such a record in its form
-fills the field in.
+A field that the church made mandatory (Customize Form) keeps no guest out. Nobody can fill it in for a
+card, and nobody sees the error of a job. So each record that code makes for a card is inserted with
+`ignore_mandatory`: the Visitor, the possible duplicates, the follow-up and the consent. A Visitor still
+needs a first name (`matching.insert_visitor`). Whoever saves such a record in its form fills the field in.
 
 No card is refused for age, and nobody has to give one: everyone counts as an adult until something says
 otherwise. `under_adult_age` puts a notice on the card's form and at the start of the follow-up card's
 reason (`describe_request`). It recommends talking with a parent or guardian first and never requires
-it, so keep it blue. The guest sets it with the web form's gray box ("Under 18?"),
-`people_provider.receive_contact` when the other app says that `is_adult` is false, and `process` when the
-church itself knows the card's person as a minor. `derived.is_minor` is that rule, also for
-`people_provider.get_age_status`: a known age counts alone, and without one, somebody with the Life Stage
-Child is a minor. The Adult Age in People Settings, 1 or more, is the only number: other apps get it
-from `people_provider.get_adult_age` or `connected_sites.get_connection`, so write no age of your own in
-code.
-
-The other app knows its card only by the `reference`, on this site and from another website.
-`people_provider.get_contact_status` answers `waiting` for a New card, `done` for a processed one whose
-person is still there, `unknown` when no card has the reference, and `gone` for everything else.
-`withdraw_contact` works in every status: it takes back the Church News that the card gave, unless the
-person said yes again later, empties the card and tells the church office. One runs at a time, and never
-beside the removal of a person's data, because each locks the place of its card's notices, where another
-one leaves its own. So it locks the row of the card's DocType first (`privacy.wait_for_other_removals`)
-and then the card. When the card's job ended while it waited, it raises `DocumentLockedError`, because
-its older snapshot does not show what the job made, and the other app calls again. When staff deleted the
-card by hand, `withdraw_deleted_cards` does the same for the person whom the card added, from the copy
-that Frappe keeps in Deleted Documents. `privacy.forget_deleted_cards` deletes that copy, and the copies
-of what they deleted from the card before. It takes a whole UUID and the sender of the card, so no app
-reaches the copy of a card that another one sent. Frappe gives the number of the last record again, so a
-delete by number counts only the copies made while that record was there.
-
-`privacy.empty_card` is the one way to empty a card. Removing a person's data uses it too, for a card
-that has a `reference`, so the other app hears `gone`; a card without one is deleted. The card gets the
-status Withdrawn and keeps only `KEPT_ON_AN_EMPTY_CARD`. Nobody can save it again, and the same contact
-from the other app makes no second card. Each follow-up that the card started closes and keeps only
-`KEPT_ON_AN_EMPTY_FOLLOW_UP`, with the person's name as its title, because the church decides about the
-person. So a new field of the two doctypes is emptied by itself, and one that must stay goes in these
-lists. What Frappe and the staff keep about these records goes as well: their history, comments, files,
-emails, to-dos, notices, logs (`COPIES`), AI suggestions and Flow chats. While Flow's server cannot be
-reached, a card with such chats is not emptied, and the other app calls again. An email or a comment that
-staff save at the same moment comes to the emptied card, so the daily `privacy.delete_late_additions`
-erases such a card again, and deletes the notice of an assignment that Frappe's own job wrote after the
-withdrawal. What they add more than ten minutes later stays. `test_privacy_cards`
-searches the whole database for what the person wrote, and plants a row in each table that can name the
-card. A new table fails there until `empty_card` deletes its rows or `STAYS` says why they stay.
-
-`tell_card_keepers` leaves a bell notice with each enabled login that looks after the cards of a church:
-each Church Manager and Church People Editor with access to that church, or else each System Manager.
-It tells them about a card of another app that started no follow-up (an open one that another card
-started does not count), and about a withdrawal. When a person stays after one, the notice goes to the
-church where they are now, because only its staff can remove them. The person's own request makes the
-notice, so it names nobody, its owner is Guest, and it is in the language of its reader.
-
-A card from an app on another website has `connected_site`, which only
-`connected_sites.receive_contact` sets. That app can read the status of, and withdraw, only its own
-cards, and a registration with cards cannot be deleted.
+it, so keep it blue. The guest sets it with the web form's gray box ("Under 18?"), and `process` when the
+church itself knows the card's person as a minor. `derived.is_minor` is that rule: a known age counts
+alone, and without one, somebody with the Life Stage Child is a minor. The Adult Age in People Settings,
+1 or more, is the only number, so write no age of your own in code.
 
 A card can come from a Connection Card Photo (`card_photo`, set once, filled by `drafts.make_draft` or by
 Copy by Hand on the photo form). `validate` refuses a photo that the user cannot write or that has its

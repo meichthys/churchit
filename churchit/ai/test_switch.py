@@ -2,7 +2,8 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 """The master AI switch: the desk boot, Frappe's MCP server, who may sign in an AI app and use MCP,
-the upgrade notice, the notice when a person connects an app, and the exposure panel."""
+the protections of the sign-in, the upgrade notice, the notice when a person connects an app, and the
+exposure panel."""
 
 import sys
 from unittest.mock import patch
@@ -17,7 +18,7 @@ from frappe.integrations.utils import OAuth2DynamicClientMetadata, create_new_oa
 from frappe.oauth import OAuthWebRequestValidator
 from werkzeug.exceptions import NotFound
 from werkzeug.test import EnvironBuilder
-from werkzeug.wrappers import Request
+from werkzeug.wrappers import Request, Response
 
 from churchit.ai.exposure import get_exposure
 from churchit.ai.reports import NO_EXPLAIN
@@ -32,10 +33,10 @@ from churchit.ai.switch import (
 	get_setting,
 	has_flow,
 	is_ai_on,
+	refuse_framing_of_sign_in,
 	refuse_mcp_to_other_users,
 	require_ai,
 )
-from churchit.cit_people.doctype.cit_connected_site.test_cit_connected_site import make_connected_site
 from churchit.cit_people.doctype.cit_person.test_cit_person import ensure_outgoing_email_account
 from churchit.tests.helpers import RollbackEachTest, ensure_user, make_two_churches
 
@@ -316,6 +317,55 @@ class TestOnlyTrustedUsersSignInAnApp(SwitchTestCase):
 		self.assertEqual(frappe.db.get_value("User", member, "user_type"), "Website User")
 
 
+class TestSignInOfEveryApp(SwitchTestCase):
+	"""Two protections of Frappe's Allow screen, for each OAuth app and with AI on or off."""
+
+	AUTHORIZE = "frappe.integrations.oauth2.authorize"
+	APPROVE = "frappe.integrations.oauth2.approve"
+
+	def get_headers(self, path: str, cmd: str | None = None):
+		"""The headers of an answer to *path*, after churchit's hook."""
+		response = Response()
+		with patch.object(frappe.local, "form_dict", frappe._dict(cmd=cmd) if cmd else frappe._dict()):
+			refuse_framing_of_sign_in(response, Request(EnvironBuilder(path=path).get_environ()))
+		return response.headers
+
+	def test_no_other_site_frames_the_allow_screen(self):
+		self.assertIn("churchit.ai.switch.refuse_framing_of_sign_in", frappe.get_hooks("after_request"))
+		for path, cmd in (
+			(f"/api/method/{self.AUTHORIZE}", None),
+			(f"/api/method/{self.APPROVE}", None),
+			(f"/api/v2/method/{self.AUTHORIZE}", None),
+			(f"/api/v2/method/{self.AUTHORIZE}/", None),
+			("/", self.AUTHORIZE),
+		):
+			with self.subTest(path=path, cmd=cmd):
+				headers = self.get_headers(path, cmd)
+				self.assertEqual(headers.get("X-Frame-Options"), "DENY")
+				self.assertEqual(headers.get("Content-Security-Policy"), "frame-ancestors 'none'")
+
+	def test_other_pages_keep_their_own_headers(self):
+		for path, cmd in (("/", None), ("/api/method/frappe.auth.get_logged_user", None), ("/", "ping")):
+			with self.subTest(path=path, cmd=cmd):
+				headers = self.get_headers(path, cmd)
+				self.assertNotIn("X-Frame-Options", headers)
+				self.assertNotIn("Content-Security-Policy", headers)
+
+	def test_an_app_that_registers_itself_cannot_put_markup_in_its_name(self):
+		clients = frappe.db.count("OAuth Client")
+		with self.assertRaisesRegex(frappe.ValidationError, "cannot hold"):
+			register_client("<img src=x onerror=alert(1)>")
+		self.assertEqual(frappe.db.count("OAuth Client"), clients)
+
+	def test_no_save_puts_markup_in_the_name_or_the_scopes_of_an_app(self):
+		client = make_client("_Test Plain App")
+		for fieldname in ("app_name", "scopes"):
+			doc = frappe.get_doc("OAuth Client", client)
+			doc.set(fieldname, "all <b>bold</b>")
+			with self.subTest(fieldname), self.assertRaisesRegex(frappe.ValidationError, "cannot hold"):
+				doc.save(ignore_permissions=True)
+
+
 class TestMCPOnlyForTheAIRoles(SwitchTestCase):
 	"""Frappe runs auth_hooks in validate_auth, once a session, an API key or a token has set the user."""
 
@@ -539,9 +589,7 @@ class TestExposure(SwitchTestCase):
 		self.assertIn("Church+AI+User", line["link"])
 
 	def test_a_system_manager_sees_each_app_that_every_desk_user_may_sign_in(self):
-		"""Not the app of a connected site: churchit decides who may connect it."""
 		manager = ensure_user(MANAGER, "AI Manager", roles=("System Manager",))
-		connected_site = make_connected_site()
 		open_client = make_client("_Test Open App", roles=("Desk User",))
 		everyone_client = make_client("_Test Everyone App", roles=("All",))
 		make_client("_Test Staff App", roles=("Church Staff",))
@@ -554,7 +602,6 @@ class TestExposure(SwitchTestCase):
 		)
 		self.assertEqual(lines["App open to every desk user: _Test Everyone App"]["state"], "Every user")
 		self.assertIn(everyone_client, lines["App open to every desk user: _Test Everyone App"]["link"])
-		self.assertNotIn(connected_site.name, frappe.as_json(lines))
 		self.assertNotIn("_Test Staff App", frappe.as_json(lines))
 		self.assertNotIn("_Test Registered App", frappe.as_json(lines))
 
