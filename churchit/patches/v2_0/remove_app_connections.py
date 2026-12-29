@@ -6,6 +6,16 @@ import frappe
 DOCTYPES = ("Cit Connected Site", "Cit Connected Site Church", "Cit Connected Site Member")
 CARD = "Cit Connection Card"
 FOLLOW_UP = "Cit Follow-up Card"
+# What another app filled in on a Connection Card. Migrate removes the fields and leaves their columns.
+CARD_COLUMNS = (
+	"source_app",
+	"reference",
+	"connected_site",
+	"answer_language",
+	"consent_method",
+	"consented_at",
+	"consent_wording",
+)
 
 
 def execute():
@@ -19,8 +29,16 @@ def execute():
 	frappe.db.delete("Singles", {"doctype": "Cit People Settings", "field": "allow_connected_sites"})
 	frappe.db.delete("__Auth", {"doctype": ("in", DOCTYPES)})
 	# Last, because MariaDB commits at each drop. Migrate then deletes the doctypes and leaves their tables.
+	drop_card_columns()
 	for doctype in DOCTYPES:
 		frappe.db.sql_ddl(f"drop table if exists `tab{doctype}`")
+
+
+def drop_card_columns() -> None:
+	if frappe.db.table_exists(CARD):
+		drops = ", ".join(f"drop column if exists `{column}`" for column in CARD_COLUMNS)
+		frappe.db.sql_ddl(f"alter table `tab{CARD}` {drops}")
+		frappe.clear_cache(doctype=CARD)
 
 
 def delete_oauth_clients() -> None:

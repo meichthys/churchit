@@ -9,7 +9,7 @@ import frappe
 from frappe.utils import add_to_date, now_datetime
 from frappe.utils.password import get_decrypted_password, set_encrypted_password
 
-from churchit.patches.v2_0.remove_app_connections import DOCTYPES, execute
+from churchit.patches.v2_0.remove_app_connections import CARD_COLUMNS, DOCTYPES, execute
 from churchit.tests.helpers import RollbackEachTest, make_person
 
 CLIENT = "OAuth Client"
@@ -79,7 +79,7 @@ class TestRemoveAppConnections(RollbackEachTest):
 				self.assertTrue(frappe.db.exists(TOKEN, token))
 				self.assertTrue(frappe.db.exists(CODE, code))
 
-	def test_the_tables_the_keys_and_the_switch_go(self):
+	def test_the_tables_the_columns_the_keys_and_the_switch_go(self):
 		for doctype in DOCTYPES:
 			set_encrypted_password(doctype, "_test_connected", "_test key", "site_key")
 		set_encrypted_password("User", "_test_connected", "_test key", "site_key")
@@ -89,7 +89,12 @@ class TestRemoveAppConnections(RollbackEachTest):
 
 		drops = self.run_patch()
 
-		self.assertEqual(drops, [f"drop table if exists `tab{doctype}`" for doctype in DOCTYPES])
+		card_columns, *tables = drops
+		self.assertTrue(card_columns.startswith(f"alter table `tab{CARD}` drop column if exists"))
+		for column in CARD_COLUMNS:
+			self.assertIn(f"drop column if exists `{column}`", card_columns)
+			self.assertFalse(frappe.get_meta(CARD).has_field(column))
+		self.assertEqual(tables, [f"drop table if exists `tab{doctype}`" for doctype in DOCTYPES])
 		for doctype in DOCTYPES:
 			self.assertIsNone(
 				get_decrypted_password(doctype, "_test_connected", "site_key", raise_exception=False)
