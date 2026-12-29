@@ -95,22 +95,22 @@ def get_w2_figures(worker, year: int) -> dict[str, float]:
 	"""The W-2 numbers of *worker* for tax year *year*, added up from the submitted pay slips."""
 	employer = worker.employer
 	pack = get_pack(employer)
-	start, end = _year_bounds(employer, year)
+	year_start = pack.get_year_start(getdate(f"{year}-07-01"))
 	Slip = frappe.qb.DocType("Cit Pay Slip")
-	Line = frappe.qb.DocType("Cit Pay Slip Line")
 	slips = (
 		frappe.qb.from_(Slip)
 		.select(Slip.name)
-		.where(Slip.employer == employer.name)
+		.where(Slip.employer == employer)
 		.where(Slip.worker == worker.name)
 		.where(Slip.docstatus == 1)
-		.where(Slip.payday[start:end])
 		.run(plist=True)
 	)
 	wages = fed_tax = housing = 0.0
 	for name in slips:
 		slip = frappe.get_doc("Cit Pay Slip", name)
-		wages += flt(pack.get_taxable_pay(slip))
+		if pack.get_year_start(getdate(slip.payday)) != year_start:
+			continue
+		wages += flt(pack.get_taxable_pay(slip, worker))
 		for line in slip.lines:
 			if line.item == INCOME_TAX:
 				fed_tax += flt(line.amount)
@@ -119,32 +119,28 @@ def get_w2_figures(worker, year: int) -> dict[str, float]:
 	return {"wages": wages, "fed_tax": fed_tax, "housing": housing}
 
 
-def _year_bounds(employer, year: int) -> tuple:
-	"""The first and last payday of tax year *year*, from the employer's tax year start."""
-	starts_on = getdate(employer.tax_year_starts_on) if employer.tax_year_starts_on else None
-	month = starts_on.month if starts_on else 1
-	day = starts_on.day if starts_on else 1
-	first = f"{year - (0 if month == 1 else 1)}-{month:02d}-{day:02d}"
-	# the year runs from this month/day to the day before next year's
-	second = f"{year + 1}-{month:02d}-{day:02d}"
-	return first, second
-
-
 def fill_w2(worker, year: int) -> bytes:
 	"""The filled Form W-2 of *worker* for tax year *year*, as PDF bytes. Never store it."""
 	box_map = get_map(year).get("w2")
 	if not box_map:
 		frappe.throw(_("Churchit has no Form W-2 map for {0} yet.").format(year))
-	employer = worker.employer
-	figures = get_w2_figures(worker, year)
-	name = (worker.legal_name or "").split(" ")
+	worker_doc = frappe.get_cached_doc("Cit Payroll Worker", worker if isinstance(worker, str) else worker.name)
+	employer = frappe.get_cached_doc("Cit Payroll Employer", worker_doc.employer)
+	figures = get_w2_figures(worker_doc, year)
+	name = (worker_doc.legal_name or "").split(" ")
 	first = name[0] if name else ""
 	last = " ".join(name[1:]) if len(name) > 1 else ""
 	address = " ".join(
-		part for part in (worker.address_line_1, worker.address_line_2, f"{worker.city}, {worker.state} {worker.postal_code}") if part
+		part
+		for part in (
+			worker_doc.address_line_1,
+			worker_doc.address_line_2,
+			f"{worker_doc.city}, {worker_doc.state} {worker_doc.postal_code}",
+		)
+		if part
 	)
 	values = {
-		box_map["ssn"]: worker.us_ssn or "",
+		box_map["ssn"]: worker_doc.us_ssn or "",
 		box_map["ein"]: employer.us_ein or "",
 		box_map["employer"]: employer.legal_name or "",
 		box_map["first_name"]: first,
