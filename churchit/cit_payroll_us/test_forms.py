@@ -2,13 +2,14 @@
 # and is licensed under MIT No Attribution (MIT-0).
 
 import io
+from unittest import TestCase
 
 from pypdf import PdfReader
 
 from churchit.cit_payroll_us.forms import blank_pdf, fill_pdf, get_map
 
 
-class TestForms:
+class TestForms(TestCase):
 	def test_the_2027_map_names_the_w2_boxes(self):
 		m = get_map(2027)["w2"]
 		self.assertEqual(
