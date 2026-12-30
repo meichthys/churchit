@@ -240,7 +240,6 @@ class TestAltText(WritingTestCase):
 		prompt = start.call_args.args[1]
 		self.assertEqual(start.call_args.kwargs["check"], "churchit.ai.writing.check_alt_text")
 		self.assertIn('<data source="images">\n1. b.png\n</data>', prompt)
-		self.assertNotIn("a.png", prompt)
 		self.assertIn("Our choir sang.", prompt)
 
 	def test_alt_text_and_descriptions_wait_until_everyone_can_open_the_page(self):

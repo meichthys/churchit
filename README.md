@@ -466,7 +466,7 @@ Contributions are very welcome! If you plan any large contributions, please let 
 
 ## Before you open a pull request
 
-Every pull request runs the same lint and format checks in GitHub Actions. Fix a failed check before the merge. The check shows the mistakes but does not fix them, so run the checks locally before you push.
+Every pull request runs the tests and the same lint and format checks in GitHub Actions. Fix a failed check before the merge. The check shows the mistakes but does not fix them, so run the checks locally before you push.
 
 1. Install pre-commit once. From this app directory (`apps/churchit` in your bench):
 
@@ -486,8 +486,10 @@ Every pull request runs the same lint and format checks in GitHub Actions. Fix a
 3. Run the tests from the bench root:
 
    ```bash
-   bench --site churchit.localhost run-tests --app churchit
+   bench --site churchit.localhost run-tests --app churchit --workers 4
    ```
+
+   `--workers` runs the tests in parallel, each worker on its own copy of the site. Leave it out to run them one after another.
 
 The hooks are listed in `.pre-commit-config.yaml`. Frappe renders web form scripts (`web_form/*/*.js`) through Jinja. If your script uses Jinja tags, add the file to the `exclude` list of the prettier and eslint hooks, or the JavaScript parser fails on it. Global names that churchit defines for the browser, such as `church`, go in the `globals` list of `eslint.config.js`.
 

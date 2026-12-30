@@ -5,6 +5,7 @@ import threading
 from unittest.mock import PropertyMock, patch
 
 import frappe
+from frappe.model.naming import getseries
 from frappe.tests.utils import FrappeTestCase
 from frappe.utils import add_to_date, get_datetime, now_datetime
 
@@ -313,6 +314,7 @@ class TestSignUpSeatRace(FrappeTestCase):
 
 	def test_two_requests_for_the_last_seat_confirm_one(self):
 		event = make_event("_Test Seat Race", allow_sign_ups=1, capacity=1).name
+		start_series()
 		people = [make_person("_Test Seat Racer", name).name for name in ("Fay", "Gus")]
 		frappe.db.commit()
 		try:
@@ -341,6 +343,11 @@ def delete_race_data(event: str, people: list[str]) -> None:
 	for doctype, name in [*records, ("Cit Event", event), *(("Cit Person", person) for person in people)]:
 		frappe.delete_doc(doctype, name, force=True, ignore_permissions=True, delete_permanently=True)
 	frappe.db.commit()
+
+
+def start_series() -> None:
+	"""Number one sign-up first: on a new site, two first inserts at once deadlock on the missing Series row."""
+	getseries("ESU-", 6)
 
 
 def race_for_seats(event: str, people: list[str]) -> list:

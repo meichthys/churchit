@@ -278,12 +278,14 @@ class TestOfficeTools(FlowAgentsTestCase):
 		chat.db_insert()
 		chat.db_set("owner", self.manager_a, update_modified=False)
 
-		answer = frappe.call(
-			TOOL_CALLBACK,
-			session_id=chat.name,
-			tool="churchit__propose",
-			args={"doctype": "Cit Group", "values": {"group_name": GROUP_NAME}},
-		)
+		# Flow commits after each tool, which would end the test's savepoint.
+		with patch.object(frappe.db, "commit"):
+			answer = frappe.call(
+				TOOL_CALLBACK,
+				session_id=chat.name,
+				tool="churchit__propose",
+				args={"doctype": "Cit Group", "values": {"group_name": GROUP_NAME}},
+			)
 
 		self.assertFalse(answer["is_error"], answer["content"])
 		url = json.loads(answer["content"])["url"]

@@ -60,7 +60,7 @@ class TestBirthdayLists(FrappeTestCase):
 			[
 				(row["name"], row["birthday"], row["age"])
 				for row in rows
-				if "_Test Birthday" in row["full_name"]
+				if row["name"] in (december.name, january.name)
 			],
 			[(december.name, getdate("2031-12-30"), 41), (january.name, getdate("2032-01-02"), None)],
 		)
