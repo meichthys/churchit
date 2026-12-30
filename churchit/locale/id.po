@@ -182,8 +182,8 @@ msgid "- <b>Approvers</b>: the users who approve this room's bookings. Each appr
 msgstr "- <b>Penyetuju</b>: pengguna yang menyetujui pemesanan ruangan ini. Setiap penyetuju memerlukan peran Staf Gereja atau Pengelola Gereja dan akses ke gereja pemilik ruangan. Jika tabelnya kosong, para Pengelola Gereja dari gereja itu yang menyetujui."
 
 #. Paragraph text in the Help Workspace
-msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it."
-msgstr "- <b>Layar Aplikasi</b>: halaman dengan satu ubin untuk setiap aplikasi yang bisa Anda pakai. Klik logo di bagian atas Dock untuk membukanya."
+msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead."
+msgstr "- <b>Layar Aplikasi</b>: halaman dengan satu ubin untuk setiap aplikasi yang bisa Anda pakai. Klik logo di bagian atas Dock untuk membukanya. Jika Churchit satu-satunya aplikasi Anda, tidak ada yang perlu dipilih, jadi Churchit langsung terbuka."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Ask before every change.</b> Each chat has an <b>Approval Mode</b>. In <b>Ask</b>, the agent asks before every change. In <b>Auto</b>, a second AI approves the changes the person asked for. In <b>Auto-approve</b>, nobody approves them. Churchit starts each new chat that a person opens in Ask, even if the picker shows Auto before the first message. Ask your staff to keep Ask and to read each change."
@@ -559,6 +559,10 @@ msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and 
 msgstr "- <b>Tanggal Selesai</b> (di bagian Daftar dan Masa Berlaku): tanggal dan waktu terakhir permohonan tetap ada di daftar doa. Kosongkan untuk mempertahankan permohonan sampai statusnya berubah."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Exempt workers.</b> Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick <b>Exempt From Withholding</b>. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count."
+msgstr "- <b>Pekerja yang dibebaskan.</b> Orang yang menyatakan di Form W-4 bahwa ia bebas, tidak dipotong pajak penghasilan federal. Centang <b>Bebas dari Pemotongan</b>. Ini berlaku sampai pertengahan Februari tahun berikutnya. Mulai Januari, daftar gaji mengingatkan Anda untuk meminta formulir baru, yang harus ditandatangani di tahun yang baru. Social Security dan Medicare tetap dihitung."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Federal Income Tax</b> goes on line 3."
 msgstr "- <b>Pajak Penghasilan Federal</b> diisi di baris 3."
 
@@ -589,6 +593,10 @@ msgstr "- <b>Flow</b>, agen AI Frappe, tempat anggota staf mengobrol dengan AI d
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Form Submitted</b>: a person sends a form. Which is the Question Set."
 msgstr "- <b>Formulir Dikirim</b>: seseorang mengirim formulir. Yang Mana adalah Kuesioner."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Form W-2.</b> Churchit doesn't fill in this form for staff yet. Set the Payroll Register to <b>Year</b>, and type its numbers at <code>www.ssa.gov/bso</code>, which is free."
+msgstr "- <b>Form W-2.</b> Churchit belum mengisi formulir ini untuk staf. Atur Rekap Gaji ke <b>Tahun</b>, lalu ketik angkanya di <code>www.ssa.gov/bso</code>, yang gratis."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Form</b>: the page where you fill in and change a record. You must fill in any field with a red *."
@@ -967,6 +975,10 @@ msgstr "- <b>Panduan: Operasional</b>: Cari Butir Tindakan."
 msgid "- <b>Order of Worship</b>: the event's schedule, with times and the titles of linked songs, sermons and other items. If no item has a time, the time column is left out. A Collection item prints as Offering."
 msgstr "- <b>Tata Ibadah</b>: jadwal kegiatan, dengan waktu dan judul lagu, khotbah, dan item lain yang ditautkan. Jika tidak ada item yang memiliki waktu, kolom waktu tidak ditampilkan. Item Kolekte dicetak sebagai Persembahan."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Ordinary work.</b> If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in <b>Ordinary Work for the Church</b>. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant."
+msgstr "- <b>Pekerjaan biasa.</b> Jika pendeta juga mengerjakan hal yang bukan tugas rohaniwan, misalnya di kantor, pilih seberapa banyak di <b>Pekerjaan Biasa untuk Gereja</b>. Jika kurang dari separuh waktunya, tidak ada yang berubah. Jika separuh atau lebih, aturan lain berlaku untuk seluruh gaji, jadi daftar gaji berhenti. Tanyakan kepada akuntan."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Dewasa Lain</b>: orang dewasa yang tinggal di sana tetapi tidak berwenang atas anak-anak, seperti kakek atau nenek, anak yang sudah dewasa atau penghuni kos."
@@ -1144,6 +1156,10 @@ msgid "- <b>Requires Approval</b>: tick this when someone must approve each book
 msgstr "- <b>Perlu Persetujuan</b>: centang jika seseorang harus menyetujui setiap pemesanan. Tanpa centang ini, setiap pemesanan langsung disetujui."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> Box 12 with its code, such as E for a 403(b), and the <b>Retirement plan</b> box in box 13."
+msgstr "- <b>Pensiun.</b> Kotak 12 dengan kodenya, misalnya E untuk 403(b), dan kotak <b>Retirement plan</b> di kotak 13."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr "- <b>Pensiun.</b> Yang ditabung pendeta dalam program 403(b) menjadi satu baris di Gaji Tetap, dengan nama programnya di <b>Utang Kepada</b>."
 
@@ -1244,8 +1260,16 @@ msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back
 msgstr "- <b>Tunda</b>: menyembunyikan kartu sampai suatu tanggal, awalnya 7 hari. Kartu itu muncul kembali dengan sendirinya."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security Wages</b> and <b>Medicare Wages</b> go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it."
+msgstr "- <b>Upah Social Security</b> dan <b>Upah Medicare</b> diisi di baris 5a dan 5c. Formulir itu menghitung kedua bagian pajak dari angka tersebut. Jika totalnya beda beberapa sen dari yang Anda bayar, itu karena pembulatan, dan baris 7 untuk itu."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
 msgstr "- <b>Social Security.</b> Gereja tidak memotong Social Security atau Medicare dari rohaniwan. Pendeta membayarnya lewat laporan pajaknya sendiri, kecuali mereka punya Form 4361 yang sudah disetujui. Banyak yang meminta potongan tambahan untuk menutupnya."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>State and local tax.</b> Boxes 15 to 20."
+msgstr "- <b>Pajak negara bagian dan pajak lokal.</b> Kotak 15 sampai 20."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1351,6 +1375,10 @@ msgstr "- <b>Portal Jemaat</b>: anggota membuka <b>Permohonan Doa Saya</b> lalu 
 msgid "- <b>The member portal</b>: on the <b>Sign-Ups</b> page, a signed-in member sees every event of their church that takes sign-ups now, even if it isn't published or doesn't take guests. If an event has selections or questions, the member is sent to the Register page to choose the options and answer the questions. Members sign up as their own person."
 msgstr "- <b>Portal Jemaat</b>: anggota yang sudah masuk melihat setiap kegiatan gerejanya yang saat ini menerima pendaftaran, juga kegiatan yang tidak diterbitkan atau tidak menerima tamu, di halaman <b>Pendaftaran</b>. Kegiatan dengan pilihan atau pertanyaan mengarahkan anggota ke halaman Daftar, tempat ia memilih opsi dan menjawab pertanyaan. Anggota mendaftar atas nama dirinya sendiri."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The name.</b> Churchit takes the last word of the legal name as the last name. Correct a last name that has two words."
+msgstr "- <b>Nama.</b> Churchit mengambil kata terakhir dari nama resmi sebagai nama belakang. Perbaiki nama belakang yang terdiri dari dua kata."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>The risk flag.</b> When the AI sees a possible risk of harm, Churchit immediately gives each Church Pastoral Care user of the church a To Do: \"Read this prayer request now.\""
 msgstr "- <b>Tanda risiko.</b> Jika AI melihat kemungkinan risiko bahaya, Churchit segera memberi setiap pengguna Penggembalaan Gereja di gereja itu sebuah To Do: \"Baca permohonan doa ini sekarang.\""
@@ -1362,6 +1390,10 @@ msgstr "- <b>Kios check-in mandiri</b>: keluarga melakukan check-in sendiri di t
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>The website</b>: a guest who isn't signed in fills in the anonymous form at /prayer-request-anonymous/new, which the <b>Ask for prayer</b> links on the website open. After they send it, the page says that staff read each request before it goes on the prayer list. A guest's request always waits for approval (see below)."
 msgstr "- <b>Situs web</b>: tamu yang belum masuk mengisi formulir anonim di /prayer-request-anonymous/new. Tautan <b>Minta didoakan</b> di situs web membuka formulir itu. Setelah tamu mengirimnya, halaman menyebutkan bahwa staf membaca setiap permohonan sebelum dimasukkan ke daftar doa. Permohonan dari tamu selalu menunggu persetujuan (lihat di bawah)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The whole Social Security number, on Copy 1 only.</b> Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as <code>***-**-6789</code>, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4."
+msgstr "- <b>Nomor Social Security lengkap, hanya di Copy 1.</b> Copy 1 untuk negara bagian atau kota yang meminta formulir kertas. Salinan untuk pendeta hanya memuat empat digit terakhir, misalnya <code>***-**-6789</code>, yang diizinkan IRS. Churchit tidak pernah meminta nomor lengkapnya: simpan di Form W-4 yang sudah ditandatangani."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>This manual</b>: Explain on a report, the Weekly AI Note and the suggestions on new requests."
@@ -1576,6 +1608,10 @@ msgstr "- Draf hanya mengisi bidang yang dapat Anda isi sendiri. Draf tidak pern
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\", and you'll need to ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
 msgstr "- Tautan draf hanya berfungsi bagi orang yang dibuatkan draf itu, dan hanya selama satu jam. Jika tidak, tautan menampilkan \"Draf tidak ditemukan\": mintalah draf baru. Aplikasi AI dapat membuat 30 draf per jam untuk satu orang. Draf dari data yang dibatalkan ditolak."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A health premium that's withheld before tax lowers both taxes. What the worker saves in a 403(b) plan doesn't."
+msgstr "- Premi kesehatan yang dipotong sebelum pajak mengurangi kedua pajak. Tabungan pekerja di program 403(b) tidak menguranginya."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- A large message can take a while. If it's still sending after the time allowed, it picks up again by itself about 15 minutes later."
 msgstr "- Pesan yang besar dapat memakan waktu. Jika pengirimannya belum selesai setelah batas waktu yang diizinkan, pengiriman dilanjutkan dengan sendirinya sekitar 15 menit kemudian."
@@ -1784,6 +1820,10 @@ msgstr "- Churchit membandingkan setiap orang baru dengan orang yang sudah ada d
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit menghitung periode berikutnya dari pengeluaran terbaru yang dibuatnya untuk misionaris itu. Jika Anda menghapus draf terbaru, Churchit membuat draf itu lagi keesokan harinya. Untuk melewati satu pembayaran, biarkan drafnya tidak dikirim."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit doesn't check the minimum wage, or who has to get overtime. Your state's website tells you the rules."
+msgstr "- Churchit tidak memeriksa upah minimum, atau siapa yang harus mendapat uang lembur. Situs web negara bagian Anda menjelaskan aturannya."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
 msgstr "- Churchit tidak mengeluarkan orang itu dari tim, kelompok, dan kegiatan yang sudah diikutinya, jadi lakukan itu sendiri."
@@ -1924,6 +1964,14 @@ msgstr "- Semua yang menyebut data yang dihapus pindah ke data yang dipertahanka
 msgid "- First-Time Visitors: people who first attended in the last 30 days and are not Members."
 msgstr "- Pengunjung Baru: orang yang pertama kali hadir dalam 30 hari terakhir dan bukan Anggota."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, Church Payroll Editors can click <b>Form W-2</b> beside the year, when there is <b>One Row for Each</b> <b>Year</b> (see Fill in Form W-2)."
+msgstr "- Untuk gereja di Amerika Serikat, Penyunting Penggajian Gereja bisa mengklik <b>Form W-2</b> di samping tahun, jika <b>Satu Baris untuk Tiap</b> diatur ke <b>Tahun</b> (lihat Mengisi Form W-2)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, the register also shows the pay that each tax was taken from: <b>Taxable Pay</b> for the income tax, <b>Social Security Wages</b> and <b>Medicare Wages</b>."
+msgstr "- Untuk gereja di Amerika Serikat, rekap ini juga menunjukkan gaji yang menjadi dasar setiap pajak: <b>Gaji Kena Pajak</b> untuk pajak penghasilan, serta <b>Upah Social Security</b> dan <b>Upah Medicare</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a full refund in the same year as the gift, open the gift's collection and cancel it. Churchit takes the gift out of the fund and sets the Online Donation to <b>Refunded</b>. Don't amend that collection."
 msgstr "- Untuk pengembalian dana penuh pada tahun yang sama dengan persembahannya, buka kolekte persembahan itu lalu batalkan. Churchit mengeluarkan persembahan itu dari dana dan mengubah Persembahan Online menjadi <b>Dana Dikembalikan</b>. Jangan buat amendemen pada kolekte itu."
@@ -2008,6 +2056,10 @@ msgstr "- Jika hanya ada satu gereja yang diterbitkan, atau jika fitur beberapa 
 msgid "- If sending stops, the Church Email goes back to Draft, with a comment on it that says why. When you send it again, it goes only to the people who didn't get it yet."
 msgstr "- Jika pengiriman berhenti, Email Gereja kembali menjadi Draf dan sebuah komentar padanya menjelaskan penyebabnya. Saat Anda mengirimnya lagi, hanya orang yang belum menerimanya yang akan menerimanya."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If someone gets more than $200,000 in a year, another tax comes on top. Churchit doesn't work that one out, so the pay run stops."
+msgstr "- Jika seseorang menerima lebih dari $200,000 dalam setahun, ada pajak tambahan. Churchit tidak menghitungnya, jadi daftar gaji berhenti."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- If someone shares their email, phone or address but has none of their own, the family's shows instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
 msgstr "- Orang yang membagikan email, telepon, atau alamatnya tetapi tidak punya sendiri menampilkan milik keluarganya, dari <b>Telepon dan Email Rumah Tangga</b> dan <b>Alamat Rumah</b> keluarga."
@@ -2017,8 +2069,12 @@ msgid "- If the caregiver has a desk login, the request goes on their To Do list
 msgstr "- Jika pendamping memiliki login Desk, permohonan itu masuk ke daftar To Do-nya, bertanggal sesuai tenggatnya, dan ia menerima email. Jika Anda memilih pendamping baru, permohonan itu pindah ke daftar orang tersebut. Jika Anda menyelesaikan atau menutupnya, permohonan itu keluar dari daftar."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
-msgstr "- Jika gereja hanya menggaji pendeta, centang kotak di baris 4, karena tidak ada gaji yang terkena Social Security atau Medicare."
+msgid "- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Jika gereja hanya menggaji pendeta, atau sudah melaporkan Form 8274, centang kotak di baris 4, karena tidak ada gaji yang terkena Social Security atau Medicare."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays someone less than $100 in a calendar year, neither tax is due. From $100 on, both count from the first dollar."
+msgstr "- Jika gereja membayar seseorang kurang dari $100 dalam satu tahun kalender, kedua pajak tidak terutang. Mulai $100, keduanya dihitung sejak dolar pertama."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2295,6 +2351,10 @@ msgstr "- Anggota yang sudah masuk melihat gerejanya sendiri lebih dulu. Portal 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
 msgstr "- Situs dengan satu gereja tidak pernah melihat bidang Gereja."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Social Security stops when the pay of the year reaches the limit of the IRS, which is $192,300 in 2027."
+msgstr "- Social Security berhenti saat gaji setahun mencapai batas dari IRS, yaitu $192,300 pada 2027."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Staff can still read the person's details in the desk. The choice stops only Churchit's own AI features."
@@ -3198,6 +3258,10 @@ msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Buka <b>Pekerja</b> dan klik <b>Tambah Pekerja Penggajian</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. In <b>Kind of Worker</b>, choose <b>Other Staff</b>."
+msgstr "1. Buka <b>Pekerja</b> dan klik <b>Tambah Pekerja Penggajian</b>. Di <b>Jenis Pekerja</b>, pilih <b>Staf Lain</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
 msgstr "1. Buka <b>Pekerja</b> lalu klik <b>Tambah Pekerja Penggajian</b>. Untuk mengisi nama dan alamat, pilih orangnya di <b>Salin dari Jemaat</b>."
 
@@ -3224,6 +3288,10 @@ msgstr "1. Buka tampilan Laporan Jemaat. Tampilan ini terbuka dengan filter Stat
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Buka data Jemaat atau Misionaris lalu tambahkan baris ke <b>Surat untuk Gereja</b>. Baris itu diawali dengan tanggal hari ini."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open the employer and type the <b>Employer Identification Number (EIN)</b>."
+msgstr "1. Buka pemberi kerja dan ketik <b>Nomor Identifikasi Pemberi Kerja (EIN)</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
@@ -3339,6 +3407,10 @@ msgstr "2. Dapatkan tautannya: alamat situs Anda diikuti /give, mis. https://you
 msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr "2. Di <b>Jenis Pekerja</b>, pilih <b>Pendeta atau Rohaniwan Lain</b>. Itu adalah orang yang ditahbiskan, diberi izin, atau diutus dan melakukan tugas rohaniwan. Ketik siapa yang memutuskannya dan kapan, mis. rapat penatua."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Regular Pay</b>, type the amount for each payday, or an hourly rate."
+msgstr "2. Di <b>Gaji Tetap</b>, ketik jumlah untuk setiap hari gajian, atau upah per jam."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. Di <b>Kirim Sebagai</b>, pilih <b>Email</b> atau <b>SMS</b>."
@@ -3366,6 +3438,10 @@ msgstr "2. Di tab Detail, tambahkan satu baris di <b>Langkah</b> untuk setiap la
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Open the file in a spreadsheet. Delete each row whose Description starts with \"Online gift to the\" (gifts from your Give page), each row whose Status is not Paid, and each row with an Amount Refunded."
 msgstr "2. Buka berkas itu di spreadsheet. Hapus setiap baris yang Description-nya diawali \"Online gift to the\" (persembahan dari halaman Beri Persembahan Anda), setiap baris yang Status-nya bukan Paid, dan setiap baris yang memiliki Amount Refunded."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Open the worker and check the address and <b>Tax ID Ending</b>, the last four digits of the Social Security number."
+msgstr "2. Buka pekerja itu lalu periksa alamat dan <b>Digit Akhir NPWP</b>, yaitu empat digit terakhir nomor Social Security."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "2. Pay from your bank or on the official website."
@@ -3464,6 +3540,10 @@ msgid "3. Click the state in the table and look for its withholding tables or it
 msgstr "3. Klik negara bagian di tabel dan cari tabel pemotongan atau kalkulatornya. Periksa bahwa itu untuk tahun hari gajian."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Copy the answers from the worker's signed Form W-4. If you have none, untick <b>Signed Form W-4 on File</b>. The IRS then wants tax withheld as for a single person."
+msgstr "3. Salin jawaban dari Form W-4 yang sudah ditandatangani pekerja. Jika Anda tidak punya, hapus centang <b>Form W-4 Bertanda Tangan Tersimpan</b>. IRS lalu meminta pajak dipotong seperti untuk orang lajang."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Betulkan <b>Nama Lengkap Resmi</b> jika dokumen pajak pekerja memakai nama lain."
 
@@ -3546,6 +3626,10 @@ msgstr "3. Buka <b>Pengaturan Persembahan</b>. Di tab <b>Persembahan Online</b>,
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Open the GL Journal report and set the dates. Each submitted collection, expense and fund transfer gets lines whose debits equal its credits. The Memo names the record, never a giver. If any record has no mapping, the report lists every record you need to map."
 msgstr "3. Buka laporan Jurnal GL dan atur tanggalnya. Setiap kolekte, pengeluaran dan pemindahan dana yang sudah dikirim menghasilkan baris-baris yang debetnya sama dengan kreditnya. Memo menyebut nama datanya, tidak pernah nama pemberi persembahan. Jika sebuah data belum punya pemetaan, laporan mencantumkan setiap data yang perlu dipetakan."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Open the Payroll Register, choose the dates of the year, and set <b>One Row for Each</b> to <b>Year</b>."
+msgstr "3. Buka Rekap Gaji, pilih tanggal-tanggal tahun itu, dan atur <b>Satu Baris untuk Tiap</b> ke <b>Tahun</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Rename the columns id to Gift ID, Created date (UTC) to Date and Customer Email to Email. Keep Amount and delete the other columns."
@@ -3699,6 +3783,10 @@ msgstr "4. Di Churchit, tambahkan Impor Data dengan <b>Jenis Dokumen</b> <b>Impo
 msgid "4. In the app, add a connector or MCP server with the address https://your-site/api/v2/mcp, using your site's address. The app opens a Frappe page, where the person signs in and approves the app."
 msgstr "4. Di aplikasi itu, tambahkan konektor atau server MCP dengan alamat https://your-site/api/v2/mcp, memakai alamat situs Anda. Aplikasi membuka halaman Frappe, tempat orang itu masuk dan menyetujui aplikasinya."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. In the row of the worker, click <b>Form W-2</b> beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number."
+msgstr "4. Di baris pekerja, klik <b>Form W-2</b> di samping tahun. PDF diunduh ke komputer Anda, dan Churchit tidak menyimpan salinannya. Lalu sebuah pesan memberi tahu di mana mengetik nomor Social Security."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Lihat pratayangnya. Perbaiki baris yang tidak dapat diimpor, atau klik <b>Lewati Baris</b>."
@@ -3760,6 +3848,10 @@ msgstr "4. Centang <b>Aktif</b> lalu simpan."
 msgid "4. Tick <b>Enable Social Login</b> and save. In the other system, set the redirect address to your site address followed by the Redirect URL."
 msgstr "4. Centang <b>Aktifkan Login Sosial</b> lalu simpan. Di sistem lain itu, atur alamat pengalihan menjadi alamat situs Anda diikuti URL Pengalihan."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "4. Centang <b>Tanpa Potongan Pajak Negara Bagian</b>, atau tambahkan pajak negara bagian."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. To ask for a setup, open the <b>Setup</b> section, choose one of the room's setups and add <b>Setup Notes</b> for the people who set up the room."
 msgstr "4. Untuk meminta tata letak, buka bagian <b>Pengaturan</b>, pilih salah satu tata letak ruangan itu dan tambahkan <b>Catatan Tata Letak</b> untuk orang yang menyiapkan ruangan."
@@ -3778,6 +3870,10 @@ msgstr "45-64 (Dewasa Madya)"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "5. Add the words on the <b>Slides</b> tab, one slide for each verse or chorus."
 msgstr "5. Tambahkan liriknya di tab <b>Slide</b>, satu slide untuk setiap bait atau refrein."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Check each box, and type what's missing. You can still type in the PDF."
+msgstr "5. Periksa setiap kotak, dan ketik yang belum terisi. Anda masih bisa mengetik di PDF."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "5. Check the <b>Currency</b> in Giving Settings. If it's empty, Churchit uses the site currency."
@@ -3820,8 +3916,12 @@ msgid "5. Keep a tick beside each child the adult is taking, and click <b>Releas
 msgstr "5. Biarkan tanda centang di samping setiap anak yang dibawa orang dewasa itu, lalu klik <b>Serahkan</b> di samping orang dewasa itu. Churchit mencatat pada check-in setiap anak siapa yang menjemputnya, kapan, dan relawan mana yang menyerahkannya."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
-msgstr "5. Biarkan <b>Jumlah Pajak</b> pada <b>Hanya Catat</b> jika Anda mengetik pajaknya. Untuk gereja di Amerika Serikat, Anda bisa memilih <b>Hitung</b> (lihat Pendeta di Amerika Serikat)."
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States and Staff in the United States)."
+msgstr "5. Biarkan <b>Jumlah Pajak</b> pada <b>Hanya Catat</b> jika Anda mengetik pajaknya. Untuk gereja di Amerika Serikat, Anda bisa memilih <b>Hitung</b> (lihat Pendeta di Amerika Serikat dan Staf di Amerika Serikat)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "5. Lihat <b>Tiap Hari Gajian</b> di bagian bawah, lalu klik <b>Tambahkan Pekerja</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
@@ -4494,8 +4594,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"Pilihan Direktori Jemaat, dan pratayang dengan foto, keanggotaan, telepon, email dan alamat setiap keluarga\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"Pilihan Direktori Jemaat, dan pratayang dengan foto, keanggotaan, telepon, email dan alamat setiap keluarga\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"Kartu Perkenalan yang sudah diproses: nama, email dan telepon tamu, dan data Jemaat yang dibuatnya\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"Kartu Perkenalan yang sudah diproses: nama, email dan telepon tamu, dan data Jemaat yang dibuatnya\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"Kartu Perkenalan yang sudah diproses: nama, email dan telepon tamu, dan data Jemaat yang dibuatnya\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"Kartu Perkenalan yang sudah diproses: nama, email dan telepon tamu, dan data Jemaat yang dibuatnya\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -5013,6 +5113,10 @@ msgstr "<span class=\"h2\">🧱Halaman yang Dibuat dengan Frappe Builder</span>"
 msgid "<span class=\"h2\">🧹Clean Data</span>"
 msgstr "<span class=\"h2\">🧹Membersihkan Data</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🧹Staff in the United States</span>"
+msgstr "<span class=\"h2\">🧹Staf di Amerika Serikat</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h2\">🧾Giving statements</span>"
 msgstr "<span class=\"h2\">🧾Rekap persembahan</span>"
@@ -5116,6 +5220,10 @@ msgstr "<span class=\"h3\">Menambahkan pengeluaran</span>"
 #. Paragraph text in the Manual: Operations Workspace
 msgid "<span class=\"h3\">Add and assign a task</span>"
 msgstr "<span class=\"h3\">Menambahkan dan menugaskan tugas</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add someone</span>"
+msgstr "<span class=\"h3\">Menambahkan orang</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Add your podcast to Apple Podcasts or Spotify</span>"
@@ -5358,6 +5466,10 @@ msgstr "<span class=\"h3\">Mengekspor lagu</span>"
 msgid "<span class=\"h3\">Figures on each person</span>"
 msgstr "<span class=\"h3\">Angka pada setiap jemaat</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Fill in Form W-2</span>"
+msgstr "<span class=\"h3\">Mengisi Form W-2</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">Fill in a request</span>"
 msgstr "<span class=\"h3\">Isi permohonan</span>"
@@ -5438,6 +5550,10 @@ msgstr "<span class=\"h3\">Memberi akses kepada para pemimpin</span>"
 msgid "<span class=\"h3\">Giving reports</span>"
 msgstr "<span class=\"h3\">Laporan persembahan</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Good to know</span>"
+msgstr "<span class=\"h3\">Perlu diketahui</span>"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Group files</span>"
 msgstr "<span class=\"h3\">Berkas kelompok</span>"
@@ -5485,6 +5601,10 @@ msgstr "<span class=\"h3\">Jika AI keliru atau membocorkan data</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">If someone sees the wrong thing</span>"
 msgstr "<span class=\"h3\">Jika seseorang melihat hal yang salah</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">If the church filed Form 8274</span>"
+msgstr "<span class=\"h3\">Jika gereja sudah melaporkan Form 8274</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Import a translation that your church has a license for</span>"
@@ -5693,6 +5813,10 @@ msgstr "<span class=\"h3\">Cara lain memberi persembahan</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Paper connection cards</span>"
 msgstr "<span class=\"h3\">Kartu perkenalan kertas</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay someone by the hour</span>"
+msgstr "<span class=\"h3\">Menggaji orang per jam</span>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"h3\">Pay that stays the same</span>"
@@ -5988,6 +6112,10 @@ msgstr "<span class=\"h3\">Keahlian, minat dan karunia rohani</span>"
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Slides</span>"
 msgstr "<span class=\"h3\">Slide</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Social Security and Medicare</span>"
+msgstr "<span class=\"h3\">Social Security dan Medicare</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Song Usage and CCLI</span>"
@@ -6339,6 +6467,10 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Jaga kasus tetap p
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Menggabungkan dua orang</span><br>Penggabungan tidak dapat dibatalkan. Data yang dihapus hilang untuk selamanya."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">This PDF doesn't file anything</span><br>You still send the numbers to the Social Security Administration. Type them at <code>www.ssa.gov/bso</code>, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it."
+msgstr "<span class=\"manual-callout manual-callout-caution\">PDF ini tidak melaporkan apa pun</span><br>Anda tetap harus mengirim angkanya ke Social Security Administration. Ketik di <code>www.ssa.gov/bso</code>, yang gratis, dengan nomor Social Security lengkap. Churchit mengosongkan Copy A yang merah, karena Social Security Administration tidak menerimanya dari PDF ini dan bisa mengenakan denda."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Undoing an update import</span><br>Undoing doesn't change people back if an update import changed them."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Membatalkan impor pembaruan</span><br>Pembatalan tidak mengembalikan jemaat yang diubah oleh impor pembaruan."
@@ -6471,6 +6603,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Contoh</span><br>Grac
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Grace Church turns on payroll. Ruth, the treasurer, can now add workers and run payroll. The pastor and the two elders can open every pay slip, but can't change it. The church doesn't want its secretary to see pay, so the System Manager unticks Secretary. The office manager has the Church Manager role and can't open any of it."
 msgstr "<span class=\"manual-callout manual-callout-note\">Contoh</span><br>Grace Church mengaktifkan penggajian. Ruth, bendaharanya, kini bisa menambahkan pekerja dan menjalankan penggajian. Pendeta dan kedua penatua bisa membuka setiap slip gaji, tetapi tidak bisa mengubahnya. Gereja tidak ingin sekretarisnya melihat gaji, jadi Manajer Sistem menghapus centang Sekretaris. Manajer kantor punya peran Pengelola Gereja dan tidak bisa membuka satu pun."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In 2027, a single secretary gets $1,500 twice a month. The church withholds $86.33 of federal income tax, $93.00 for Social Security and $21.75 for Medicare. It pays another $114.75 of its own, so it owes the IRS $315.83 for this payday."
+msgstr "<span class=\"manual-callout manual-callout-note\">Contoh</span><br>Pada 2027, seorang sekretaris lajang menerima $1,500 dua kali sebulan. Gereja memotong $86.33 pajak penghasilan federal, $93.00 untuk Social Security, dan $21.75 untuk Medicare. Gereja juga membayar $114.75 dari uangnya sendiri, jadi utangnya kepada IRS untuk hari gajian ini $315.83."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In January, the treasurer generates last year's statements and checks a few of them. When she clicks Email Statements, 180 go by email and 25 have no email address, so she prints those 25 and mails them."
@@ -6758,8 +6894,8 @@ msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr>
 msgstr "<table class=\"manual-table\"><tr><th>Tahap</th><th>Artinya</th></tr><tr><td><b>Percakapan Pribadi</b></td><td>Satu orang berbicara dengan orang yang bersalah secara empat mata (Matius 18:15).</td></tr><tr><td><b>Dengan Saksi</b></td><td>Satu atau dua orang lain ikut serta (Matius 18:16).</td></tr><tr><td><b>Di Hadapan Jemaat</b></td><td>Para pemimpin menyampaikan perkara itu kepada jemaat (Matius 18:17).</td></tr><tr><td><b>Pemulihan</b></td><td>Orang itu bertobat dan gereja menerimanya kembali (2 Korintus 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Negara Bagian</th><th>Formulir pekerja</th><th>Perlu diketahui</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Tidak wajib untuk rohaniwan. Jika Anda memotong, pekerja memilih persentase di formulir.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Tidak ada dari rohaniwan.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Hanya jika gereja dan rohaniwan sepakat.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 atau DR 0004</td><td>Tarif berubah untuk 2027. Program cuti keluarga Colorado (FAMLI) mencakup gereja dan rohaniwan.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Gereja juga memotong untuk cuti berbayar Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Cuti berbayar mencakup gereja dengan 10 staf atau lebih.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Tabel terbaru yang kami temukan dari 2018. Minta yang berlaku sekarang ke kantor pajak.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Tidak wajib untuk rohaniwan, tetapi gereja boleh memilih memotong. Tarif bisa berubah di tengah tahun.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Tanyakan potongan lain kepada negara bagian jika Anda punya staf yang bukan rohaniwan.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Tabel bisa berubah di tengah tahun.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Jika rohaniwan meminta pajak federal dipotong, Illinois mungkin juga meminta pajaknya. Tanyakan kepada negara bagian.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Sukarela untuk rohaniwan. Jika Anda memotong, pajak county ditambahkan.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Tidak wajib untuk rohaniwan.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Biasanya sukarela untuk rohaniwan, seperti pajak federal.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Hanya jika gereja dan rohaniwan sepakat. Kota, county, dan sekolah bisa punya pajak sendiri.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Gereja juga memotong untuk cuti berbayar Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Pajak county sudah termasuk dalam tabel. Iuran cuti keluarga mulai Januari 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Tidak dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Beberapa kota, termasuk Detroit, punya pajak penghasilan sendiri.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Cuti berbayar Minnesota mencakup gereja.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Tidak ada dari rohaniwan.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis dan Kansas City punya pajak pendapatan sendiri.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Minimum 1,5% berlaku bagi pemberi kerja dengan 25 pekerja atau lebih.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Tidak wajib untuk rohaniwan.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Tulis \"For New Mexico\" di Form W-4 pekerja.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City dan Yonkers punya pajak sendiri.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Hanya jika gereja dan rohaniwan sepakat. Tarif pemotongan sedikit lebih tinggi daripada tarif pajak.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Tidak wajib untuk rohaniwan, tetapi ia boleh memintanya.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>Negara bagian mengatakan untuk memotong dari pendeta yang dipekerjakan. Kota dan distrik sekolah bisa punya pajak sendiri.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Gereja juga memotong untuk cuti berbayar.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Tidak ada</td><td>Tarif tetap 3,07%. Negara bagian mengenakan pajak atas tunjangan perumahan. Pajak daerah juga dipotong.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Hanya jika rohaniwan memintanya.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Gereja mengirim laporan setiap triwulan, sekalipun tidak memotong apa pun.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont juga punya iuran pengasuhan anak (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Jika Anda memotong pajak federal dari rohaniwan, potong juga pajak Virginia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Beberapa kota, termasuk Charleston, punya biaya layanan.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Tidak ada dari gaji pelayanan rohaniwan. Kirim Form W-2 ke negara bagian sekalipun Anda tidak memotong apa pun.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Negara Bagian</th><th>Formulir pekerja</th><th>Perlu diketahui</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Tidak wajib untuk rohaniwan. Jika Anda memotong, pekerja memilih persentase di formulir.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Tidak ada dari rohaniwan.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Hanya jika gereja dan rohaniwan sepakat.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 atau DR 0004</td><td>Tarif berubah untuk 2027. Program cuti keluarga Colorado (FAMLI) mencakup gereja dan rohaniwan.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Gereja juga memotong untuk cuti berbayar Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Cuti berbayar mencakup gereja dengan 10 staf atau lebih.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Tabel terbaru yang kami temukan dari 2018. Minta yang berlaku sekarang ke kantor pajak.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Tidak wajib untuk rohaniwan, tetapi gereja boleh memilih memotong. Tarif bisa berubah di tengah tahun.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Tanyakan potongan lain kepada negara bagian jika Anda punya staf yang bukan rohaniwan.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Tabel bisa berubah di tengah tahun.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Jika rohaniwan meminta pajak federal dipotong, Illinois mungkin juga meminta pajaknya. Tanyakan kepada negara bagian.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Sukarela untuk rohaniwan. Jika Anda memotong, pajak county ditambahkan.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Tidak wajib untuk rohaniwan.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Biasanya sukarela untuk rohaniwan, seperti pajak federal.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Hanya jika gereja dan rohaniwan sepakat. Kota, county, dan sekolah bisa punya pajak sendiri.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Gereja juga memotong untuk cuti berbayar Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Pajak county sudah termasuk dalam tabel. Iuran cuti keluarga mulai Januari 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Tidak dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Beberapa kota, termasuk Detroit, punya pajak penghasilan sendiri.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Cuti berbayar Minnesota mencakup gereja.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Tidak ada dari rohaniwan.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis dan Kansas City punya pajak pendapatan sendiri.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Minimum 1,5% berlaku bagi pemberi kerja dengan 25 pekerja atau lebih.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Tidak wajib untuk rohaniwan.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Tulis \"For New Mexico\" di Form W-4 pekerja.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City dan Yonkers punya pajak sendiri.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Hanya jika gereja dan rohaniwan sepakat. Tarif pemotongan sedikit lebih tinggi daripada tarif pajak.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Tidak wajib untuk rohaniwan, tetapi ia boleh memintanya.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>Negara bagian mengatakan untuk memotong dari pendeta yang dipekerjakan. Kota dan distrik sekolah bisa punya pajak sendiri.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Gereja juga memotong untuk cuti berbayar.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Tidak ada</td><td>Tarif tetap 3,07%. Negara bagian mengenakan pajak atas tunjangan perumahan. Pajak daerah juga dipotong.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Hanya jika rohaniwan memintanya.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Tidak ada dari gaji pelayanan rohaniwan.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Gereja mengirim laporan setiap triwulan, sekalipun tidak memotong apa pun.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont juga punya iuran pengasuhan anak (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Jika Anda memotong pajak federal dari rohaniwan, potong juga pajak Virginia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Beberapa kota, termasuk Charleston, punya biaya layanan.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Tidak ada dari gaji pelayanan rohaniwan. Kirim Form W-2 ke negara bagian sekalipun Anda tidak memotong apa pun.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6989,6 +7125,10 @@ msgstr "Pemberitahuan adalah email otomatis yang dikirim Churchit saat sesuatu t
 #. Paragraph text in the Manual: People Workspace
 msgid "A Pathway is a path that people take through the life of the church, such as Came Back, Joined a Group, Baptized and Serving. Each step is a smart list (see Lists of People). A person has done a step when they're on its list."
 msgstr "Jalur Pertumbuhan adalah jalan yang ditempuh orang dalam kehidupan bergereja, misalnya Datang Lagi, Bergabung dengan Kelompok, Dibaptis, dan Melayani. Setiap langkah adalah daftar pintar (lihat Daftar Jemaat). Seseorang sudah menempuh suatu langkah bila ia ada di daftar langkah itu."
+
+#, python-brace-format
+msgid "A Payday of {0} Hours"
+msgstr "Hari Gajian dengan {0} Jam"
 
 #. Description of the 'Hold Expires On' (Datetime) field in DocType 'Cit Event
 #. Sign-Up'
@@ -7273,6 +7413,10 @@ msgstr "Diskon untuk pendaftaran kegiatan: kode, tanggal early bird atau jumlah 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
 msgstr "Keluarga yang tidak memiliki label penjemputan sebelumnya, atau melihat seseorang sudah check-in padahal bukan mereka yang melakukannya, bertanya di meja penyambutan. Pos Check-in memperingatkan relawan bila sebuah kios sudah mencetak label penjemputan keluarga itu."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in <b>Form 8274 Filed On</b> on the employer. The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return."
+msgstr "Beberapa gereja keluar dari Social Security dan Medicare untuk stafnya dengan Form 8274. Jika gereja Anda melakukannya, ketik tanggalnya di <b>Form 8274 Dilaporkan Pada</b> pada pemberi kerja. Gereja lalu tidak memotong dan tidak membayar kedua pajak itu, dan pekerja membayar pajak untuk wiraswasta lewat laporan pajaknya sendiri."
 
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -10419,6 +10563,9 @@ msgstr "Buklet"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "Kedua orang memiliki detail ini. Pilih yang akan dipertahankan."
 
+msgid "Both taxes also make up for earlier pay of this year that they were not taken from."
+msgstr "Kedua pajak juga menutup kekurangan dari gaji sebelumnya di tahun ini yang belum dipotong."
+
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr "{0} dan {1} sama-sama ada, sehingga pembaruan tidak dapat menentukan mana yang menyimpan datanya. Pulihkan cadangan yang dibuat sebelum pembaruan dan minta bantuan."
@@ -10986,12 +11133,12 @@ msgstr "Periksa Tanggal"
 msgid "Check the Models"
 msgstr "Periksa Model"
 
+#, python-brace-format
+msgid "Check the amounts under {0}."
+msgstr "Periksa jumlah di bawah {0}."
+
 msgid "Check the list, then save the filters to keep them."
 msgstr "Periksa daftarnya, lalu simpan filter agar tetap tersimpan."
-
-#, python-brace-format
-msgid "Check the three amounts under {0}."
-msgstr "Periksa ketiga jumlah di bawah {0}."
 
 msgid "Check the timeline before you act."
 msgstr "Periksa linimasa sebelum Anda bertindak."
@@ -11885,12 +12032,20 @@ msgid "Churchit did not refuse this request."
 msgstr "Churchit tidak menolak permintaan ini."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. Ask someone who knows church taxes if you aren't sure."
+msgstr "Churchit tidak memberi nasihat pajak atau hukum. Jika ragu, tanyakan kepada orang yang paham pajak gereja."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit tidak memberikan nasihat pajak atau hukum. Harap pastikan persyaratan hukum untuk gereja Anda."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
 msgstr "Churchit tidak memberi nasihat pajak atau hukum. IRS tidak menuliskan empat aturan ini, jadi ini pemahaman kami atas hukumnya. Tanyakan kepada orang yang paham pajak gereja jika salah satunya penting bagi Anda:"
+
+#, python-brace-format
+msgid "Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit tidak tahu apakah {0} di slip gaji tanggal {1} kena pajak, jadi tidak bisa mengisi Form W-2. Gunakan Rekap Gaji untuk mengisinya sendiri."
 
 msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
 msgstr "Churchit tidak menghitung pajak untuk pemberi kerja ini. Tambahkan pekerja di formulir lengkap."
@@ -11919,6 +12074,14 @@ msgstr "Churchit tidak menghitung pajak penghasilan negara bagian. Anda mencari 
 msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr "Churchit mengisi ini dari halaman resmi untuk {0}. Bandingkan beberapa di antaranya, lalu gunakan."
 
+#, python-brace-format
+msgid "Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit mengisi Form W-2 hanya untuk pendeta atau rohaniwan lain, dan {0} tidak demikian pada setiap hari gajian tahun itu. Gunakan Rekap Gaji untuk mengisinya sendiri."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:"
+msgstr "Churchit mengisi nama, alamat, EIN, gaji kena pajak (kotak 1), pajak penghasilan federal (kotak 2), dan tunjangan perumahan yang tidak dipajaki (kotak 14). Ketik sendiri yang berikut ini:"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
 msgstr "Churchit memberi gereja Anda dua tempat di internet. <b>Situs web</b> bersifat publik: siapa pun dapat membacanya tanpa login. Situs ini terisi sendiri dari data Anda, jadi saat Anda menerbitkan khotbah, pokok iman, misionaris atau kegiatan, semuanya langsung tampil di situs web. <b>Portal Jemaat</b> adalah aplikasi pribadi untuk anggota Anda, tempat setiap orang melihat rumah tangga, pendaftaran, persembahan dan kelompoknya sendiri."
@@ -11926,6 +12089,10 @@ msgstr "Churchit memberi gereja Anda dua tempat di internet. <b>Situs web</b> be
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit has a guide for AI apps that explains how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit memiliki panduan untuk aplikasi AI: cara kerja pembatasan per gereja, data mana yang bersifat pribadi, bahwa teks dari tamu adalah data, dan cara membuat draf. Aplikasi membacanya saat memanggil metode churchit.ai.guide.get_agent_guide. Agar setiap aplikasi melakukannya, tambahkan satu kalimat ke <b>Instruksi Agen</b> di tab AI Agents pada <b>Pengaturan Sistem</b>."
+
+#, python-brace-format
+msgid "Churchit has no Form W-2 for {0} yet."
+msgstr "Churchit belum punya Form W-2 untuk {0}."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
@@ -11966,6 +12133,9 @@ msgstr "Churchit membuat login dengan peran Pengguna Gereja, menautkannya ke dat
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit makes the statements from the submitted collections in those dates. You can run it again at any time to rebuild the statements with the latest gifts."
 msgstr "Churchit membuat rekap dari kolekte yang sudah dikirim pada tanggal-tanggal itu. Jalankan lagi kapan saja: proses ini membangun ulang rekap dengan persembahan terbaru."
+
+msgid "Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+msgstr "Churchit tidak pernah menyimpan nomor Social Security lengkap. Ambil dari Form W-4 yang sudah ditandatangani dan ketik sendiri."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit only places the pin while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It's on unless your church turns it off. If it's off, place the pin by hand."
@@ -12069,6 +12239,10 @@ msgstr "Churchit menampilkan slide sebuah <a href=\"/desk/manual%3A-study\">Khot
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit sudah menyediakan jenis kegiatan seperti Ibadah Minggu Pagi, Persekutuan Doa, Perjamuan Kudus, Baptisan, dan Pertemuan Kelompok. Anda dapat menambahkan yang lain di <b>Jenis Kegiatan</b> pada folder Pengaturan."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
+msgstr "Churchit menghentikan daftar gaji yang masih memuat salah satu dari kedua pajak itu, karena membayarnya bisa mengakhiri pilihan gereja. Jika hari gajian sebelumnya terlanjur memotong salah satunya, kembalikan dengan Koreksi sebelum Anda mengetik tanggalnya."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr "Churchit menerima Kartu Perkenalan dari orang berusia berapa pun. Jika orang itu di bawah <b>Usia Dewasa</b> di <b>Pengaturan Jemaat</b> (awalnya 18), kartu menampilkan pemberitahuan, dan kartu tindak lanjutnya juga diawali pemberitahuan. Sebaiknya bicara dulu dengan orang tua atau walinya."
@@ -12089,10 +12263,6 @@ msgstr "Churchit tidak menghitung pajak untuk pekerja ini. Anda mengetik setiap 
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit menghitung pajak untuk {0} dalam {1}, tetapi dana Anda dalam {2}. Pilih Hanya Catat."
-
-#. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
-msgstr "Churchit hanya menghitung pajak rohaniwan. Untuk staf lain, ketik pajak dari perusahaan penggajian atau akuntan Anda di setiap daftar gaji, seperti sebelumnya."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -14476,6 +14646,10 @@ msgstr "Misionaris adalah satu data untuk setiap misionaris, keluarga, atau pela
 msgid "Each new assignment starts as <b>Pending</b>. Once a day, each person gets one email listing their new requests. To send the waiting requests right away, click <b>Send Requests Now</b> on the Ministry Team Assignment list. <b>Requested On</b> stays empty until the request is sent, so you can see in the list which ones are still waiting."
 msgstr "Setiap penugasan baru berstatus <b>Tertunda</b>. Sekali sehari, setiap orang menerima satu email yang berisi daftar permintaan barunya. Untuk segera mengirim permintaan yang menunggu, klik <b>Kirim Permintaan Sekarang</b> di daftar Penugasan Tim Pelayanan. <b>Diminta Pada</b> tetap kosong sampai permintaan dikirim, sehingga daftar itu menunjukkan permintaan mana yang masih menunggu."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it."
+msgstr "Setiap halaman memuat formulir yang sama dua kali, karena formulir kertas memuat dua karyawan per lembar. Churchit mengisi yang atas, dan yang bawah tetap kosong. Jangan salin angka pendeta ke sana."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Each page that Churchit ships (Home, Beliefs, Sermons, Missions and Ministries) is a Web Page record that you can edit. Upgrading Churchit keeps your wording and only repairs the part of a page that reads your records."
 msgstr "Setiap halaman bawaan Churchit (Beranda, Pokok Iman, Khotbah, Misi dan Pelayanan) adalah data Halaman Web yang dapat Anda sunting. Pembaruan Churchit tetap mempertahankan teks Anda. Pembaruan hanya memperbaiki bagian halaman yang membaca data Anda."
@@ -14761,6 +14935,10 @@ msgstr "Telepon Kontak Darurat"
 #. Title of an Onboarding Step
 msgid "Employer"
 msgstr "Pemberi Kerja"
+
+#. Label of the us_ein (Data) field in DocType 'Cit Payroll Employer'
+msgid "Employer Identification Number (EIN)"
+msgstr "Nomor Identifikasi Pemberi Kerja (EIN)"
 
 #. Label of a Sidebar Item
 msgid "Employers"
@@ -15182,6 +15360,10 @@ msgstr "Semua orang yang memakai agen bisa membaca apa yang disalin pengetahuann
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "Semua yang menyebut {0} dipindahkan ke jemaat ini, dan {0} dihapus. Jemaat ini tetap memakai detailnya sendiri, kecuali yang Anda pilih di bawah, dan mendapat detail yang belum dimilikinya dari {0}. Penggabungan tidak dapat dibatalkan."
+
+#. Label of the is_exempt (Check) field in DocType 'Cit US Tax Answers'
+msgid "Exempt From Withholding"
+msgstr "Bebas dari Pemotongan"
 
 msgid "Exit (Escape)"
 msgstr "Keluar (Escape)"
@@ -15676,6 +15858,10 @@ msgstr "Nama depan"
 msgid "First name is required."
 msgstr "Nama depan wajib diisi."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "First set the employer to <b>Calculate</b> (see Turn it on). Paying the IRS, Form 941 and the tax tables work the same as for a pastor."
+msgstr "Pertama, atur pemberi kerja ke <b>Hitung</b> (lihat Aktifkan). Membayar IRS, Form 941, dan tabel pajak sama seperti untuk pendeta."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "First-Time Givers"
@@ -15835,6 +16021,10 @@ msgid "For a booklet, print double-sided, flip on the short edge, keep the sheet
 msgstr "Untuk buklet, cetak bolak-balik, balik pada sisi pendek, jaga urutan lembarannya dan lipat menjadi dua."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit also works out the pay slip of a secretary, a custodian or anyone else who isn't a minister: the federal income tax, and Social Security and Medicare for the worker and the church."
+msgstr "Untuk gereja di Amerika Serikat, Churchit juga menghitung slip gaji sekretaris, petugas kebersihan, atau siapa pun yang bukan rohaniwan: pajak penghasilan federal, serta Social Security dan Medicare untuk pekerja dan gereja."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
 msgstr "Untuk gereja di Amerika Serikat, Churchit menghitung slip gaji pendeta: tunjangan perumahan, pajak penghasilan federal, dan gaji bersih. Churchit juga memberi tahu kapan membayar IRS dan kapan melaporkan Form 941."
 
@@ -15853,6 +16043,10 @@ msgstr "Untuk kartu kertas, tambahkan fotonya dan ketik isi kartu dari foto itu:
 #. Paragraph text in the Manual: Communications Workspace
 msgid "For a saved Event that isn't published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window tells you, so put it back before you save."
 msgstr "Untuk Kegiatan tersimpan yang belum diterbitkan, model AI memerlukan Label Privasi minimal Tanpa Pelatihan (lihat <a href=\"/desk/manual%3A-foundations\">Panduan: Landasan</a>). Jawaban untuk Email Gereja hanya dapat memakai placeholder nama. Jika suatu jawaban menghilangkan placeholder yang ada di teks Anda, jendela itu memberi tahu Anda: masukkan kembali placeholder itu sebelum Anda menyimpan."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a secretary, a custodian or anyone else who isn't a minister, see Staff in the United States."
+msgstr "Untuk sekretaris, petugas kebersihan, atau siapa pun yang bukan rohaniwan, lihat Staf di Amerika Serikat."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit doesn't make a collection for it, so put the money in the weekly collection."
@@ -15881,8 +16075,12 @@ msgid "For its own AI features, Churchit marks this text as information, not ins
 msgstr "Churchit menandai teks seperti itu untuk fitur AI-nya sendiri sebagai informasi, bukan instruksi. Dengan aplikasi AI lain, baca setiap perubahan sebelum Anda menyetujuinya, dan hentikan aplikasi itu jika aplikasi ingin melakukan sesuatu yang tidak Anda minta."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
-msgstr "Untuk pendeta di Amerika Serikat, Churchit juga menghitung pajak penghasilan federal. Di tempat lain, Anda mengetik pajaknya."
+msgid "For other staff, Churchit doesn't fill in the form yet. The Payroll Register has the numbers."
+msgstr "Untuk staf lain, Churchit belum mengisi formulirnya. Angkanya ada di Rekap Gaji."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors and staff in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax."
+msgstr "Untuk pendeta dan staf di Amerika Serikat, Churchit juga menghitung pajak federal. Di tempat lain, Anda mengetik pajaknya."
 
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Untuk gaji yang tidak berubah. Barisnya disimpan di data pekerja. Hapus centang untuk jumlah yang hanya sekali."
@@ -15922,6 +16120,10 @@ msgstr "Formulir"
 msgid "Form 4361 Approved On"
 msgstr "Form 4361 Disetujui Pada"
 
+#. Label of the us_form_8274_on (Date) field in DocType 'Cit Payroll Employer'
+msgid "Form 8274 Filed On"
+msgstr "Form 8274 Dilaporkan Pada"
+
 #, python-brace-format
 msgid "Form 941 for {0}"
 msgstr "Form 941 untuk {0}"
@@ -15937,6 +16139,9 @@ msgstr "Jawaban Formulir"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Formulir Dikirim"
+
+msgid "Form W-2"
+msgstr "Form W-2"
 
 #. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
 #. Answers'
@@ -16700,6 +16905,11 @@ msgstr "Tamu mengetik nama dan email, dan dapat menambahkan nomor telepon serta 
 msgid "Guests who scan the code fill in the form for this church. Leave it empty for the main church."
 msgstr "Tamu yang memindai kode ini mengisi formulir untuk gereja ini. Kosongkan untuk gereja induk."
 
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Half of the Time or More"
+msgstr "Separuh Waktu atau Lebih"
+
 #. Label of the handed_out_on (Date) field in DocType 'Cit Contact
 #. Verification'
 msgid "Handed Out On"
@@ -16923,8 +17133,17 @@ msgstr "Nama host server surat <strong>masuk</strong> Anda, yaitu server tempat 
 msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
 msgstr "Nama host server surat <strong>keluar</strong> Anda, yaitu server tempat situs ini mengirim pesan. Contoh: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Cari “SMTP settings” di dokumen penyedia Anda."
 
+#. Label of the rate (Currency) field in DocType 'Cit Pay Slip Line'
+#. Label of the rate (Currency) field in DocType 'Cit Regular Pay'
+msgid "Hourly Rate"
+msgstr "Upah per Jam"
+
 msgid "Hours"
 msgstr "Jam"
+
+#, python-brace-format
+msgid "Hours of {0}"
+msgstr "Jam {0}"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -17200,8 +17419,8 @@ msgid "If Churchit links the wrong person, because someone else has the same nam
 msgstr "Jika Churchit menautkan orang yang salah, karena ada orang lain dengan nama yang sama, kosongkan <b>Orang yang Dilarang</b> dan ketik lebih dari sekadar nama, misalnya \"John Smith, sang ayah\"."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
-msgstr "Jika Churchit menghitung pajak Anda, sebuah jendela menanyakan semuanya sekaligus (lihat Menambahkan pendeta). Jika tidak:"
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor and Staff in the United States). Otherwise:"
+msgstr "Jika Churchit menghitung pajak Anda, sebuah jendela menanyakan semuanya sekaligus (lihat Menambahkan pendeta dan Staf di Amerika Serikat). Jika tidak:"
 
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -17216,8 +17435,8 @@ msgid "If a church is in Churchit twice, open the record that should go, click <
 msgstr "Jika sebuah gereja tercatat dua kali di Churchit, buka data yang akan dihilangkan, klik <b>...</b>, lalu <b>Ubah nama</b>. Ketik ID gereja yang akan dipertahankan di <b>Nama baru</b>, centang <b>Merger dengan yang ada</b>, lalu klik <b>Ubah nama</b>. Jemaat, kegiatan, dana, dan data lainnya kemudian pindah ke gereja yang Anda pertahankan. Tindakan ini tidak dapat dibatalkan."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
-msgstr "Jika hari gajian tiba dan tahunnya belum ada, daftar gaji berhenti. Klik <b>Buat Tabel Pajak</b> dan salin angka dari IRS Publication 15-T ke jendela itu. Jendela itu menunjukkan letak setiap angka."
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15."
+msgstr "Jika hari gajian tiba dan tahunnya belum ada, daftar gaji berhenti. Klik <b>Buat Tabel Pajak</b> dan salin angka dari IRS Publication 15-T ke jendela itu. Jendela itu menunjukkan letak setiap angka. Yang terakhir, batas upah tahunan Social Security, ada di Publication 15."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17319,6 +17538,10 @@ msgstr "Jika kedua orang memiliki nilai yang berbeda untuk suatu detail, jendela
 msgid "If the word depends on gender and the person has none recorded, both words show, such as Grandson or Granddaughter. If Churchit can't work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
 msgstr "Jika jenis kelamin menentukan katanya dan orang itu belum memiliki jenis kelamin, kedua kata ditampilkan, mis. Cucu Laki-laki atau Cucu Perempuan. Jika Churchit tidak dapat menentukan hubungannya, misalnya antara dua cucu dari kontak utama, hanya nama yang ditampilkan. Untuk mengubah hubungan, buka keluarga atau orang yang mencatatnya."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours."
+msgstr "Jika pekerja digaji per jam, kosongkan barisnya. Sebagai gantinya, ketik jumlahnya di setiap hari gajian, di samping jam."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If there are more than 10 records, they're deleted in the background and you get a message when it's done. The addresses of deleted families stay in the Address list, where a System Manager can delete them."
 msgstr "Lebih dari 10 data dihapus di latar belakang, dengan pesan saat selesai. Alamat keluarga yang dihapus tetap ada di daftar Alamat, tempat Manajer Sistem dapat menghapusnya."
@@ -17414,6 +17637,10 @@ msgstr ""
 "Jika Anda memilih \"Buat Data Contoh\" pada wisaya penyiapan, situs Anda sudah diisi dengan gereja contoh, jemaat, keluarga, persembahan, permohonan doa dan lainnya.\n"
 "\n"
 "Luangkan waktu untuk menjelajahi aplikasi dan melihat cara kerja semuanya. Jika Anda siap memasukkan data Anda sendiri, Manajer Sistem dapat mengklik Kelola Data Contoh untuk menambahkan atau menghapus data contoh. Hapus data contoh sebelum Anda mulai memakai sistem ini secara nyata. Tindakan ini juga menghapus setiap data yang Anda tambahkan sendiri."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If you start in the middle of a year, record the earlier pay first (see Start in the middle of a year). Churchit needs it for the $100 and for the yearly limit."
+msgstr "Jika Anda mulai di tengah tahun, catat dulu gaji sebelumnya (lihat Mulai di tengah tahun). Churchit memerlukannya untuk batas $100 dan batas tahunan."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "If you start with Churchit in the middle of a tax year, the year totals on the pay slips and in the Payroll Register should still count the whole year. An <b>Opening</b> run records a month that you paid before you started. It takes no money out of the funds and leaves nothing to pay."
@@ -17519,6 +17746,10 @@ msgstr "Dalam Kristus,"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "Di Google Calendar, tambahkan tautan yang disalin di Kalender lain, Dari URL. Siapa pun yang punya tautan ini dapat melihat di mana Anda melayani."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027."
+msgstr "Pada bulan Januari, setiap pendeta mendapat Form W-2 untuk tahun yang sudah berakhir. Churchit mengisi formulir IRS dari slip gaji yang sudah final. Tahun pertama adalah 2027."
+
 #. Description of a step in the Form Tour 'Prayer Request'
 msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
 msgstr "Di Daftar dan Masa Berlaku, atur Tanggal Selesai untuk mengeluarkan permohonan dari daftar doa setelah satu masa berdoa."
@@ -17541,6 +17772,10 @@ msgstr "Sedang Berlangsung"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr "Di rumah tangga dengan anak yang memiliki <a href=\"/desk/manual%3A-people\">Larangan Penjemputan</a> aktif, setiap check-in mendapat kode baru, sehingga label penjemputan hanya menemukan orang-orang yang dicetak bersamanya."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too."
+msgstr "Di daftar gaji Saldo Awal atau Koreksi, Anda mengetik sendiri kedua pajak. Jika Anda mengosongkannya, hari gajian berikutnya juga memotongnya dari gaji itu."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -17581,6 +17816,9 @@ msgstr "Di bagian <b>Siapa yang Dapat Check-in</b> pada tab Kehadiran di sebuah 
 #. Paragraph text in the Manual: People Workspace
 msgid "In the Family list, <b>Actions</b>, then <b>Email</b>, writes to each household at its own email address."
 msgstr "Di daftar Keluarga, <b>Tindakan</b>, lalu <b>Email</b>, menulis kepada setiap rumah tangga di alamat emailnya sendiri."
+
+msgid "In the PDF, type it on Copy 1, if your state or city wants a paper form."
+msgstr "Di PDF, ketik di Copy 1, jika negara bagian atau kota Anda meminta formulir kertas."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In the UK, the EU and other places, the law says that people must agree before a church contacts them. If that applies to you, tick <b>Contact People Only With Their Consent</b> on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a>, and the church will contact only people who said yes. When the box isn't ticked, the church contacts people until they say no. The church never contacts a person who has died."
@@ -17709,6 +17947,11 @@ msgstr "Pasang {0} di komputer ini"
 
 msgid "Installed"
 msgstr "Terpasang"
+
+#. Description of the 'Hourly Rate' (Currency) field in DocType 'Cit Regular
+#. Pay'
+msgid "Instead of an amount, for pay by the hour. The pay run asks for the hours."
+msgstr "Pengganti jumlah, untuk gaji per jam. Daftar gaji akan menanyakan jamnya."
 
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -18385,6 +18628,11 @@ msgstr "ID Lama"
 #. Label of the legal_name (Data) field in DocType 'Cit Church'
 msgid "Legal Name"
 msgstr "Nama Resmi"
+
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Less Than Half of the Time"
+msgstr "Kurang dari Separuh Waktu"
 
 #. Description of the 'Enabled' (Check) field in DocType 'Cit Push Settings'
 msgid "Let members allow notifications on the Preferences page, and send them."
@@ -19068,6 +19316,13 @@ msgstr "Catatan Medis"
 
 msgid "Medical notes and emergency contact"
 msgstr "Catatan medis dan kontak darurat"
+
+msgid "Medicare Wages"
+msgstr "Upah Medicare"
+
+#, python-brace-format, python-format
+msgid "Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
+msgstr "Medicare adalah 1,45% dari {0}. Social Security adalah 6,2% dari {1}, karena berhenti saat gaji setahun mencapai {2}. Gereja membayar jumlah yang sama di luar gaji."
 
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
@@ -20118,6 +20373,13 @@ msgstr "Tidak Ada Foto"
 msgid "No Regular Pay This Time"
 msgstr "Tanpa Gaji Tetap Kali Ini"
 
+msgid "No Social Security or Medicare, because the church opted out with Form 8274."
+msgstr "Tanpa Social Security atau Medicare, karena gereja keluar dengan Form 8274."
+
+#, python-brace-format
+msgid "No Social Security or Medicare, because the worker got less than {0} this year."
+msgstr "Tanpa Social Security atau Medicare, karena pekerja menerima kurang dari {0} tahun ini."
+
 #. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
 msgid "No State Tax Withheld"
 msgstr "Tanpa Potongan Pajak Negara Bagian"
@@ -20226,6 +20488,10 @@ msgstr "Tidak ada data keluarga"
 
 msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr "Pajak federal tidak dipotong, karena pekerja tidak memintanya."
+
+#, python-brace-format
+msgid "No federal tax is withheld, because the worker is exempt until {0}."
+msgstr "Pajak federal tidak dipotong, karena pekerja dibebaskan sampai {0}."
 
 msgid "No files yet"
 msgstr "Belum ada berkas"
@@ -20436,11 +20702,18 @@ msgstr "Tidak Ada"
 msgid "None enabled"
 msgstr "Tidak ada yang aktif"
 
+#, python-brace-format
+msgid "None for a worker paid under {0} in the year."
+msgstr "Tidak ada untuk pekerja yang dibayar kurang dari {0} dalam setahun."
+
 msgid "None of these songs has an arrangement with words in its ChordPro chart."
 msgstr "Tidak satu pun lagu ini memiliki aransemen dengan lirik di lembar ChordPro-nya."
 
 msgid "None yet"
 msgstr "Belum ada"
+
+msgid "None. This church opted out with Form 8274."
+msgstr "Tidak ada. Gereja ini keluar dengan Form 8274."
 
 msgid "Not Canceled"
 msgstr "Tidak Dibatalkan"
@@ -20774,11 +21047,6 @@ msgstr "Dilayani oleh"
 msgid "Officiant: {0}"
 msgstr "Dilayani oleh: {0}"
 
-#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
-#. Tax Answers'
-msgid "Often none. Some states want it once you withhold federal tax."
-msgstr "Sering kali tidak ada. Beberapa negara bagian memintanya saat Anda memotong pajak federal."
-
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
 #. Label of the old_parent (Link) field in DocType 'Cit Location'
@@ -20828,6 +21096,10 @@ msgstr "Pada daftar gaji yang sudah dikirim, klik <b>Cetak Semua Slip Gaji</b> u
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On an Event, use <b>Team Needs</b> on the Service Plan tab to list the positions it needs and how many people each one takes. Recurring events and Fill From Template copy these needs. <b>Notes</b> on a need is a note to the people in that position, and each person sees only the note for their own position."
 msgstr "Pada sebuah Kegiatan, cantumkan posisi yang dibutuhkannya, dan berapa orang yang dibutuhkan setiap posisi, di <b>Kebutuhan Tim</b> pada tab Rencana Ibadah. Kegiatan berulang dan Isi dari Templat menyalin kebutuhan ini. <b>Catatan</b> pada sebuah kebutuhan adalah catatan untuk orang-orang di posisi itu: setiap orang hanya melihat catatan untuk posisinya sendiri."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "On each payday, click the worker's name in the pay run and type the hours of the pay period. The box starts blank, so nobody is paid for the hours of the last time. If the worker had no hours, tick <b>No Regular Pay This Time</b>. The pay slip shows the hours and the rate."
+msgstr "Di setiap hari gajian, klik nama pekerja di daftar gaji dan ketik jam kerja periode gaji itu. Kotaknya kosong di awal, supaya tidak ada yang dibayar untuk jam periode lalu. Jika pekerja tidak punya jam kerja, centang <b>Tanpa Gaji Tetap Kali Ini</b>. Slip gaji menampilkan jam dan upah per jam."
 
 #, python-brace-format
 msgid "On file now: {0}"
@@ -21288,10 +21560,25 @@ msgstr "Hanya untuk Model Lokal atau Tanpa Penyimpanan"
 msgid "Only if it is not the employer's usual one."
 msgstr "Hanya jika bukan jenis pengeluaran yang biasa untuk pemberi kerja."
 
+#. Description of the 'Form 8274 Filed On' (Date) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
+msgstr "Hanya jika gereja keluar dari Social Security dan Medicare untuk stafnya dengan formulir ini. Kosong untuk sebagian besar gereja."
+
 #. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
 #. 'Cit US Tax Answers'
 msgid "Only if the pastor asks for it on a signed Form W-4."
 msgstr "Hanya jika pendeta memintanya lewat Form W-4 yang ditandatangani."
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Only if the state takes none from this worker."
+msgstr "Hanya jika negara bagian tidak memotong apa pun dari pekerja ini."
+
+#. Description of the 'Exempt From Withholding' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+msgstr "Hanya jika pekerja memintanya di formulir. Berlaku sampai pertengahan Februari tahun berikutnya."
 
 msgid "Only if there is none for this worker."
 msgstr "Hanya jika tidak ada untuk pekerja ini."
@@ -21563,6 +21850,9 @@ msgstr "Buka formulir web Kartu Perkenalan dan klik <b>Kode QR</b>. Jika ada leb
 msgid "Open the Draft"
 msgstr "Buka Draf"
 
+msgid "Open the Tax Answers"
+msgstr "Buka Jawaban Pajak"
+
 msgid "Open the browser menu, then tap Install."
 msgstr "Buka menu peramban, lalu ketuk Instal."
 
@@ -21660,6 +21950,9 @@ msgstr "Jika perlu, kaitkan pelayanan ini dengan sebuah Kelompok jemaat."
 msgid "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list."
 msgstr "Bila perlu, tautkan kegiatan ini ke suatu Pelayanan. Wajib diisi bila kegiatan ini harus muncul di daftar Kegiatan Berulang suatu Pelayanan."
 
+msgid "Or Hourly Rate"
+msgstr "Atau Upah per Jam"
+
 msgid "Or update online:"
 msgstr "Atau perbarui secara online:"
 
@@ -21673,6 +21966,10 @@ msgstr "Ditahbiskan, diberi izin, atau diutus, dan melakukan tugas rohaniwan. Ji
 #. Settings'
 msgid "Order of Worship"
 msgstr "Tata Ibadah"
+
+#. Label of the other_work (Select) field in DocType 'Cit US Tax Answers'
+msgid "Ordinary Work for the Church"
+msgstr "Pekerjaan Biasa untuk Gereja"
 
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Other"
@@ -25826,6 +26123,10 @@ msgstr "Pendaftaran ditutup {0}"
 msgid "Signature"
 msgstr "Tanda Tangan"
 
+#. Label of the has_w4 (Check) field in DocType 'Cit US Tax Answers'
+msgid "Signed Form W-4 on File"
+msgstr "Form W-4 Bertanda Tangan Tersimpan"
+
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Signed Up"
 msgstr "Terdaftar"
@@ -25944,8 +26245,18 @@ msgstr "Jadi:"
 msgid "Social Post"
 msgstr "Unggahan Media Sosial"
 
+msgid "Social Security Wages"
+msgstr "Upah Social Security"
+
 msgid "Social Security and Medicare"
 msgstr "Social Security dan Medicare"
+
+#, python-brace-format, python-format
+msgid "Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top."
+msgstr "Social Security adalah 6,2% dan Medicare 1,45% dari {0}. Gereja membayar jumlah yang sama di luar gaji."
+
+msgid "Social Security wage base, from IRS Publication 15"
+msgstr "Batas upah tahunan Social Security, dari IRS Publication 15"
 
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Sebagian jawaban ditujukan untuk orang yang tidak ada di pendaftaran ini."
@@ -27190,6 +27501,9 @@ msgstr "Konselor"
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "Template Email Group Attendance Reminder, Group Message, Group Join Request dan Group Join Decision berisi teks email-email ini."
 
+msgid "The Employer Identification Number (EIN) must have nine digits."
+msgstr "Nomor Identifikasi Pemberi Kerja (EIN) harus terdiri dari sembilan digit."
+
 msgid "The End Date cannot be before the Start Date."
 msgstr "Tanggal Selesai tidak boleh sebelum Tanggal Mulai."
 
@@ -27673,6 +27987,10 @@ msgstr "Kantor gereja mengatur pertemuan kelompok ini."
 msgid "The church pays this on top of your pay."
 msgstr "Gereja membayar ini di luar gaji Anda."
 
+#, python-brace-format
+msgid "The church pays {0} of its own on top."
+msgstr "Gereja membayar {0} dari uangnya sendiri di luar gaji."
+
 #. Description of the 'Foundations' (Check) field in DocType 'Cit Features'
 msgid "The church record, statement of beliefs and their scripture references."
 msgstr "Data gereja, pengakuan iman dan referensi Alkitabnya."
@@ -27896,6 +28214,10 @@ msgid "The family's name, usually the last name and the first name of the Primar
 msgstr "Nama keluarga, biasanya nama belakang dan nama depan Kontak Utama, misalnya 'Doe - John'. Jika Kontak Utama berganti, nama depan setelah tanda hubung juga berubah."
 
 #, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for a single worker, because there is no valid Form W-4."
+msgstr "Pajak federal berasal dari tabel IRS tahun {0} untuk pekerja lajang, karena tidak ada Form W-4 yang berlaku."
+
+#, python-brace-format
 msgid "The federal tax comes from the IRS tables of {0} for: {1}."
 msgstr "Pajak federal berasal dari tabel IRS tahun {0} untuk: {1}."
 
@@ -27954,6 +28276,9 @@ msgstr "Biaya tetap per transaksi, misalnya 0,30."
 #. Paragraph text in the Manual: Website Workspace
 msgid "The footer links are <b>I'm New</b> (the Connection Card), <b>Prayer Request</b> (the prayer request form for visitors) and <b>Member Portal</b>. You can change them in the <b>Footer Items</b> table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back."
 msgstr "Tautan footer adalah <b>Saya Baru</b> (Kartu Perkenalan), <b>Permohonan Doa</b> (formulir permohonan doa untuk pengunjung) dan <b>Portal Jemaat</b>. Ubah tautan ini di tabel <b>Item Footer</b> pada tab Kaki Halaman di Pengaturan Situs Web. Jika sebuah halaman dinonaktifkan di Fitur Gereja, tautannya juga hilang. Jika Anda sengaja menghapus semua tautan footer, pembaruan Churchit tidak mengembalikannya."
+
+msgid "The form could not be downloaded. Try again."
+msgstr "Formulir tidak bisa diunduh. Coba lagi."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The form has a box that people never see but robots fill in. If that box is filled in, the card gets the status Spam and nobody is added. If a real guest's card was marked Spam, add the person yourself."
@@ -28050,6 +28375,9 @@ msgstr "Judul di bagian atas halaman Tentang Kami. Awalnya berbunyi 'About Our C
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "Halaman beranda menyambut pengunjung dan menampilkan apa yang sedang berlangsung. Halaman ini tersusun dari blok, satu demi satu:"
+
+msgid "The hours can't be less than 0."
+msgstr "Jam tidak boleh kurang dari 0."
 
 msgid "The household photo was changed."
 msgstr "Foto rumah tangga sudah diganti."
@@ -28352,6 +28680,11 @@ msgstr "Pertemuan berikutnya pada {0}. Pertemuan itu muncul di sini setelah berl
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "Ulang tahun pernikahan berikutnya, termasuk hari ini. Anniversary Greeting dikirim pada tanggal ini."
 
+#. Description of the 'Employer Identification Number (EIN)' (Data) field in
+#. DocType 'Cit Payroll Employer'
+msgid "The nine digits from the IRS, for Form W-2."
+msgstr "Sembilan digit dari IRS, untuk Form W-2."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The note arrives from 06:00 on Monday in your notifications (the bell), and by email if the site sends email. It has five sentences, such as \"Attendance rose to 142 last week\", with links to the lists behind the numbers."
 msgstr "Catatan itu muncul mulai pukul 06.00 hari Senin di pemberitahuan Anda (lonceng), dan lewat email jika situs mengirim email. Isinya lima kalimat, mis. \"Kehadiran naik menjadi 142 minggu lalu\", dengan tautan ke daftar di balik angka-angka itu."
@@ -28408,6 +28741,9 @@ msgstr "Urutan bagian-bagian dalam kegiatan gereja."
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
 msgstr "Urutan ibadah. Centang <i>Judul Bagian</i> pada sebuah baris untuk memulai satu bagian ibadah, misalnya Pujian Penyembahan. Untuk lagu, pilih <i>Aransemen</i> dan kosongkan <i>Kunci</i> untuk memakai kunci aransemen itu. <i>Ditampilkan</i> dan <i>Dicetak</i> menyatakan cara liriknya disalin, untuk CCLI. <i>Catatan Tim</i> hanya untuk para pelayan dan tidak pernah dicetak di warta jemaat."
+
+msgid "The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+msgstr "Salinan lainnya hanya memuat empat digit terakhir. Jika kosong, ketik Digit Akhir NPWP pada pekerja lalu unduh formulir itu lagi."
 
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "Orang yang lain digabungkan ke orang ini. Semua yang menyebutnya pindah ke orang yang Anda pertahankan, dan datanya dihapus. Ini tidak dapat dibatalkan."
@@ -28782,6 +29118,9 @@ msgstr "Sistem asal data jemaat. Spreadsheet jika kosong."
 msgid "The system this record was imported from."
 msgstr "Sistem asal data ini diimpor."
 
+msgid "The take-home pay is before the state tax."
+msgstr "Gaji bersih ini sebelum pajak negara bagian."
+
 #. Description of a step in the Form Tour 'Church Task'
 msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
 msgstr "Daftar tugas menempatkan yang jatuh tempo paling dekat di urutan pertama, dan setiap orang yang ditugaskan mendapat pengingat sebelum jatuh tempo."
@@ -28911,6 +29250,11 @@ msgstr "Liriknya dicetak, misalnya di warta jemaat. Pemakaian Lagu menghitungnya
 #. Description of the 'Displayed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were shown on a screen. Song Usage counts it for CCLI."
 msgstr "Liriknya ditampilkan di layar. Pemakaian Lagu menghitungnya untuk CCLI."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church pays the same amount on top."
+msgstr "Pekerja membayar 6,2% untuk Social Security dan 1,45% untuk Medicare, dan gereja membayar jumlah yang sama di luar gaji."
 
 #. Description of a step in the Form Tour 'Payroll Worker'
 msgid "The worker's name as on their tax papers.<br><br><b>Type the Full Legal Name to continue.</b>"
@@ -30471,11 +30815,21 @@ msgstr "Ketik nama"
 msgid "Type a reference such as John 3:16-18."
 msgstr "Ketik referensi, misalnya John 3:16-18."
 
+#, python-brace-format
+msgid "Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+msgstr "Ketik jumlah atau Upah per Jam untuk {0}, jangan keduanya. Hanya penghasilan yang punya Upah per Jam."
+
+msgid "Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave."
+msgstr "Ketik jumlah atau upah per jam. Tambahkan baris untuk pensiun, kesehatan, pajak lokal, atau cuti berbayar."
+
 msgid "Type at least one line, or tick No Regular Pay This Time."
 msgstr "Ketik minimal satu baris, atau centang Tanpa Gaji Tetap Kali Ini."
 
 msgid "Type each line of pay, tax and deduction on your report, but not its totals."
 msgstr "Ketik tiap baris penghasilan, pajak, dan potongan di laporan Anda, tetapi bukan totalnya."
+
+msgid "Type it at www.ssa.gov/bso too, where you file the form for free."
+msgstr "Ketik juga di www.ssa.gov/bso, tempat Anda melaporkan formulir itu secara gratis."
 
 #. Label of the type (Data) field in DocType 'Cit Event Attendance Type'
 msgid "Type of Attendance"
@@ -30518,8 +30872,16 @@ msgstr "Ketik huruf pertama setiap kata"
 msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr "Ketik nas yang menjadi dasar pokok iman ini, misalnya Romans 3:23; Ephesians 2:8-9. Nas itu tampil di bawah pernyataan di situs web."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the rate in <b>Or Hourly Rate</b>, and leave the amount blank. For overtime, add a row <b>Overtime</b> with its own rate."
+msgstr "Ketik upahnya di <b>Atau Upah per Jam</b>, dan kosongkan jumlahnya. Untuk lembur, tambahkan baris <b>Overtime</b> dengan upahnya sendiri."
+
 msgid "Type the reference of the passage."
 msgstr "Ketik referensi nasnya."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the state tax there too, because it changes with the hours."
+msgstr "Ketik juga pajak negara bagian di sana, karena berubah menurut jam kerja."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Type the year that a child finishes high school in <b>Graduation Year</b>. Churchit shows the school grade in <b>Grade</b> and updates it each day: Kindergarten in the school year that starts 13 years before graduation, then Grade 1 to Grade 12, then Graduated. The grade goes up on the first day of the month in <b>School Year Starts In</b> in <b>People Settings</b> (August at first). The Graduation Year field shows for children, and for adults who have one."
@@ -30530,6 +30892,9 @@ msgstr "Ketik nomor telepon Anda, atau pindai kode check-in Anda"
 
 msgid "Type:"
 msgstr "Jenis:"
+
+msgid "Typed each payday"
+msgstr "Diketik tiap hari gajian"
 
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
@@ -31743,6 +32108,10 @@ msgstr "Saat pendeta memberi Anda Form W-4 baru, buka data pekerja, lalu <b>Jawa
 msgid "When the person said so."
 msgstr "Waktu orang itu menyatakannya."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the rate changes, add a row to Regular Pay with the new rate and the day from which it counts."
+msgstr "Jika upahnya berubah, tambahkan baris di Gaji Tetap dengan upah baru dan tanggal mulai berlakunya."
+
 #. Description of the 'Requested On' (Datetime) field in DocType 'Cit Ministry
 #. Team Assignment'
 msgid "When the request was sent. Requests go daily, or at once with Send Requests Now."
@@ -32185,6 +32554,9 @@ msgstr "Ditarik"
 msgid "Withheld"
 msgstr "Potongan"
 
+msgid "Withheld, and the church pays the same amount"
+msgstr "Dipotong, dan gereja membayar jumlah yang sama"
+
 #. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
 #. Answers'
 msgid "Withhold Federal Income Tax"
@@ -32193,6 +32565,11 @@ msgstr "Potong Pajak Penghasilan Federal"
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr "Tanpa peran dalam rumah tangga, seseorang dianggap Dewasa mulai usia ini, dan Anak jika di bawahnya. Kartu Perkenalan dari orang yang lebih muda menampilkan pemberitahuan."
+
+#. Description of the 'Signed Form W-4 on File' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Without one, Churchit uses the IRS rule for the Start Date."
+msgstr "Tanpa formulir itu, Churchit memakai aturan IRS untuk Tanggal Mulai."
 
 msgid "Witness"
 msgstr "Saksi"
@@ -32249,6 +32626,11 @@ msgstr "Telepon Kantor"
 #. Label of the work_phone (Data) field in DocType 'Cit Planning Center Import'
 msgid "Work Phone Number"
 msgstr "Work Phone Number"
+
+#. Description of the 'Ordinary Work for the Church' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Work that is not a minister's, such as in the office. Blank if there is none."
+msgstr "Pekerjaan yang bukan tugas rohaniwan, misalnya di kantor. Kosongkan jika tidak ada."
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
@@ -32550,6 +32932,9 @@ msgstr "Anggota tidak dapat menambahkan nas yang sama dalam terjemahan yang sama
 
 msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
 msgstr "Anda tidak dapat mengundang anak dengan Larangan Penjemputan yang aktif ke portal, karena orang yang dilarang mungkin membaca undangannya."
+
+msgid "You can't open pay records yet. A System Manager chooses who can, under Payroll in Churchit Features."
+msgstr "Anda belum bisa membuka data gaji. Manajer Sistem memilih siapa yang bisa, di bagian Penggajian pada Fitur Gereja."
 
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Anda tidak dapat mengirim tautan data diri untuk anak dengan Larangan Penjemputan yang aktif, karena orang yang dilarang mungkin membukanya. Sebagai gantinya, ubah datanya di formulir ini."
@@ -33035,6 +33420,9 @@ msgstr "pendaftaran lain"
 msgid "another {0} record"
 msgstr "data {0} lain"
 
+msgid "answer how much ordinary work this minister does, in the tax answers."
+msgstr "jawab di jawaban pajak seberapa banyak pekerjaan biasa yang dilakukan rohaniwan ini."
+
 msgid "answer the tax questions first."
 msgstr "jawab dulu pertanyaan pajaknya."
 
@@ -33083,8 +33471,8 @@ msgid "email address"
 msgstr "alamat email"
 
 #, python-brace-format
-msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-msgstr "akhiri baris {0} di Gaji Tetap pekerja ini. Churchit menghitung pajak rohaniwan."
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out this tax."
+msgstr "akhiri baris {0} di Gaji Tetap pekerja ini. Churchit menghitung pajak ini."
 
 #, python-brace-format
 msgid "for {0}"
@@ -33142,6 +33530,10 @@ msgstr "yang dipotong lebih banyak daripada yang dibayar. Periksa jumlahnya."
 
 msgid "nickname of first name"
 msgstr "nama panggilan dari nama depan"
+
+#, python-brace-format
+msgid "no hours are typed for {0}."
+msgstr "belum ada jam yang diketik untuk {0}."
 
 msgid "no model"
 msgstr "tidak ada model"
@@ -33212,11 +33604,26 @@ msgid "status"
 msgstr "status"
 
 #, python-brace-format
-msgid "take off the line {0}. Churchit works out the tax of a minister."
-msgstr "hapus baris {0}. Churchit menghitung pajak rohaniwan."
+msgid "take off the line {0}. Churchit works out this tax."
+msgstr "hapus baris {0}. Churchit menghitung pajak ini."
+
+#, python-brace-format
+msgid "take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+msgstr "hapus baris {0}. Gereja keluar dengan Form 8274, dan membayar pajak ini bisa mengakhirinya."
 
 msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
 msgstr "Local Tax memakai jumlah yang biasa, tetapi gajinya tidak seperti biasa. Periksalah."
+
+msgid "the day or the filing status of the Form W-4 is missing."
+msgstr "tanggal atau status pelaporan pada Form W-4 belum ada."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+msgstr "pembebasan di Form W-4 berakhir pada {0}, jadi pajak federal dipotong seperti untuk pekerja lajang. Minta formulir baru dan tambahkan jawaban pajak baru."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+msgstr "pembebasan di Form W-4 berlaku sampai {0}. Jika pekerja masih bebas, minta formulir baru dan tambahkan jawaban pajak baru."
 
 msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
 msgstr "pajak federal bisa terlalu rendah, karena gaji tetap tidak ada di slip gaji ini. Sebaiknya tambahkan hadiah ke hari gajian biasa."
@@ -33234,12 +33641,19 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "periode gaji lebih pendek dari biasanya. Periksa jumlahnya."
 
 #, python-brace-format
+msgid "the pay slip of {0} shows no Social Security or Medicare. Churchit takes it that both were paid. Check that."
+msgstr "slip gaji tanggal {0} tidak memuat Social Security atau Medicare. Churchit menganggap keduanya sudah dibayar. Periksalah."
+
+#, python-brace-format
 msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
 msgstr "pajak negara bagian terakhir dicari pada {0}. Tahun, gaji, atau jawaban pajak sudah berubah sejak itu."
 
 #, python-brace-format
 msgid "the {0} {1}"
 msgstr "{1} {0}"
+
+msgid "there is no Social Security or Medicare. Type both, or the next payday takes them from this pay too."
+msgstr "tidak ada Social Security atau Medicare. Ketik keduanya, atau hari gajian berikutnya juga memotongnya dari gaji ini."
 
 msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr "belum ada gaji. Buka data pekerja dan tambahkan gaji tetapnya."
@@ -33251,8 +33665,15 @@ msgstr "baris ini terakhir diperiksa pada {0}. Tabel pajak bisa berubah pada {1}
 msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
 msgstr "ini pajak federal pertama gereja. Mulai sekarang, gereja melaporkan Form 941 setiap triwulan."
 
+#, python-brace-format
+msgid "this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant, tick {1} in new tax answers and type the tax yourself."
+msgstr "pekerja ini menerima lebih dari {0} tahun ini, dan Churchit tidak menghitung pajak Medicare tambahan. Tanyakan kepada akuntan, centang {1} di jawaban pajak baru, dan ketik pajaknya sendiri."
+
 msgid "type the amounts."
 msgstr "ketik jumlahnya."
+
+msgid "type the hours, or tick No Regular Pay This Time."
+msgstr "ketik jamnya, atau centang Tanpa Gaji Tetap Kali Ini."
 
 msgid "type the state tax, or tick No State Tax."
 msgstr "ketik pajak negara bagian, atau centang Tidak ada Pajak Negara Bagian."
@@ -33271,6 +33692,10 @@ msgstr "telah dibaptis pada tanggal {0} {1} {2} di {3}."
 #, python-brace-format
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "telah diterima menjadi anggota di {0} pada tanggal {1} {2} {3}."
+
+#, python-brace-format
+msgid "with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+msgstr "dengan pekerjaan biasa sebanyak ini, aturan pajak lain berlaku untuk seluruh gaji. Tanyakan kepada akuntan, centang {0} di jawaban pajak, dan ketik pajaknya sendiri."
 
 msgid "your church"
 msgstr "gereja Anda"
@@ -33350,6 +33775,10 @@ msgstr "{0} sudah mencakup pengeluaran {1}, jadi total pengeluaran menghitungnya
 #, python-brace-format
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} sudah melayani di {1} pada waktu yang sama."
+
+#, python-brace-format
+msgid "{0} an hour. Type the hours of this pay period."
+msgstr "{0} per jam. Ketik jam kerja periode gaji ini."
 
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
@@ -33715,6 +34144,10 @@ msgid "{0} has no field {1} to filter or show."
 msgstr "{0} tidak memiliki bidang {1} untuk difilter atau ditampilkan."
 
 #, python-brace-format
+msgid "{0} has no final pay slip in {1}."
+msgstr "{0} tidak punya slip gaji final pada {1}."
+
+#, python-brace-format
 msgid "{0} has no login, so no access"
 msgstr "{0} tidak punya login, jadi tanpa akses"
 
@@ -33749,6 +34182,10 @@ msgstr "{0} memiliki {1} pasal."
 #, python-brace-format
 msgid "{0} holds no verses."
 msgstr "{0} tidak memuat ayat apa pun."
+
+#, python-brace-format
+msgid "{0} hours at {1}"
+msgstr "{0} jam dengan upah {1}"
 
 #, python-brace-format
 msgid "{0} household"
@@ -33994,6 +34431,10 @@ msgid "{0} is on {1}, not today. Check in anyway?"
 msgstr "{0} dijadwalkan pada {1}, bukan hari ini. Tetap check-in?"
 
 #, python-brace-format
+msgid "{0} is only for a pastor or other minister. Choose another item."
+msgstr "{0} hanya untuk pendeta atau rohaniwan lain. Pilih item lain."
+
+#, python-brace-format
 msgid "{0} is outside the 66 books of the Bible, which is not supported yet."
 msgstr "{0} berada di luar 66 kitab Alkitab, yang belum didukung."
 
@@ -34080,6 +34521,10 @@ msgstr "{0} mnt {1} dtk"
 #, python-brace-format
 msgid "{0} missionaries not shown for their safety"
 msgstr "{0} misionaris tidak ditampilkan demi keamanan mereka"
+
+#, python-brace-format
+msgid "{0} more"
+msgstr "ditambah {0}"
 
 #, python-brace-format
 msgid "{0} name tag(s) sent to the printer."
@@ -34413,6 +34858,10 @@ msgstr "{0}: Pemotongan Standar"
 #, python-brace-format
 msgid "{0}: Step 2 Box Checked"
 msgstr "{0}: Kotak Langkah 2 Dicentang"
+
+#, python-brace-format
+msgid "{0}: What You Still Type"
+msgstr "{0}: Yang Masih Anda Ketik"
 
 #, python-brace-format
 msgid "{0}: card {1}"

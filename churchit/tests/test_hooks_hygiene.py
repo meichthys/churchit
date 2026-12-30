@@ -100,6 +100,8 @@ def get_other_names(app: str, methods: dict[str, str]) -> Iterator[tuple[str, st
 	imports = {f"{method.split('.')[-2]} import" for method in methods}
 	root = Path(frappe.get_app_path(app))
 	for path in root.rglob("*.py"):
+		if app not in ("frappe", "churchit") and path.name.startswith("test_"):
+			continue
 		text = path.read_text(encoding="utf-8")
 		if not any(words in text for words in imports):
 			continue

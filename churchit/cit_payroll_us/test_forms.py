@@ -166,7 +166,7 @@ class TestFormW2(PastorTest):
 			self.download(pastor, 2025)
 
 		staff = make_worker(self.employer, "_Test Tabitha")
-		make_answers(staff, kind="Other Staff", withhold_federal_tax=0)
+		make_answers(staff, kind="Other Staff", is_rare_case=1)
 		pay(staff, FEBRUARY, ("Ordinary Wages", "Pay", 3000))
 		with self.assertRaisesRegex(frappe.ValidationError, "only for a pastor"):
 			self.download(staff)

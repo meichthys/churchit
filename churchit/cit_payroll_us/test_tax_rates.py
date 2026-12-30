@@ -26,7 +26,7 @@ class TestUnitedStatesRates(FrappeTestCase):
 			UnitedStatesRates().check(read_rates(int(path.stem)))
 
 	def test_the_typed_numbers_give_the_same_tax(self):
-		self.assertEqual(len(self.numbers), 45)
+		self.assertEqual(len(self.numbers), 46)
 		typed = UnitedStatesRates().make_rates(self.numbers)
 		self.assertEqual(get_income_tax(typed, Decimal(4000), 12, W4(status=MARRIED)), Decimal("123.33"))
 
@@ -34,8 +34,10 @@ class TestUnitedStatesRates(FrappeTestCase):
 		for key, value, message in (
 			("one_job.married.2", 10, "must be higher than"),
 			("two_jobs.single.1", 0, "must be higher than 0"),
-			("allowance", 90000, "Check the three amounts"),
-			("adjustment.married", 10, "Check the three amounts"),
+			("allowance", 90000, "Check the amounts"),
+			("adjustment.married", 10, "Check the amounts"),
+			("wage_base", 0, "must be higher than 0"),
+			("wage_base", 8000, "Check the amounts"),
 		):
 			with self.subTest(key), self.assertRaisesRegex(frappe.ValidationError, message):
 				UnitedStatesRates().make_rates({**self.numbers, key: value})
@@ -43,7 +45,8 @@ class TestUnitedStatesRates(FrappeTestCase):
 	def test_the_official_page_counts_only_for_its_own_year(self):
 		page = Mock(text=make_page(2027, self.rates))
 		with patch.object(tax_rates.requests, "get", return_value=page):
-			self.assertEqual(UnitedStatesRates().read_official_page(2027), self.rates)
+			official = UnitedStatesRates().read_official_page(2027)
+			self.assertEqual({**official, "wage_base": 192300}, self.rates)
 			self.assertIsNone(UnitedStatesRates().read_official_page(2028))
 		with patch.object(tax_rates.requests, "get", side_effect=requests.Timeout):
 			self.assertIsNone(UnitedStatesRates().read_official_page(2027))

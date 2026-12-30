@@ -309,7 +309,21 @@ function get_item_cell(line) {
 	const approved = line.approved_on
 		? __("Approved {0}", [frappe.datetime.str_to_user(line.approved_on)])
 		: "";
-	const note = [line.note && frappe.utils.escape_html(line.note), approved]
+	const hours = line.hours
+		? __("{0} hours at {1}", [
+				frappe.format(
+					line.hours,
+					{ fieldtype: "Float" },
+					{ inline: true },
+				),
+				churchit.payroll.money(line.rate),
+			])
+		: "";
+	const note = [
+		hours,
+		line.note && frappe.utils.escape_html(line.note),
+		approved,
+	]
 		.filter(Boolean)
 		.join(", ");
 	const item = frappe.utils.escape_html(line.item);

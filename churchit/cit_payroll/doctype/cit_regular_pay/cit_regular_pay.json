@@ -10,6 +10,7 @@
   "item",
   "kind",
   "amount",
+  "rate",
   "owed_to",
   "column_break_1",
   "from_date",
@@ -45,6 +46,15 @@
    "fieldtype": "Currency",
    "in_list_view": 1,
    "label": "Amount"
+  },
+  {
+   "columns": 2,
+   "description": "Instead of an amount, for pay by the hour. The pay run asks for the hours.",
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "hidden": 1,
+   "label": "Hourly Rate",
+   "non_negative": 1
   },
   {
    "columns": 2,
@@ -99,7 +109,7 @@
  "index_web_pages_for_search": 0,
  "istable": 1,
  "links": [],
- "modified": "2026-12-24 07:35:07.000000",
+ "modified": "2026-12-29 22:47:16.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Regular Pay",

@@ -30,14 +30,16 @@ def execute(filters=None):
 	slips = get_slips(filters)
 	lines = get_lines([slip.name for slip in slips])
 	items = get_items([line for slip in slips for line in lines.get(slip.name, [])])
-	rows = {}
+	rows, taxed_pay = {}, {}
 	for slip in slips:
+		slip.taxed_pay = get_pack(slip.employer).get_taxed_pay(lines.get(slip.name, []))
+		taxed_pay.update(slip.taxed_pay)
 		add_slip(rows, slip, get_period(slip, filters), lines.get(slip.name, []))
 	if filters.show == YEAR and EDITOR in frappe.get_roles():
 		add_year_forms(rows, slips)
 	data = get_sorted_rows(rows)
 	has_taxable_pay = any(slip.taxable_pay for slip in slips)
-	columns = [*get_columns(filters, items, has_taxable_pay), *get_church_columns(filters)]
+	columns = [*get_columns(filters, items, has_taxable_pay, list(taxed_pay)), *get_church_columns(filters)]
 	set_report_link_titles(columns, data)
 	return columns, data
 
@@ -92,7 +94,7 @@ def get_lines(slips: list[str]) -> dict[str, list[frappe._dict]]:
 		for line in frappe.get_all(
 			"Cit Pay Slip Line",
 			filters={"parenttype": "Cit Pay Slip", "parent": ("in", slips)},
-			fields=["parent", "item", "kind", "amount"],
+			fields=["parent", "item", "kind", "amount", "taxable_base"],
 			order_by="idx",
 		):
 			lines.setdefault(line.parent, []).append(line)
@@ -147,6 +149,8 @@ def add_slip(rows: dict, slip, period: tuple[date, str], lines: list) -> None:
 	row["check_number"] = ", ".join(filter(None, [row.get("check_number"), slip.check_number]))
 	for field in (*SUMS, "taxable_pay"):
 		row[field] = flt(row.get(field)) + flt(slip.get(field))
+	for label, amount in slip.taxed_pay.items():
+		row[f"taxed: {label}"] = flt(row.get(f"taxed: {label}")) + amount
 	row["cost"] = row["gross_pay"] + row["church_share"]
 	for line in lines:
 		field = get_item_fieldname(get_item_key(line))
@@ -171,8 +175,9 @@ def get_item_fieldname(key: tuple[str, str]) -> str:
 	return ": ".join(key)
 
 
-def get_columns(filters, items: dict, has_taxable_pay: bool) -> list[dict]:
-	"""The worker, the period, the sums, then one column for each item. Taxable Pay only when Churchit knows it."""
+def get_columns(filters, items: dict, has_taxable_pay: bool, taxed_pay: list[str]) -> list[dict]:
+	"""The worker, the period, the sums, then one column for each item. Taxable Pay only when Churchit knows it, with the
+	*taxed_pay* columns of the packs beside it."""
 	show = filters.get("show") or PAYDAY
 	columns = [
 		# The name as text, because a download holds the ID of a link. The report's script links it to the worker.
@@ -188,6 +193,7 @@ def get_columns(filters, items: dict, has_taxable_pay: bool) -> list[dict]:
 	for field, label in (
 		("gross_pay", _("Pay")),
 		*([("taxable_pay", _("Taxable Pay"))] if has_taxable_pay else []),
+		*((f"taxed: {label}", label) for label in taxed_pay),
 		("withheld", _("Withheld")),
 		("take_home_pay", _("Take-Home Pay")),
 		("church_share", _("Church's Share")),

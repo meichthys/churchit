@@ -79,7 +79,7 @@ class TestPersonSearch(RollbackEachTest):
 
 	def test_a_typed_name_still_validates_as_a_link(self):
 		with searching_people_by_contact():
-			frappe.local.request = frappe._dict(method="POST")
+			frappe.local.request = frappe._dict(method="QUERY")
 			self.addCleanup(delattr, frappe.local, "request")
 			self.assertEqual(validate_link_and_fetch("Cit Person", self.anna).get("name"), self.anna)
 

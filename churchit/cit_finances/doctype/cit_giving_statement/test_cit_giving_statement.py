@@ -602,6 +602,7 @@ class TestStatementEmail(RollbackEachTest):
 		self.assertEqual(attachment.pop("print_format_attachment"), 1)
 		self.assertEqual(attachment["print_format"], PRINT_FORMAT)
 		# The queue makes the PDF this way when the email leaves. No PDF engine runs in tests.
+		frappe.db.set_single_value("Print Settings", "pdf_generator", "wkhtmltopdf")
 		with patch("frappe.utils.pdf.get_pdf", return_value=b"%PDF") as get_pdf:
 			self.assertTrue(frappe.attach_print(**attachment)["fname"].endswith(".pdf"))
 		self.assertIn(self.statement_title, get_pdf.call_args.args[0])

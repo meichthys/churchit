@@ -138,8 +138,7 @@ async function show_payroll_access(frm) {
 			});
 			dialog.hide();
 			frappe.show_alert({ message: __("Saved"), indicator: "green" });
-			if (is_on) return;
-			await frm.reload_doc();
+			if (!is_on) await frm.reload_doc();
 			offer_to_reload();
 		},
 		secondary_action_label: is_on ? __("Cancel") : __("Not Now"),

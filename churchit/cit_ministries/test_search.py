@@ -60,7 +60,7 @@ class TestEventSearch(RollbackEachTest):
 		on(2)
 
 		self.assertEqual(found(filters={"allow_sign_ups": 1}), [open_for_sign_up])
-		frappe.local.request = frappe._dict(method="POST")
+		frappe.local.request = frappe._dict(method="QUERY")
 		self.addCleanup(delattr, frappe.local, "request")
 		self.assertEqual(validate_link_and_fetch("Cit Event", open_for_sign_up)["name"], open_for_sign_up)
 

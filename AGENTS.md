@@ -27,7 +27,7 @@ about a person, such as care requests, counseling and giving, keep their own chu
 
 The failure mode is silent. Nothing errors when you get this wrong; a branch simply sees rows that
 belong to another church. The hygiene tests in `churchit/tests/` (`test_*_hygiene.py`) check the
-rules below where they can. CI does not run the tests, so run them before you commit.
+rules below where they can. GitHub Actions runs them on each pull request; run them before you commit.
 
 Access rides on native Frappe **User Permissions** on `Cit Church`. A user's `CitPerson.church` drives the
 permission; `hide_descendants` is the "include branch churches" switch. A user with no Church
@@ -1410,17 +1410,19 @@ On Frappe 17 (the Flow bench) also:
 
 ## Testing
 
-While you work, run only the tests that your change can break. Run the whole suite once, before you
-push or open a pull request. It takes more than 15 minutes, and CI does not run it.
+While you work, run only the tests that your change can break. GitHub Actions runs the whole suite on
+each pull request and each push to `develop` (`.github/workflows/tests.yml`), split over several
+machines. On your own bench, `--workers` runs it in parallel, each worker on its own copy of the site.
 
 - **While you work**, run the test module of each file that you changed (`bench --site <site>
   run-tests --module churchit.cit_people.doctype.cit_person.test_cit_person`), and the hygiene tests that
   [checklist.md](.claude/skills/churchit-contributing/checklist.md) names for each kind of change you
   made. `--module` takes one module per run. `--module-def "Cit People"` runs the doctype tests of
   one module.
-- **Before you push**, run `bench --site <test-site> run-tests --app churchit` on a test site that
-  you migrated first. Do not wait for it: run it in the background and keep working. A test can fail
-  because you edited its code during the run. Run that module again by itself before you fix it.
+- **Before you push**, run `bench --site <test-site> run-tests --app churchit --workers 4` on a test
+  site that you migrated first (`--workers auto` picks the number). Do not wait for it: run it in the
+  background and keep working. A test can fail because you edited its code during the run. Run that
+  module again by itself before you fix it.
 
 - The suite is **destructive on a site you care about**. `TestSampleDataRoundTrip` deletes the
   sample data and creates it again, and the site keeps the result. Restore with
@@ -1552,6 +1554,9 @@ so `churchit/tests/test_onboarding_hygiene.py` checks them rather than leaving t
 - **Descriptions are plain words.** Onboarding step, tour step and doctype descriptions have no
   backticks: the desk shows one as a typed character in a tour and as code in a step
   (`test_descriptions_use_plain_words_without_code_marks`).
+- **Frappe shows every checklist to a System Manager**, also when its records are closed to them, as
+  pay is. `public/js/onboarding_access.js` then says who gives access in place of "Page not found",
+  and reloads the page of someone who got access after they opened it.
 - **One script adds 'Take the Tour'.** `public/js/help_icon_on_form.js` puts it in the '...' menu of
   every form that has a standard Form Tour, found by the tour's `reference_doctype`, because a tour
   name can differ from its doctype (Budget, Email Account Setup). Frappe 16.54 lists no tours at
@@ -3139,6 +3144,14 @@ somebody typed for that payday, and `get_lines` works out the rest on each read,
 numbers. The name of a pay item says how it is taxed (`cit_payroll_us/items.py`), never a switch on the screen. The tax
 answers of a worker are dated records: a final slip was worked out with those of its payday, so a change is a new
 record. `withholding.py` uses `Decimal` and rounds once, like the IRS tables that `test_withholding` compares it with.
+Social Security and Medicare depend on every final slip of the calendar year (`social_security.py`): a payday taxes the
+pay of the year less what both taxes were already taken from. So a new item that is wages needs its `social_security`
+weight, and a new kind of worker its line in `get_earlier_pay`. A draft slip notes in `calculation` whether its lines
+were typed as all of the pay or as what comes on top, and starts again when that changes.
+
+**Pay by the hour** is a Regular Pay row with a `rate` and no `amount`. `get_regular_lines` leaves such a row out, because
+it is no line until somebody types the hours of a payday. The slip then stores the hours, and `get_lines_of_hours` takes
+the worker's newest rate on each read. A pack asks for the hours itself: Record Only has no window for them.
 
 **Tax tables.** The rates of a year are a file in the pack's `rates` folder, with worked examples in it. `TaxRates`
 (`tax_tables.py`) loads the files on install and migrate, and each day looks for a newer one on `version-16`. The

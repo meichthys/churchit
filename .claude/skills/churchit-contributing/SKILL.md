@@ -125,7 +125,7 @@ bench set-config -g developer_mode 1                    # the desk saves doctype
 bench --site <test-site> set-config allow_tests true
 bench --site <site> migrate                             # after a doctype, fixture, workspace or patch change
 bench --site <test-site> run-tests --module churchit.cit_people.doctype.cit_person.test_cit_person   # while you work
-bench --site <test-site> run-tests --app churchit       # the full suite, once before the pull request
+bench --site <test-site> run-tests --app churchit --workers 4   # the full suite, once before the pull request
 ```
 
 From the app directory:
@@ -136,7 +136,7 @@ pre-commit run --files <changed files>
 
 - While you work, run only the test modules of the files that you changed and the hygiene tests that [checklist.md](checklist.md) names for your kinds of change. Run the full suite once, at the end. It takes more than 15 minutes: start it in the background and keep working ([Testing](../../../AGENTS.md#testing)).
 - The full suite deletes and creates the sample data again on its site. Run it on a test site, not on a site with data that you need.
-- CI runs only the lint checks, not the tests. The maintainer relies on the test run that you report.
+- GitHub Actions runs the lint checks and the full suite on the pull request. Fix a failure before the review.
 - When a test also fails on a clean `develop`, do not fix it in your pull request. Name it in the pull request.
 - Check the change in the browser as a Church Manager on a site with the sample data: `sarah.hebron@example.com`, with the email as the password. Do not check as Administrator, because church permissions do not apply to it. Then turn on multi-church in Church Features, add a branch church, and make sure that a branch user does not see the records of another church.
 - Take the screenshots that [Before and after screenshots](../../../AGENTS.md#before-and-after-screenshots) asks for. `.claude/skills/run-churchit/driver.py --url <site URL>` can take them.

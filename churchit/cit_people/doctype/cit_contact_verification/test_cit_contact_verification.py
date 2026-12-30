@@ -364,12 +364,26 @@ class TestContactVerification(RollbackEachTest):
 		self.assertFalse(frappe.db.exists("File", photo.name))
 		self.assertIsNone(frappe.get_doc(VERIFICATION, verification.name).people[0].card_photo)
 
+	def test_cards_handed_out_long_ago_save_without_a_link(self):
+		verification = make_verification(
+			[self.ann.name], handed_out_on=add_days(today(), -CARD_LINK_DAYS - 1)
+		)
+		self.assertFalse(verification.people[0].details_request)
+
+		verification.handed_out_on = today()
+		verification.save()
+		self.assertTrue(verification.people[0].details_request)
+
 	def test_each_card_not_returned_gets_a_link_that_ends_after_handed_out_on(self):
-		verification = make_verification([self.ann.name, self.bob.name], handed_out_on="2026-01-05")
+		handed_out_on = add_days(today(), 5 - CARD_LINK_DAYS)
+		verification = make_verification([self.ann.name, self.bob.name], handed_out_on=handed_out_on)
 		requests = [row.details_request for row in verification.people]
 		self.assertTrue(all(requests))
 		ends = frappe.db.get_value("Web Form Request", requests[0], "expires_on")
-		self.assertEqual(get_datetime(ends), get_datetime(add_days("2026-01-05", CARD_LINK_DAYS)))
+		self.assertEqual(get_datetime(ends), get_datetime(add_days(handed_out_on, CARD_LINK_DAYS)))
+
+		verification.handed_out_on = add_days(today(), -CARD_LINK_DAYS - 1)
+		verification.save()
 		self.assertTrue(all(card["online_qr_code"] is None for card in verification.get_cards()))
 
 		verification.handed_out_on = today()

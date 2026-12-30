@@ -16,7 +16,7 @@ import frappe
 from frappe.model.document import Document
 from frappe.utils import add_days, get_first_day, get_last_day, getdate
 
-from churchit.cit_payroll.packs import get_pack
+from churchit.cit_payroll.packs import CALCULATE, RECORD_ONLY, get_pack
 from churchit.cit_payroll.periods import (
 	OPENING,
 	REGULAR,
@@ -94,7 +94,14 @@ class Roster:
 			}
 		)
 		self.set_days(slip, worker)
+		calculation = CALCULATE if self.pack.is_calculated(slip, worker) else RECORD_ONLY
+		if slip.calculation and slip.calculation != calculation:
+			# A typed slip holds all of the pay, and a calculated one only what comes on top. Neither is right as the other.
+			slip.set("lines", [])
+		slip.calculation = calculation
 		slip.set("lines", self.pack.get_lines(slip, worker))
+		for index, line in enumerate(slip.lines, 1):
+			line.idx = index  # a line that somebody typed still has the place where it was stored
 		slip.set_totals()
 		slip.taxable_pay = self.pack.get_taxable_pay(slip, worker)
 		slip.flags.worker = worker

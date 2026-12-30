@@ -34,6 +34,8 @@ from churchit.tests.helpers import RollbackEachTest, ensure, ensure_user, make_p
 DATA_BLOCK = re.compile(r"<data[^>]*>\n(.*)\n</data>", re.DOTALL)
 NOTICE = "Notification Log"
 # Frappe calls it for a new Notification Log of a type that the user gets by email.
+# Frappe emails a notification only while an Email Account can send, and a test site may have none.
+FIND_ACCOUNT = "frappe.email.doctype.email_account.email_account.EmailAccount.find_outgoing"
 SEND_EMAIL = "frappe.desk.doctype.notification_log.notification_log.send_notification_email"
 GIVING = {"giving_total": 98765.43, "givers": 4321}
 
@@ -246,7 +248,7 @@ class TestDelivery(WeeklyNoteTestCase):
 			'Read <a href="https://evil.example/a">this</a> or https://evil.example/b today.',
 		]
 
-		with patch(SEND_EMAIL) as send_email:
+		with patch(SEND_EMAIL) as send_email, patch(FIND_ACCOUNT, return_value=True):
 			self.deliver(self.staff, json.dumps({"sentences": sentences}))
 
 		[notice] = notices_for(self.staff)

@@ -75,7 +75,7 @@ def get_regular_pay(slip: Document, turns: Turns) -> bool | None:
 	if not items:
 		return False
 	rows = get_newest_rows(slip.flags.worker, getdate(slip.period_to)).values()
-	usual = [get_words(row.item) for row in rows if row.kind == PAY and flt(row.amount)]
+	usual = [get_words(row.item) for row in rows if row.kind == PAY and (flt(row.amount) or flt(row.rate))]
 	usual = usual or get_typed_items(slip.worker, turns)
 	return any(words <= item for words in usual for item in items) if usual else None
 

@@ -96,13 +96,15 @@ class CitContactVerification(Document):
 		"""Give each card not returned yet a one-time Update Your Details link that works CARD_LINK_DAYS
 		after Handed Out On. A new date moves the end of the unused links, and unticking the box ends them."""
 		expires_on = add_days(self.handed_out_on, CARD_LINK_DAYS) if self.show_online_link else now_datetime()
+		# Frappe refuses a link that has already ended, so cards handed out long ago get none.
+		is_open = self.show_online_link and get_datetime(expires_on) > now_datetime()
 		is_moved = not self.is_new() and (
 			self.has_value_changed("handed_out_on") or self.has_value_changed("show_online_link")
 		)
 		for row in self.people:
 			if row.details_request and is_moved:
 				set_link_end(row.details_request, expires_on)
-			elif not row.details_request and self.show_online_link and row.status == NOT_RETURNED:
+			elif not row.details_request and is_open and row.status == NOT_RETURNED:
 				frappe.get_doc("Cit Person", row.person).check_permission("write")
 				row.details_request = make_details_request(row.person, expires_on).name
 

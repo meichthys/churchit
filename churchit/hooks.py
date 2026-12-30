@@ -106,6 +106,7 @@ app_include_js = [
 	"/assets/churchit/js/ai_people.js",
 	"/assets/churchit/js/desk_search.js",
 	"/assets/churchit/js/skip_apps_screen.js",
+	"/assets/churchit/js/onboarding_access.js",
 ]
 
 # include js, css files in header of web template

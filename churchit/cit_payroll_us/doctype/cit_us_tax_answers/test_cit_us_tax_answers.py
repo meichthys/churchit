@@ -58,7 +58,7 @@ class TestUSTaxAnswers(RollbackEachTest):
 		worker = make_worker(self.employer)
 		new = make_answers(worker, "2025-01-01", credits=1200, has_two_jobs=1)
 		self.assertEqual(
-			new.get_w4(rates),
+			new.get_w4(rates, getdate(worker.start_date)),
 			W4(status=MARRIED, has_two_jobs=True, credits=Decimal(1200), extra=Decimal(850)),
 		)
 		old = make_answers(
@@ -69,4 +69,6 @@ class TestUSTaxAnswers(RollbackEachTest):
 			old_marital_status="Married",
 			old_allowances=3,
 		)
-		self.assertEqual(old.get_w4(rates), convert_old_form(rates, True, 3, Decimal(850)))
+		self.assertEqual(
+			old.get_w4(rates, getdate(worker.start_date)), convert_old_form(rates, True, 3, Decimal(850))
+		)

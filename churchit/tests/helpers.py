@@ -219,6 +219,11 @@ def use_the_starter_church_name():
 	frappe.clear_document_cache("Cit Church", root)
 
 
+def forget_cached_features():
+	"""Drop the cached Church Features. The rollback at the end of a test class leaves its last value there."""
+	frappe.clear_document_cache("Cit Features", "Cit Features")
+
+
 def set_multi_church(enabled):
 	"""Flip the Church Features switch through a real save so its hooks run.
 
@@ -226,6 +231,7 @@ def set_multi_church(enabled):
 	"""
 	features = frappe.get_single("Cit Features")
 	if frappe.utils.cint(features.enable_multi_church) == int(bool(enabled)):
+		forget_cached_features()
 		return
 	features.enable_multi_church = int(bool(enabled))
 	features.save()
@@ -244,6 +250,7 @@ def force_single_church():
 	"""Switch multi-church off for a test whatever the site holds; rolled back with the transaction."""
 	features = frappe.get_single("Cit Features")
 	if not frappe.utils.cint(features.enable_multi_church):
+		forget_cached_features()
 		return
 	features.enable_multi_church = 0
 	features.flags.ignore_validate = True

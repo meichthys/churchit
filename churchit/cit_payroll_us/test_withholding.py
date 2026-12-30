@@ -137,7 +137,9 @@ class TestRateFiles(FrappeTestCase):
 class TestPage(FrappeTestCase):
 	def test_the_page_of_the_publication_gives_the_rates(self):
 		rates = read_rates(2027)["rates"]
-		self.assertEqual(read_page(make_page(2027, rates)), (2027, rates))
+		page = make_page(2027, rates)
+		del rates["wage_base"]  # Publication 15 has it
+		self.assertEqual(read_page(page), (2027, rates))
 
 	def test_a_page_that_looks_different_is_refused(self):
 		page = make_page(2027, read_rates(2027)["rates"])

@@ -19,7 +19,7 @@ from frappe.utils import add_days, add_years, date_diff, formatdate, getdate
 
 from churchit.cit_payroll.lines import get_owed
 from churchit.cit_payroll.periods import REGULAR, get_next_period
-from churchit.cit_payroll.regular_pay import get_regular_lines, get_unchecked_lines
+from churchit.cit_payroll.regular_pay import get_hourly_rows, get_regular_lines, get_unchecked_lines
 
 RECORD_ONLY = "Record Only"
 CALCULATE = "Calculate"
@@ -93,8 +93,10 @@ class RecordOnly:
 		"""True when this pack works out the lines of *slip*, and the treasurer types only what comes once."""
 		return False
 
-	def get_items(self, worker: Document | None = None) -> dict[str, tuple[str, ...]]:
-		"""{item: its kinds} to choose from for *worker*'s pay. Empty: any name will do."""
+	def get_items(
+		self, worker: Document | None = None, payday: date | None = None
+	) -> dict[str, tuple[str, ...]]:
+		"""{item: its kinds} to choose from for *worker*'s pay on *payday*, or today. Empty: any name will do."""
 		return {}
 
 	def get_kind_of_worker(self, slip: Document, worker: Document) -> str:
@@ -124,15 +126,26 @@ class RecordOnly:
 		"""The part of the pay on *slip* that income tax is taken from, or 0 when the pack does not know it."""
 		return 0
 
+	def get_taxed_pay(self, lines: list) -> dict[str, float]:
+		"""{column of the Payroll Register: pay} for each tax that is taken from another part of the pay on the *lines* of
+		a slip than the income tax."""
+		return {}
+
 	def get_problems(self, slip: Document, worker: Document) -> list[Problem]:
 		"""What stops *slip*, and what the treasurer should know about it."""
 		if slip.no_regular_pay and not slip.lines:
 			return []
-		if not slip.lines:
+		if not slip.lines or self.has_untyped_hours(slip, worker):
 			return [Problem(_("type the amounts."))]
 		if slip.run_type == REGULAR and slip.take_home_pay < 0:
 			return [Problem(_("more is taken out than is paid. Check the amounts."))]
 		return self.get_check_reminders(slip, worker)
+
+	def has_untyped_hours(self, slip: Document, worker: Document) -> bool:
+		"""True when *worker* is paid by the hour and this pack does not work out *slip*, so its regular pay is not all."""
+		if self.is_calculated(slip, worker) or any(line.is_typed for line in slip.lines):
+			return False
+		return bool(get_hourly_rows(worker, getdate(slip.period_to)))
 
 	def get_check_reminders(self, slip: Document, worker: Document) -> list[Problem]:
 		"""A reminder while *slip* uses regular pay for fewer or more days than usual, and one while it uses amounts

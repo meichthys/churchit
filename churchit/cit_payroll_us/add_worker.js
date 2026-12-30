@@ -25,24 +25,23 @@ frappe.listview_settings[WORKER].primary_action = async () => {
 		frappe.model.with_doctype(WORKER),
 		frappe.model.with_doctype(TAX_ANSWERS),
 	]);
-	const items = await frappe.xcall(
-		`${WORKER_FORM}.get_pay_items`,
-		{ employer: calculated[0].name },
-		"GET",
-	);
-	open_window(employers, calculated[0].name, Object.keys(items));
+	const choices = await get_choices(calculated[0].name);
+	open_window(employers, calculated[0].name, choices);
 };
+
+const get_choices = (employer) =>
+	frappe.xcall(`${ADD_WORKER}.get_choices`, { employer }, "GET");
 
 const is_calculated = (employer) =>
 	employer.country === "United States" &&
 	employer.calculation === "Calculate";
 
-function open_window(employers, employer, items) {
+function open_window(employers, employer, choices) {
 	const dialog = new frappe.ui.Dialog({
 		title: __("Add a Worker"),
 		size: "large",
 		static: true, // a click beside the window would lose what was typed
-		fields: get_fields(employers, items),
+		fields: get_fields(employers, choices),
 		primary_action_label: __("Add Worker"),
 		primary_action: () => save_worker(dialog),
 		secondary_action_label: __("Cancel"),
@@ -52,19 +51,62 @@ function open_window(employers, employer, items) {
 	dialog.$wrapper.on("input change", ".modal-body", preview);
 	dialog.$wrapper.on("click", ".grid-remove-rows", preview);
 	dialog.set_value("employer", employer);
-	dialog.fields_dict.employer.df.onchange = () => {
+	const offer_items = () => offer_pay_items(dialog, choices);
+	dialog.fields_dict.kind.df.onchange = offer_items;
+	dialog.fields_dict.is_rare_case.df.onchange = offer_items;
+	dialog.fields_dict.employer.df.onchange = async () => {
 		const chosen = employers.find(
 			({ name }) => name === dialog.get_value("employer"),
 		);
-		if (!chosen || is_calculated(chosen)) return;
-		dialog.hide();
-		frappe.new_doc(WORKER, { employer: chosen.name });
+		if (!chosen) return;
+		if (!is_calculated(chosen)) {
+			dialog.hide();
+			frappe.new_doc(WORKER, { employer: chosen.name });
+			return;
+		}
+		choices = await get_choices(chosen.name);
+		offer_items();
+		dialog.set_value("social_security", get_social_security_text(choices));
 	};
 	dialog.show();
 }
 
+// The rows that the window opens with, until somebody types in them, and the items to choose from.
+const FIRST_ITEMS = {
+	"Pastor or Other Minister": ["Ministry Pay", "Housing Allowance"],
+	"Other Staff": ["Ordinary Wages"],
+};
+
+function offer_pay_items(dialog, choices) {
+	const { kind, is_rare_case } = dialog.get_values(true) || {};
+	const items = choices.items[is_rare_case ? "by_hand" : kind];
+	if (!items) return;
+	const field = dialog.fields_dict.regular_pay;
+	const is_typed = field.df.data.some((row) => row.amount || row.rate);
+	if (!is_typed)
+		field.df.data = FIRST_ITEMS[kind].map((item, index) => ({
+			item,
+			idx: index + 1,
+			name: `row ${index + 1}`,
+		}));
+	field.grid.update_docfield_property("item", "options", ["", ...items]);
+	const is_staff = kind === "Other Staff";
+	field.grid.update_docfield_property("approved_on", "hidden", is_staff);
+	field.grid.update_docfield_property(
+		"approved_on",
+		"in_list_view",
+		!is_staff,
+	);
+	field.grid.reset_grid();
+}
+
+const get_social_security_text = ({ has_opted_out }) =>
+	has_opted_out
+		? __("None. This church opted out with Form 8274.")
+		: __("Withheld, and the church pays the same amount");
+
 // The questions of the two doctypes, in the order in which somebody has the papers at hand.
-function get_fields(employers, items) {
+function get_fields(employers, choices) {
 	const worker = (name, more) => copy_field(WORKER, name, more);
 	const answer = (name, more) => copy_field(TAX_ANSWERS, name, more);
 	const column = { fieldtype: "Column Break" };
@@ -98,17 +140,38 @@ function get_fields(employers, items) {
 				<a href="https://www.irs.gov/publications/p517" target="_blank" rel="noopener">${__("IRS Publication 517")}</a>`,
 		},
 		answer("decided_by"),
+		answer("other_work"),
 		column,
 		answer("decided_on"),
-		{
-			fieldtype: "Section Break",
-			label: __("Regular Pay"),
-			description: __(
+		{ fieldtype: "Section Break", label: __("Regular Pay") },
+		get_note(
+			"housing_note",
+			"Pastor or Other Minister",
+			__(
 				"Housing stays out of taxable pay only if the church approved it before the payday.",
 			),
+		),
+		get_note(
+			"rows_note",
+			"Other Staff",
+			__(
+				"Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave.",
+			),
+		),
+		get_pay_field(choices.items["Pastor or Other Minister"]),
+		copy_field(TAX_ANSWERS, "tax_section"),
+		{
+			fieldtype: "Data",
+			fieldname: "social_security",
+			label: __("Social Security and Medicare"),
+			read_only: 1,
+			default: get_social_security_text(choices),
+			description: __("None for a worker paid under {0} in the year.", [
+				format_currency(100, "USD", 0),
+			]),
+			depends_on: "eval:doc.kind === 'Other Staff'",
 		},
-		get_pay_field(items),
-		...copy_part("tax_section", "w4_section"),
+		...copy_part("tax_section", "w4_section").slice(1),
 		...copy_part("w4_section"),
 		{ fieldtype: "Section Break" },
 		answer("is_rare_case"),
@@ -118,6 +181,14 @@ function get_fields(employers, items) {
 		{ fieldtype: "HTML", fieldname: "result" },
 	];
 }
+
+// A line of text above the pay, for one kind of worker.
+const get_note = (fieldname, kind, text) => ({
+	fieldtype: "HTML",
+	fieldname,
+	options: `<p class="text-muted">${text}</p>`,
+	depends_on: `eval:doc.kind === '${kind}'`,
+});
 
 function copy_field(doctype, name, more = {}) {
 	const field = frappe.meta.get_docfield(doctype, name);
@@ -189,7 +260,8 @@ function get_pay_field(items) {
 				options: ["", ...items],
 			}),
 			column("Currency", "amount", __("Each Payday"), 2),
-			column("Data", "owed_to", __("Owed To"), 3),
+			column("Currency", "rate", __("Or Hourly Rate"), 2),
+			column("Data", "owed_to", __("Owed To"), 2),
 			column("Date", "approved_on", __("Approved On"), 2),
 		],
 	};
@@ -201,7 +273,7 @@ function get_window_values(dialog) {
 	const rows = dialog.get_value("regular_pay") || [];
 	return {
 		...values,
-		regular_pay: rows.filter((row) => row.item && row.amount),
+		regular_pay: rows.filter((row) => row.item && (row.amount || row.rate)),
 	};
 }
 
@@ -210,7 +282,13 @@ async function show_preview(dialog) {
 	const is_ready = values.kind && values.start_date && values.pay_frequency;
 	if (!is_ready || !values.regular_pay.length) return show_result(dialog, {});
 	// The amounts need none of these, and an address of a page ends up in logs.
-	for (const name of ["legal_name", "tax_id_ending", "person", "decided_by"])
+	for (const name of [
+		"legal_name",
+		"tax_id_ending",
+		"person",
+		"decided_by",
+		"social_security",
+	])
 		delete values[name];
 	for (const name of Object.keys(values))
 		if (/^(address_line|city|postal)/.test(name)) delete values[name];
@@ -230,7 +308,7 @@ function show_result(dialog, result) {
 }
 
 function get_result(result) {
-	const { amount_or_none } = churchit.payroll;
+	const { amount_or_none, money } = churchit.payroll;
 	const escape = frappe.utils.escape_html;
 	const make_list = (lines) =>
 		`<ul>${lines.map((line) => `<li>${escape(line)}</li>`).join("")}</ul>`;
@@ -252,14 +330,24 @@ function get_result(result) {
 		...result.withheld_parts,
 		result.take_home_pay,
 	];
+	const notes = [
+		result.church_share &&
+			__("The church pays {0} of its own on top.", [
+				money(result.church_share),
+			]),
+		result.typed.length && __("The take-home pay is before the state tax."),
+	];
 	const missing = result.problems.length
 		? `<p>${__("Before the first pay run:")}</p>${make_list(result.problems)}`
 		: "";
 	const boxes = columns.map(
 		(label, index) =>
-			`<div><small class="text-muted">${escape(label)}</small><br><b>${amount_or_none(amounts[index])}</b></div>`,
+			`<div><small class="text-muted">${escape(label)}</small><br><b>${result.typed.includes(label) ? __("Typed each payday") : amount_or_none(amounts[index])}</b></div>`,
 	);
-	return `<div style="display: flex; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 15px">${boxes.join("")}</div>${missing}${make_list(result.reasons)}`;
+	const heading = result.hours
+		? `<p><b>${__("A Payday of {0} Hours", [result.hours])}</b></p>`
+		: "";
+	return `${heading}<div style="display: flex; flex-wrap: wrap; gap: 15px 25px; margin-bottom: 15px">${boxes.join("")}</div><p>${notes.filter(Boolean).join(" ")}</p>${missing}${make_list(result.reasons)}`;
 }
 
 function save_worker(dialog) {

@@ -1,7 +1,7 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""The yearly rate files of the United States, and the 45 numbers that somebody can type from IRS Publication 15-T."""
+"""The yearly rate files of the United States, and the 46 numbers that somebody can type from IRS Publications 15-T and 15."""
 
 from pathlib import Path
 
@@ -20,6 +20,7 @@ from churchit.cit_payroll_us.withholding import (
 	TWO_JOBS,
 	check_examples,
 	check_rates,
+	check_wage_base,
 	make_brackets,
 )
 
@@ -40,6 +41,7 @@ class UnitedStatesRates(TaxRates):
 
 	def check(self, content: dict) -> None:
 		check_rates(content["rates"])
+		check_wage_base(content["rates"])
 		check_examples(content["rates"], content["examples"])
 
 	def get_numbers(self, rates: dict) -> list[dict]:
@@ -79,6 +81,13 @@ class UnitedStatesRates(TaxRates):
 				"label": _("One allowance on a Form W-4 from before 2020"),
 				"value": rates["allowance"],
 			},
+			{
+				"key": "wage_base",
+				"group": other,
+				"label": _("Social Security wage base, from IRS Publication 15"),
+				# The page of Publication 15-T does not have it.
+				"value": rates.get("wage_base"),
+			},
 		]
 
 	def make_rates(self, numbers: dict[str, float]) -> dict:
@@ -97,6 +106,7 @@ class UnitedStatesRates(TaxRates):
 				"other": numbers.get("adjustment.other", 0),
 			},
 			"allowance": numbers.get("allowance", 0),
+			"wage_base": numbers.get("wage_base", 0),
 		}
 		self.refuse_wrong_order(rates)
 		return rates
@@ -115,8 +125,9 @@ class UnitedStatesRates(TaxRates):
 				)
 		try:
 			check_rates(rates)
+			check_wage_base(rates)
 		except ValueError:
-			frappe.throw(_("Check the three amounts under {0}.").format(_("Other Numbers")))
+			frappe.throw(_("Check the amounts under {0}.").format(_("Other Numbers")))
 
 	def read_official_page(self, year: int) -> dict | None:
 		try:

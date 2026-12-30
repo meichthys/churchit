@@ -188,6 +188,7 @@ The following features have been implemented in this app (see the [🗺️ Roadm
 ### Church Payroll
 - Pay runs for pastors and staff in any country: type the amounts from a payroll company or an accountant, and Churchit adds them up and prints the pay slips
 - For a pastor in the United States, Churchit works out the federal income tax with the housing allowance, and lists what to pay the IRS and to file, with due dates and reminders
+- For other staff in the United States, on a salary or by the hour, Churchit also works out Social Security and Medicare, for the worker and the church
 - For a US pastor, a Form W-2 filled in from the Payroll Register, which Churchit never stores
 - One submit takes the whole cost out of the funds, with no names in the expenses, and lists what the church still has to send to a tax office or a pension fund
 - Pay that stays the same comes back on every payday, and a raise can be typed ahead
@@ -465,7 +466,7 @@ Contributions are very welcome! If you plan any large contributions, please let 
 
 ## Before you open a pull request
 
-Every pull request runs the same lint and format checks in GitHub Actions. Fix a failed check before the merge. The check shows the mistakes but does not fix them, so run the checks locally before you push.
+Every pull request runs the tests and the same lint and format checks in GitHub Actions. Fix a failed check before the merge. The check shows the mistakes but does not fix them, so run the checks locally before you push.
 
 1. Install pre-commit once. From this app directory (`apps/churchit` in your bench):
 
@@ -485,8 +486,10 @@ Every pull request runs the same lint and format checks in GitHub Actions. Fix a
 3. Run the tests from the bench root:
 
    ```bash
-   bench --site churchit.localhost run-tests --app churchit
+   bench --site churchit.localhost run-tests --app churchit --workers 4
    ```
+
+   `--workers` runs the tests in parallel, each worker on its own copy of the site. Leave it out to run them one after another.
 
 The hooks are listed in `.pre-commit-config.yaml`. Frappe renders web form scripts (`web_form/*/*.js`) through Jinja. If your script uses Jinja tags, add the file to the `exclude` list of the prettier and eslint hooks, or the JavaScript parser fails on it. Global names that churchit defines for the browser, such as `church`, go in the `globals` list of `eslint.config.js`.
 

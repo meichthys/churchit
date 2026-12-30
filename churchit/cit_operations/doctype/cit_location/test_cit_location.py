@@ -14,7 +14,7 @@ class TestChurchLocation(FrappeTestCase):
 
 	def setUp(self):
 		self.address = make_address("_Test Campus Address")
-		self.parent = self._location("_Test Campus", address=self.address.name)
+		self.parent = self._location("_Test Campus", address=self.address.name, is_group=1)
 
 	def _location(self, location_name, **values):
 		return frappe.get_doc({"doctype": "Cit Location", "location_name": location_name, **values}).insert(

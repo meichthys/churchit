@@ -189,9 +189,9 @@ class TestUnitedStates(PastorTest):
 		view = self.get_view("2027-02-26")
 		self.assertEqual((view["can_submit"], view["totals"]["withheld"]), (True, 973.33))
 
-	def test_other_staff_are_typed_by_hand_and_owed_to_the_irs(self):
+	def test_a_rare_case_is_typed_by_hand_and_owed_to_the_irs(self):
 		clerk = make_worker(self.employer, "_Test Naomi")
-		make_answers(clerk, kind="Other Staff")
+		make_answers(clerk, kind="Other Staff", is_rare_case=1)
 		run = pay(
 			clerk,
 			"2027-01-29",
@@ -206,7 +206,7 @@ class TestUnitedStates(PastorTest):
 		"""Form 941 asks for it, and it is neither the pay nor one of the items."""
 		self.make_pastor(MINISTRY_PAY, HOUSING, ("403(b) Before Tax", "Withheld", 300, "Plan"))
 		clerk = make_worker(self.employer, "_Test Naomi")
-		make_answers(clerk, kind="Other Staff")
+		make_answers(clerk, kind="Other Staff", is_rare_case=1)
 		typed = [("Ordinary Wages", "Pay", 1500), ("403(b) Before Tax", "Withheld", 100, "Plan")]
 		pay(clerk, "2027-01-29", *typed)
 

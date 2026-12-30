@@ -22,7 +22,8 @@ def get_item_key(line) -> tuple[str, str]:
 def get_year_lines(slip: Document) -> list[frappe._dict]:
 	"""The items that the worker of *slip* got since the tax year started, those of this payday first.
 
-	`amount` is the amount of this payday, None for an item that is not on it. `year_amount` counts up to it.
+	`amount` is the amount of this payday, None for an item that is not on it. `year_amount` counts up to it. `hours`
+	are those of this payday that were paid at `rate`, which came to `hourly_amount`.
 	"""
 	# The print page sends the slip itself, so its worker is only what the browser says.
 	frappe.has_permission("Cit Payroll Worker", "read", slip.worker, throw=True)
@@ -33,6 +34,8 @@ def get_year_lines(slip: Document) -> list[frappe._dict]:
 		row.year_amount += flt(line.amount)
 		if line.parent == slip.name:
 			row.amount = flt(row.amount) + flt(line.amount)
+			if line.hours:
+				row.update({"hours": line.hours, "rate": line.rate, "hourly_amount": line.amount})
 	return list(rows.values())
 
 
@@ -48,7 +51,7 @@ def get_lines_of_the_year(slip: Document) -> list[frappe._dict]:
 		frappe.qb.from_(Slip)
 		.join(Line)
 		.on((Line.parent == Slip.name) & (Line.parenttype == "Cit Pay Slip"))
-		.select(Line.parent, Line.item, Line.kind, Line.amount)
+		.select(Line.parent, Line.item, Line.kind, Line.amount, Line.hours, Line.rate)
 		.where((Slip.worker == slip.worker) & (Slip.employer == slip.employer) & (Slip.docstatus == 1))
 		.where(Slip.payday[get_pack(slip.employer).get_year_start(payday) : payday])
 		.where((Slip.payday < payday) | (Slip.run_type != CORRECTION) | (Slip.creation <= slip.creation))

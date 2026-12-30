@@ -675,7 +675,7 @@ class TestDispatch(TriageFlowCase):
 				{
 					"queue": "long",
 					"enqueue_after_commit": True,
-					"job_id": f"ai-triage:Prayer Request:{request.name}",
+					"job_id": f"ai-triage:Cit Prayer Request:{request.name}",
 					"deduplicate": True,
 					"doctype": "Cit Prayer Request",
 					"name": request.name,
