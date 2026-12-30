@@ -11,7 +11,7 @@ sidebar_position: 1
 
 - **Workspace**: the first page of a module. Most workspaces show the work that's waiting for you, then a few numbers and charts.
 
-- **Apps screen**: a page with a tile for each app you can use. Click the logo at the top of the dock to open it.
+- **Apps screen**: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead.
 
 - **Record** (Frappe also says document): one saved item, such as one Person, one Fund or one Song.
 

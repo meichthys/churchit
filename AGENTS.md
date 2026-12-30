@@ -1471,7 +1471,10 @@ push or open a pull request. It takes more than 15 minutes, and CI does not run 
 
 ## Desk navigation
 
-The Apps screen shows one Churchit tile (`add_to_apps_screen` in `hooks.py`), but a desk user opens
+The Apps screen (`/desk`) shows one Churchit tile (`add_to_apps_screen` in `hooks.py`). When that is the
+user's only tile, `public/js/skip_apps_screen.js` wraps `frappe.router.re_route` to open the tile's route
+instead. A System Manager also has the Framework tile, so they still get the screen, and
+`/desk/desktop` always shows it. If the screen comes back after a Frappe upgrade, look there first. A desk user opens
 Summary after login: `cit_summary/home.land_on_summary` sets their Default Workspace when they
 first become a desk user, and leaves a choice they make later alone. Only a user with one of
 Summary's roles gets it, so an ERPNext accountant on a shared site does not land on a page they
