@@ -15,6 +15,7 @@ from unittest.mock import patch
 from urllib.parse import quote
 
 import frappe
+from frappe import _
 from frappe.tests.utils import FrappeTestCase
 
 from churchit.ai import flow_switch
@@ -121,7 +122,8 @@ class FlowTestCase(RollbackEachTest):
 		if not has_flow():
 			raise unittest.SkipTest("This Frappe has no Flow.")
 		super().setUpClass()
-		cls.flow_user = ensure_user(FLOW_USER, "Flow Chat", roles=("Flow User",))
+		# Flow refuses a trigger whose Run As cannot read the doctype, so this user reads prayer requests.
+		cls.flow_user = ensure_user(FLOW_USER, "Flow Chat", roles=("Flow User", "Church Pastoral Care"))
 		cls.manager = ensure_user(FLOW_MANAGER, "Flow Manager", roles=("System Manager",))
 		cls.model = insert_without_controller(
 			"Flow Model", "_Test Flow Switch Model", model_id="ollama/_test_flow_switch", enabled=1
@@ -374,7 +376,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 		):
 			source = self.make_doctype_source(doctype, fields)
 			self.assertRaisesRegex(
-				frappe.ValidationError, BLOCKED.format(doctype), self.save_as_manager, source
+				frappe.ValidationError, BLOCKED.format(_(doctype)), self.save_as_manager, source
 			)
 
 	def test_ai_on_refuses_a_change_to_a_blocked_doctype(self):
@@ -382,7 +384,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 		source = self.save_as_manager(self.make_doctype_source("Web Page", "title"))
 		source.reference_doctype = "Cit Person"
 		self.assertRaisesRegex(
-			frappe.ValidationError, BLOCKED.format("Cit Person"), self.save_as_manager, source
+			frappe.ValidationError, BLOCKED.format(_("Cit Person")), self.save_as_manager, source
 		)
 
 	def test_a_church_doctype_that_is_not_blocked_saves_with_a_warning(self):
@@ -417,7 +419,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 		for doctype, fields in (("Flow Run", "input"), ("Flow Knowledge Chunk", "content")):
 			source = self.make_doctype_source(doctype, fields)
 			self.assertRaisesRegex(
-				frappe.ValidationError, BLOCKED.format(doctype), self.save_as_manager, source
+				frappe.ValidationError, BLOCKED.format(_(doctype)), self.save_as_manager, source
 			)
 
 	def test_ai_on_saves_a_source_on_public_records_without_a_warning(self):
@@ -443,7 +445,7 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 
 		source.auto_sync = 1
 		self.assertRaisesRegex(
-			frappe.ValidationError, BLOCKED.format("Cit Person"), self.save_as_manager, source
+			frappe.ValidationError, BLOCKED.format(_("Cit Person")), self.save_as_manager, source
 		)
 
 	def test_ai_on_accepts_a_text_source(self):
@@ -457,7 +459,10 @@ class TestFlowKnowledgeFollowsTheSwitch(FlowTestCase):
 			self.assertTrue(self.make_source().insert(ignore_permissions=True).name)
 			source = self.make_doctype_source("Cit Person", "first_name")
 			self.assertRaisesRegex(
-				frappe.ValidationError, BLOCKED.format("Cit Person"), source.insert, ignore_permissions=True
+				frappe.ValidationError,
+				BLOCKED.format(_("Cit Person")),
+				source.insert,
+				ignore_permissions=True,
 			)
 
 
@@ -671,9 +676,9 @@ class TestFlowExposureWithFlow(FlowTestCase):
 		):
 			line = lines[f"Flow knowledge from church records: _Test {doctype} Source"]
 			self.assertEqual((line["state"], line["open"]), (state, True), doctype)
-			self.assertIn(f"It reads {doctype}", line["note"])
+			self.assertIn(f"It reads {_(doctype)}", line["note"])
 			self.assertEqual(line["link"], f"/app/flow-knowledge-source/{quote(sources[doctype])}")
-		not_blocked = lines["Flow knowledge from church records: _Test Prayer Request Source"]
+		not_blocked = lines["Flow knowledge from church records: _Test Cit Prayer Request Source"]
 		self.assertIn("as a sub-agent", not_blocked["note"])
 		self.assertNotIn("_Test Web Page Source", frappe.as_json(lines))
 

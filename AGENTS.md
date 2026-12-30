@@ -27,7 +27,7 @@ about a person, such as care requests, counseling and giving, keep their own chu
 
 The failure mode is silent. Nothing errors when you get this wrong; a branch simply sees rows that
 belong to another church. The hygiene tests in `churchit/tests/` (`test_*_hygiene.py`) check the
-rules below where they can. CI does not run the tests, so run them before you commit.
+rules below where they can. GitHub Actions runs them on each pull request; run them before you commit.
 
 Access rides on native Frappe **User Permissions** on `Cit Church`. A user's `CitPerson.church` drives the
 permission; `hide_descendants` is the "include branch churches" switch. A user with no Church
@@ -1410,16 +1410,17 @@ On Frappe 17 (the Flow bench) also:
 
 ## Testing
 
-While you work, run only the tests that your change can break. Run the whole suite once, before you
-push or open a pull request. It takes more than 15 minutes, and CI does not run it.
+While you work, run only the tests that your change can break. GitHub Actions runs the whole suite on
+each pull request and each push to `develop` (`.github/workflows/tests.yml`), split over several
+machines. On your own bench, `--workers` runs it in parallel, each worker on its own copy of the site.
 
 - **While you work**, run the test module of each file that you changed (`bench --site <site>
   run-tests --module churchit.cit_people.doctype.cit_person.test_cit_person`), and the hygiene tests that
   [checklist.md](.claude/skills/churchit-contributing/checklist.md) names for each kind of change you
   made. `--module` takes one module per run. `--module-def "Cit People"` runs the doctype tests of
   one module.
-- **Before you push**, run `bench --site <test-site> run-tests --app churchit` on a test site that
-  you migrated first. Do not wait for it: run it in the background and keep working. A test can fail
+- **Before you push**, run `bench --site <test-site> run-tests --app churchit --workers 4` on a test
+  site that you migrated first (`--workers auto` picks the number). Do not wait for it: run it in the background and keep working. A test can fail
   because you edited its code during the run. Run that module again by itself before you fix it.
 
 - The suite is **destructive on a site you care about**. `TestSampleDataRoundTrip` deletes the

@@ -18,7 +18,7 @@ from churchit.tests.helpers import RollbackEachTest, ensure_user, make_person, m
 
 MANAGER = "_test_privacy_ai_manager@example.com"
 # Flow's call to its server, which drops the server's copy of a chat.
-DELETE_SERVER_SESSION = "frappe.flow.doctype.flow_session.flow_session._delete_server_session"
+DELETE_SERVER_SESSION = "frappe.flow.daemon.client.DaemonClient.delete_session_for_site"
 
 
 def record(doctype: str, **values) -> str:
