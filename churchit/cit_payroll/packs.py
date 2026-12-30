@@ -185,7 +185,10 @@ class RecordOnly:
 		return []
 
 	def get_year_form(self, year: int) -> dict | None:
-		"""The `label` and the download `method` of the form that this pack fills in for each worker and *year*."""
+		"""The form that this pack fills in for each worker and *year*: its `label`, its download `method` and `by_hand`.
+
+		`by_hand` lists in sentences what the user still types. The Payroll Register shows it after the download.
+		"""
 		return None
 
 	def get_forms_of_worker(self, worker: Document) -> list[Form]:

@@ -81,7 +81,7 @@ In January, each pastor gets a Form W-2 for the year that ended. Churchit fills 
 
 3. Open the [Payroll Register](payroll-register.md), choose the dates of the year, and set **One Row for Each** to **Year**.
 
-4. In the row of the worker, click **Form W-2** beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it.
+4. In the row of the worker, click **Form W-2** beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number.
 
 5. Check each box, and type what's missing. You can still type in the PDF.
 

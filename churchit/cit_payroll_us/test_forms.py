@@ -199,5 +199,7 @@ class TestFormW2(PastorTest):
 		frappe.set_user(editor)
 		self.assertEqual(self.download(mine).status_code, 200)
 		self.assertRaises(frappe.PermissionError, self.download, other)
-		self.assertEqual(execute({"show": "Year"})[1][0]["year_form"]["year"], 2027)
+		form = execute({"show": "Year"})[1][0]["year_form"]
+		self.assertEqual(form["year"], 2027)
+		self.assertIn("Social Security number", form["by_hand"][0])
 		self.assertNotIn("year_form", execute({"show": "Payday"})[1][0])

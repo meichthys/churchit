@@ -374,7 +374,20 @@ class UnitedStates(RecordOnly):
 	def get_year_form(self, year: int) -> dict | None:
 		if W2 not in get_map(year):
 			return None
-		return {"label": _("Form W-2"), "method": "churchit.cit_payroll_us.forms.api.download_w2"}
+		return {
+			"label": _("Form W-2"),
+			"method": "churchit.cit_payroll_us.forms.api.download_w2",
+			"by_hand": [
+				_(
+					"Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+				),
+				_("In the PDF, type it on Copy 1, if your state or city wants a paper form."),
+				_("Type it at www.ssa.gov/bso too, where you file the form for free."),
+				_(
+					"The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+				),
+			],
+		}
 
 	def get_forms_of_worker(self, worker: Document) -> list[Form]:
 		"""The report to the state that *worker* started, which it wants for a pastor too."""

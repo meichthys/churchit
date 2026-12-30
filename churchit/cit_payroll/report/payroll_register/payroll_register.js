@@ -64,8 +64,13 @@ frappe.query_reports["Payroll Register"] = {
 			.off("click.year_form")
 			.on("click.year_form", "a.year-form", (event) => {
 				event.preventDefault();
-				const { href, textContent } = event.currentTarget;
-				download_year_form(href, textContent);
+				const { href, dataset } = event.currentTarget;
+				const row = report.data.find(
+					({ worker, year_form }) =>
+						worker === dataset.worker &&
+						String(year_form?.year) === dataset.year,
+				);
+				download_year_form(href, row.year_form);
 			});
 	},
 };
@@ -74,11 +79,11 @@ frappe.query_reports["Payroll Register"] = {
 function get_year_form_link({ worker, year_form }) {
 	const args = new URLSearchParams({ worker, year: year_form.year });
 	const label = frappe.utils.escape_html(year_form.label);
-	return ` <a class="year-form ml-2" style="text-decoration: underline" href="/api/method/${year_form.method}?${args}">${label}</a>`;
+	return ` <a class="year-form ml-2" data-worker="${frappe.utils.escape_html(worker)}" data-year="${year_form.year}" style="text-decoration: underline" href="/api/method/${year_form.method}?${args}">${label}</a>`;
 }
 
 // Fetched, because a plain link would show a refusal as raw JSON.
-async function download_year_form(url, label) {
+async function download_year_form(url, { label, year, by_hand }) {
 	const response = await fetch(url, { credentials: "same-origin" });
 	if (!response.ok) {
 		const { _server_messages } = await response.json().catch(() => ({}));
@@ -92,7 +97,12 @@ async function download_year_form(url, label) {
 	}
 	const link = document.createElement("a");
 	link.href = URL.createObjectURL(await response.blob());
-	link.download = `${label} ${new URL(url).searchParams.get("year")}.pdf`;
+	link.download = `${label} ${year}.pdf`;
 	link.click();
 	URL.revokeObjectURL(link.href);
+	frappe.msgprint({
+		title: __("{0}: What You Still Type", [label]),
+		message: by_hand.map(frappe.utils.escape_html),
+		as_list: true,
+	});
 }
