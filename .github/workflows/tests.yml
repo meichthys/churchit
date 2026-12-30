@@ -1,0 +1,148 @@
+# Runs the test suite for each pull request and each push to develop. The tests are split over
+# several machines (SHARDS), and each machine runs several workers (WORKERS), each with its own copy
+# of the site. To split them further, add a shard to the matrix and raise SHARDS.
+name: tests
+
+on:
+  pull_request:
+  push:
+    branches: [develop]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+# A new push to a pull request stops the run of the push before it.
+concurrency:
+  group: tests-${{ github.event.pull_request.number || github.sha }}
+  cancel-in-progress: true
+
+env:
+  SHARDS: 4
+  WORKERS: 4
+  FRAPPE_BRANCH: version-16
+  DB_ROOT_PASSWORD: root
+
+jobs:
+  test:
+    name: Tests ${{ matrix.shard }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    strategy:
+      fail-fast: false
+      matrix:
+        shard: [1, 2, 3, 4]
+    steps:
+      - uses: actions/checkout@v7
+
+      # The database is thrown away after the job, so it lives in memory and skips the writes that
+      # keep data safe after a crash.
+      - name: Start MariaDB
+        run: |
+          docker run --detach --name mariadb --publish 3306:3306 \
+            --tmpfs /var/lib/mysql:rw,noexec,nosuid,size=6g \
+            --env MARIADB_ROOT_PASSWORD="$DB_ROOT_PASSWORD" \
+            mariadb:11.8 \
+            --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci \
+            --innodb-flush-log-at-trx-commit=0 --innodb-doublewrite=0
+
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.14"
+
+      - uses: actions/setup-node@v6
+        with:
+          node-version: 24
+
+      - uses: astral-sh/setup-uv@v7
+        with:
+          enable-cache: false
+
+      - name: Install system packages
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq --no-install-recommends \
+            redis-server mariadb-client libmariadb-dev libcups2-dev pkg-config
+          sudo systemctl stop redis-server || true
+
+      - name: Create the bench
+        run: |
+          pipx install frappe-bench
+          git config --global advice.detachedHead false
+          # bench clones a branch, and the checkout of a pull request has none.
+          git checkout --quiet -B ci-head
+          bench init "$RUNNER_TEMP/bench" --frappe-branch "$FRAPPE_BRANCH" --python "$(which python)" \
+            --skip-assets --no-backups
+          cd "$RUNNER_TEMP/bench"
+          bench get-app --branch "$FRAPPE_BRANCH" --skip-assets https://github.com/frappe/payments
+          bench get-app --branch ci-head --skip-assets "$GITHUB_WORKSPACE"
+          bench setup requirements --dev
+
+      - name: Build the assets
+        working-directory: ${{ runner.temp }}/bench
+        run: bench build
+
+      - name: Create the site
+        working-directory: ${{ runner.temp }}/bench
+        run: |
+          redis-server config/redis_cache.conf --daemonize yes
+          redis-server config/redis_queue.conf --daemonize yes
+          timeout 120 bash -c 'until docker exec mariadb healthcheck.sh --connect --innodb_initialized; do sleep 1; done'
+          bench set-config -g db_host 127.0.0.1
+          bench set-config -g root_login root
+          bench set-config -g root_password "$DB_ROOT_PASSWORD"
+          bench new-site test_site --db-root-password "$DB_ROOT_PASSWORD" --admin-password admin \
+            --mariadb-user-host-login-scope '%' --install-app payments --install-app churchit
+          bench --site test_site set-config allow_tests true
+
+      # How long each test module took on develop, so that every shard gets the same amount of work.
+      - name: Restore the test timings
+        uses: actions/cache/restore@v5
+        with:
+          path: ${{ runner.temp }}/test-timings.json
+          key: test-timings-${{ github.sha }}
+          restore-keys: test-timings-
+
+      - name: Run the tests
+        working-directory: ${{ runner.temp }}/bench
+        run: |
+          bench --site test_site run-tests --app churchit \
+            --shard "${{ matrix.shard }}/$SHARDS" --workers "$WORKERS" \
+            --timings-path "$RUNNER_TEMP/test-timings.json" \
+            --write-timings "$RUNNER_TEMP/test-timings-${{ matrix.shard }}.json"
+
+      - uses: actions/upload-artifact@v7
+        if: always()
+        with:
+          name: test-timings-${{ matrix.shard }}
+          path: ${{ runner.temp }}/test-timings-${{ matrix.shard }}.json
+          if-no-files-found: ignore
+          retention-days: 3
+
+  # One check for a branch rule to require, whatever the number of shards.
+  tests-passed:
+    name: Tests passed
+    needs: test
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - run: '[ "${{ needs.test.result }}" = "success" ]'
+
+  save-timings:
+    name: Save the test timings
+    needs: test
+    if: github.ref == 'refs/heads/develop'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/download-artifact@v8
+        with:
+          pattern: test-timings-*
+          path: ${{ runner.temp }}/parts
+          merge-multiple: true
+
+      - run: jq --slurp add "$RUNNER_TEMP"/parts/*.json > "$RUNNER_TEMP/test-timings.json"
+
+      - uses: actions/cache/save@v5
+        with:
+          path: ${{ runner.temp }}/test-timings.json
+          key: test-timings-${{ github.sha }}
