@@ -207,7 +207,8 @@
    "default": "0",
    "label": "Exempt From Withholding",
    "depends_on": "eval:doc.kind === 'Other Staff'",
-   "description": "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+   "description": "Only if the worker claims it on the form. It lasts until the middle of February of the next year.",
+   "show_description_on_click": 1
   },
   {
    "fieldname": "filing_status",
@@ -289,7 +290,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-29 22:50:10.000000",
+ "modified": "2026-12-29 23:30:00.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll US",
  "name": "Cit US Tax Answers",

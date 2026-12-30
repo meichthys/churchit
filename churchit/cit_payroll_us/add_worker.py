@@ -37,8 +37,9 @@ EXAMPLE_HOURS = 40
 
 @frappe.whitelist(methods=["GET"])
 def get_choices(employer: str) -> dict:
-	"""What the window offers for *employer*: the pay items of each kind of worker, and `by_hand` for one whose tax
-	somebody types. Reads only."""
+	"""What the window offers for *employer*, for each kind of worker. Reads only.
+
+	That is the pay items, and `by_hand` for a kind whose tax somebody types."""
 	frappe.has_permission("Cit Payroll Employer", "read", employer, throw=True)
 	pack = get_us_pack(employer)
 	answers = {kind: frappe.new_doc(US_TAX_ANSWERS, kind=kind) for kind in (MINISTER, OTHER_STAFF)}
