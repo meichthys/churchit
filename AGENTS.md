@@ -1420,8 +1420,9 @@ machines. On your own bench, `--workers` runs it in parallel, each worker on its
   made. `--module` takes one module per run. `--module-def "Cit People"` runs the doctype tests of
   one module.
 - **Before you push**, run `bench --site <test-site> run-tests --app churchit --workers 4` on a test
-  site that you migrated first (`--workers auto` picks the number). Do not wait for it: run it in the background and keep working. A test can fail
-  because you edited its code during the run. Run that module again by itself before you fix it.
+  site that you migrated first (`--workers auto` picks the number). Do not wait for it: run it in the
+  background and keep working. A test can fail because you edited its code during the run. Run that
+  module again by itself before you fix it.
 
 - The suite is **destructive on a site you care about**. `TestSampleDataRoundTrip` deletes the
   sample data and creates it again, and the site keeps the result. Restore with
