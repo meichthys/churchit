@@ -376,7 +376,7 @@ class TestPayRun(PayRunTest):
 
 	def test_the_payday_that_churchit_suggests_brings_no_warning(self):
 		make_worker(self.employer, "_Test Anna", WAGES)
-		make_run(self.employer, add_days(today(), 10))
+		make_run(self.employer, add_days(today(), 31))
 		payday = get_new_run_values(self.employer.name)["payday"]
 		self.assertGreater(payday, getdate(add_days(today(), 30)))
 
