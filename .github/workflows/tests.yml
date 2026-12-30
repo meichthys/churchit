@@ -36,7 +36,8 @@ jobs:
       - uses: actions/checkout@v7
 
       # The database is thrown away after the job, so it lives in memory and skips the writes that
-      # keep data safe after a crash.
+      # keep data safe after a crash. Snapshot isolation, on by default from MariaDB 11.6, refuses a
+      # locking read of a row that another request changed; Churchit waits for the lock and reads again.
       - name: Start MariaDB
         run: |
           docker run --detach --name mariadb --publish 3306:3306 \
@@ -44,7 +45,8 @@ jobs:
             --env MARIADB_ROOT_PASSWORD="$DB_ROOT_PASSWORD" \
             mariadb:11.8 \
             --character-set-server=utf8mb4 --collation-server=utf8mb4_unicode_ci \
-            --innodb-flush-log-at-trx-commit=0 --innodb-doublewrite=0
+            --innodb-flush-log-at-trx-commit=0 --innodb-doublewrite=0 \
+            --innodb-snapshot-isolation=OFF
 
       - uses: actions/setup-python@v6
         with:
