@@ -51,7 +51,7 @@ STATE_TAX_PAGES = {
 	"New York": "https://www.tax.ny.gov/bus/wt/wtidx.htm",
 	"North Carolina": "https://www.ncdor.gov/taxes-forms/withholding-tax",
 	"North Dakota": "https://www.tax.nd.gov/income-tax-withholding",
-	"Ohio": "https://tax.ohio.gov/",
+	"Ohio": "https://tax.ohio.gov/individual/withholding/withholding-tax-calculator",
 	"Oklahoma": "https://oklahoma.gov/tax/businesses/withholding.html",
 	"Oregon": "https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx",
 	"Pennsylvania": "https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding",

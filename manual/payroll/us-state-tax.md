@@ -60,7 +60,7 @@ We checked these pages and rules in December 2026. States change them, so confir
 | [New York](https://www.tax.ny.gov/bus/wt/wtidx.htm) | Form IT-2104 | New York City and Yonkers have their own tax. |
 | [North Carolina](https://www.ncdor.gov/taxes-forms/withholding-tax) | Form NC-4 | Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate. |
 | [North Dakota](https://www.tax.nd.gov/income-tax-withholding) | Form W-4 | Not required for a minister, who may ask for it. |
-| [Ohio](https://tax.ohio.gov/) | Form IT 4 | The state says to withhold from an employed pastor. Cities and school districts can have their own tax. |
+| [Ohio](https://tax.ohio.gov/individual/withholding/withholding-tax-calculator) | Form IT 4 | The state says to withhold from an employed pastor. Cities and school districts can have their own tax. |
 | [Oklahoma](https://oklahoma.gov/tax/businesses/withholding.html) | Form OK-W-4 | None from a minister's ministry pay. |
 | [Oregon](https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx) | Form OR-W-4 | Churches also withhold for paid leave. |
 | [Pennsylvania](https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding) | None | A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too. |
