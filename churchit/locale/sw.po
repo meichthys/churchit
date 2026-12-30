@@ -182,8 +182,8 @@ msgid "- <b>Approvers</b>: the users who approve this room's bookings. Each appr
 msgstr "- <b>Waidhinishaji</b>: watumiaji wanaoidhinisha uwekaji nafasi wa chumba hiki. Kila mwidhinishaji anahitaji jukumu la Wafanyakazi wa kanisa au Msimamizi wa kanisa na ufikiaji wa kanisa la chumba hicho. Jedwali likiwa tupu, Wasimamizi wa kanisa wa kanisa hilo ndio wanaoidhinisha."
 
 #. Paragraph text in the Help Workspace
-msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it."
-msgstr "- <b>Skrini ya programu</b>: ukurasa wenye kigae kwa kila programu unayoweza kutumia. Bofya nembo iliyo juu ya Dock ili kuifungua."
+msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead."
+msgstr "- <b>Skrini ya programu</b>: ukurasa wenye kigae kwa kila programu unayoweza kutumia. Bofya nembo iliyo juu ya Dock ili kuifungua. Ikiwa Churchit ndiyo programu yako pekee, hakuna cha kuchagua, kwa hivyo Churchit inafunguka badala yake."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Ask before every change.</b> Each chat has an <b>Approval Mode</b>. In <b>Ask</b>, the agent asks before every change. In <b>Auto</b>, a second AI approves the changes the person asked for. In <b>Auto-approve</b>, nobody approves them. Churchit starts each new chat that a person opens in Ask, even if the picker shows Auto before the first message. Ask your staff to keep Ask and to read each change."
@@ -559,6 +559,10 @@ msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and 
 msgstr "- <b>Tarehe ya kuisha</b> (katika kifungu cha Orodha na muda wa kuisha): tarehe na saa ya mwisho ambayo hitaji hubaki kwenye orodha za maombi. Iache tupu ili kulibakiza hitaji hadi hali yake ibadilike."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Exempt workers.</b> Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick <b>Exempt From Withholding</b>. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count."
+msgstr "- <b>Wafanyakazi waliosamehewa.</b> Anayedai kwenye Form W-4 kuwa amesamehewa hakatwi kodi ya mapato ya shirikisho. Teua <b>Amesamehewa makato</b>. Msamaha unadumu hadi katikati ya Februari ya mwaka unaofuata. Kuanzia Januari, awamu ya mishahara inakukumbusha kuomba fomu mpya, ambayo lazima isainiwe katika mwaka mpya. Social Security na Medicare bado zinahesabiwa."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Federal Income Tax</b> goes on line 3."
 msgstr "- <b>Kodi ya mapato ya shirikisho</b> huandikwa kwenye mstari wa 3."
 
@@ -589,6 +593,10 @@ msgstr "- <b>Flow</b>, mawakala wa AI wa Frappe, ambapo mfanyakazi huzungumza na
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Form Submitted</b>: a person sends a form. Which is the Question Set."
 msgstr "- <b>Fomu imewasilishwa</b>: mtu hutuma fomu. Sehemu ya Ipi ni Dodoso."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Form W-2.</b> Churchit doesn't fill in this form for staff yet. Set the Payroll Register to <b>Year</b>, and type its numbers at <code>www.ssa.gov/bso</code>, which is free."
+msgstr "- <b>Form W-2.</b> Churchit bado haijazi fomu hii kwa wafanyakazi. Weka Rejista ya mishahara kwenye <b>Mwaka</b>, kisha andika namba zake kwenye <code>www.ssa.gov/bso</code>, ambayo ni bure."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Form</b>: the page where you fill in and change a record. You must fill in any field with a red *."
@@ -967,6 +975,10 @@ msgstr "- <b>Mwongozo: Uendeshaji</b>: Tafuta mambo ya kutekeleza."
 msgid "- <b>Order of Worship</b>: the event's schedule, with times and the titles of linked songs, sermons and other items. If no item has a time, the time column is left out. A Collection item prints as Offering."
 msgstr "- <b>Utaratibu wa ibada</b>: ratiba ya shughuli, pamoja na muda na vichwa vya nyimbo, mahubiri na vipengee vingine vilivyounganishwa. Ikiwa hakuna kipengee chenye muda, safu wima ya muda huachwa nje. Kipengee cha Makusanyo huchapishwa kama Sadaka."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Ordinary work.</b> If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in <b>Ordinary Work for the Church</b>. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant."
+msgstr "- <b>Kazi za kawaida.</b> Ikiwa mchungaji pia anafanya kazi zisizo za mtumishi, kama vile za ofisini, chagua kiasi chake katika <b>Kazi za kawaida kwa kanisa</b>. Ikiwa ni chini ya nusu ya muda wake, hakuna kinachobadilika. Kuanzia nusu na zaidi, sheria nyingine zinatumika kwa mapato yote, kwa hivyo awamu ya mishahara inasimama. Muulize mhasibu."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Mtu mzima mwingine</b>: mtu mzima anayeishi hapo lakini hana mamlaka juu ya watoto, kama babu au bibi, mwana mtu mzima au mpangaji."
@@ -1144,6 +1156,10 @@ msgid "- <b>Requires Approval</b>: tick this when someone must approve each book
 msgstr "- <b>Inahitaji idhini</b>: iteue ikiwa mtu lazima aidhinishe kila uwekaji nafasi. Bila hiyo, kila uwekaji nafasi unaidhinishwa mara moja."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> Box 12 with its code, such as E for a 403(b), and the <b>Retirement plan</b> box in box 13."
+msgstr "- <b>Pensheni.</b> Kisanduku cha 12 pamoja na msimbo wake, k.m. E kwa 403(b), na kisanduku cha <b>Retirement plan</b> katika kisanduku cha 13."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr "- <b>Kustaafu.</b> Anachoweka akiba mchungaji katika mpango wa 403(b) ni safu mlalo katika Mshahara wa kawaida, na jina la mpango liko katika <b>Wa kulipwa</b>."
 
@@ -1244,8 +1260,16 @@ msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back
 msgstr "- <b>Ahirisha</b>: huficha kadi hadi tarehe fulani, siku 7 mwanzoni. Kadi hurudi yenyewe."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security Wages</b> and <b>Medicare Wages</b> go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it."
+msgstr "- <b>Mapato ya Social Security</b> na <b>Mapato ya Medicare</b> yanaandikwa kwenye mistari ya 5a na 5c. Fomu inakokotoa nusu zote mbili za kodi kutoka kwayo. Ikiwa jumla yake inatofautiana kwa senti chache na ulicholipa, ni kwa sababu ya kukadiria, na mstari wa 7 ni wa hilo."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
 msgstr "- <b>Social Security.</b> Kanisa halikati Social Security wala Medicare kwa mtumishi. Wachungaji hulipa wenyewe pamoja na ripoti yao ya kodi, isipokuwa wana Form 4361 iliyoidhinishwa. Wengi huomba makato ya ziada ili kuifidia."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>State and local tax.</b> Boxes 15 to 20."
+msgstr "- <b>Kodi ya jimbo na ya eneo.</b> Visanduku vya 15 hadi 20."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1351,6 +1375,10 @@ msgstr "- <b>Lango la washirika</b>: mshirika hufungua <b>Mahitaji yangu ya maom
 msgid "- <b>The member portal</b>: on the <b>Sign-Ups</b> page, a signed-in member sees every event of their church that takes sign-ups now, even if it isn't published or doesn't take guests. If an event has selections or questions, the member is sent to the Register page to choose the options and answer the questions. Members sign up as their own person."
 msgstr "- <b>Lango la washirika</b>: mshirika aliyeingia huona kila shughuli ya kanisa lake inayopokea usajili sasa, hata ile ambayo haijawekwa hadharani au haipokei wageni, kwenye ukurasa wa <b>Usajili</b>. Shughuli yenye machaguo au maswali humpeleka mshirika kwenye ukurasa wa Jisajili, ambapo anachagua machaguo na kujibu maswali. Mshirika hujisajili kama yeye mwenyewe."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The name.</b> Churchit takes the last word of the legal name as the last name. Correct a last name that has two words."
+msgstr "- <b>Jina.</b> Churchit inachukua neno la mwisho la jina rasmi kuwa jina la ukoo. Sahihisha jina la ukoo lenye maneno mawili."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>The risk flag.</b> When the AI sees a possible risk of harm, Churchit immediately gives each Church Pastoral Care user of the church a To Do: \"Read this prayer request now.\""
 msgstr "- <b>Alama ya hatari.</b> AI inapoona uwezekano wa hatari ya madhara, Churchit mara moja humpa kila mtumiaji wa Utunzaji wa kichungaji wa kanisa wa kanisa hilo Kazi ya kufanya (ToDo): \"Soma hitaji hili la maombi sasa.\""
@@ -1362,6 +1390,10 @@ msgstr "- <b>Skrini ya kuwasili kwa kujihudumia</b>: familia huthibitisha kuwasi
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>The website</b>: a guest who isn't signed in fills in the anonymous form at /prayer-request-anonymous/new, which the <b>Ask for prayer</b> links on the website open. After they send it, the page says that staff read each request before it goes on the prayer list. A guest's request always waits for approval (see below)."
 msgstr "- <b>Tovuti</b>: mgeni ambaye hajaingia hujaza fomu isiyo na jina kwenye /prayer-request-anonymous/new. Viungo vya <b>Omba tukuombee</b> kwenye tovuti huifungua. Baada ya mgeni kuituma, ukurasa husema kuwa wafanyakazi husoma kila hitaji kabla halijaingia kwenye orodha ya maombi. Hitaji kutoka kwa mgeni daima husubiri kuidhinishwa (tazama hapa chini)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The whole Social Security number, on Copy 1 only.</b> Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as <code>***-**-6789</code>, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4."
+msgstr "- <b>Namba kamili ya Social Security, kwenye Copy 1 tu.</b> Copy 1 ni ya jimbo au mji unaotaka fomu ya karatasi. Nakala za mchungaji zinaonyesha tarakimu nne za mwisho tu, k.m. <code>***-**-6789</code>, jambo ambalo IRS inaruhusu. Churchit haiombi kamwe namba kamili: ihifadhi kwenye Form W-4 iliyosainiwa."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>This manual</b>: Explain on a report, the Weekly AI Note and the suggestions on new requests."
@@ -1576,6 +1608,10 @@ msgstr "- Rasimu inaweka tu sehemu ambazo wewe mwenyewe ungeweza kuweka. Haiwasi
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\", and you'll need to ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
 msgstr "- Kiungo cha rasimu kinafanya kazi kwa mtu kilichoundiwa pekee, na kwa saa moja tu. Vinginevyo kinaonyesha \"Rasimu haikupatikana\": omba rasimu mpya. Programu ya AI inaweza kuunda rasimu 30 kwa saa kwa mtu mmoja. Rasimu ya rekodi iliyoghairiwa inakataliwa."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A health premium that's withheld before tax lowers both taxes. What the worker saves in a 403(b) plan doesn't."
+msgstr "- Ada ya bima ya afya inayokatwa kabla ya kodi inapunguza kodi zote mbili. Anachoweka akiba mfanyakazi katika mpango wa 403(b) hakizipunguzi."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- A large message can take a while. If it's still sending after the time allowed, it picks up again by itself about 15 minutes later."
 msgstr "- Ujumbe mkubwa unaweza kuchukua muda. Ikiwa bado unatumwa baada ya muda unaoruhusiwa, huendelea wenyewe baada ya takriban dakika 15."
@@ -1784,6 +1820,10 @@ msgstr "- Churchit hulinganisha kila mtu mpya na watu waliopo tayari na huongeza
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit huhesabu kipindi kinachofuata kuanzia gharama mpya zaidi ambayo iliiunda kwa ajili ya mmisionari. Ukifuta rasimu mpya zaidi, huiunda rasimu hiyo tena siku inayofuata. Ili kuruka malipo moja, acha rasimu yake bila kuiwasilisha."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit doesn't check the minimum wage, or who has to get overtime. Your state's website tells you the rules."
+msgstr "- Churchit haikagui mshahara wa chini kabisa, wala nani lazima alipwe saa za ziada. Tovuti ya jimbo lako inakueleza sheria."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
 msgstr "- Churchit haimwondoi mtu huyo kwenye timu, vikundi na matukio ambayo tayari yumo, kwa hiyo fanya hivyo wewe mwenyewe."
@@ -1924,6 +1964,14 @@ msgstr "- Kila kitu kinachotaja rekodi inayoondolewa huhamia kwenye ile inayobak
 msgid "- First-Time Visitors: people who first attended in the last 30 days and are not Members."
 msgstr "- Wageni wa mara ya kwanza: watu waliohudhuria kwa mara ya kwanza katika siku 30 zilizopita na ambao si Washirika."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, Church Payroll Editors can click <b>Form W-2</b> beside the year, when there is <b>One Row for Each</b> <b>Year</b> (see Fill in Form W-2)."
+msgstr "- Kwa kanisa lililoko Marekani, Wahariri wa mishahara ya kanisa wanaweza kubofya <b>Form W-2</b> kando ya mwaka, ikiwa <b>Safu mlalo moja kwa kila</b> ni <b>Mwaka</b> (tazama Jaza Form W-2)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, the register also shows the pay that each tax was taken from: <b>Taxable Pay</b> for the income tax, <b>Social Security Wages</b> and <b>Medicare Wages</b>."
+msgstr "- Kwa kanisa lililoko Marekani, rejista pia inaonyesha mapato ambayo kila kodi ilikatwa kutoka kwayo: <b>Mapato yanayotozwa kodi</b> kwa kodi ya mapato, <b>Mapato ya Social Security</b> na <b>Mapato ya Medicare</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a full refund in the same year as the gift, open the gift's collection and cancel it. Churchit takes the gift out of the fund and sets the Online Donation to <b>Refunded</b>. Don't amend that collection."
 msgstr "- Kwa marejesho kamili ya fedha katika mwaka ule ule wa mchango, fungua makusanyo ya mchango huo na uyaghairi. Churchit huondoa mchango kwenye mfuko na huweka Mchango wa mtandaoni kuwa <b>Imerejeshewa fedha</b>. Usirekebishe makusanyo hayo."
@@ -2008,6 +2056,10 @@ msgstr "- Ikiwa kuna kanisa moja tu lililowekwa hadharani, au makanisa mengi yam
 msgid "- If sending stops, the Church Email goes back to Draft, with a comment on it that says why. When you send it again, it goes only to the people who didn't get it yet."
 msgstr "- Utumaji ukisimama, Barua pepe ya kanisa hurudi kwenye Rasimu na maoni juu yake yanaeleza sababu. Unapoituma tena, ni watu ambao bado hawajaipata pekee ndio wanaoipata."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If someone gets more than $200,000 in a year, another tax comes on top. Churchit doesn't work that one out, so the pay run stops."
+msgstr "- Ikiwa mtu anapata zaidi ya $200,000 kwa mwaka, kodi nyingine inaongezwa juu yake. Churchit haiikokotoi, kwa hivyo awamu ya mishahara inasimama."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- If someone shares their email, phone or address but has none of their own, the family's shows instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
 msgstr "- Mtu anayeshiriki barua pepe, simu au anwani yake lakini hana yake mwenyewe huonyesha ya familia badala yake, kutoka <b>Simu na barua pepe ya kaya</b> na <b>Anwani ya nyumbani</b> ya familia."
@@ -2017,8 +2069,12 @@ msgid "- If the caregiver has a desk login, the request goes on their To Do list
 msgstr "- Mtunzaji akiwa na akaunti ya dawati, hitaji huingia kwenye orodha yake ya Kazi ya kufanya (ToDo), likiwa na tarehe linapopaswa kushughulikiwa, na hupata barua pepe. Unapochagua mtunzaji mpya, hitaji huhamia kwenye orodha ya mtu huyo. Unapolitatua au kulifunga, huondoka kwenye orodha."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
-msgstr "- Ikiwa kanisa linalipa wachungaji tu, teua kisanduku cha mstari wa 4, kwa sababu hakuna mapato yanayohusika na Social Security wala Medicare."
+msgid "- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Ikiwa kanisa linalipa wachungaji tu, au limepeleka Form 8274, teua kisanduku cha mstari wa 4, kwa sababu hakuna mapato yanayohusika na Social Security wala Medicare."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays someone less than $100 in a calendar year, neither tax is due. From $100 on, both count from the first dollar."
+msgstr "- Ikiwa kanisa linamlipa mtu chini ya $100 katika mwaka wa kalenda, hakuna kodi yoyote kati ya hizo mbili inayodaiwa. Kuanzia $100 na zaidi, zote mbili zinahesabiwa kuanzia dola ya kwanza."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2295,6 +2351,10 @@ msgstr "- Mshirika aliyeingia anaona kanisa lake kwanza. Lango la washirika daim
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
 msgstr "- Tovuti za kanisa moja hazioni kamwe sehemu ya Kanisa."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Social Security stops when the pay of the year reaches the limit of the IRS, which is $192,300 in 2027."
+msgstr "- Social Security inakoma mapato ya mwaka yanapofikia kikomo cha IRS, ambacho ni $192,300 mwaka 2027."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Staff can still read the person's details in the desk. The choice stops only Churchit's own AI features."
@@ -3198,6 +3258,10 @@ msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Fungua <b>Wafanyakazi</b> na ubofye <b>Ongeza mfanyakazi wa mishahara</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. In <b>Kind of Worker</b>, choose <b>Other Staff</b>."
+msgstr "1. Fungua <b>Wafanyakazi</b> na bofya <b>Ongeza mfanyakazi wa mishahara</b>. Katika <b>Aina ya mfanyakazi</b>, chagua <b>Wafanyakazi wengine</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
 msgstr "1. Fungua <b>Wafanyakazi</b> na bofya <b>Ongeza mfanyakazi wa mishahara</b>. Ili kujaza jina na anwani, chagua mtu katika <b>Nakili kutoka kwa Mtu</b>."
 
@@ -3224,6 +3288,10 @@ msgstr "1. Fungua mwonekano wa ripoti wa Mtu (Person Report). Hufunguka kwenye H
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Fungua rekodi ya Mtu au ya Mmisionari na uongeze safu mlalo kwenye <b>Barua kwa kanisa</b>. Safu mlalo huanza na tarehe ya leo."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open the employer and type the <b>Employer Identification Number (EIN)</b>."
+msgstr "1. Fungua mwajiri na andika <b>Namba ya utambulisho wa mwajiri (EIN)</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
@@ -3339,6 +3407,10 @@ msgstr "2. Pata kiungo: anwani ya tovuti yako ikifuatwa na /give, kwa mfano http
 msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr "2. Katika <b>Aina ya mfanyakazi</b>, chagua <b>Mchungaji au mtumishi mwingine</b>. Huyo ni mtu aliyewekwa wakfu, aliyepewa leseni au aliyeagizwa, na anayefanya kazi ya mtumishi. Andika nani aliamua hivyo na lini, kama vile kikao cha wazee."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Regular Pay</b>, type the amount for each payday, or an hourly rate."
+msgstr "2. Katika <b>Mshahara wa kawaida</b>, andika kiasi cha kila siku ya mshahara, au malipo kwa saa."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. Katika <b>Tuma kama</b>, chagua <b>Barua pepe</b> au <b>Ujumbe mfupi (SMS)</b>."
@@ -3366,6 +3438,10 @@ msgstr "2. Kwenye kichupo cha Maelezo zaidi, ongeza safu mlalo moja katika <b>Ha
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Open the file in a spreadsheet. Delete each row whose Description starts with \"Online gift to the\" (gifts from your Give page), each row whose Status is not Paid, and each row with an Amount Refunded."
 msgstr "2. Fungua faili katika lahajedwali. Futa kila safu mlalo ambayo Description yake inaanza na \"Online gift to the\" au \"Mchango wa mtandaoni kwa mfuko\" (michango kutoka ukurasa wako wa Toa mchango), kila safu mlalo ambayo Status yake si Paid, na kila safu mlalo yenye Amount Refunded."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Open the worker and check the address and <b>Tax ID Ending</b>, the last four digits of the Social Security number."
+msgstr "2. Fungua mfanyakazi na kagua anwani na <b>Tarakimu za mwisho za namba ya kodi</b>, yaani tarakimu nne za mwisho za namba ya Social Security."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "2. Pay from your bank or on the official website."
@@ -3464,6 +3540,10 @@ msgid "3. Click the state in the table and look for its withholding tables or it
 msgstr "3. Bofya jimbo kwenye jedwali na utafute majedwali ya makato ya kodi au kikokotoo chake. Hakikisha ni vya mwaka wa siku ya mshahara."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Copy the answers from the worker's signed Form W-4. If you have none, untick <b>Signed Form W-4 on File</b>. The IRS then wants tax withheld as for a single person."
+msgstr "3. Nakili majibu kutoka Form W-4 iliyosainiwa na mfanyakazi. Ikiwa huna, ondoa uteuzi wa <b>Form W-4 iliyosainiwa ipo</b>. Hapo IRS inataka kodi ikatwe kama kwa mtu asiye na ndoa."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Sahihisha <b>Jina kamili rasmi</b> ikiwa hati za kodi za mfanyakazi zinaonyesha jina jingine."
 
@@ -3546,6 +3626,10 @@ msgstr "3. Fungua <b>Mipangilio ya utoaji</b>. Kwenye kichupo cha <b>Utoaji mtan
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Open the GL Journal report and set the dates. Each submitted collection, expense and fund transfer gets lines whose debits equal its credits. The Memo names the record, never a giver. If any record has no mapping, the report lists every record you need to map."
 msgstr "3. Fungua ripoti ya Daftari la GL na uweke tarehe. Kila makusanyo, gharama na uhamisho kati ya mifuko uliowasilishwa unatoa mistari ambayo debiti zake ni sawa na krediti zake. Kumbukumbu fupi inataja rekodi, kamwe si mtoaji. Ikiwa rekodi haina uoanishaji, ripoti inaorodhesha kila rekodi inayohitaji kuoanishwa."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Open the Payroll Register, choose the dates of the year, and set <b>One Row for Each</b> to <b>Year</b>."
+msgstr "3. Fungua Rejista ya mishahara, chagua tarehe za mwaka, na weka <b>Safu mlalo moja kwa kila</b> kuwa <b>Mwaka</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Rename the columns id to Gift ID, Created date (UTC) to Date and Customer Email to Email. Keep Amount and delete the other columns."
@@ -3699,6 +3783,10 @@ msgstr "4. Katika Churchit, ongeza Uingizaji wa data wenye <b>Document Type</b> 
 msgid "4. In the app, add a connector or MCP server with the address https://your-site/api/v2/mcp, using your site's address. The app opens a Frappe page, where the person signs in and approves the app."
 msgstr "4. Katika programu, ongeza kiunganishi au seva ya MCP yenye anwani https://your-site/api/v2/mcp, ukitumia anwani ya tovuti yako. Programu inafungua ukurasa wa Frappe, ambapo mtu anaingia na kuidhinisha programu."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. In the row of the worker, click <b>Form W-2</b> beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number."
+msgstr "4. Katika safu mlalo ya mfanyakazi, bofya <b>Form W-2</b> kando ya mwaka. PDF inapakuliwa kwenye kompyuta yako, na Churchit haihifadhi nakala yake. Kisha ujumbe unakuambia mahali pa kuandika namba ya Social Security."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Tazama onyesho la kukagua. Sahihisha safu mlalo ambazo haziwezi kuingizwa, au bofya <b>Ruka safu mlalo</b>."
@@ -3760,6 +3848,10 @@ msgstr "4. Teua <b>Amilifu</b> na uhifadhi."
 msgid "4. Tick <b>Enable Social Login</b> and save. In the other system, set the redirect address to your site address followed by the Redirect URL."
 msgstr "4. Teua <b>Enable Social Login</b> na uhifadhi. Katika mfumo mwingine, weka anwani ya kurudishia kuwa anwani ya tovuti yako ikifuatiwa na Redirect URL."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "4. Teua <b>Hakuna kodi ya jimbo inayokatwa</b>, au ongeza kodi ya jimbo."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. To ask for a setup, open the <b>Setup</b> section, choose one of the room's setups and add <b>Setup Notes</b> for the people who set up the room."
 msgstr "4. Ili kuomba mpangilio, fungua kifungu cha <b>Usanidi</b>, chagua mojawapo ya mipangilio ya chumba na uongeze <b>Madokezo ya mpangilio</b> kwa ajili ya watu wanaopanga chumba."
@@ -3778,6 +3870,10 @@ msgstr "45-64 (Watu wazima wa makamo)"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "5. Add the words on the <b>Slides</b> tab, one slide for each verse or chorus."
 msgstr "5. Ongeza maneno kwenye kichupo cha <b>Slaidi</b>, slaidi moja kwa kila ubeti au kiitikio."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Check each box, and type what's missing. You can still type in the PDF."
+msgstr "5. Kagua kila kisanduku, na andika kinachokosekana. Bado unaweza kuandika kwenye PDF."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "5. Check the <b>Currency</b> in Giving Settings. If it's empty, Churchit uses the site currency."
@@ -3820,8 +3916,12 @@ msgid "5. Keep a tick beside each child the adult is taking, and click <b>Releas
 msgstr "5. Acha alama ya kuteua kando ya kila mtoto ambaye mtu mzima anamchukua, kisha bofya <b>Mkabidhi mtoto</b> kando ya mtu mzima. Churchit inarekodi kwenye kuwasili kwa kila mtoto nani alimchukua, lini, na mtu wa kujitolea yupi aliyemkabidhi."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
-msgstr "5. Acha <b>Kiasi cha kodi</b> kuwa <b>Rekodi tu</b> ikiwa unaandika kodi. Kwa kanisa lililoko Marekani unaweza kuchagua <b>Kokotoa</b> (tazama Wachungaji nchini Marekani)."
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States and Staff in the United States)."
+msgstr "5. Acha <b>Kiasi cha kodi</b> kuwa <b>Rekodi tu</b> ikiwa unaandika kodi. Kwa kanisa lililoko Marekani unaweza kuchagua <b>Kokotoa</b> (tazama Wachungaji nchini Marekani na Wafanyakazi nchini Marekani)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "5. Angalia <b>Kila siku ya mshahara</b> chini, kisha bofya <b>Ongeza mfanyakazi</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
@@ -4494,8 +4594,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"Machaguo ya Saraka ya kanisa, na onyesho la kukagua lenye picha ya kila familia, uanachama, simu, barua pepe na anwani\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"Kadi ya mawasiliano iliyochakatwa: jina la mgeni, barua pepe na simu, na Mtu iliyemuunda\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"Kadi ya mawasiliano iliyochakatwa: jina la mgeni, barua pepe na simu, na Mtu iliyemuunda\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"Kadi ya mawasiliano iliyochakatwa: jina la mgeni, barua pepe na simu, na Mtu iliyemuunda\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"Kadi ya mawasiliano iliyochakatwa: jina la mgeni, barua pepe na simu, na Mtu iliyemuunda\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -5013,6 +5113,10 @@ msgstr "<span class=\"h2\">🧱Kurasa zilizotengenezwa kwa Frappe Builder</span>
 msgid "<span class=\"h2\">🧹Clean Data</span>"
 msgstr "<span class=\"h2\">🧹Safisha data</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🧹Staff in the United States</span>"
+msgstr "<span class=\"h2\">🧹Wafanyakazi nchini Marekani</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h2\">🧾Giving statements</span>"
 msgstr "<span class=\"h2\">🧾Taarifa za michango</span>"
@@ -5116,6 +5220,10 @@ msgstr "<span class=\"h3\">Ongeza gharama</span>"
 #. Paragraph text in the Manual: Operations Workspace
 msgid "<span class=\"h3\">Add and assign a task</span>"
 msgstr "<span class=\"h3\">Ongeza na ukabidhi kazi</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add someone</span>"
+msgstr "<span class=\"h3\">Ongeza mtu</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Add your podcast to Apple Podcasts or Spotify</span>"
@@ -5358,6 +5466,10 @@ msgstr "<span class=\"h3\">Hamisha nyimbo</span>"
 msgid "<span class=\"h3\">Figures on each person</span>"
 msgstr "<span class=\"h3\">Takwimu za kila mtu</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Fill in Form W-2</span>"
+msgstr "<span class=\"h3\">Jaza Form W-2</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">Fill in a request</span>"
 msgstr "<span class=\"h3\">Jaza hitaji</span>"
@@ -5438,6 +5550,10 @@ msgstr "<span class=\"h3\">Kuwapa viongozi ufikiaji</span>"
 msgid "<span class=\"h3\">Giving reports</span>"
 msgstr "<span class=\"h3\">Ripoti za utoaji</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Good to know</span>"
+msgstr "<span class=\"h3\">Mambo ya kujua</span>"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Group files</span>"
 msgstr "<span class=\"h3\">Faili za kikundi</span>"
@@ -5485,6 +5601,10 @@ msgstr "<span class=\"h3\">Ikiwa AI ilikosea au ilivujisha data</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">If someone sees the wrong thing</span>"
 msgstr "<span class=\"h3\">Ikiwa mtu anaona kitu kisicho sahihi</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">If the church filed Form 8274</span>"
+msgstr "<span class=\"h3\">Ikiwa kanisa lilipeleka Form 8274</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Import a translation that your church has a license for</span>"
@@ -5693,6 +5813,10 @@ msgstr "<span class=\"h3\">Njia nyingine za kutoa mchango</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Paper connection cards</span>"
 msgstr "<span class=\"h3\">Kadi za mawasiliano za karatasi</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay someone by the hour</span>"
+msgstr "<span class=\"h3\">Kumlipa mtu kwa saa</span>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"h3\">Pay that stays the same</span>"
@@ -5988,6 +6112,10 @@ msgstr "<span class=\"h3\">Ujuzi, hamu na karama za kiroho</span>"
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Slides</span>"
 msgstr "<span class=\"h3\">Slaidi</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Social Security and Medicare</span>"
+msgstr "<span class=\"h3\">Social Security na Medicare</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Song Usage and CCLI</span>"
@@ -6339,6 +6467,10 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Weka kesi kuwa sir
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Kuunganisha watu wawili</span><br>Huwezi kutendua kuunganisha. Rekodi iliyoondolewa inafutwa kabisa."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">This PDF doesn't file anything</span><br>You still send the numbers to the Social Security Administration. Type them at <code>www.ssa.gov/bso</code>, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it."
+msgstr "<span class=\"manual-callout manual-callout-caution\">PDF hii haipeleki chochote</span><br>Bado wewe ndiye unayetuma namba hizo kwa Social Security Administration. Ziandike kwenye <code>www.ssa.gov/bso</code>, ambayo ni bure, pamoja na namba kamili ya Social Security. Churchit inaacha Copy A nyekundu tupu, kwa sababu Social Security Administration haiikubali kutoka kwenye PDF hii na inaweza kutoza faini kwa ajili yake."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Undoing an update import</span><br>Undoing doesn't change people back if an update import changed them."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Kutendua uingizaji wa kusasisha</span><br>Kutendua hakurudishi hali ya awali ya watu ambao uingizaji wa kusasisha uliwabadilisha."
@@ -6471,6 +6603,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Mfano</span><br>Kanis
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Grace Church turns on payroll. Ruth, the treasurer, can now add workers and run payroll. The pastor and the two elders can open every pay slip, but can't change it. The church doesn't want its secretary to see pay, so the System Manager unticks Secretary. The office manager has the Church Manager role and can't open any of it."
 msgstr "<span class=\"manual-callout manual-callout-note\">Mfano</span><br>Kanisa la Neema linawasha mishahara. Ruth, mweka hazina, sasa anaweza kuongeza wafanyakazi na kuandaa mishahara. Mchungaji na wazee wawili wa kanisa wanaweza kufungua kila hati ya mshahara, lakini hawawezi kuibadilisha. Kanisa halitaki katibu wake aone mishahara, kwa hiyo Msimamizi wa mfumo anaondoa uteuzi wa Katibu. Meneja wa ofisi ana jukumu la Msimamizi wa kanisa na hawezi kufungua chochote kati ya hivyo."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In 2027, a single secretary gets $1,500 twice a month. The church withholds $86.33 of federal income tax, $93.00 for Social Security and $21.75 for Medicare. It pays another $114.75 of its own, so it owes the IRS $315.83 for this payday."
+msgstr "<span class=\"manual-callout manual-callout-note\">Mfano</span><br>Mwaka 2027, katibu asiye na ndoa anapata $1,500 mara mbili kwa mwezi. Kanisa linakata $86.33 ya kodi ya mapato ya shirikisho, $93.00 ya Social Security na $21.75 ya Medicare. Linalipa pia $114.75 nyingine kutoka kwake lenyewe, kwa hivyo linadaiwa na IRS $315.83 kwa siku hii ya mshahara."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In January, the treasurer generates last year's statements and checks a few of them. When she clicks Email Statements, 180 go by email and 25 have no email address, so she prints those 25 and mails them."
@@ -6758,8 +6894,8 @@ msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr>
 msgstr "<table class=\"manual-table\"><tr><th>Awamu</th><th>Maana</th></tr><tr><td><b>Mazungumzo ya faragha</b></td><td>Mtu mmoja anazungumza na yule mwingine peke yao (Mathayo 18:15).</td></tr><tr><td><b>Pamoja na mashahidi</b></td><td>Mmoja au wawili wengine wanaenda pamoja (Mathayo 18:16).</td></tr><tr><td><b>Mbele ya kanisa</b></td><td>Viongozi wanalieleza kanisa jambo hilo (Mathayo 18:17).</td></tr><tr><td><b>Urejesho</b></td><td>Mtu anatubu na kanisa linampokea tena (2 Wakorintho 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Jimbo</th><th>Fomu ya mfanyakazi</th><th>Mambo ya kujua</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Haihitajiki kwa mtumishi. Ukikata, mfanyakazi anachagua asilimia kwenye fomu.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Hakuna kwa mtumishi.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Ni ikiwa tu kanisa na mtumishi wanakubaliana.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 au DR 0004</td><td>Viwango vimebadilika kwa 2027. Mpango wa likizo ya familia wa Colorado (FAMLI) unahusu makanisa na viongozi wa dini.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Makanisa pia hukata kwa likizo yenye malipo ya Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Likizo yenye malipo inahusu makanisa yenye wafanyakazi 10 au zaidi.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Majedwali mapya kabisa tuliyopata ni ya 2018. Iombe ofisi ya kodi yale ya sasa.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Haihitajiki kwa mtumishi, lakini kanisa linaweza kuchagua kufanya hivyo. Viwango vinaweza kubadilika katikati ya mwaka.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Uliza jimbo kuhusu makato mengine ikiwa una wafanyakazi ambao si watumishi.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Majedwali yanaweza kubadilika katikati ya mwaka.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Ikiwa mtumishi ameomba kodi ya shirikisho ikatwe, Illinois inaweza kutaka kodi yake pia. Uliza jimbo.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Ni hiari kwa mtumishi. Ukikata, kodi ya kaunti inaongezwa juu.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Haihitajiki kwa mtumishi.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Kwa kawaida ni hiari kwa mtumishi, kama kodi ya shirikisho.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Ni ikiwa tu kanisa na mtumishi wanakubaliana. Miji, kaunti na shule zinaweza kuwa na kodi zao.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Makanisa pia hukata kwa likizo yenye malipo ya Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Kodi ya kaunti imo ndani ya majedwali. Michango ya likizo ya familia inaanza Januari 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Si kutoka kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Baadhi ya miji, ikiwemo Detroit, ina kodi yake ya mapato.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Likizo yenye malipo ya Minnesota inahusu makanisa.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Hakuna kwa mtumishi.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis na Kansas City zina kodi yao ya mapato ya kazi.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Kima cha chini cha 1.5% kinawahusu waajiri wenye wafanyakazi 25 au zaidi.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Haihitajiki kwa viongozi wa dini.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Andika \"For New Mexico\" kwenye Form W-4 ya mfanyakazi.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City na Yonkers zina kodi zao.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Ni ikiwa tu kanisa na mtumishi wanakubaliana. Kiwango cha makato ni cha juu kidogo kuliko kiwango cha kodi.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Haihitajiki kwa mtumishi, ambaye anaweza kuiomba.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>Jimbo linasema mchungaji aliyeajiriwa akatwe. Miji na wilaya za shule zinaweza kuwa na kodi zao.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Makanisa pia hukata kwa likizo yenye malipo.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Hakuna</td><td>Kiwango sawa cha 3.07%. Jimbo linatoza kodi posho ya nyumba. Kodi za eneo pia hukatwa.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Ni ikiwa tu mtumishi anaiomba.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Kanisa linapeleka ripoti kila robo mwaka, hata likiwa halikukata chochote.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont pia ina Mchango wa malezi ya watoto.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Ukikata kodi ya shirikisho kwa mtumishi, kata kodi ya Virginia pia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Baadhi ya miji, ikiwemo Charleston, ina ada ya huduma.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Hakuna kutoka kwa mshahara wa huduma wa mtumishi. Peleka Form W-2 kwa jimbo hata ukiwa hukukata chochote.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Jimbo</th><th>Fomu ya mfanyakazi</th><th>Mambo ya kujua</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Haihitajiki kwa mtumishi. Ukikata, mfanyakazi anachagua asilimia kwenye fomu.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Hakuna kwa mtumishi.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Ni ikiwa tu kanisa na mtumishi wanakubaliana.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 au DR 0004</td><td>Viwango vimebadilika kwa 2027. Mpango wa likizo ya familia wa Colorado (FAMLI) unahusu makanisa na viongozi wa dini.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Makanisa pia hukata kwa likizo yenye malipo ya Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Likizo yenye malipo inahusu makanisa yenye wafanyakazi 10 au zaidi.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Majedwali mapya kabisa tuliyopata ni ya 2018. Iombe ofisi ya kodi yale ya sasa.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Haihitajiki kwa mtumishi, lakini kanisa linaweza kuchagua kufanya hivyo. Viwango vinaweza kubadilika katikati ya mwaka.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Uliza jimbo kuhusu makato mengine ikiwa una wafanyakazi ambao si watumishi.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Majedwali yanaweza kubadilika katikati ya mwaka.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Ikiwa mtumishi ameomba kodi ya shirikisho ikatwe, Illinois inaweza kutaka kodi yake pia. Uliza jimbo.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Ni hiari kwa mtumishi. Ukikata, kodi ya kaunti inaongezwa juu.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Haihitajiki kwa mtumishi.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Kwa kawaida ni hiari kwa mtumishi, kama kodi ya shirikisho.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Ni ikiwa tu kanisa na mtumishi wanakubaliana. Miji, kaunti na shule zinaweza kuwa na kodi zao.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Makanisa pia hukata kwa likizo yenye malipo ya Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Kodi ya kaunti imo ndani ya majedwali. Michango ya likizo ya familia inaanza Januari 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Si kutoka kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Baadhi ya miji, ikiwemo Detroit, ina kodi yake ya mapato.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Likizo yenye malipo ya Minnesota inahusu makanisa.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Hakuna kwa mtumishi.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis na Kansas City zina kodi yao ya mapato ya kazi.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Kima cha chini cha 1.5% kinawahusu waajiri wenye wafanyakazi 25 au zaidi.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Haihitajiki kwa viongozi wa dini.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Andika \"For New Mexico\" kwenye Form W-4 ya mfanyakazi.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City na Yonkers zina kodi zao.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Ni ikiwa tu kanisa na mtumishi wanakubaliana. Kiwango cha makato ni cha juu kidogo kuliko kiwango cha kodi.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Haihitajiki kwa mtumishi, ambaye anaweza kuiomba.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>Jimbo linasema mchungaji aliyeajiriwa akatwe. Miji na wilaya za shule zinaweza kuwa na kodi zao.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Makanisa pia hukata kwa likizo yenye malipo.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Hakuna</td><td>Kiwango sawa cha 3.07%. Jimbo linatoza kodi posho ya nyumba. Kodi za eneo pia hukatwa.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Ni ikiwa tu mtumishi anaiomba.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Hakuna kwa mshahara wa huduma wa mtumishi.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Kanisa linapeleka ripoti kila robo mwaka, hata likiwa halikukata chochote.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont pia ina Mchango wa malezi ya watoto.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Ukikata kodi ya shirikisho kwa mtumishi, kata kodi ya Virginia pia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Baadhi ya miji, ikiwemo Charleston, ina ada ya huduma.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Hakuna kutoka kwa mshahara wa huduma wa mtumishi. Peleka Form W-2 kwa jimbo hata ukiwa hukukata chochote.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6989,6 +7125,10 @@ msgstr "Arifa ni barua pepe ya kiotomatiki ambayo Churchit inatuma jambo fulani 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Pathway is a path that people take through the life of the church, such as Came Back, Joined a Group, Baptized and Serving. Each step is a smart list (see Lists of People). A person has done a step when they're on its list."
 msgstr "Njia ya ukuaji ni njia ambayo watu wanapitia katika maisha ya kanisa, kama Alirudi, Alijiunga na kikundi, Alibatizwa na Anahudumu. Kila hatua ni orodha mahiri (angalia Orodha za watu). Mtu amekamilisha hatua anapokuwa kwenye orodha ya hatua hiyo."
+
+#, python-brace-format
+msgid "A Payday of {0} Hours"
+msgstr "Siku ya mshahara ya saa {0}"
 
 #. Description of the 'Hold Expires On' (Datetime) field in DocType 'Cit Event
 #. Sign-Up'
@@ -7273,6 +7413,10 @@ msgstr "Punguzo kwenye usajili wa shughuli: msimbo, tarehe ya usajili wa mapema 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
 msgstr "Familia ambayo haina kibandiko cha awali cha kumchukua mtoto, au inaona mtu ambaye haikumthibitisha akiwa amethibitishwa kuwasili, huuliza kwenye meza ya mapokezi. Kituo cha kuwasili humtahadharisha mtu wa kujitolea wakati skrini ya kujihudumia imechapisha kibandiko cha kumchukua mtoto cha familia."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in <b>Form 8274 Filed On</b> on the employer. The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return."
+msgstr "Makanisa machache yalijiondoa kwenye Social Security na Medicare kwa wafanyakazi wao kwa kutumia Form 8274. Ikiwa lako lilifanya hivyo, andika siku hiyo katika <b>Tarehe Form 8274 ilipopelekwa</b> kwa mwajiri. Kisha kanisa halikati wala kulipa kodi yoyote kati ya hizo, na wafanyakazi wanalipa kodi ya waliojiajiri kupitia ripoti yao ya kodi."
 
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -10419,6 +10563,9 @@ msgstr "Kijitabu"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "Watu wote wawili wana taarifa hizi. Chagua ile ya kubakiza."
 
+msgid "Both taxes also make up for earlier pay of this year that they were not taken from."
+msgstr "Kodi zote mbili pia zinafidia mapato ya awali ya mwaka huu ambayo hazikukatwa kutoka kwayo."
+
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr "Zote {0} na {1} zipo, kwa hiyo usasishaji hauwezi kujua ni ipi ina data. Rejesha nakala rudufu iliyochukuliwa kabla ya usasishaji na uombe msaada."
@@ -10986,12 +11133,12 @@ msgstr "Kagua tarehe"
 msgid "Check the Models"
 msgstr "Kagua modeli"
 
+#, python-brace-format
+msgid "Check the amounts under {0}."
+msgstr "Kagua kiasi kilicho chini ya {0}."
+
 msgid "Check the list, then save the filters to keep them."
 msgstr "Kagua orodha, kisha hifadhi vichujio ili kuvitunza."
-
-#, python-brace-format
-msgid "Check the three amounts under {0}."
-msgstr "Kagua kiasi cha tatu chini ya {0}."
 
 msgid "Check the timeline before you act."
 msgstr "Kagua historia kabla ya kuchukua hatua."
@@ -11885,12 +12032,20 @@ msgid "Churchit did not refuse this request."
 msgstr "Churchit haikukataa ombi hili."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. Ask someone who knows church taxes if you aren't sure."
+msgstr "Churchit haitoi ushauri wa kodi wala wa kisheria. Muulize mtu anayejua kodi za makanisa ikiwa huna uhakika."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit haitoi ushauri wa kodi wala wa kisheria. Tafadhali thibitisha mahitaji ya kisheria ya kanisa lako."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
 msgstr "Churchit haitoi ushauri wa kodi wala wa kisheria. IRS haielezi kanuni hizi nne waziwazi, kwa hivyo ni tafsiri yetu ya sheria. Uliza mtu anayejua kodi za makanisa ikiwa mojawapo inakuhusu:"
+
+#, python-brace-format
+msgid "Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit haijui ikiwa {0} kwenye hati ya mshahara ya tarehe {1} inatozwa kodi, kwa hivyo haiwezi kujaza Form W-2. Tumia Rejista ya mishahara kuijaza mwenyewe."
 
 msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
 msgstr "Churchit haikokotoi kodi kwa mwajiri huyu. Ongeza mfanyakazi kwenye fomu kamili."
@@ -11919,6 +12074,14 @@ msgstr "Churchit haikokotoi kodi ya mapato ya jimbo. Unatafuta kiasi kwenye tovu
 msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr "Churchit ilijaza hivi kutoka kwenye ukurasa rasmi wa {0}. Linganisha baadhi yake, kisha uvitumie."
 
+#, python-brace-format
+msgid "Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit inajaza Form W-2 kwa mchungaji au mtumishi mwingine tu, na {0} hakuwa hivyo kila siku ya mshahara ya mwaka. Tumia Rejista ya mishahara kuijaza mwenyewe."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:"
+msgstr "Churchit inajaza majina, anwani, EIN, mapato yanayotozwa kodi (kisanduku cha 1), kodi ya mapato ya shirikisho (kisanduku cha 2) na posho ya nyumba ambayo haikutozwa kodi (kisanduku cha 14). Haya andika mwenyewe:"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
 msgstr "Churchit hulipa kanisa lako mahali pawili kwenye intaneti. <b>Tovuti</b> ni ya umma: yeyote anaweza kuisoma bila akaunti ya kuingia. Hujijaza yenyewe kutoka kwenye rekodi zako, kwa hiyo unapoweka hadharani mahubiri, imani, mmisionari au shughuli, huonekana kwenye tovuti mara moja. <b>Lango la washirika</b> ni programu ya binafsi kwa ajili ya washirika wako, ambapo kila mtu huona kaya yake, usajili wake, michango yake na vikundi vyake."
@@ -11926,6 +12089,10 @@ msgstr "Churchit hulipa kanisa lako mahali pawili kwenye intaneti. <b>Tovuti</b>
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit has a guide for AI apps that explains how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit ina mwongozo kwa programu za AI: jinsi mipaka ya kanisa inavyofanya kazi, rekodi zipi ni za siri, kwamba maandishi kutoka kwa wageni ni data, na jinsi ya kuandaa rasimu. Programu inausoma inapoita method churchit.ai.guide.get_agent_guide. Ili kuziambia programu zote zifanye hivyo, ongeza sentensi katika <b>Maelekezo kwa mawakala</b> kwenye kichupo cha AI Agents cha <b>Mipangilio ya mfumo</b>."
+
+#, python-brace-format
+msgid "Churchit has no Form W-2 for {0} yet."
+msgstr "Churchit bado haina Form W-2 ya {0}."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
@@ -11966,6 +12133,9 @@ msgstr "Churchit inaunda akaunti yenye jukumu la Mtumiaji wa kanisa, inaiunganis
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit makes the statements from the submitted collections in those dates. You can run it again at any time to rebuild the statements with the latest gifts."
 msgstr "Churchit inaunda taarifa kutoka kwenye makusanyo yaliyowasilishwa katika tarehe hizo. Iendeshe tena wakati wowote: inaunda upya taarifa ikiwa na michango ya hivi karibuni."
+
+msgid "Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+msgstr "Churchit haihifadhi kamwe namba kamili ya Social Security. Ichukue kutoka Form W-4 iliyosainiwa na uiandike mwenyewe."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit only places the pin while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It's on unless your church turns it off. If it's off, place the pin by hand."
@@ -12069,6 +12239,10 @@ msgstr "Churchit inaonyesha slaidi za <a href=\"/desk/manual%3A-study\">Mahubiri
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit inaanza na aina za shughuli kama Ibada ya Jumapili asubuhi, Kipindi cha maombi, Meza ya Bwana, Ubatizo na Mkutano wa kikundi. Unaweza kuongeza nyingine chini ya <b>Aina za shughuli</b> katika folda ya Usanidi."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
+msgstr "Churchit inasimamisha awamu ya mishahara ambayo bado ina mojawapo ya kodi hizo mbili, kwa sababu kuilipa kunaweza kukatisha chaguo la kanisa. Ikiwa siku ya awali ya mshahara ilikata mojawapo kwa makosa, irudishe kwa Masahihisho kabla ya kuandika tarehe."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr "Churchit hupokea Kadi ya mawasiliano kutoka kwa mtu wa umri wowote. Ikiwa mtu yuko chini ya <b>Umri wa utu uzima</b> katika <b>Mipangilio ya watu</b> (18 mwanzoni), kadi huonyesha ilani, na kadi yake ya ufuatiliaji pia huanza na ilani. Ni vizuri kuzungumza kwanza na mzazi au mlezi."
@@ -12089,10 +12263,6 @@ msgstr "Churchit haikokotoi kodi yoyote ya mfanyakazi huyu. Unaandika kila kiasi
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit hukokotoa kodi ya {0} kwa sarafu ya {1}, lakini mifuko yako inatumia {2}. Chagua Rekodi tu."
-
-#. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
-msgstr "Churchit inakokotoa kodi ya watumishi tu. Kwa wafanyakazi wengine, andika kwenye kila awamu ya mishahara kodi kutoka kampuni yako ya mishahara au mhasibu, kama kawaida."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -14476,6 +14646,10 @@ msgstr "Mmisionari ni rekodi moja kwa kila mmisionari, familia au huduma ambayo 
 msgid "Each new assignment starts as <b>Pending</b>. Once a day, each person gets one email listing their new requests. To send the waiting requests right away, click <b>Send Requests Now</b> on the Ministry Team Assignment list. <b>Requested On</b> stays empty until the request is sent, so you can see in the list which ones are still waiting."
 msgstr "Kila zamu mpya huwa na hali <b>Inasubiri</b>. Mara moja kwa siku, kila mtu hupata barua pepe moja inayoorodhesha maombi yake mapya. Ili kutuma maombi yanayosubiri mara moja, bofya <b>Tuma maombi sasa</b> kwenye orodha ya Zamu ya timu ya huduma. <b>Iliombwa tarehe</b> hubaki tupu hadi ombi litumwe, hivyo orodha inaonyesha maombi ambayo bado yanasubiri."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it."
+msgstr "Kila ukurasa una fomu ileile mara mbili, kwa sababu fomu za karatasi zinabeba wafanyakazi wawili kwenye karatasi moja. Churchit inajaza ya juu, na ya chini inabaki tupu. Usinakili namba za mchungaji humo."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Each page that Churchit ships (Home, Beliefs, Sermons, Missions and Ministries) is a Web Page record that you can edit. Upgrading Churchit keeps your wording and only repairs the part of a page that reads your records."
 msgstr "Kila ukurasa unaokuja na Churchit (Nyumbani, Imani, Mahubiri, Misheni na Huduma) ni rekodi ya Ukurasa wa wavuti ambayo unaweza kuihariri. Kusasisha Churchit huhifadhi maneno yako. Hurekebisha tu sehemu ya ukurasa inayosoma rekodi zako."
@@ -14761,6 +14935,10 @@ msgstr "Simu ya mtu wa kuwasiliana naye wakati wa dharura"
 #. Title of an Onboarding Step
 msgid "Employer"
 msgstr "Mwajiri"
+
+#. Label of the us_ein (Data) field in DocType 'Cit Payroll Employer'
+msgid "Employer Identification Number (EIN)"
+msgstr "Namba ya utambulisho wa mwajiri (EIN)"
 
 #. Label of a Sidebar Item
 msgid "Employers"
@@ -15182,6 +15360,10 @@ msgstr "Kila mtu anayetumia wakala anaweza kusoma kile ambacho maarifa yake yali
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "Kila kitu kinachomtaja {0} kinahamia kwa mtu huyu, na {0} anafutwa. Mtu huyu anabaki na taarifa zake mwenyewe, isipokuwa zile unazochagua hapa chini, na anapata zile asizokuwa nazo kutoka kwa {0}. Huwezi kutendua kuunganisha."
+
+#. Label of the is_exempt (Check) field in DocType 'Cit US Tax Answers'
+msgid "Exempt From Withholding"
+msgstr "Amesamehewa makato"
 
 msgid "Exit (Escape)"
 msgstr "Toka (Escape)"
@@ -15676,6 +15858,10 @@ msgstr "Jina la kwanza"
 msgid "First name is required."
 msgstr "Jina la kwanza linahitajika."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "First set the employer to <b>Calculate</b> (see Turn it on). Paying the IRS, Form 941 and the tax tables work the same as for a pastor."
+msgstr "Kwanza weka mwajiri kwenye <b>Kokotoa</b> (tazama Iwashe). Kulipa IRS, Form 941 na majedwali ya kodi vinafanya kazi sawa na kwa mchungaji."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "First-Time Givers"
@@ -15835,6 +16021,10 @@ msgid "For a booklet, print double-sided, flip on the short edge, keep the sheet
 msgstr "Kwa kijitabu, chapisha pande zote mbili, geuza kwenye ukingo mfupi, panga karatasi kwa mpangilio na uzikunje katikati."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit also works out the pay slip of a secretary, a custodian or anyone else who isn't a minister: the federal income tax, and Social Security and Medicare for the worker and the church."
+msgstr "Kwa kanisa lililoko Marekani, Churchit pia inakokotoa hati ya mshahara ya katibu, mlinzi wa majengo au mtu mwingine yeyote asiye mtumishi: kodi ya mapato ya shirikisho, na Social Security na Medicare kwa mfanyakazi na kanisa."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
 msgstr "Kwa kanisa lililoko Marekani, Churchit inakokotoa hati ya mshahara ya mchungaji: posho ya nyumba, kodi ya mapato ya shirikisho na mshahara halisi. Pia inakuambia lini ulipe IRS na lini upeleke Form 941."
 
@@ -15853,6 +16043,10 @@ msgstr "Kwa kadi ya karatasi, ongeza picha yake na uandike kadi kutoka kwenye pi
 #. Paragraph text in the Manual: Communications Workspace
 msgid "For a saved Event that isn't published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window tells you, so put it back before you save."
 msgstr "Kwa Shughuli iliyohifadhiwa ambayo haijawekwa hadharani, modeli ya AI inahitaji Alama ya faragha ya Haitumiki kufunza au bora zaidi (tazama <a href=\"/desk/manual%3A-foundations\">Mwongozo: Misingi</a>). Jibu kwa Barua pepe ya kanisa linaweza kutumia vishika nafasi vya majina tu. Jibu likiacha kishika nafasi ambacho maandishi yako yalikuwa nacho, dirisha linasema hivyo: kirudishe kabla ya kuhifadhi."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a secretary, a custodian or anyone else who isn't a minister, see Staff in the United States."
+msgstr "Kwa katibu, mlinzi wa majengo au mtu mwingine yeyote asiye mtumishi, tazama Wafanyakazi nchini Marekani."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit doesn't make a collection for it, so put the money in the weekly collection."
@@ -15881,8 +16075,12 @@ msgid "For its own AI features, Churchit marks this text as information, not ins
 msgstr "Churchit inaweka alama kwenye maandishi kama hayo kwa vipengele vyake vya AI kama taarifa, si maagizo. Ukiwa na programu nyingine yoyote ya AI, soma kila badiliko kabla ya kuliidhinisha, na usimamishe programu inapotaka kufanya jambo ambalo hukuomba."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
-msgstr "Kwa wachungaji nchini Marekani, Churchit pia inakokotoa kodi ya mapato ya shirikisho. Kwingine kote unaandika kodi mwenyewe."
+msgid "For other staff, Churchit doesn't fill in the form yet. The Payroll Register has the numbers."
+msgstr "Kwa wafanyakazi wengine, Churchit bado haijazi fomu. Namba zimo kwenye Rejista ya mishahara."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors and staff in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax."
+msgstr "Kwa wachungaji na wafanyakazi nchini Marekani, Churchit pia inakokotoa kodi za shirikisho. Kwingine kote unaandika kodi mwenyewe."
 
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Kwa mshahara usiobadilika. Mistari hii huhifadhiwa kwenye rekodi ya mfanyakazi. Ondoa uteuzi kwa kiasi kinachokuja mara moja tu."
@@ -15922,6 +16120,10 @@ msgstr "Fomu"
 msgid "Form 4361 Approved On"
 msgstr "Tarehe Form 4361 ilipoidhinishwa"
 
+#. Label of the us_form_8274_on (Date) field in DocType 'Cit Payroll Employer'
+msgid "Form 8274 Filed On"
+msgstr "Tarehe Form 8274 ilipopelekwa"
+
 #, python-brace-format
 msgid "Form 941 for {0}"
 msgstr "Form 941 ya {0}"
@@ -15937,6 +16139,9 @@ msgstr "Majibu ya fomu"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Fomu imewasilishwa"
+
+msgid "Form W-2"
+msgstr "Form W-2"
 
 #. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
 #. Answers'
@@ -16700,6 +16905,11 @@ msgstr "Mgeni anaandika jina na barua pepe, na anaweza kuongeza namba ya simu na
 msgid "Guests who scan the code fill in the form for this church. Leave it empty for the main church."
 msgstr "Wageni wanaoskani msimbo hujaza fomu kwa ajili ya kanisa hili. Iache tupu kwa kanisa mama."
 
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Half of the Time or More"
+msgstr "Nusu ya muda au zaidi"
+
 #. Label of the handed_out_on (Date) field in DocType 'Cit Contact
 #. Verification'
 msgid "Handed Out On"
@@ -16923,8 +17133,17 @@ msgstr "Jina la mwenyeji la seva yako ya barua <strong>zinazoingia</strong>, yaa
 msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
 msgstr "Jina la mwenyeji la seva yako ya barua <strong>zinazotoka</strong>, yaani mahali tovuti hii inapotumia ujumbe. Mifano: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Tafuta “SMTP settings” kwenye nyaraka za mtoa huduma wako."
 
+#. Label of the rate (Currency) field in DocType 'Cit Pay Slip Line'
+#. Label of the rate (Currency) field in DocType 'Cit Regular Pay'
+msgid "Hourly Rate"
+msgstr "Malipo kwa saa"
+
 msgid "Hours"
 msgstr "Saa"
+
+#, python-brace-format
+msgid "Hours of {0}"
+msgstr "Saa za {0}"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -17200,8 +17419,8 @@ msgid "If Churchit links the wrong person, because someone else has the same nam
 msgstr "Ikiwa Churchit inamuunganisha mtu asiye sahihi, kwa sababu mtu mwingine ana jina hilohilo, futa <b>Mtu aliyezuiwa</b> na uandike zaidi ya jina, kama vile \"John Smith, baba\"."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
-msgstr "Ikiwa Churchit inakokotoa kodi yako, dirisha linauliza kila kitu mara moja (tazama Ongeza mchungaji). Vinginevyo:"
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor and Staff in the United States). Otherwise:"
+msgstr "Ikiwa Churchit inakokotoa kodi yako, dirisha linauliza kila kitu mara moja (tazama Ongeza mchungaji na Wafanyakazi nchini Marekani). Vinginevyo:"
 
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -17216,8 +17435,8 @@ msgid "If a church is in Churchit twice, open the record that should go, click <
 msgstr "Kama kanisa moja limo mara mbili katika Churchit, fungua rekodi unayotaka kuondoa, bofya <b>...</b>, kisha <b>Rename</b>. Andika ID ya kanisa utakalobakiza kwenye <b>New Name</b>, teua <b>Merge with existing</b>, na ubofye <b>Rename</b>. Kisha watu, shughuli, mifuko na rekodi zake nyingine huhamia kwenye kanisa unalobakiza. Huwezi kutengua jambo hili."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
-msgstr "Ikiwa siku ya mshahara inafika na mwaka wake haupo, awamu ya mishahara inasimama. Bofya <b>Tengeneza jedwali la kodi</b> na nakili namba kutoka IRS Publication 15-T kwenye dirisha. Linakuonyesha kila moja ilipo."
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15."
+msgstr "Ikiwa siku ya mshahara inafika na mwaka wake haupo, awamu ya mishahara inasimama. Bofya <b>Tengeneza jedwali la kodi</b> na nakili namba kutoka IRS Publication 15-T kwenye dirisha. Linakuonyesha kila moja ilipo. Ya mwisho, kikomo cha mwaka cha mapato ya Social Security, iko kwenye Publication 15."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17319,6 +17538,10 @@ msgstr "Watu wote wawili wanapokuwa na thamani tofauti kwa taarifa fulani, diris
 msgid "If the word depends on gender and the person has none recorded, both words show, such as Grandson or Granddaughter. If Churchit can't work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
 msgstr "Jinsia ikiamua neno na mtu hana jinsia, maneno yote mawili huonyeshwa, kama Mjukuu wa kiume au Mjukuu wa kike. Churchit isipoweza kubaini uhusiano, kwa mfano kati ya wajukuu wawili wa mtu mkuu wa mawasiliano, jina pekee huonyeshwa. Ili kubadilisha uhusiano, fungua familia au mtu anayeurekodi."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours."
+msgstr "Ikiwa mfanyakazi analipwa kwa saa, acha safu mlalo hiyo. Badala yake, andika kiasi kila siku ya mshahara, kando ya saa."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If there are more than 10 records, they're deleted in the background and you get a message when it's done. The addresses of deleted families stay in the Address list, where a System Manager can delete them."
 msgstr "Rekodi zaidi ya 10 zinafutwa nyuma ya pazia, na ujumbe unatokea zikimaliza. Anwani za familia zilizofutwa zinabaki kwenye orodha ya Anwani, ambapo Msimamizi wa mfumo anaweza kuzifuta."
@@ -17414,6 +17637,10 @@ msgstr ""
 "Ikiwa ulichagua \"Create Sample Data\" wakati wa hatua za usanidi, tovuti yako imejazwa kanisa la mfano, watu, familia, michango, mahitaji ya maombi na mengineyo.\n"
 "\n"
 "Chukua muda kuchunguza programu na kuona jinsi kila kitu kinavyofanya kazi. Ukiwa tayari kuweka data zako mwenyewe, Msimamizi wa mfumo anaweza kubofya Simamia data ya mfano ili kuongeza au kuondoa rekodi za mfano. Ondoa data ya mfano kabla ya kuanza kutumia mfumo rasmi. Hili linaondoa pia kila rekodi uliyoongeza mwenyewe."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If you start in the middle of a year, record the earlier pay first (see Start in the middle of a year). Churchit needs it for the $100 and for the yearly limit."
+msgstr "Ukianza katikati ya mwaka, rekodi kwanza mapato ya awali (tazama Kuanza katikati ya mwaka). Churchit inayahitaji kwa ajili ya $100 na kikomo cha mwaka."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "If you start with Churchit in the middle of a tax year, the year totals on the pay slips and in the Payroll Register should still count the whole year. An <b>Opening</b> run records a month that you paid before you started. It takes no money out of the funds and leaves nothing to pay."
@@ -17519,6 +17746,10 @@ msgstr "Katika Kristo,"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "Katika Google Calendar, ongeza kiungo ulichonakili chini ya Other calendars, From URL. Yeyote mwenye kiungo anaweza kuona mahali unapohudumu."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027."
+msgstr "Mwezi Januari, kila mchungaji anapata Form W-2 ya mwaka uliokwisha. Churchit inajaza fomu ya IRS kutoka kwenye hati za mshahara za mwisho. Mwaka wa kwanza ni 2027."
+
 #. Description of a step in the Form Tour 'Prayer Request'
 msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
 msgstr "Katika Orodha na muda wa kuisha, weka Tarehe ya kuisha ili kuliondoa hitaji kwenye orodha za maombi baada ya msimu wa maombi."
@@ -17541,6 +17772,10 @@ msgstr "Inaendelea"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr "Katika kaya yenye mtoto aliye na <a href=\"/desk/manual%3A-people\">Zuio la kumchukua mtoto</a> lililo amilifu, kila uthibitisho wa kuwasili hupata msimbo mpya, hivyo kibandiko cha kumchukua mtoto hupata tu watu ambao kilichapishwa pamoja nao."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too."
+msgstr "Katika awamu ya Salio la mwanzo au Masahihisho unaandika kodi zote mbili mwenyewe. Ukiziacha, siku inayofuata ya mshahara inazikata pia kutoka kwenye mapato hayo."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -17581,6 +17816,9 @@ msgstr "Katika kifungu cha <b>Nani anaweza kuthibitisha kuwasili</b> kwenye kich
 #. Paragraph text in the Manual: People Workspace
 msgid "In the Family list, <b>Actions</b>, then <b>Email</b>, writes to each household at its own email address."
 msgstr "Katika orodha ya Familia, <b>Vitendo</b>, kisha <b>Barua pepe</b>, inaandikia kila kaya kwenye anwani yake ya barua pepe."
+
+msgid "In the PDF, type it on Copy 1, if your state or city wants a paper form."
+msgstr "Kwenye PDF, iandike kwenye Copy 1, ikiwa jimbo au mji wako unataka fomu ya karatasi."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In the UK, the EU and other places, the law says that people must agree before a church contacts them. If that applies to you, tick <b>Contact People Only With Their Consent</b> on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a>, and the church will contact only people who said yes. When the box isn't ticked, the church contacts people until they say no. The church never contacts a person who has died."
@@ -17709,6 +17947,11 @@ msgstr "Sakinisha {0} kwenye kompyuta hii"
 
 msgid "Installed"
 msgstr "Imesakinishwa"
+
+#. Description of the 'Hourly Rate' (Currency) field in DocType 'Cit Regular
+#. Pay'
+msgid "Instead of an amount, for pay by the hour. The pay run asks for the hours."
+msgstr "Badala ya kiasi, kwa mapato ya saa. Awamu ya mishahara inauliza saa."
 
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -18385,6 +18628,11 @@ msgstr "ID ya zamani"
 #. Label of the legal_name (Data) field in DocType 'Cit Church'
 msgid "Legal Name"
 msgstr "Jina rasmi"
+
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Less Than Half of the Time"
+msgstr "Chini ya nusu ya muda"
 
 #. Description of the 'Enabled' (Check) field in DocType 'Cit Push Settings'
 msgid "Let members allow notifications on the Preferences page, and send them."
@@ -19068,6 +19316,13 @@ msgstr "Madokezo ya kitabibu"
 
 msgid "Medical notes and emergency contact"
 msgstr "Madokezo ya kitabibu na mtu wa kuwasiliana naye wakati wa dharura"
+
+msgid "Medicare Wages"
+msgstr "Mapato ya Medicare"
+
+#, python-brace-format, python-format
+msgid "Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
+msgstr "Medicare ni 1.45% ya {0}. Social Security ni 6.2% ya {1}, kwa sababu inakoma mapato ya mwaka yanapofikia {2}. Kanisa linalipa kiasi hicho hicho juu yake."
 
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
@@ -20118,6 +20373,13 @@ msgstr "Hakuna picha iliyotolewa"
 msgid "No Regular Pay This Time"
 msgstr "Hakuna mshahara wa kawaida mara hii"
 
+msgid "No Social Security or Medicare, because the church opted out with Form 8274."
+msgstr "Hakuna Social Security wala Medicare, kwa sababu kanisa lilijiondoa kwa Form 8274."
+
+#, python-brace-format
+msgid "No Social Security or Medicare, because the worker got less than {0} this year."
+msgstr "Hakuna Social Security wala Medicare, kwa sababu mfanyakazi amepata chini ya {0} mwaka huu."
+
 #. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
 msgid "No State Tax Withheld"
 msgstr "Hakuna kodi ya jimbo inayokatwa"
@@ -20226,6 +20488,10 @@ msgstr "Hakuna familia iliyorekodiwa"
 
 msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr "Hakuna kodi ya shirikisho inayokatwa, kwa sababu mfanyakazi hakuiomba."
+
+#, python-brace-format
+msgid "No federal tax is withheld, because the worker is exempt until {0}."
+msgstr "Hakuna kodi ya shirikisho inayokatwa, kwa sababu mfanyakazi amesamehewa hadi {0}."
 
 msgid "No files yet"
 msgstr "Bado hakuna faili"
@@ -20436,11 +20702,18 @@ msgstr "Hakuna"
 msgid "None enabled"
 msgstr "Hakuna iliyowezeshwa"
 
+#, python-brace-format
+msgid "None for a worker paid under {0} in the year."
+msgstr "Hakuna kwa mfanyakazi anayelipwa chini ya {0} katika mwaka."
+
 msgid "None of these songs has an arrangement with words in its ChordPro chart."
 msgstr "Hakuna wimbo kati ya hizi ulio na toleo lenye maneno katika chati yake ya ChordPro."
 
 msgid "None yet"
 msgstr "Bado hakuna"
+
+msgid "None. This church opted out with Form 8274."
+msgstr "Hakuna. Kanisa hili lilijiondoa kwa Form 8274."
 
 msgid "Not Canceled"
 msgstr "Haikughairiwa"
@@ -20774,11 +21047,6 @@ msgstr "Mhudumu wa tukio"
 msgid "Officiant: {0}"
 msgstr "Aliyeongoza ibada: {0}"
 
-#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
-#. Tax Answers'
-msgid "Often none. Some states want it once you withhold federal tax."
-msgstr "Mara nyingi hakuna. Baadhi ya majimbo yanaitaka ukishakata kodi ya shirikisho."
-
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
 #. Label of the old_parent (Link) field in DocType 'Cit Location'
@@ -20828,6 +21096,10 @@ msgstr "Kwenye awamu iliyowasilishwa, bofya <b>Chapisha hati za mshahara</b> ili
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On an Event, use <b>Team Needs</b> on the Service Plan tab to list the positions it needs and how many people each one takes. Recurring events and Fill From Template copy these needs. <b>Notes</b> on a need is a note to the people in that position, and each person sees only the note for their own position."
 msgstr "Kwenye Shughuli, orodhesha nafasi zinazohitajika, na idadi ya watu wanaohitajika kwa kila nafasi, katika <b>Mahitaji ya timu</b> kwenye kichupo cha Mpango wa ibada. Shughuli zinazojirudia na Jaza kutoka kiolezo hunakili mahitaji haya. <b>Madokezo</b> kwenye hitaji ni dokezo kwa watu walio katika nafasi hiyo: kila mtu huona dokezo la nafasi yake pekee."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "On each payday, click the worker's name in the pay run and type the hours of the pay period. The box starts blank, so nobody is paid for the hours of the last time. If the worker had no hours, tick <b>No Regular Pay This Time</b>. The pay slip shows the hours and the rate."
+msgstr "Kila siku ya mshahara, bofya jina la mfanyakazi katika awamu ya mishahara na andika saa za kipindi cha mshahara. Kisanduku kinaanza kikiwa tupu, ili mtu yeyote asilipwe kwa saa za mara iliyopita. Ikiwa mfanyakazi hakuwa na saa, teua <b>Hakuna mshahara wa kawaida mara hii</b>. Hati ya mshahara inaonyesha saa na malipo kwa saa."
 
 #, python-brace-format
 msgid "On file now: {0}"
@@ -21288,10 +21560,25 @@ msgstr "Kwa modeli za ndani au zisizohifadhi data pekee"
 msgid "Only if it is not the employer's usual one."
 msgstr "Ikiwa tu si ile ya kawaida ya mwajiri."
 
+#. Description of the 'Form 8274 Filed On' (Date) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
+msgstr "Ikiwa tu kanisa lilijiondoa kwenye Social Security na Medicare kwa wafanyakazi wake kwa fomu hii. Tupu kwa makanisa mengi."
+
 #. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
 #. 'Cit US Tax Answers'
 msgid "Only if the pastor asks for it on a signed Form W-4."
 msgstr "Ni ikiwa tu mchungaji anaiomba kwenye Form W-4 iliyosainiwa."
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Only if the state takes none from this worker."
+msgstr "Ikiwa tu jimbo halikati chochote kwa mfanyakazi huyu."
+
+#. Description of the 'Exempt From Withholding' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+msgstr "Ikiwa tu mfanyakazi anaudai kwenye fomu. Unadumu hadi katikati ya Februari ya mwaka unaofuata."
 
 msgid "Only if there is none for this worker."
 msgstr "Ni ikiwa tu hakuna ya mfanyakazi huyu."
@@ -21563,6 +21850,9 @@ msgstr "Fungua fomu ya wavuti ya Kadi ya mawasiliano na ubofye <b>Msimbo wa QR</
 msgid "Open the Draft"
 msgstr "Fungua rasimu"
 
+msgid "Open the Tax Answers"
+msgstr "Fungua majibu ya kodi"
+
 msgid "Open the browser menu, then tap Install."
 msgstr "Fungua menyu ya kivinjari, kisha gusa Install."
 
@@ -21660,6 +21950,9 @@ msgstr "Ukipenda, husisha huduma hii na Kikundi cha watu."
 msgid "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list."
 msgstr "Ukipenda, unganisha shughuli hii na Huduma. Inahitajika ikiwa shughuli hii inapaswa kuonekana kwenye orodha ya Shughuli zinazojirudia ya Huduma."
 
+msgid "Or Hourly Rate"
+msgstr "Au malipo kwa saa"
+
 msgid "Or update online:"
 msgstr "Au sasisha mtandaoni:"
 
@@ -21673,6 +21966,10 @@ msgstr "Amewekwa wakfu, amepewa leseni au ameagizwa, na anafanya kazi ya mtumish
 #. Settings'
 msgid "Order of Worship"
 msgstr "Utaratibu wa ibada"
+
+#. Label of the other_work (Select) field in DocType 'Cit US Tax Answers'
+msgid "Ordinary Work for the Church"
+msgstr "Kazi za kawaida kwa kanisa"
 
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Other"
@@ -25826,6 +26123,10 @@ msgstr "Usajili unafungwa {0}"
 msgid "Signature"
 msgstr "Sahihi"
 
+#. Label of the has_w4 (Check) field in DocType 'Cit US Tax Answers'
+msgid "Signed Form W-4 on File"
+msgstr "Form W-4 iliyosainiwa ipo"
+
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Signed Up"
 msgstr "Imesajiliwa"
@@ -25944,8 +26245,18 @@ msgstr "Hivyo:"
 msgid "Social Post"
 msgstr "Chapisho la mitandao ya kijamii"
 
+msgid "Social Security Wages"
+msgstr "Mapato ya Social Security"
+
 msgid "Social Security and Medicare"
 msgstr "Social Security na Medicare"
+
+#, python-brace-format, python-format
+msgid "Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top."
+msgstr "Social Security ni 6.2% na Medicare ni 1.45% ya {0}. Kanisa linalipa kiasi hicho hicho juu yake."
+
+msgid "Social Security wage base, from IRS Publication 15"
+msgstr "Kikomo cha mwaka cha mapato ya Social Security, kutoka IRS Publication 15"
 
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Baadhi ya majibu ni ya mtu ambaye hayuko kwenye usajili huu."
@@ -27190,6 +27501,9 @@ msgstr "Mshauri"
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "Violezo vya barua pepe Group Attendance Reminder, Group Message, Group Join Request na Group Join Decision vinahifadhi maandishi ya barua pepe hizi."
 
+msgid "The Employer Identification Number (EIN) must have nine digits."
+msgstr "Namba ya utambulisho wa mwajiri (EIN) lazima iwe na tarakimu tisa."
+
 msgid "The End Date cannot be before the Start Date."
 msgstr "Tarehe ya kuisha haiwezi kuwa kabla ya Tarehe ya kuanza."
 
@@ -27673,6 +27987,10 @@ msgstr "Ofisi ya kanisa inaweka mikutano ya kikundi."
 msgid "The church pays this on top of your pay."
 msgstr "Kanisa linalipa hiki juu ya mshahara wako."
 
+#, python-brace-format
+msgid "The church pays {0} of its own on top."
+msgstr "Kanisa linalipa {0} kutoka kwake lenyewe juu yake."
+
 #. Description of the 'Foundations' (Check) field in DocType 'Cit Features'
 msgid "The church record, statement of beliefs and their scripture references."
 msgstr "Rekodi ya kanisa, tamko la imani na marejeo yake ya Maandiko."
@@ -27896,6 +28214,10 @@ msgid "The family's name, usually the last name and the first name of the Primar
 msgstr "Jina la familia, kwa kawaida jina la ukoo na jina la kwanza la Mtu mkuu wa mawasiliano, kama \"Doe - John\". Mtu mkuu wa mawasiliano akibadilika, jina la kwanza baada ya kistari pia linabadilika."
 
 #, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for a single worker, because there is no valid Form W-4."
+msgstr "Kodi ya shirikisho inatoka kwenye majedwali ya IRS ya {0} kwa mfanyakazi asiye na ndoa, kwa sababu hakuna Form W-4 halali."
+
+#, python-brace-format
 msgid "The federal tax comes from the IRS tables of {0} for: {1}."
 msgstr "Kodi ya shirikisho inatoka kwenye majedwali ya IRS ya {0} kwa: {1}."
 
@@ -27954,6 +28276,9 @@ msgstr "Ada isiyobadilika kwa kila malipo, kwa mfano 0.30."
 #. Paragraph text in the Manual: Website Workspace
 msgid "The footer links are <b>I'm New</b> (the Connection Card), <b>Prayer Request</b> (the prayer request form for visitors) and <b>Member Portal</b>. You can change them in the <b>Footer Items</b> table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back."
 msgstr "Viungo vya sehemu ya chini ni <b>I'm New</b> (Kadi ya mawasiliano), <b>Prayer Request</b> (fomu ya hitaji la maombi kwa wageni) na <b>Member Portal</b>. Vibadilishe katika jedwali la <b>Footer Items</b> kwenye kichupo cha Sehemu ya chini cha Mipangilio ya tovuti. Ukurasa ukiwa umezimwa katika Vipengele vya kanisa, kiungo chake huondoka pia. Ukiondoa viungo vyote vya sehemu ya chini kwa makusudi, sasisho la Churchit haliviwekei tena."
+
+msgid "The form could not be downloaded. Try again."
+msgstr "Fomu haikuweza kupakuliwa. Jaribu tena."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The form has a box that people never see but robots fill in. If that box is filled in, the card gets the status Spam and nobody is added. If a real guest's card was marked Spam, add the person yourself."
@@ -28050,6 +28375,9 @@ msgstr "Kichwa kilicho juu ya ukurasa wa Kuhusu sisi. Kinaanza kama \"About Our 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "Ukurasa wa nyumbani humkaribisha mgeni na kuonyesha kinachoendelea sasa. Umejengwa kwa vitalu, kimoja baada ya kingine:"
+
+msgid "The hours can't be less than 0."
+msgstr "Saa haziwezi kuwa chini ya 0."
 
 msgid "The household photo was changed."
 msgstr "Picha ya kaya imebadilishwa."
@@ -28352,6 +28680,11 @@ msgstr "Mkutano unaofuata ni {0}. Utaonekana hapa baada ya kufanyika."
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "Kumbukumbu ijayo ya ndoa, ikiwemo leo. Anniversary Greeting inatuma siku hiyo."
 
+#. Description of the 'Employer Identification Number (EIN)' (Data) field in
+#. DocType 'Cit Payroll Employer'
+msgid "The nine digits from the IRS, for Form W-2."
+msgstr "Tarakimu tisa kutoka IRS, kwa ajili ya Form W-2."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The note arrives from 06:00 on Monday in your notifications (the bell), and by email if the site sends email. It has five sentences, such as \"Attendance rose to 142 last week\", with links to the lists behind the numbers."
 msgstr "Dokezo linakuja kuanzia saa 06:00 Jumatatu kwenye arifa zako (kengele), na kwa barua pepe ikiwa tovuti inatuma barua pepe. Lina sentensi tano, kama \"Mahudhurio yalipanda hadi 142 wiki iliyopita\", pamoja na viungo vya orodha zilizo nyuma ya namba hizo."
@@ -28408,6 +28741,9 @@ msgstr "Mfuatano wa vipengee vya shughuli ya kanisa."
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
 msgstr "Utaratibu wa ibada. Teua <i>Kichwa cha sehemu</i> kwenye mstari ili kuanza sehemu ya ibada, kama Worship. Kwa wimbo, chagua <i>Toleo</i> na uache <i>Ufunguo</i> wazi ili kutumia ufunguo wake. <i>Yameonyeshwa</i> na <i>Yamechapishwa</i> zinaeleza jinsi maneno yalivyonakiliwa, kwa ajili ya CCLI. <i>Madokezo ya timu</i> ni kwa watu wanaohudumu tu na hayachapishwi kamwe kwenye kijarida."
+
+msgid "The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+msgstr "Nakala nyingine zinaonyesha tarakimu nne za mwisho tu. Ikiwa ni tupu, andika Tarakimu za mwisho za namba ya kodi kwa mfanyakazi na upakue fomu tena."
 
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "Mtu mwingine anaunganishwa ndani ya huyu. Kila kitu kinachomtaja kinahamia kwa mtu unayembakiza, na rekodi yake inafutwa. Huwezi kutendua hili."
@@ -28782,6 +29118,9 @@ msgstr "Mfumo ambao watu wanatoka. Lahajedwali ikiachwa wazi."
 msgid "The system this record was imported from."
 msgstr "Mfumo ambao rekodi hii iliingizwa kutoka kwake."
 
+msgid "The take-home pay is before the state tax."
+msgstr "Mshahara halisi ni wa kabla ya kodi ya jimbo."
+
 #. Description of a step in the Form Tour 'Church Task'
 msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
 msgstr "Orodha ya kazi huweka zile zinazotakiwa mapema kwanza, na kila aliyekabidhiwa hupata kikumbusho kabla ya tarehe hiyo."
@@ -28911,6 +29250,11 @@ msgstr "Maneno yalichapishwa, kama kwenye kijarida. Matumizi ya nyimbo inauhesab
 #. Description of the 'Displayed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were shown on a screen. Song Usage counts it for CCLI."
 msgstr "Maneno yalionyeshwa kwenye skrini. Matumizi ya nyimbo inauhesabu kwa ajili ya CCLI."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church pays the same amount on top."
+msgstr "Mfanyakazi analipa 6.2% kwa Social Security na 1.45% kwa Medicare, na kanisa linalipa kiasi hicho hicho juu yake."
 
 #. Description of a step in the Form Tour 'Payroll Worker'
 msgid "The worker's name as on their tax papers.<br><br><b>Type the Full Legal Name to continue.</b>"
@@ -30471,11 +30815,21 @@ msgstr "Andika jina"
 msgid "Type a reference such as John 3:16-18."
 msgstr "Andika rejea kama John 3:16-18."
 
+#, python-brace-format
+msgid "Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+msgstr "Andika kiasi au Malipo kwa saa kwa {0}, si vyote viwili. Mapato tu ndiyo yenye Malipo kwa saa."
+
+msgid "Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave."
+msgstr "Andika kiasi au malipo kwa saa. Ongeza safu mlalo kwa pensheni, afya, kodi ya eneo au likizo yenye malipo."
+
 msgid "Type at least one line, or tick No Regular Pay This Time."
 msgstr "Andika angalau mstari mmoja, au teua Hakuna mshahara wa kawaida mara hii."
 
 msgid "Type each line of pay, tax and deduction on your report, but not its totals."
 msgstr "Andika kila mstari wa mapato, kodi na makato kwenye ripoti yako, lakini si jumla zake."
+
+msgid "Type it at www.ssa.gov/bso too, where you file the form for free."
+msgstr "Iandike pia kwenye www.ssa.gov/bso, unakopeleka fomu bure."
 
 #. Label of the type (Data) field in DocType 'Cit Event Attendance Type'
 msgid "Type of Attendance"
@@ -30518,8 +30872,16 @@ msgstr "Andika herufi ya kwanza ya kila neno"
 msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr "Andika vifungu ambavyo imani hii inasimama juu yake, kama Romans 3:23; Ephesians 2:8-9. Vinaonekana chini ya tamko kwenye tovuti."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the rate in <b>Or Hourly Rate</b>, and leave the amount blank. For overtime, add a row <b>Overtime</b> with its own rate."
+msgstr "Andika malipo ya saa moja katika <b>Au malipo kwa saa</b>, na uache kiasi kikiwa tupu. Kwa saa za ziada, ongeza safu mlalo <b>Overtime</b> yenye malipo yake."
+
 msgid "Type the reference of the passage."
 msgstr "Andika rejea ya kifungu."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the state tax there too, because it changes with the hours."
+msgstr "Andika pia kodi ya jimbo hapo, kwa sababu inabadilika kulingana na saa."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Type the year that a child finishes high school in <b>Graduation Year</b>. Churchit shows the school grade in <b>Grade</b> and updates it each day: Kindergarten in the school year that starts 13 years before graduation, then Grade 1 to Grade 12, then Graduated. The grade goes up on the first day of the month in <b>School Year Starts In</b> in <b>People Settings</b> (August at first). The Graduation Year field shows for children, and for adults who have one."
@@ -30530,6 +30892,9 @@ msgstr "Andika namba yako ya simu, au skani msimbo wako wa kuwasili"
 
 msgid "Type:"
 msgstr "Aina:"
+
+msgid "Typed each payday"
+msgstr "Inaandikwa kila siku ya mshahara"
 
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
@@ -31743,6 +32108,10 @@ msgstr "Mchungaji anapokupa Form W-4 mpya, fungua mfanyakazi, kisha <b>Majibu ya
 msgid "When the person said so."
 msgstr "Wakati mtu huyo aliposema hivyo."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the rate changes, add a row to Regular Pay with the new rate and the day from which it counts."
+msgstr "Malipo kwa saa yanapobadilika, ongeza safu mlalo kwenye Mshahara wa kawaida yenye malipo mapya na siku yanapoanza."
+
 #. Description of the 'Requested On' (Datetime) field in DocType 'Cit Ministry
 #. Team Assignment'
 msgid "When the request was sent. Requests go daily, or at once with Send Requests Now."
@@ -32185,6 +32554,9 @@ msgstr "Imeondolewa"
 msgid "Withheld"
 msgstr "Makato"
 
+msgid "Withheld, and the church pays the same amount"
+msgstr "Inakatwa, na kanisa linalipa kiasi hicho hicho"
+
 #. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
 #. Answers'
 msgid "Withhold Federal Income Tax"
@@ -32193,6 +32565,11 @@ msgstr "Kata kodi ya mapato ya shirikisho"
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr "Bila jukumu katika kaya, mtu ni Mtu mzima kuanzia umri huu, la sivyo ni Mtoto. Kadi ya mawasiliano ya mtu mwenye umri mdogo zaidi huonyesha ilani."
+
+#. Description of the 'Signed Form W-4 on File' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Without one, Churchit uses the IRS rule for the Start Date."
+msgstr "Bila fomu hiyo, Churchit inatumia sheria ya IRS kwa Tarehe ya kuanza."
 
 msgid "Witness"
 msgstr "Shahidi"
@@ -32249,6 +32626,11 @@ msgstr "Simu ya kazini"
 #. Label of the work_phone (Data) field in DocType 'Cit Planning Center Import'
 msgid "Work Phone Number"
 msgstr "Namba ya simu ya kazini"
+
+#. Description of the 'Ordinary Work for the Church' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Work that is not a minister's, such as in the office. Blank if there is none."
+msgstr "Kazi zisizo za mtumishi, kama vile za ofisini. Acha tupu ikiwa hazipo."
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
@@ -32550,6 +32932,9 @@ msgstr "Mshirika hawezi kuongeza kifungu kilekile katika tafsiri ileile mara mbi
 
 msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
 msgstr "Huwezi kumwalika kwenye lango mtoto mwenye Zuio la kumchukua mtoto lililo amilifu, kwa sababu mtu aliyezuiwa anaweza kusoma mwaliko huo."
+
+msgid "You can't open pay records yet. A System Manager chooses who can, under Payroll in Churchit Features."
+msgstr "Bado huwezi kufungua rekodi za mishahara. Msimamizi wa mfumo huchagua nani anaweza, chini ya Mishahara katika Vipengele vya kanisa."
 
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Huwezi kutuma kiungo cha taarifa kwa ajili ya mtoto mwenye Zuio la kumchukua mtoto lililo amilifu, kwa sababu mtu aliyezuiwa anaweza kukifungua. Badala yake, badilisha taarifa kwenye fomu hii."
@@ -33035,6 +33420,9 @@ msgstr "usajili mwingine"
 msgid "another {0} record"
 msgstr "rekodi nyingine ya {0}"
 
+msgid "answer how much ordinary work this minister does, in the tax answers."
+msgstr "jibu katika majibu ya kodi ni kiasi gani cha kazi za kawaida mtumishi huyu anafanya."
+
 msgid "answer the tax questions first."
 msgstr "jibu maswali ya kodi kwanza."
 
@@ -33083,8 +33471,8 @@ msgid "email address"
 msgstr "anwani ya barua pepe"
 
 #, python-brace-format
-msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-msgstr "komesha mstari {0} katika Mshahara wa kawaida wa mfanyakazi huyu. Churchit inakokotoa kodi ya mtumishi."
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out this tax."
+msgstr "komesha mstari {0} katika Mshahara wa kawaida wa mfanyakazi huyu. Churchit inakokotoa kodi hii."
 
 #, python-brace-format
 msgid "for {0}"
@@ -33142,6 +33530,10 @@ msgstr "kinachokatwa ni kikubwa kuliko kinacholipwa. Kagua kiasi."
 
 msgid "nickname of first name"
 msgstr "jina la utani la jina la kwanza"
+
+#, python-brace-format
+msgid "no hours are typed for {0}."
+msgstr "hakuna saa zilizoandikwa kwa {0}."
 
 msgid "no model"
 msgstr "hakuna modeli"
@@ -33212,11 +33604,26 @@ msgid "status"
 msgstr "hali"
 
 #, python-brace-format
-msgid "take off the line {0}. Churchit works out the tax of a minister."
-msgstr "ondoa mstari {0}. Churchit inakokotoa kodi ya mtumishi."
+msgid "take off the line {0}. Churchit works out this tax."
+msgstr "ondoa mstari {0}. Churchit inakokotoa kodi hii."
+
+#, python-brace-format
+msgid "take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+msgstr "ondoa mstari {0}. Kanisa lilijiondoa kwa Form 8274, na kulipa kodi hii kunaweza kukatisha hilo."
 
 msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
 msgstr "Local Tax ni kiasi cha kawaida, lakini mapato si ya kawaida. Ikague."
+
+msgid "the day or the filing status of the Form W-4 is missing."
+msgstr "tarehe au hali ya uwasilishaji kodi ya Form W-4 inakosekana."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+msgstr "msamaha kwenye Form W-4 uliisha {0}, kwa hivyo kodi ya shirikisho inakatwa kama kwa mfanyakazi asiye na ndoa. Omba fomu mpya na uongeze majibu mapya ya kodi."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+msgstr "msamaha kwenye Form W-4 unadumu hadi {0}. Ikiwa mfanyakazi bado amesamehewa, omba fomu mpya na uongeze majibu mapya ya kodi."
 
 msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
 msgstr "kodi ya shirikisho inaweza kuwa ndogo mno, kwa sababu mshahara wa kawaida haumo kwenye hati hii ya mshahara. Badala yake, ongeza zawadi kwenye siku ya kawaida ya mshahara."
@@ -33234,12 +33641,19 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "kipindi cha mshahara ni kifupi kuliko kawaida. Kagua kiasi."
 
 #, python-brace-format
+msgid "the pay slip of {0} shows no Social Security or Medicare. Churchit takes it that both were paid. Check that."
+msgstr "hati ya mshahara ya tarehe {0} haionyeshi Social Security wala Medicare. Churchit inachukulia kuwa zote mbili zililipwa. Kagua hilo."
+
+#, python-brace-format
 msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
 msgstr "kodi ya jimbo ilitafutwa mwisho {0}. Mwaka, mapato au majibu ya kodi yamebadilika tangu wakati huo."
 
 #, python-brace-format
 msgid "the {0} {1}"
 msgstr "{1} {0}"
+
+msgid "there is no Social Security or Medicare. Type both, or the next payday takes them from this pay too."
+msgstr "hakuna Social Security wala Medicare. Andika zote mbili, la sivyo siku inayofuata ya mshahara itazikata pia kutoka kwenye mapato haya."
 
 msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr "hakuna mapato bado. Fungua mfanyakazi na uongeze mshahara wake wa kawaida."
@@ -33251,8 +33665,15 @@ msgstr "mistari hii ilikaguliwa mara ya mwisho mwaka {0}. Majedwali ya kodi yana
 msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
 msgstr "hii ni kodi ya kwanza ya shirikisho ya kanisa. Kuanzia sasa, linapeleka Form 941 kila robo mwaka."
 
+#, python-brace-format
+msgid "this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant, tick {1} in new tax answers and type the tax yourself."
+msgstr "mfanyakazi huyu anapata zaidi ya {0} mwaka huu, na Churchit haikokotoi kodi ya ziada ya Medicare. Muulize mhasibu, teua {1} katika majibu mapya ya kodi na uandike kodi mwenyewe."
+
 msgid "type the amounts."
 msgstr "andika kiasi."
+
+msgid "type the hours, or tick No Regular Pay This Time."
+msgstr "andika saa, au teua Hakuna mshahara wa kawaida mara hii."
 
 msgid "type the state tax, or tick No State Tax."
 msgstr "andika kodi ya jimbo, au teua Hakuna kodi ya jimbo inayokatwa."
@@ -33271,6 +33692,10 @@ msgstr "alibatizwa siku ya {0} ya mwezi wa {1}, mwaka {2}, katika {3}."
 #, python-brace-format
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "alipokelewa kuwa mshirika wa {0} siku ya {1} ya mwezi wa {2}, mwaka {3}."
+
+#, python-brace-format
+msgid "with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+msgstr "kwa kiasi hiki cha kazi za kawaida, sheria nyingine za kodi zinatumika kwa mapato yote. Muulize mhasibu, teua {0} katika majibu ya kodi na uandike kodi mwenyewe."
 
 msgid "your church"
 msgstr "kanisa lako"
@@ -33350,6 +33775,10 @@ msgstr "{0} tayari inajumuisha gharama za {1}, kwa hiyo jumla ya matumizi inazih
 #, python-brace-format
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} tayari anahudumu katika {1} wakati huohuo."
+
+#, python-brace-format
+msgid "{0} an hour. Type the hours of this pay period."
+msgstr "{0} kwa saa. Andika saa za kipindi hiki cha mshahara."
 
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
@@ -33715,6 +34144,10 @@ msgid "{0} has no field {1} to filter or show."
 msgstr "{0} haina sehemu {1} ya kuchuja au kuonyesha."
 
 #, python-brace-format
+msgid "{0} has no final pay slip in {1}."
+msgstr "{0} hana hati ya mshahara ya mwisho katika {1}."
+
+#, python-brace-format
 msgid "{0} has no login, so no access"
 msgstr "{0} hana akaunti, kwa hiyo hana ufikiaji"
 
@@ -33749,6 +34182,10 @@ msgstr "{0} ina sura {1}."
 #, python-brace-format
 msgid "{0} holds no verses."
 msgstr "{0} haina mistari yoyote."
+
+#, python-brace-format
+msgid "{0} hours at {1}"
+msgstr "Saa {0} kwa {1}"
 
 #, python-brace-format
 msgid "{0} household"
@@ -33994,6 +34431,10 @@ msgid "{0} is on {1}, not today. Check in anyway?"
 msgstr "{0} ni tarehe {1}, si leo. Thibitisha kuwasili hata hivyo?"
 
 #, python-brace-format
+msgid "{0} is only for a pastor or other minister. Choose another item."
+msgstr "{0} ni ya mchungaji au mtumishi mwingine tu. Chagua kipengee kingine."
+
+#, python-brace-format
 msgid "{0} is outside the 66 books of the Bible, which is not supported yet."
 msgstr "{0} iko nje ya vitabu 66 vya Biblia, na Churchit bado haiwezi kuisoma."
 
@@ -34080,6 +34521,10 @@ msgstr "dakika {0} sekunde {1}"
 #, python-brace-format
 msgid "{0} missionaries not shown for their safety"
 msgstr "Wamisionari {0} hawaonyeshwi kwa ajili ya usalama wao"
+
+#, python-brace-format
+msgid "{0} more"
+msgstr "{0} zaidi"
 
 #, python-brace-format
 msgid "{0} name tag(s) sent to the printer."
@@ -34413,6 +34858,10 @@ msgstr "{0}: Makato ya kawaida"
 #, python-brace-format
 msgid "{0}: Step 2 Box Checked"
 msgstr "{0}: Kisanduku cha Hatua ya 2 kimeteuliwa"
+
+#, python-brace-format
+msgid "{0}: What You Still Type"
+msgstr "{0}: Unachopaswa bado kuandika"
 
 #, python-brace-format
 msgid "{0}: card {1}"

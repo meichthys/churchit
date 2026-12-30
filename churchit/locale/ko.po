@@ -182,8 +182,8 @@ msgid "- <b>Approvers</b>: the users who approve this room's bookings. Each appr
 msgstr "- <b>승인자</b>: 이 장소의 예약을 승인하는 사용자입니다. 각 승인자에게는 교회 직원 또는 교회 관리자 역할과 장소가 속한 교회에 대한 접근 권한이 있어야 합니다. 표가 비어 있으면 그 교회의 교회 관리자가 승인합니다."
 
 #. Paragraph text in the Help Workspace
-msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it."
-msgstr "- <b>앱 화면</b>: 사용할 수 있는 앱마다 타일이 하나씩 있는 페이지입니다. 독 맨 위의 로고를 클릭하면 열립니다."
+msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead."
+msgstr "- <b>앱 화면</b>: 사용할 수 있는 앱마다 타일이 하나씩 있는 페이지입니다. 독 맨 위의 로고를 클릭하면 열립니다. 앱이 Churchit 하나뿐이면 고를 것이 없으므로 Churchit이 대신 열립니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Ask before every change.</b> Each chat has an <b>Approval Mode</b>. In <b>Ask</b>, the agent asks before every change. In <b>Auto</b>, a second AI approves the changes the person asked for. In <b>Auto-approve</b>, nobody approves them. Churchit starts each new chat that a person opens in Ask, even if the picker shows Auto before the first message. Ask your staff to keep Ask and to read each change."
@@ -559,6 +559,10 @@ msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and 
 msgstr "- <b>종료일</b>(목록 게시 및 만료 섹션): 요청이 기도 목록에 남아 있는 마지막 날짜와 시간입니다. 상태가 바뀔 때까지 요청을 두려면 비워 두십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Exempt workers.</b> Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick <b>Exempt From Withholding</b>. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count."
+msgstr "- <b>원천징수 면제 직원.</b> Form W-4에 면제라고 신청한 사람에게서는 연방 소득세를 원천징수하지 않습니다. <b>원천징수 면제</b>를 체크하십시오. 면제는 다음 해 2월 중순까지 유효합니다. 1월부터는 급여 회차에서 새 양식을 받으라고 알려 주며, 새 양식은 새해에 서명해야 합니다. 사회보장세와 메디케어세는 그대로 적용됩니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Federal Income Tax</b> goes on line 3."
 msgstr "- <b>연방 소득세</b>는 3번 줄에 적습니다."
 
@@ -589,6 +593,10 @@ msgstr "- <b>Flow</b>: 직원이 데스크에서 AI와 채팅하는 Frappe의 AI
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Form Submitted</b>: a person sends a form. Which is the Question Set."
 msgstr "- <b>양식 제출됨</b>: 어떤 사람이 양식을 보냅니다. 기준 항목은 질문 세트입니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Form W-2.</b> Churchit doesn't fill in this form for staff yet. Set the Payroll Register to <b>Year</b>, and type its numbers at <code>www.ssa.gov/bso</code>, which is free."
+msgstr "- <b>Form W-2.</b> Churchit은 아직 직원용으로는 이 양식을 작성하지 않습니다. 급여대장을 <b>연도</b>로 설정한 다음, 거기 나온 숫자를 <code>www.ssa.gov/bso</code>에서 입력하십시오. 무료입니다."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Form</b>: the page where you fill in and change a record. You must fill in any field with a red *."
@@ -967,6 +975,10 @@ msgstr "- <b>운영 매뉴얼</b>: 실행 항목 찾기."
 msgid "- <b>Order of Worship</b>: the event's schedule, with times and the titles of linked songs, sermons and other items. If no item has a time, the time column is left out. A Collection item prints as Offering."
 msgstr "- <b>예배 순서</b>: 시간과 연결된 찬양, 설교, 기타 항목의 제목이 있는 행사 순서입니다. 시간이 있는 항목이 하나도 없으면 시간 열은 빠집니다. 헌금 집계 항목은 헌금으로 인쇄됩니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Ordinary work.</b> If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in <b>Ordinary Work for the Church</b>. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant."
+msgstr "- <b>일반 업무.</b> 목사가 사무실 일처럼 교역자의 일이 아닌 일도 한다면 <b>교회의 일반 업무</b>에서 그 비중을 고르십시오. 근무 시간의 절반 미만이면 달라지는 것이 없습니다. 절반 이상이면 급여 전체에 다른 규칙이 적용되므로 급여 회차가 멈춥니다. 회계사에게 문의하십시오."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>기타 성인</b>: 그 집에 살지만 자녀에 대한 권한이 없는 성인입니다(예: 조부모, 장성한 아들, 하숙인)."
@@ -1144,6 +1156,10 @@ msgid "- <b>Requires Approval</b>: tick this when someone must approve each book
 msgstr "- <b>승인 필요</b>: 예약마다 누군가 승인해야 할 때 체크하십시오. 체크하지 않으면 모든 예약이 바로 승인됩니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> Box 12 with its code, such as E for a 403(b), and the <b>Retirement plan</b> box in box 13."
+msgstr "- <b>퇴직 저축.</b> 12번 칸에 403(b)의 경우 E처럼 해당 코드와 금액을 적고, 13번 칸의 <b>Retirement plan</b> 칸에 표시합니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr "- <b>퇴직 저축.</b> 목사가 403(b) 제도에 저축하는 돈은 고정 급여의 한 행이며, <b>납부처</b>에 그 제도를 적습니다."
 
@@ -1244,8 +1260,16 @@ msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back
 msgstr "- <b>미루기</b>: 지정한 날짜까지 카드를 숨깁니다(처음에는 7일). 그 후 카드가 저절로 다시 나타납니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security Wages</b> and <b>Medicare Wages</b> go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it."
+msgstr "- <b>사회보장세 과세 급여</b>와 <b>메디케어세 과세 급여</b>는 5a번과 5c번 줄에 적습니다. 양식은 이 금액에서 두 세금의 양쪽 부담분을 모두 계산합니다. 양식의 합계가 실제 납부한 금액과 몇 센트 다르면 반올림 차이이며, 7번 줄이 그 차이를 적는 곳입니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
 msgstr "- <b>사회보장세.</b> 교회는 교역자에게서 사회보장세나 메디케어세를 걷지 않습니다. 승인된 Form 4361이 없으면 목사가 본인의 세금 신고서로 냅니다. 이를 충당하려고 추가 원천징수를 요청하는 목사가 많습니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>State and local tax.</b> Boxes 15 to 20."
+msgstr "- <b>주 및 지방세.</b> 15번부터 20번 칸까지입니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1351,6 +1375,10 @@ msgstr "- <b>교인 포털</b>: 교인이 <b>내 기도 요청</b>을 열고 요
 msgid "- <b>The member portal</b>: on the <b>Sign-Ups</b> page, a signed-in member sees every event of their church that takes sign-ups now, even if it isn't published or doesn't take guests. If an event has selections or questions, the member is sent to the Register page to choose the options and answer the questions. Members sign up as their own person."
 msgstr "- <b>교인 포털</b>: 로그인한 교인은 <b>신청</b> 페이지에서 지금 신청을 받는 자기 교회의 모든 행사를 봅니다. 게시되지 않았거나 게스트를 받지 않는 행사도 포함됩니다. 선택 항목이나 질문이 있는 행사는 교인을 신청하기 페이지로 보내며, 교인은 그곳에서 옵션을 고르고 질문에 답합니다. 교인은 본인 이름으로 신청합니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The name.</b> Churchit takes the last word of the legal name as the last name. Correct a last name that has two words."
+msgstr "- <b>이름.</b> Churchit은 법적 성명의 마지막 단어를 성으로 봅니다. 성이 두 단어이면 바로잡으십시오."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>The risk flag.</b> When the AI sees a possible risk of harm, Churchit immediately gives each Church Pastoral Care user of the church a To Do: \"Read this prayer request now.\""
 msgstr "- <b>위험 표시.</b> AI가 해를 입을 위험이 있을 수 있다고 보면, Churchit은 즉시 그 교회의 교회 목양 사용자 모두에게 할 일을 줍니다: \"이 기도 요청을 지금 읽으십시오.\""
@@ -1362,6 +1390,10 @@ msgstr "- <b>셀프 체크인 키오스크</b>: 가족이 입구의 태블릿에
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>The website</b>: a guest who isn't signed in fills in the anonymous form at /prayer-request-anonymous/new, which the <b>Ask for prayer</b> links on the website open. After they send it, the page says that staff read each request before it goes on the prayer list. A guest's request always waits for approval (see below)."
 msgstr "- <b>웹사이트</b>: 로그인하지 않은 방문자가 /prayer-request-anonymous/new 에서 익명 양식을 작성합니다. 웹사이트의 <b>기도 요청하기</b> 링크가 이 양식을 엽니다. 방문자가 양식을 보내면, 직원이 각 요청을 읽은 뒤에 기도 목록에 올린다는 안내가 페이지에 표시됩니다. 방문자의 요청은 항상 승인을 기다립니다(아래 참조)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The whole Social Security number, on Copy 1 only.</b> Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as <code>***-**-6789</code>, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4."
+msgstr "- <b>사회보장번호 전체는 Copy 1에만.</b> Copy 1은 종이 양식을 원하는 주나 시에 보내는 것입니다. 목사에게 주는 사본에는 <code>***-**-6789</code>처럼 마지막 네 자리만 표시되며, IRS는 이를 허용합니다. Churchit은 전체 번호를 묻지 않습니다. 서명된 Form W-4에 적어 보관하십시오."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>This manual</b>: Explain on a report, the Weekly AI Note and the suggestions on new requests."
@@ -1576,6 +1608,10 @@ msgstr "- 초안은 직접 설정할 수 있는 필드만 설정합니다. 기�
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\", and you'll need to ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
 msgstr "- 초안 링크는 그 초안을 받을 사람에게만, 그리고 1시간 동안만 작동합니다. 그렇지 않으면 \"초안을 찾을 수 없습니다\"가 표시되므로 새 초안을 요청하십시오. AI 앱은 한 사람에게 한 시간에 초안을 30개까지 만들 수 있습니다. 취소된 기록의 초안은 거부됩니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A health premium that's withheld before tax lowers both taxes. What the worker saves in a 403(b) plan doesn't."
+msgstr "- 세전에 공제하는 건강 보험료는 두 세금을 모두 줄입니다. 직원이 403(b) 제도에 저축하는 돈은 줄이지 않습니다."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- A large message can take a while. If it's still sending after the time allowed, it picks up again by itself about 15 minutes later."
 msgstr "- 큰 메시지는 시간이 걸릴 수 있습니다. 허용된 시간이 지나도 발송 중이면 약 15분 후에 자동으로 이어서 보냅니다."
@@ -1784,6 +1820,10 @@ msgstr "- Churchit은 새로 들어온 사람을 이미 있는 사람과 비교�
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit은 선교사를 위해 만든 가장 최근 지출을 기준으로 다음 주기를 계산합니다. 가장 최근 초안을 삭제하면 다음 날 그 초안을 다시 만듭니다. 한 번의 지급을 건너뛰려면 그 초안을 제출하지 않은 채로 두십시오."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit doesn't check the minimum wage, or who has to get overtime. Your state's website tells you the rules."
+msgstr "- Churchit은 최저 임금이나 누구에게 초과 근무 수당을 주어야 하는지를 확인하지 않습니다. 규정은 해당 주의 웹사이트에서 확인하십시오."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
 msgstr "- Churchit은 그 사람이 이미 속해 있는 팀, 그룹, 행사에서 그 사람을 빼지 않으므로 직접 빼야 합니다."
@@ -1924,6 +1964,14 @@ msgstr "- 삭제되는 기록을 가리키는 모든 것이 남길 기록으로 
 msgid "- First-Time Visitors: people who first attended in the last 30 days and are not Members."
 msgstr "- 첫 방문자: 최근 30일 안에 처음 출석했고 등록 교인이 아닌 사람."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, Church Payroll Editors can click <b>Form W-2</b> beside the year, when there is <b>One Row for Each</b> <b>Year</b> (see Fill in Form W-2)."
+msgstr "- 미국의 교회에서는 <b>한 행의 기준</b>이 <b>연도</b>일 때 교회 급여 편집자가 연도 옆의 <b>Form W-2</b>를 클릭할 수 있습니다(\"Form W-2 작성하기\" 참조)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, the register also shows the pay that each tax was taken from: <b>Taxable Pay</b> for the income tax, <b>Social Security Wages</b> and <b>Medicare Wages</b>."
+msgstr "- 미국의 교회에서는 급여대장에 각 세금을 계산한 급여도 표시됩니다. 소득세의 <b>과세 급여</b>, 그리고 <b>사회보장세 과세 급여</b>와 <b>메디케어세 과세 급여</b>입니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a full refund in the same year as the gift, open the gift's collection and cancel it. Churchit takes the gift out of the fund and sets the Online Donation to <b>Refunded</b>. Don't amend that collection."
 msgstr "- 헌금한 해와 같은 해에 전액 환불하려면, 그 헌금의 헌금 집계를 열어 취소하십시오. Churchit이 헌금을 기금에서 빼고 온라인 헌금을 <b>환불됨</b>으로 설정합니다. 그 헌금 집계를 수정하지 마십시오."
@@ -2008,6 +2056,10 @@ msgstr "- 게시된 교회가 하나뿐이거나 다중 교회가 꺼져 있으�
 msgid "- If sending stops, the Church Email goes back to Draft, with a comment on it that says why. When you send it again, it goes only to the people who didn't get it yet."
 msgstr "- 발송이 멈추면 교회 이메일은 초안으로 돌아가고, 그 이유가 댓글로 남습니다. 다시 보내면 아직 받지 못한 사람만 받습니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If someone gets more than $200,000 in a year, another tax comes on top. Churchit doesn't work that one out, so the pay run stops."
+msgstr "- 어떤 사람이 한 해에 $200,000 넘게 받으면 세금이 하나 더 붙습니다. Churchit은 이 세금을 계산하지 않으므로 급여 회차가 멈춥니다."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- If someone shares their email, phone or address but has none of their own, the family's shows instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
 msgstr "- 이메일, 전화번호 또는 주소를 공유하지만 본인 것이 없는 사람은 가족의 <b>가정 전화번호와 이메일</b> 및 <b>집 주소</b>에서 가져온 가족의 것을 대신 보여 줍니다."
@@ -2017,8 +2069,12 @@ msgid "- If the caregiver has a desk login, the request goes on their To Do list
 msgstr "- 돌봄 담당자에게 데스크 로그인이 있으면 요청이 기한 날짜로 그 사람의 할 일 목록에 들어가고 이메일이 갑니다. 새 돌봄 담당자를 선택하면 요청이 그 사람의 목록으로 옮겨집니다. 요청을 해결하거나 종결하면 목록에서 빠집니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
-msgstr "- 교회가 목사에게만 급여를 주면 4번 줄의 상자에 표시하십시오. 그 급여에는 사회보장세나 메디케어세가 붙지 않기 때문입니다."
+msgid "- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- 교회가 목사에게만 급여를 주거나 Form 8274를 신고했다면 4번 줄의 상자에 표시하십시오. 그 급여에는 사회보장세나 메디케어세가 붙지 않기 때문입니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays someone less than $100 in a calendar year, neither tax is due. From $100 on, both count from the first dollar."
+msgstr "- 교회가 한 직원에게 한 해(1월~12월)에 $100 미만을 지급하면 두 세금 모두 내지 않습니다. $100 이상이면 첫 1달러부터 두 세금이 모두 적용됩니다."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2295,6 +2351,10 @@ msgstr "- 로그인한 교인에게는 자신의 교회가 먼저 표시됩니�
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
 msgstr "- 단일 교회 사이트에서는 교회 필드가 전혀 표시되지 않습니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Social Security stops when the pay of the year reaches the limit of the IRS, which is $192,300 in 2027."
+msgstr "- 사회보장세는 한 해 급여가 IRS 상한에 이르면 멈춥니다. 2027년의 상한은 $192,300입니다."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Staff can still read the person's details in the desk. The choice stops only Churchit's own AI features."
@@ -3198,6 +3258,10 @@ msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. <b>직원</b>을 열고 <b>급여 직원 추가</b>를 클릭합니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. In <b>Kind of Worker</b>, choose <b>Other Staff</b>."
+msgstr "1. <b>직원</b>을 열고 <b>급여 직원 추가</b>를 클릭하십시오. <b>직원 구분</b>에서 <b>기타 직원</b>을 선택하십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
 msgstr "1. <b>직원</b>을 열고 <b>급여 직원 추가</b>를 누르십시오. 이름과 주소를 채우려면 <b>교인에서 복사</b>에서 해당 교인을 선택하십시오."
 
@@ -3224,6 +3288,10 @@ msgstr "1. 교인 보고서 보기를 여십시오. 처음에는 상태가 활�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. 교인 또는 선교사를 열고 <b>교회에 보낸 편지</b>에 행을 추가하십시오. 행은 오늘 날짜로 시작합니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open the employer and type the <b>Employer Identification Number (EIN)</b>."
+msgstr "1. 고용주를 열고 <b>고용주 식별 번호(EIN)</b>를 입력하십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
@@ -3339,6 +3407,10 @@ msgstr "2. 링크를 준비하십시오. 사이트 주소 뒤에 /give를 붙인
 msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr "2. <b>직원 구분</b>에서 <b>목사 또는 기타 교역자</b>를 선택하십시오. 안수를 받았거나 인가 또는 임명을 받아 교역자의 일을 하는 사람입니다. 당회처럼 누가 언제 결정했는지 입력하십시오."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Regular Pay</b>, type the amount for each payday, or an hourly rate."
+msgstr "2. <b>고정 급여</b>에 급여일마다 지급할 금액이나 시급을 입력하십시오."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. <b>발송 방식</b>에서 <b>이메일</b> 또는 <b>문자 메시지</b>를 선택하십시오."
@@ -3366,6 +3438,10 @@ msgstr "2. 세부 정보 탭의 <b>단계</b>에 단계마다 한 행씩 순서�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Open the file in a spreadsheet. Delete each row whose Description starts with \"Online gift to the\" (gifts from your Give page), each row whose Status is not Paid, and each row with an Amount Refunded."
 msgstr "2. 파일을 스프레드시트에서 여십시오. Description이 \"Online gift to the\"로 시작하는 행(헌금하기 페이지에서 받은 헌금), Status가 Paid가 아닌 행, Amount Refunded 값이 있는 행을 모두 삭제하십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Open the worker and check the address and <b>Tax ID Ending</b>, the last four digits of the Social Security number."
+msgstr "2. 직원 기록을 열고 주소와 <b>납세자 번호 끝자리</b>(사회보장번호의 마지막 네 자리)를 확인하십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "2. Pay from your bank or on the official website."
@@ -3464,6 +3540,10 @@ msgid "3. Click the state in the table and look for its withholding tables or it
 msgstr "3. 표에서 주를 눌러 원천징수표나 계산기를 찾으십시오. 급여일이 속한 연도의 것인지 확인하십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Copy the answers from the worker's signed Form W-4. If you have none, untick <b>Signed Form W-4 on File</b>. The IRS then wants tax withheld as for a single person."
+msgstr "3. 직원이 서명한 Form W-4의 답변을 그대로 옮기십시오. 양식이 없으면 <b>서명된 Form W-4 보관</b>의 체크를 해제하십시오. 그러면 IRS 규정에 따라 미혼자와 같이 세금을 원천징수합니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. 직원의 세무 서류에 다른 이름이 있으면 <b>법적 성명</b>을 고칩니다."
 
@@ -3546,6 +3626,10 @@ msgstr "3. <b>헌금 설정</b>을 여십시오. <b>온라인 헌금</b> 탭에�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Open the GL Journal report and set the dates. Each submitted collection, expense and fund transfer gets lines whose debits equal its credits. The Memo names the record, never a giver. If any record has no mapping, the report lists every record you need to map."
 msgstr "3. GL 분개장 보고서를 열고 날짜를 설정하십시오. 제출된 각 헌금 집계, 지출, 기금 이체마다 차변과 대변이 같은 행이 만들어집니다. 적요에는 기록 이름이 나오며 헌금자 이름은 절대 나오지 않습니다. 매핑이 없는 기록이 있으면 보고서가 매핑해야 할 기록을 모두 보여 줍니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Open the Payroll Register, choose the dates of the year, and set <b>One Row for Each</b> to <b>Year</b>."
+msgstr "3. 급여대장을 열고 해당 연도의 날짜를 선택한 다음, <b>한 행의 기준</b>을 <b>연도</b>로 설정하십시오."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Rename the columns id to Gift ID, Created date (UTC) to Date and Customer Email to Email. Keep Amount and delete the other columns."
@@ -3699,6 +3783,10 @@ msgstr "4. Churchit에서 Planning Center와 같은 방법으로 <b>문서 유�
 msgid "4. In the app, add a connector or MCP server with the address https://your-site/api/v2/mcp, using your site's address. The app opens a Frappe page, where the person signs in and approves the app."
 msgstr "4. 앱에서 커넥터 또는 MCP 서버를 추가합니다. 주소: https://your-site/api/v2/mcp, your-site는 이 사이트의 주소로 바꿉니다. 앱이 Frappe 페이지를 열면, 그 사람이 로그인하고 앱을 승인합니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. In the row of the worker, click <b>Form W-2</b> beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number."
+msgstr "4. 직원의 행에서 연도 옆의 <b>Form W-2</b>를 클릭하십시오. PDF가 컴퓨터로 다운로드되며, Churchit은 사본을 보관하지 않습니다. 이어서 사회보장번호를 어디에 입력해야 하는지 알려 주는 메시지가 나타납니다."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. 미리 보기를 확인하십시오. 가져올 수 없는 행은 고치거나 <b>행 건너뛰기</b>를 클릭하십시오."
@@ -3760,6 +3848,10 @@ msgstr "4. <b>활성</b>을 체크하고 저장하십시오."
 msgid "4. Tick <b>Enable Social Login</b> and save. In the other system, set the redirect address to your site address followed by the Redirect URL."
 msgstr "4. <b>소셜 로그인 사용</b>을 체크하고 저장하십시오. 다른 시스템에서는 리디렉션 주소를 사이트 주소 뒤에 리디렉션 URL을 붙인 주소로 설정하십시오."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "4. <b>주 세금 원천징수 안 함</b>을 체크하거나 주 세금을 추가하십시오."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. To ask for a setup, open the <b>Setup</b> section, choose one of the room's setups and add <b>Setup Notes</b> for the people who set up the room."
 msgstr "4. 장소 배치를 요청하려면 <b>구성</b> 섹션을 열고 장소의 배치 중 하나를 선택한 다음, 장소를 준비하는 사람들을 위해 <b>배치 메모</b>를 추가하십시오."
@@ -3778,6 +3870,10 @@ msgstr "45-64 (중장년)"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "5. Add the words on the <b>Slides</b> tab, one slide for each verse or chorus."
 msgstr "5. <b>슬라이드</b> 탭에 가사를 추가하십시오. 절이나 후렴마다 슬라이드를 하나씩 만드십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Check each box, and type what's missing. You can still type in the PDF."
+msgstr "5. 칸을 하나씩 확인하고 빠진 내용을 입력하십시오. PDF에서도 입력할 수 있습니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "5. Check the <b>Currency</b> in Giving Settings. If it's empty, Churchit uses the site currency."
@@ -3820,8 +3916,12 @@ msgid "5. Keep a tick beside each child the adult is taking, and click <b>Releas
 msgstr "5. 성인이 데려가는 각 자녀 옆의 체크 표시를 그대로 두고, 성인 옆의 <b>인계</b>를 클릭하십시오. Churchit은 각 자녀의 체크인 기록에 누가 언제 데려갔는지, 어느 봉사자가 인계했는지를 기록합니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
-msgstr "5. 세금을 직접 입력하면 <b>세액 처리</b>를 <b>기록만</b>으로 두십시오. 미국의 교회는 <b>계산</b>을 선택할 수 있습니다(\"미국의 목사\" 참조)."
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States and Staff in the United States)."
+msgstr "5. 세금을 직접 입력하면 <b>세액 처리</b>를 <b>기록만</b>으로 두십시오. 미국의 교회는 <b>계산</b>을 선택할 수 있습니다(\"미국의 목사\"와 \"미국의 직원\" 참조)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "5. 아래쪽의 <b>급여일마다</b>를 확인한 다음 <b>직원 추가</b>를 클릭하십시오."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
@@ -4494,8 +4594,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"교회 요람의 선택 항목과, 각 가족의 사진, 교인 구분, 전화번호, 이메일, 주소가 나오는 미리 보기\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"처리된 환영 카드: 방문자의 이름, 이메일, 전화번호와 이 카드로 만들어진 교인\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -5013,6 +5113,10 @@ msgstr "<span class=\"h2\">🧱Frappe Builder로 만든 페이지</span>"
 msgid "<span class=\"h2\">🧹Clean Data</span>"
 msgstr "<span class=\"h2\">🧹데이터 정리</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🧹Staff in the United States</span>"
+msgstr "<span class=\"h2\">🧹미국의 직원</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h2\">🧾Giving statements</span>"
 msgstr "<span class=\"h2\">🧾헌금 내역서</span>"
@@ -5116,6 +5220,10 @@ msgstr "<span class=\"h3\">지출 추가</span>"
 #. Paragraph text in the Manual: Operations Workspace
 msgid "<span class=\"h3\">Add and assign a task</span>"
 msgstr "<span class=\"h3\">업무 추가와 배정</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add someone</span>"
+msgstr "<span class=\"h3\">직원 추가하기</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Add your podcast to Apple Podcasts or Spotify</span>"
@@ -5358,6 +5466,10 @@ msgstr "<span class=\"h3\">찬양 내보내기</span>"
 msgid "<span class=\"h3\">Figures on each person</span>"
 msgstr "<span class=\"h3\">교인별 수치</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Fill in Form W-2</span>"
+msgstr "<span class=\"h3\">Form W-2 작성하기</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">Fill in a request</span>"
 msgstr "<span class=\"h3\">요청 작성</span>"
@@ -5438,6 +5550,10 @@ msgstr "<span class=\"h3\">지도자에게 접근 권한 주기</span>"
 msgid "<span class=\"h3\">Giving reports</span>"
 msgstr "<span class=\"h3\">헌금 보고서</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Good to know</span>"
+msgstr "<span class=\"h3\">알아 두기</span>"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Group files</span>"
 msgstr "<span class=\"h3\">그룹 파일</span>"
@@ -5485,6 +5601,10 @@ msgstr "<span class=\"h3\">AI가 잘못했거나 데이터를 유출했을 때</
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">If someone sees the wrong thing</span>"
 msgstr "<span class=\"h3\">누군가 잘못된 것을 볼 때</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">If the church filed Form 8274</span>"
+msgstr "<span class=\"h3\">교회가 Form 8274를 신고한 경우</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Import a translation that your church has a license for</span>"
@@ -5693,6 +5813,10 @@ msgstr "<span class=\"h3\">다른 헌금 방법</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Paper connection cards</span>"
 msgstr "<span class=\"h3\">종이 환영 카드</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay someone by the hour</span>"
+msgstr "<span class=\"h3\">시급으로 급여 지급하기</span>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"h3\">Pay that stays the same</span>"
@@ -5988,6 +6112,10 @@ msgstr "<span class=\"h3\">재능, 관심사, 영적 은사</span>"
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Slides</span>"
 msgstr "<span class=\"h3\">슬라이드</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Social Security and Medicare</span>"
+msgstr "<span class=\"h3\">사회보장세와 메디케어세</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Song Usage and CCLI</span>"
@@ -6339,6 +6467,10 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">사례를 비공�
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">두 교인 병합</span><br>병합은 되돌릴 수 없습니다. 제거된 기록은 영구히 삭제됩니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">This PDF doesn't file anything</span><br>You still send the numbers to the Social Security Administration. Type them at <code>www.ssa.gov/bso</code>, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it."
+msgstr "<span class=\"manual-callout manual-callout-caution\">이 PDF는 아무것도 신고하지 않습니다</span><br>숫자는 직접 Social Security Administration에 보내야 합니다. <code>www.ssa.gov/bso</code>에서 사회보장번호 전체와 함께 입력하십시오. 무료입니다. Churchit은 빨간색 Copy A를 비워 둡니다. Social Security Administration은 이 PDF로 만든 Copy A를 받지 않으며 벌금을 부과할 수 있기 때문입니다."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Undoing an update import</span><br>Undoing doesn't change people back if an update import changed them."
 msgstr "<span class=\"manual-callout manual-callout-caution\">업데이트 가져오기 되돌리기</span><br>되돌리기를 해도 업데이트 가져오기로 바뀐 교인은 원래대로 돌아가지 않습니다."
@@ -6471,6 +6603,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>은�
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Grace Church turns on payroll. Ruth, the treasurer, can now add workers and run payroll. The pastor and the two elders can open every pay slip, but can't change it. The church doesn't want its secretary to see pay, so the System Manager unticks Secretary. The office manager has the Church Manager role and can't open any of it."
 msgstr "<span class=\"manual-callout manual-callout-note\">예시</span><br>은혜교회가 급여를 켭니다. 재정 담당자 Ruth는 이제 직원을 추가하고 급여를 처리할 수 있습니다. 목사와 장로 두 명은 모든 급여명세서를 열 수 있지만 바꿀 수는 없습니다. 교회는 서기가 급여를 보지 않기를 원하므로 시스템 관리자가 서기(Secretary)의 체크를 해제합니다. 사무장은 교회 관리자 역할이 있지만 급여 내용은 전혀 열 수 없습니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In 2027, a single secretary gets $1,500 twice a month. The church withholds $86.33 of federal income tax, $93.00 for Social Security and $21.75 for Medicare. It pays another $114.75 of its own, so it owes the IRS $315.83 for this payday."
+msgstr "<span class=\"manual-callout manual-callout-note\">예</span><br>2027년에 미혼인 어떤 사무 직원이 월 2회 $1,500를 받습니다. 교회는 연방 소득세 $86.33, 사회보장세 $93.00, 메디케어세 $21.75를 원천징수합니다. 교회도 따로 $114.75를 부담하므로, 이번 급여일에 IRS에 낼 돈은 $315.83입니다."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In January, the treasurer generates last year's statements and checks a few of them. When she clicks Email Statements, 180 go by email and 25 have no email address, so she prints those 25 and mails them."
@@ -6758,8 +6894,8 @@ msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr>
 msgstr "<table class=\"manual-table\"><tr><th>진행 단계</th><th>뜻</th></tr><tr><td><b>개인 대화</b></td><td>한 사람이 상대와 단둘이 이야기합니다(마태복음 18:15).</td></tr><tr><td><b>증인 동반</b></td><td>한두 사람이 함께 갑니다(마태복음 18:16).</td></tr><tr><td><b>교회 앞에 알림</b></td><td>지도자들이 그 일을 교회에 알립니다(마태복음 18:17).</td></tr><tr><td><b>회복</b></td><td>그 사람이 회개하고 교회가 다시 받아들입니다(고린도후서 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>주</th><th>직원용 양식</th><th>알아 둘 점</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>교역자는 의무가 아닙니다. 원천징수하는 경우 직원이 양식에서 비율을 고릅니다.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>교역자에게서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>교회와 교역자가 합의한 경우에만 합니다.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 또는 DR 0004</td><td>2027년부터 세율이 바뀌었습니다. Colorado의 가족 휴가 제도(FAMLI)는 교회와 성직자도 포함합니다.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>교회는 Connecticut의 유급 휴가 분담금도 원천징수합니다.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>유급 휴가 제도는 직원이 10명 이상인 교회에 적용됩니다.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>저희가 찾은 가장 새로운 세율표는 2018년 것입니다. 현행 표는 세무서에 문의하십시오.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>교역자는 의무가 아니지만 교회가 원하면 할 수 있습니다. 세율은 연중에 바뀔 수 있습니다.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>교역자가 아닌 직원이 있으면 그 밖의 공제를 주에 문의하십시오.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>세율표는 연중에 바뀔 수 있습니다.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>교역자가 연방세를 요청했으면 Illinois도 자기 주의 세금을 요구할 수 있습니다. 주에 문의하십시오.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>교역자는 자율입니다. 원천징수하면 카운티 세금이 더해집니다.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>교역자는 의무가 아닙니다.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>연방세처럼 교역자는 대개 자율입니다.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>교회와 교역자가 합의한 경우에만 합니다. 시, 카운티, 학군이 자체 세금을 걷을 수 있습니다.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>교회는 Maine의 유급 휴가 분담금도 원천징수합니다.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>카운티 세금은 세율표에 포함되어 있습니다. 가족 휴가 분담금은 2027년 1월에 시작합니다.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Detroit 등 일부 시는 자체 소득세가 있습니다.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota의 유급 휴가 제도는 교회도 포함합니다.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>교역자에게서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis와 Kansas City는 자체 근로 소득세가 있습니다.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>직원이 25명 이상인 고용주에게는 최소 1.5%가 적용됩니다.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>성직자는 의무가 아닙니다.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>직원의 Form W-4에 \"For New Mexico\"라고 쓰십시오.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City와 Yonkers는 자체 세금이 있습니다.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>교회와 교역자가 합의한 경우에만 합니다. 원천징수 비율은 세율보다 약간 높습니다.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>교역자는 의무가 아니며, 본인이 요청할 수 있습니다.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>이 주는 고용된 목사에게서 원천징수하라고 합니다. 시와 학군이 자체 세금을 걷을 수 있습니다.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>교회는 유급 휴가 분담금도 원천징수합니다.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>없음</td><td>일률 3.07%. 이 주는 주거 수당에도 과세합니다. 지방세도 원천징수합니다.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>교역자가 요청한 경우에만 합니다.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>아무것도 원천징수하지 않았어도 교회는 분기마다 신고서를 냅니다.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont에는 Child Care Contribution(보육 분담금)도 있습니다.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>교역자에게서 연방세를 원천징수하면 Virginia 주 세금도 원천징수하십시오.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Charleston 등 일부 시에는 서비스 수수료가 있습니다.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>교역자의 사역 급여에서는 걷지 않습니다. 원천징수한 것이 없어도 Form W-2를 주에 보내십시오.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>주</th><th>직원용 양식</th><th>알아 둘 점</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>교역자는 의무가 아닙니다. 원천징수하는 경우 직원이 양식에서 비율을 고릅니다.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>교역자에게서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>교회와 교역자가 합의한 경우에만 합니다.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 또는 DR 0004</td><td>2027년부터 세율이 바뀌었습니다. Colorado의 가족 휴가 제도(FAMLI)는 교회와 성직자도 포함합니다.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>교회는 Connecticut의 유급 휴가 분담금도 원천징수합니다.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>유급 휴가 제도는 직원이 10명 이상인 교회에 적용됩니다.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>저희가 찾은 가장 새로운 세율표는 2018년 것입니다. 현행 표는 세무서에 문의하십시오.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>교역자는 의무가 아니지만 교회가 원하면 할 수 있습니다. 세율은 연중에 바뀔 수 있습니다.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>교역자가 아닌 직원이 있으면 그 밖의 공제를 주에 문의하십시오.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>세율표는 연중에 바뀔 수 있습니다.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>교역자가 연방세를 요청했으면 Illinois도 자기 주의 세금을 요구할 수 있습니다. 주에 문의하십시오.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>교역자는 자율입니다. 원천징수하면 카운티 세금이 더해집니다.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>교역자는 의무가 아닙니다.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>연방세처럼 교역자는 대개 자율입니다.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>교회와 교역자가 합의한 경우에만 합니다. 시, 카운티, 학군이 자체 세금을 걷을 수 있습니다.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>교회는 Maine의 유급 휴가 분담금도 원천징수합니다.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>카운티 세금은 세율표에 포함되어 있습니다. 가족 휴가 분담금은 2027년 1월에 시작합니다.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Detroit 등 일부 시는 자체 소득세가 있습니다.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota의 유급 휴가 제도는 교회도 포함합니다.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>교역자에게서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis와 Kansas City는 자체 근로 소득세가 있습니다.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>직원이 25명 이상인 고용주에게는 최소 1.5%가 적용됩니다.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>성직자는 의무가 아닙니다.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>직원의 Form W-4에 \"For New Mexico\"라고 쓰십시오.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City와 Yonkers는 자체 세금이 있습니다.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>교회와 교역자가 합의한 경우에만 합니다. 원천징수 비율은 세율보다 약간 높습니다.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>교역자는 의무가 아니며, 본인이 요청할 수 있습니다.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>이 주는 고용된 목사에게서 원천징수하라고 합니다. 시와 학군이 자체 세금을 걷을 수 있습니다.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>교회는 유급 휴가 분담금도 원천징수합니다.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>없음</td><td>일률 3.07%. 이 주는 주거 수당에도 과세합니다. 지방세도 원천징수합니다.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>교역자가 요청한 경우에만 합니다.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>교역자의 사역 급여에서는 걷지 않습니다.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>아무것도 원천징수하지 않았어도 교회는 분기마다 신고서를 냅니다.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont에는 Child Care Contribution(보육 분담금)도 있습니다.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>교역자에게서 연방세를 원천징수하면 Virginia 주 세금도 원천징수하십시오.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Charleston 등 일부 시에는 서비스 수수료가 있습니다.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>교역자의 사역 급여에서는 걷지 않습니다. 원천징수한 것이 없어도 Form W-2를 주에 보내십시오.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6989,6 +7125,10 @@ msgstr "알림은 새 기도 요청이나 기한이 된 업무처럼 어떤 일�
 #. Paragraph text in the Manual: People Workspace
 msgid "A Pathway is a path that people take through the life of the church, such as Came Back, Joined a Group, Baptized and Serving. Each step is a smart list (see Lists of People). A person has done a step when they're on its list."
 msgstr "성장 경로는 사람들이 교회 생활에서 거쳐 가는 길입니다(예: 재방문, 그룹 가입, 세례, 봉사). 각 단계는 스마트 목록입니다(교인 목록 참조). 어떤 사람이 그 단계의 목록에 있으면 그 단계를 마친 것입니다."
+
+#, python-brace-format
+msgid "A Payday of {0} Hours"
+msgstr "{0}시간 일한 급여일"
 
 #. Description of the 'Hold Expires On' (Datetime) field in DocType 'Cit Event
 #. Sign-Up'
@@ -7273,6 +7413,10 @@ msgstr "행사 신청에 적용되는 할인입니다: 코드, 조기 신청 날
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
 msgstr "이전 인계표가 없거나, 본인이 체크인하지 않은 사람이 체크인된 것으로 보이는 가족은 안내 데스크에 문의합니다. 키오스크에서 그 가족의 인계표가 인쇄된 경우 체크인 스테이션이 봉사자에게 경고합니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in <b>Form 8274 Filed On</b> on the employer. The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return."
+msgstr "몇몇 교회는 Form 8274로 직원의 사회보장세와 메디케어세에서 빠지기로 선택했습니다. 귀 교회가 그렇다면 고용주의 <b>Form 8274 신고일</b>에 날짜를 입력하십시오. 그러면 교회는 두 세금을 걷지도 내지도 않고, 직원이 본인의 세금 신고서로 자영업자 세금을 냅니다."
 
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -10419,6 +10563,9 @@ msgstr "소책자"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "두 사람 모두 이 정보가 있습니다. 남길 정보를 선택하십시오."
 
+msgid "Both taxes also make up for earlier pay of this year that they were not taken from."
+msgstr "두 세금에는 올해 앞서 지급한 급여 중 세금을 떼지 않았던 부분에 대한 몫도 함께 포함됩니다."
+
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr "{0}과(와) {1}이(가) 모두 있어서 업데이트가 어느 쪽에 데이터가 있는지 알 수 없습니다. 업데이트 전에 만든 백업을 복원하고 도움을 요청하십시오."
@@ -10986,12 +11133,12 @@ msgstr "날짜 확인"
 msgid "Check the Models"
 msgstr "모델 점검"
 
+#, python-brace-format
+msgid "Check the amounts under {0}."
+msgstr "{0} 아래의 금액을 확인하십시오."
+
 msgid "Check the list, then save the filters to keep them."
 msgstr "목록을 확인한 다음, 필터를 유지하려면 저장하십시오."
-
-#, python-brace-format
-msgid "Check the three amounts under {0}."
-msgstr "{0} 아래의 세 금액을 확인하십시오."
 
 msgid "Check the timeline before you act."
 msgstr "조치하기 전에 타임라인을 확인하십시오."
@@ -11885,12 +12032,20 @@ msgid "Churchit did not refuse this request."
 msgstr "Churchit이 이 요청을 거부하지 않았습니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. Ask someone who knows church taxes if you aren't sure."
+msgstr "Churchit은 세무나 법률 자문을 하지 않습니다. 확실하지 않으면 교회 세금을 잘 아는 사람에게 문의하십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit은 세무나 법률 자문을 하지 않습니다. 교회에 적용되는 법적 요건은 직접 확인하십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
 msgstr "Churchit은 세무나 법률 조언을 하지 않습니다. IRS가 다음 네 가지 규칙을 명시하지 않았으므로, 이는 저희가 법을 해석한 것입니다. 이 가운데 해당하는 것이 있으면 교회 세금을 아는 분에게 물어보십시오:"
+
+#, python-brace-format
+msgid "Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit은 {1}자 급여명세서에 있는 {0}이(가) 과세 대상인지 알 수 없어 Form W-2를 작성할 수 없습니다. 급여대장을 보고 직접 작성하십시오."
 
 msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
 msgstr "Churchit은 이 고용주의 세금을 계산하지 않습니다. 전체 양식에서 직원을 추가하십시오."
@@ -11919,6 +12074,14 @@ msgstr "Churchit은 주 소득세를 계산하지 않습니다. 해당 주의 �
 msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr "Churchit이 {0}년 공식 페이지에서 이 값을 채웠습니다. 몇 개를 비교해 본 다음 사용하십시오."
 
+#, python-brace-format
+msgid "Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit은 목사나 기타 교역자의 Form W-2만 작성하며, {0}은(는) 해당 연도의 모든 급여일에 교역자였던 것은 아닙니다. 급여대장을 보고 직접 작성하십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:"
+msgstr "Churchit은 이름, 주소, EIN, 과세 급여(1번 칸), 연방 소득세(2번 칸), 과세하지 않은 주거 수당(14번 칸)을 채워 줍니다. 다음 항목은 직접 입력하십시오:"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
 msgstr "Churchit은 교회에 인터넷상의 두 공간을 제공합니다. <b>웹사이트</b>는 공개되어 있어 누구나 로그인 없이 읽을 수 있습니다. 웹사이트는 교회의 기록으로 자동으로 채워지므로, 설교, 신앙 고백, 선교사 또는 행사를 게시하면 곧바로 웹사이트에 표시됩니다. <b>교인 포털</b>은 교인을 위한 비공개 앱으로, 각 교인은 여기에서 자신의 가정, 신청, 헌금, 그룹을 봅니다."
@@ -11926,6 +12089,10 @@ msgstr "Churchit은 교회에 인터넷상의 두 공간을 제공합니다. <b>
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit has a guide for AI apps that explains how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit에는 AI 앱을 위한 안내서가 있습니다. 교회 범위 지정이 어떻게 작동하는지, 어떤 기록이 비공개인지, 게스트가 보낸 텍스트는 데이터일 뿐이라는 점, 초안을 만드는 방법을 설명합니다. 앱은 churchit.ai.guide.get_agent_guide 메서드를 호출할 때 이 안내서를 읽습니다. 모든 앱이 이렇게 하도록 하려면 <b>시스템 설정</b>의 AI 에이전트 탭에 있는 <b>에이전트 지침</b>에 문장을 하나 추가하십시오."
+
+#, python-brace-format
+msgid "Churchit has no Form W-2 for {0} yet."
+msgstr "Churchit에는 아직 {0}년 Form W-2가 없습니다."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
@@ -11966,6 +12133,9 @@ msgstr "Churchit은 교회 사용자 역할로 로그인 계정을 만들고, �
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit makes the statements from the submitted collections in those dates. You can run it again at any time to rebuild the statements with the latest gifts."
 msgstr "Churchit은 그 기간의 제출된 헌금 집계로 내역서를 만듭니다. 언제든지 다시 실행할 수 있으며, 다시 실행하면 최신 헌금으로 내역서를 다시 만듭니다."
+
+msgid "Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+msgstr "Churchit은 사회보장번호 전체를 보관하지 않습니다. 서명된 Form W-4에서 확인해 직접 입력하십시오."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit only places the pin while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It's on unless your church turns it off. If it's off, place the pin by hand."
@@ -12069,6 +12239,10 @@ msgstr "Churchit은 <a href=\"/desk/manual%3A-study\">설교</a>의 슬라이드
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit에는 주일 오전 예배, 기도회, 성찬, 세례, 그룹 모임 같은 행사 유형이 처음부터 들어 있습니다. 구성 폴더의 <b>행사 유형</b>에서 더 추가할 수 있습니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
+msgstr "두 세금 중 하나라도 남아 있는 급여 회차는 Churchit이 멈춥니다. 이 세금을 내면 교회의 선택이 끝날 수 있기 때문입니다. 이전 급여일에 실수로 걷었다면 날짜를 입력하기 전에 정정 회차로 돌려주십시오."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr "Churchit은 나이와 관계없이 누구의 환영 카드든 받습니다. 그 사람이 <b>교인 설정</b>의 <b>성인 기준 나이</b>(처음에는 18세)보다 어리면 카드에 알림이 표시되고, 후속 관리 카드도 알림으로 시작합니다. 먼저 부모나 보호자와 이야기하는 것이 좋습니다."
@@ -12089,10 +12263,6 @@ msgstr "Churchit은 이 직원의 세금을 계산하지 않습니다. 급여 �
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit은 {0}의 세금을 {1}(으)로 계산하지만, 교회의 기금은 {2}입니다. '기록만'을 선택하십시오."
-
-#. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
-msgstr "Churchit은 교역자의 세금만 계산합니다. 다른 직원은 지금까지처럼 급여 회사나 회계사가 알려 준 세금을 급여 회차마다 입력하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -14476,6 +14646,10 @@ msgstr "선교사는 교회가 후원하는 선교사, 가족 또는 사역마�
 msgid "Each new assignment starts as <b>Pending</b>. Once a day, each person gets one email listing their new requests. To send the waiting requests right away, click <b>Send Requests Now</b> on the Ministry Team Assignment list. <b>Requested On</b> stays empty until the request is sent, so you can see in the list which ones are still waiting."
 msgstr "새 배정은 모두 <b>대기 중</b> 상태입니다. 하루에 한 번, 각 사람은 자신의 새 요청 목록이 담긴 이메일을 한 통 받습니다. 기다리는 요청을 지금 바로 보내려면 사역팀 배정 목록에서 <b>지금 요청 보내기</b>를 클릭하십시오. 요청을 보낼 때까지 <b>요청일</b>은 비어 있으므로, 목록에서 아직 보내지 않은 요청을 알 수 있습니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it."
+msgstr "종이 양식은 한 장에 직원 두 명이 들어가므로 페이지마다 같은 양식이 두 번 있습니다. Churchit은 위쪽 양식을 채우고 아래쪽은 비워 둡니다. 목사의 숫자를 아래쪽에 옮겨 적지 마십시오."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Each page that Churchit ships (Home, Beliefs, Sermons, Missions and Ministries) is a Web Page record that you can edit. Upgrading Churchit keeps your wording and only repairs the part of a page that reads your records."
 msgstr "Churchit이 제공하는 각 페이지(홈, 신앙 고백, 설교, 선교, 사역)는 편집할 수 있는 웹 페이지 기록입니다. Churchit을 업그레이드해도 직접 쓴 문구는 그대로 유지됩니다. 업그레이드는 페이지에서 교회 기록을 읽는 부분만 복구합니다."
@@ -14761,6 +14935,10 @@ msgstr "비상 연락처 전화번호"
 #. Title of an Onboarding Step
 msgid "Employer"
 msgstr "고용주"
+
+#. Label of the us_ein (Data) field in DocType 'Cit Payroll Employer'
+msgid "Employer Identification Number (EIN)"
+msgstr "고용주 식별 번호(EIN)"
 
 #. Label of a Sidebar Item
 msgid "Employers"
@@ -15182,6 +15360,10 @@ msgstr "에이전트를 사용하는 모든 사람이 그 지식이 복사한 �
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "{0}을(를) 가리키는 모든 기록이 이 교인으로 옮겨지고, {0}은(는) 삭제됩니다. 이 교인은 아래에서 선택한 항목을 제외하고 자신의 정보를 유지하며, 자신에게 없는 정보는 {0}에게서 가져옵니다. 병합은 되돌릴 수 없습니다."
+
+#. Label of the is_exempt (Check) field in DocType 'Cit US Tax Answers'
+msgid "Exempt From Withholding"
+msgstr "원천징수 면제"
 
 msgid "Exit (Escape)"
 msgstr "나가기(Esc)"
@@ -15676,6 +15858,10 @@ msgstr "이름"
 msgid "First name is required."
 msgstr "이름은 필수입니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "First set the employer to <b>Calculate</b> (see Turn it on). Paying the IRS, Form 941 and the tax tables work the same as for a pastor."
+msgstr "먼저 고용주를 <b>계산</b>으로 설정하십시오(\"켜기\" 참조). IRS 납부, Form 941, 세율표는 목사의 경우와 똑같이 작동합니다."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "First-Time Givers"
@@ -15835,6 +16021,10 @@ msgid "For a booklet, print double-sided, flip on the short edge, keep the sheet
 msgstr "소책자로 만들려면 양면 인쇄로 짧은 쪽 넘기기를 선택하고, 종이 순서를 그대로 둔 채 반으로 접으십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit also works out the pay slip of a secretary, a custodian or anyone else who isn't a minister: the federal income tax, and Social Security and Medicare for the worker and the church."
+msgstr "미국의 교회에서는 Churchit이 사무 직원, 관리인 등 교역자가 아닌 사람의 급여명세서도 계산합니다. 연방 소득세, 그리고 직원과 교회의 사회보장세와 메디케어세가 나옵니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
 msgstr "미국의 교회에서는 Churchit이 목사의 급여명세서를 계산합니다. 주거 수당, 연방 소득세, 실수령액이 나옵니다. 또한 언제 IRS에 납부하고 언제 Form 941을 신고할지 알려 줍니다."
 
@@ -15853,6 +16043,10 @@ msgstr "종이 카드는 사진을 추가한 다음 사진을 보고 카드 내�
 #. Paragraph text in the Manual: Communications Workspace
 msgid "For a saved Event that isn't published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window tells you, so put it back before you save."
 msgstr "게시되지 않은 저장된 행사에는 AI 모델의 개인정보 라벨이 학습 안 함 이상이어야 합니다(<a href=\"/desk/manual%3A-foundations\">기본 정보 매뉴얼</a> 참조). 교회 이메일에 대한 답변에는 이름 자리 표시자만 쓸 수 있습니다. 원래 글에 있던 자리 표시자가 답변에서 빠지면 창에 그 내용이 표시됩니다. 저장하기 전에 다시 넣으십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a secretary, a custodian or anyone else who isn't a minister, see Staff in the United States."
+msgstr "사무 직원, 관리인 등 교역자가 아닌 사람은 \"미국의 직원\"을 참조하십시오."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit doesn't make a collection for it, so put the money in the weekly collection."
@@ -15881,8 +16075,12 @@ msgid "For its own AI features, Churchit marks this text as information, not ins
 msgstr "Churchit은 자체 AI 기능에서 이런 텍스트를 지시가 아닌 정보로 표시합니다. 다른 AI 앱을 사용할 때는 각 변경 사항을 승인하기 전에 읽고, 앱이 요청하지 않은 일을 하려고 하면 앱을 중지하십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
-msgstr "미국의 목사에게는 Churchit이 연방 소득세도 계산합니다. 그 밖의 경우에는 세금을 직접 입력합니다."
+msgid "For other staff, Churchit doesn't fill in the form yet. The Payroll Register has the numbers."
+msgstr "기타 직원의 양식은 Churchit이 아직 작성하지 않습니다. 필요한 숫자는 급여대장에 있습니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors and staff in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax."
+msgstr "미국의 목사와 직원에게는 Churchit이 연방세도 계산합니다. 그 밖의 경우에는 세금을 직접 입력합니다."
 
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "매번 같은 급여에 씁니다. 직원 기록에 저장됩니다. 한 번만 주는 금액이면 체크를 해제하십시오."
@@ -15922,6 +16120,10 @@ msgstr "양식"
 msgid "Form 4361 Approved On"
 msgstr "Form 4361 승인일"
 
+#. Label of the us_form_8274_on (Date) field in DocType 'Cit Payroll Employer'
+msgid "Form 8274 Filed On"
+msgstr "Form 8274 신고일"
+
 #, python-brace-format
 msgid "Form 941 for {0}"
 msgstr "{0} Form 941"
@@ -15937,6 +16139,9 @@ msgstr "양식 응답"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "양식 제출됨"
+
+msgid "Form W-2"
+msgstr "Form W-2"
 
 #. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
 #. Answers'
@@ -16700,6 +16905,11 @@ msgstr "게스트는 이름과 이메일을 입력하고, 전화번호와 메모
 msgid "Guests who scan the code fill in the form for this church. Leave it empty for the main church."
 msgstr "코드를 스캔한 방문자는 이 교회의 양식을 작성합니다. 본교회의 양식이면 비워 두십시오."
 
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Half of the Time or More"
+msgstr "근무 시간의 절반 이상"
+
 #. Label of the handed_out_on (Date) field in DocType 'Cit Contact
 #. Verification'
 msgid "Handed Out On"
@@ -16923,8 +17133,17 @@ msgstr "<strong>수신</strong> 메일 서버, 즉 메시지를 가져오는 서
 msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
 msgstr "<strong>발신</strong> 메일 서버, 즉 이 사이트가 메시지를 보내는 곳의 호스트 이름입니다. 예: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. 제공업체의 문서에서 “SMTP settings”를 검색하십시오."
 
+#. Label of the rate (Currency) field in DocType 'Cit Pay Slip Line'
+#. Label of the rate (Currency) field in DocType 'Cit Regular Pay'
+msgid "Hourly Rate"
+msgstr "시급"
+
 msgid "Hours"
 msgstr "시간"
+
+#, python-brace-format
+msgid "Hours of {0}"
+msgstr "{0}의 근무 시간"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -17200,8 +17419,8 @@ msgid "If Churchit links the wrong person, because someone else has the same nam
 msgstr "다른 사람의 이름이 같아서 Churchit이 엉뚱한 사람을 연결한 경우에는 <b>제한 대상자</b>를 지우고 \"John Smith, 아버지\"처럼 이름보다 더 자세히 입력하십시오."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
-msgstr "Churchit이 세금을 계산하는 경우에는 한 창에서 모든 것을 한꺼번에 묻습니다(\"목사 추가하기\" 참조). 그렇지 않으면:"
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor and Staff in the United States). Otherwise:"
+msgstr "Churchit이 세금을 계산하는 경우에는 한 창에서 모든 것을 한꺼번에 묻습니다(\"목사 추가하기\"와 \"미국의 직원\" 참조). 그렇지 않으면:"
 
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -17216,8 +17435,8 @@ msgid "If a church is in Churchit twice, open the record that should go, click <
 msgstr "Churchit에 같은 교회가 두 번 있으면, 없앨 기록을 열고 <b>...</b>를 클릭한 다음 <b>Rename</b>을 클릭하십시오. <b>New Name</b>에 남길 교회의 ID를 입력하고 <b>Merge with existing</b>을 체크한 다음 <b>Rename</b>을 클릭하십시오. 그러면 그 교회의 교인, 행사, 기금 및 기타 기록이 남기는 교회로 옮겨집니다. 이 작업은 되돌릴 수 없습니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
-msgstr "급여일이 되었는데 해당 연도의 세율표가 없으면 급여 회차가 멈춥니다. <b>세율표 만들기</b>를 누르고 IRS Publication 15-T의 숫자를 창에 옮겨 적으십시오. 각 숫자가 어디 있는지 창에 표시됩니다."
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15."
+msgstr "급여일이 되었는데 해당 연도의 세율표가 없으면 급여 회차가 멈춥니다. <b>세율표 만들기</b>를 누르고 IRS Publication 15-T의 숫자를 창에 옮겨 적으십시오. 각 숫자가 어디 있는지 창에 표시됩니다. 마지막 숫자인 사회보장세 부과 상한은 Publication 15에 있습니다."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17319,6 +17538,10 @@ msgstr "두 교인의 어떤 정보 값이 서로 다르면 병합 창에 표가
 msgid "If the word depends on gender and the person has none recorded, both words show, such as Grandson or Granddaughter. If Churchit can't work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
 msgstr "성별에 따라 호칭이 정해지는데 그 교인에게 성별이 없으면 손자 또는 손녀처럼 두 호칭이 모두 표시됩니다. Churchit이 관계를 알아낼 수 없는 경우, 예를 들어 대표 연락인의 두 손주 사이에서는 이름만 표시됩니다. 관계를 바꾸려면 가족 또는 그 관계를 기록한 교인을 여십시오."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours."
+msgstr "직원이 시급으로 급여를 받으면 그 행은 생략하십시오. 대신 급여일마다 근무 시간 옆에 금액을 입력하십시오."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If there are more than 10 records, they're deleted in the background and you get a message when it's done. The addresses of deleted families stay in the Address list, where a System Manager can delete them."
 msgstr "10건이 넘는 기록은 백그라운드에서 삭제되며, 끝나면 메시지가 표시됩니다. 삭제된 가족의 주소는 주소 목록에 남으며, 시스템 관리자가 그곳에서 삭제할 수 있습니다."
@@ -17414,6 +17637,10 @@ msgstr ""
 "설정 마법사에서 \"샘플 데이터 생성\"을 선택했다면 사이트에 샘플 교회, 교인, 가족, 헌금 기록, 기도 요청 등이 채워져 있습니다.\n"
 "\n"
 "시간을 내어 앱을 둘러보고 모든 것이 어떻게 작동하는지 살펴보십시오. 직접 데이터를 입력할 준비가 되면 시스템 관리자가 샘플 데이터 관리를 클릭하여 샘플 기록을 추가하거나 삭제할 수 있습니다. 실제 사용을 시작하기 전에 샘플 데이터를 삭제하십시오. 이때 직접 추가한 기록도 모두 삭제됩니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If you start in the middle of a year, record the earlier pay first (see Start in the middle of a year). Churchit needs it for the $100 and for the yearly limit."
+msgstr "연도 중간에 시작한다면 먼저 그전에 지급한 급여를 기록하십시오(\"연도 중간에 시작하기\" 참조). Churchit은 $100 기준과 연간 상한을 따지기 위해 이 기록이 필요합니다."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "If you start with Churchit in the middle of a tax year, the year totals on the pay slips and in the Payroll Register should still count the whole year. An <b>Opening</b> run records a month that you paid before you started. It takes no money out of the funds and leaves nothing to pay."
@@ -17519,6 +17746,10 @@ msgstr "그리스도 안에서,"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "Google 캘린더에서 다른 캘린더, URL로 추가를 선택한 다음 복사한 링크를 넣으십시오. 링크가 있는 사람은 누구나 내가 섬기는 곳을 볼 수 있습니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027."
+msgstr "1월에는 목사마다 지난해의 Form W-2를 받습니다. Churchit은 확정된 급여명세서로 IRS 양식을 채워 줍니다. 첫 번째 해는 2027년입니다."
+
 #. Description of a step in the Form Tour 'Prayer Request'
 msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
 msgstr "목록 게시 및 만료에서 종료일을 설정하면, 기도 기간이 지난 뒤 요청이 기도 목록에서 내려갑니다."
@@ -17541,6 +17772,10 @@ msgstr "진행 중"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr "활성 상태인 <a href=\"/desk/manual%3A-people\">인계 제한</a>이 있는 자녀가 속한 가정에서는 체크인할 때마다 새 코드가 생성되므로, 인계표로는 그 인계표와 함께 인쇄된 사람만 찾을 수 있습니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too."
+msgstr "이월 또는 정정 회차에서는 두 세금을 직접 입력합니다. 빠뜨리면 다음 급여일에 그 급여에 대한 세금까지 함께 걷습니다."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -17581,6 +17816,9 @@ msgstr "행사의 출석 탭에 있는 <b>체크인 가능 대상</b> 섹션에�
 #. Paragraph text in the Manual: People Workspace
 msgid "In the Family list, <b>Actions</b>, then <b>Email</b>, writes to each household at its own email address."
 msgstr "가족 목록에서 <b>작업</b>을 클릭한 다음 <b>이메일</b>을 클릭하면 각 가정의 이메일 주소로 이메일을 씁니다."
+
+msgid "In the PDF, type it on Copy 1, if your state or city wants a paper form."
+msgstr "주나 시에서 종이 양식을 원하면 PDF의 Copy 1에 번호를 입력하십시오."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In the UK, the EU and other places, the law says that people must agree before a church contacts them. If that applies to you, tick <b>Contact People Only With Their Consent</b> on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a>, and the church will contact only people who said yes. When the box isn't ticked, the church contacts people until they say no. The church never contacts a person who has died."
@@ -17709,6 +17947,11 @@ msgstr "이 컴퓨터에 {0} 설치"
 
 msgid "Installed"
 msgstr "설치됨"
+
+#. Description of the 'Hourly Rate' (Currency) field in DocType 'Cit Regular
+#. Pay'
+msgid "Instead of an amount, for pay by the hour. The pay run asks for the hours."
+msgstr "시급제일 때 금액 대신 입력합니다. 급여 회차에서 근무 시간을 묻습니다."
 
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -18385,6 +18628,11 @@ msgstr "이전 시스템 ID"
 #. Label of the legal_name (Data) field in DocType 'Cit Church'
 msgid "Legal Name"
 msgstr "법적 명칭"
+
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Less Than Half of the Time"
+msgstr "근무 시간의 절반 미만"
 
 #. Description of the 'Enabled' (Check) field in DocType 'Cit Push Settings'
 msgid "Let members allow notifications on the Preferences page, and send them."
@@ -19068,6 +19316,13 @@ msgstr "건강 메모"
 
 msgid "Medical notes and emergency contact"
 msgstr "건강 메모와 비상 연락처"
+
+msgid "Medicare Wages"
+msgstr "메디케어세 과세 급여"
+
+#, python-brace-format, python-format
+msgid "Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
+msgstr "메디케어세는 {0}의 1.45%입니다. 사회보장세는 {1}의 6.2%입니다. 한 해 급여가 {2}에 이르면 사회보장세는 멈추기 때문입니다. 교회도 같은 금액을 따로 냅니다."
 
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
@@ -20118,6 +20373,13 @@ msgstr "사진 없음"
 msgid "No Regular Pay This Time"
 msgstr "이번에는 고정 급여 없음"
 
+msgid "No Social Security or Medicare, because the church opted out with Form 8274."
+msgstr "교회가 Form 8274로 빠지기로 선택했으므로 사회보장세와 메디케어세가 없습니다."
+
+#, python-brace-format
+msgid "No Social Security or Medicare, because the worker got less than {0} this year."
+msgstr "직원이 올해 받은 급여가 {0} 미만이므로 사회보장세와 메디케어세가 없습니다."
+
 #. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
 msgid "No State Tax Withheld"
 msgstr "주 세금 원천징수 안 함"
@@ -20226,6 +20488,10 @@ msgstr "등록된 가족 없음"
 
 msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr "직원이 요청하지 않아 연방세를 원천징수하지 않습니다."
+
+#, python-brace-format
+msgid "No federal tax is withheld, because the worker is exempt until {0}."
+msgstr "직원이 {0}까지 면제이므로 연방세를 원천징수하지 않습니다."
 
 msgid "No files yet"
 msgstr "아직 파일이 없습니다"
@@ -20436,11 +20702,18 @@ msgstr "없음"
 msgid "None enabled"
 msgstr "사용 설정된 항목 없음"
 
+#, python-brace-format
+msgid "None for a worker paid under {0} in the year."
+msgstr "한 해 급여가 {0} 미만인 직원에게는 없습니다."
+
 msgid "None of these songs has an arrangement with words in its ChordPro chart."
 msgstr "이 찬양 중 ChordPro 악보에 가사가 있는 편곡을 가진 찬양이 없습니다."
 
 msgid "None yet"
 msgstr "아직 없습니다"
+
+msgid "None. This church opted out with Form 8274."
+msgstr "없음. 이 교회는 Form 8274로 빠지기로 선택했습니다."
 
 msgid "Not Canceled"
 msgstr "취소되지 않음"
@@ -20774,11 +21047,6 @@ msgstr "집례자"
 msgid "Officiant: {0}"
 msgstr "집례자: {0}"
 
-#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
-#. Tax Answers'
-msgid "Often none. Some states want it once you withhold federal tax."
-msgstr "대개는 없습니다. 연방세를 원천징수하면 주 세금도 요구하는 주가 있습니다."
-
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
 #. Label of the old_parent (Link) field in DocType 'Cit Location'
@@ -20828,6 +21096,10 @@ msgstr "제출된 회차에서 <b>급여명세서 모두 인쇄</b>를 클릭하
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On an Event, use <b>Team Needs</b> on the Service Plan tab to list the positions it needs and how many people each one takes. Recurring events and Fill From Template copy these needs. <b>Notes</b> on a need is a note to the people in that position, and each person sees only the note for their own position."
 msgstr "행사의 예배 계획 탭에 있는 <b>필요 봉사 인원</b>에 그 행사에 필요한 직책과 직책마다 필요한 인원을 나열하십시오. 반복 행사와 템플릿에서 채우기는 이 필요 인원을 복사합니다. 필요 인원 행의 <b>메모</b>는 그 직책을 맡은 사람들에게 남기는 메모입니다: 각 사람은 자기 직책의 메모만 봅니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "On each payday, click the worker's name in the pay run and type the hours of the pay period. The box starts blank, so nobody is paid for the hours of the last time. If the worker had no hours, tick <b>No Regular Pay This Time</b>. The pay slip shows the hours and the rate."
+msgstr "급여일마다 급여 회차에서 직원 이름을 클릭하고 급여 기간의 근무 시간을 입력하십시오. 입력란은 비어 있는 상태로 시작하므로, 지난번 근무 시간으로 급여가 지급되는 일은 없습니다. 근무 시간이 없으면 <b>이번에는 고정 급여 없음</b>을 체크하십시오. 급여명세서에는 근무 시간과 시급이 표시됩니다."
 
 #, python-brace-format
 msgid "On file now: {0}"
@@ -21288,10 +21560,25 @@ msgstr "로컬 또는 보관 안 함 모델 전용"
 msgid "Only if it is not the employer's usual one."
 msgstr "고용주의 평소 지출 항목이 아닐 때만 입력합니다."
 
+#. Description of the 'Form 8274 Filed On' (Date) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
+msgstr "교회가 이 양식으로 직원의 사회보장세와 메디케어세에서 빠지기로 선택한 경우에만 입력합니다. 대부분의 교회는 비워 둡니다."
+
 #. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
 #. 'Cit US Tax Answers'
 msgid "Only if the pastor asks for it on a signed Form W-4."
 msgstr "목사가 서명한 Form W-4로 요청한 경우에만 해당합니다."
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Only if the state takes none from this worker."
+msgstr "주에서 이 직원에게 주 세금을 걷지 않는 경우에만 체크합니다."
+
+#. Description of the 'Exempt From Withholding' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+msgstr "직원이 양식에서 면제를 신청한 경우에만 체크합니다. 다음 해 2월 중순까지 유효합니다."
 
 msgid "Only if there is none for this worker."
 msgstr "이 직원에게 해당 금액이 없는 경우에만 선택하십시오."
@@ -21563,6 +21850,9 @@ msgstr "환영 카드 웹 양식을 열고 <b>QR 코드</b>를 클릭하십시�
 msgid "Open the Draft"
 msgstr "초안 열기"
 
+msgid "Open the Tax Answers"
+msgstr "세금 정보 열기"
+
 msgid "Open the browser menu, then tap Install."
 msgstr "브라우저 메뉴를 연 다음 설치를 탭하십시오."
 
@@ -21660,6 +21950,9 @@ msgstr "필요하면 이 사역을 교인 그룹과 연결하십시오."
 msgid "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list."
 msgstr "이 행사를 사역에 연결할 수 있습니다(선택 사항). 이 행사를 사역의 반복 행사 목록에 표시하려면 필수입니다."
 
+msgid "Or Hourly Rate"
+msgstr "또는 시급"
+
 msgid "Or update online:"
 msgstr "또는 온라인으로 업데이트:"
 
@@ -21673,6 +21966,10 @@ msgstr "안수를 받았거나 인가 또는 임명을 받아 교역자의 일�
 #. Settings'
 msgid "Order of Worship"
 msgstr "예배 순서"
+
+#. Label of the other_work (Select) field in DocType 'Cit US Tax Answers'
+msgid "Ordinary Work for the Church"
+msgstr "교회의 일반 업무"
 
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Other"
@@ -25826,6 +26123,10 @@ msgstr "신청 마감: {0}"
 msgid "Signature"
 msgstr "서명"
 
+#. Label of the has_w4 (Check) field in DocType 'Cit US Tax Answers'
+msgid "Signed Form W-4 on File"
+msgstr "서명된 Form W-4 보관"
+
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Signed Up"
 msgstr "신청 완료"
@@ -25944,8 +26245,18 @@ msgstr "따라서:"
 msgid "Social Post"
 msgstr "SNS 게시물"
 
+msgid "Social Security Wages"
+msgstr "사회보장세 과세 급여"
+
 msgid "Social Security and Medicare"
 msgstr "사회보장세와 메디케어세"
+
+#, python-brace-format, python-format
+msgid "Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top."
+msgstr "{0}에 대해 사회보장세는 6.2%, 메디케어세는 1.45%입니다. 교회도 같은 금액을 따로 냅니다."
+
+msgid "Social Security wage base, from IRS Publication 15"
+msgstr "사회보장세 부과 상한(IRS Publication 15 참조)"
 
 msgid "Some answers are for someone who is not on this registration."
 msgstr "일부 답변이 이 신청에 포함되지 않은 사람에 대한 것입니다."
@@ -27190,6 +27501,9 @@ msgstr "상담자"
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "이메일 템플릿 Group Attendance Reminder, Group Message, Group Join Request, Group Join Decision에 이 이메일들의 내용이 들어 있습니다."
 
+msgid "The Employer Identification Number (EIN) must have nine digits."
+msgstr "고용주 식별 번호(EIN)는 아홉 자리여야 합니다."
+
 msgid "The End Date cannot be before the Start Date."
 msgstr "종료일은 시작일보다 앞설 수 없습니다."
 
@@ -27673,6 +27987,10 @@ msgstr "그룹 모임 일정은 교회 사무실에서 정합니다."
 msgid "The church pays this on top of your pay."
 msgstr "이 금액은 교회가 급여 외에 따로 냅니다."
 
+#, python-brace-format
+msgid "The church pays {0} of its own on top."
+msgstr "교회는 {0}을(를) 따로 부담합니다."
+
 #. Description of the 'Foundations' (Check) field in DocType 'Cit Features'
 msgid "The church record, statement of beliefs and their scripture references."
 msgstr "교회 기록, 신앙 고백과 그 성경 구절."
@@ -27896,6 +28214,10 @@ msgid "The family's name, usually the last name and the first name of the Primar
 msgstr "가족의 이름으로, 보통 '김 - 민수'처럼 성과 대표 연락인의 이름입니다. 대표 연락인이 바뀌면 하이픈 뒤의 이름도 바뀝니다."
 
 #, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for a single worker, because there is no valid Form W-4."
+msgstr "유효한 Form W-4가 없으므로 연방세는 {0}년 IRS 세율표의 미혼 직원 기준을 따릅니다."
+
+#, python-brace-format
 msgid "The federal tax comes from the IRS tables of {0} for: {1}."
 msgstr "연방세는 {0}년 IRS 세율표의 다음 구분에 따릅니다: {1}."
 
@@ -27954,6 +28276,9 @@ msgstr "결제 한 건당 고정 수수료입니다. 예: 0.30"
 #. Paragraph text in the Manual: Website Workspace
 msgid "The footer links are <b>I'm New</b> (the Connection Card), <b>Prayer Request</b> (the prayer request form for visitors) and <b>Member Portal</b>. You can change them in the <b>Footer Items</b> table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back."
 msgstr "바닥글 링크는 <b>처음 왔습니다</b>(환영 카드), <b>기도 요청</b>(방문자용 기도 요청 양식), <b>교인 포털</b>입니다. 웹사이트 설정의 바닥글 탭에 있는 <b>바닥글 항목</b> 표에서 바꾸십시오. 교회 기능에서 페이지가 꺼져 있으면 그 링크도 사라집니다. 바닥글 링크를 일부러 모두 삭제했다면, Churchit을 업데이트해도 다시 추가되지 않습니다."
+
+msgid "The form could not be downloaded. Try again."
+msgstr "양식을 다운로드하지 못했습니다. 다시 시도하십시오."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The form has a box that people never see but robots fill in. If that box is filled in, the card gets the status Spam and nobody is added. If a real guest's card was marked Spam, add the person yourself."
@@ -28050,6 +28375,9 @@ msgstr "교회 소개 페이지 맨 위의 제목입니다. 처음에는 'About 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "홈 페이지는 방문자를 환영하고 지금 교회에서 일어나는 일을 보여 줍니다. 홈 페이지는 차례로 이어지는 블록으로 이루어져 있습니다:"
+
+msgid "The hours can't be less than 0."
+msgstr "근무 시간은 0보다 작을 수 없습니다."
 
 msgid "The household photo was changed."
 msgstr "가정 사진이 변경되었습니다."
@@ -28352,6 +28680,11 @@ msgstr "다음 모임은 {0}입니다. 모임이 끝나면 여기에 표시됩�
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "오늘을 포함한 다음 결혼기념일입니다. 결혼기념일 축하 인사는 이 날에 발송됩니다."
 
+#. Description of the 'Employer Identification Number (EIN)' (Data) field in
+#. DocType 'Cit Payroll Employer'
+msgid "The nine digits from the IRS, for Form W-2."
+msgstr "IRS에서 받은 아홉 자리 번호로, Form W-2에 씁니다."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The note arrives from 06:00 on Monday in your notifications (the bell), and by email if the site sends email. It has five sentences, such as \"Attendance rose to 142 last week\", with links to the lists behind the numbers."
 msgstr "메모는 월요일 06:00부터 알림(종 모양)에 표시되며, 사이트가 이메일을 보내는 경우 이메일로도 옵니다. \"지난주 출석이 142명으로 늘었습니다\" 같은 다섯 문장으로 되어 있고, 숫자의 근거가 되는 목록으로 가는 링크가 있습니다."
@@ -28408,6 +28741,9 @@ msgstr "교회 행사의 진행 순서입니다."
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
 msgstr "예배 순서입니다. 행에서 <i>머리글</i>을 체크하면 찬양처럼 예배의 한 부분이 시작됩니다. 찬양은 <i>편곡</i>을 고르고, 그 키를 사용하려면 <i>키</i>를 비워 두십시오. <i>화면 표시</i>와 <i>인쇄</i>는 CCLI를 위해 가사를 어떻게 복사했는지 나타냅니다. <i>팀 메모</i>는 섬기는 사람만을 위한 것이며 주보에는 인쇄되지 않습니다."
+
+msgid "The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+msgstr "다른 사본에는 마지막 네 자리만 표시됩니다. 비어 있으면 직원 기록에 납세자 번호 끝자리를 입력하고 양식을 다시 다운로드하십시오."
 
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "다른 교인이 이 교인으로 병합됩니다. 그 교인을 가리키는 모든 기록은 남기는 교인으로 옮겨지고, 그 교인의 기록은 삭제됩니다. 이 작업은 되돌릴 수 없습니다."
@@ -28782,6 +29118,9 @@ msgstr "교인 정보를 가져온 시스템입니다. 비워 두면 스프레�
 msgid "The system this record was imported from."
 msgstr "이 기록을 가져온 원래 시스템입니다."
 
+msgid "The take-home pay is before the state tax."
+msgstr "실수령액은 주 세금을 빼기 전 금액입니다."
+
 #. Description of a step in the Form Tour 'Church Task'
 msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
 msgstr "업무 목록은 마감이 가장 가까운 것을 먼저 보여 주며, 배정된 사람은 마감 전에 알림을 받습니다."
@@ -28911,6 +29250,11 @@ msgstr "가사를 주보 등에 인쇄했습니다. 찬양 사용 현황에서 C
 #. Description of the 'Displayed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were shown on a screen. Song Usage counts it for CCLI."
 msgstr "가사를 화면에 표시했습니다. 찬양 사용 현황에서 CCLI용으로 집계합니다."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church pays the same amount on top."
+msgstr "직원은 사회보장세 6.2%와 메디케어세 1.45%를 내고, 교회도 같은 금액을 따로 냅니다."
 
 #. Description of a step in the Form Tour 'Payroll Worker'
 msgid "The worker's name as on their tax papers.<br><br><b>Type the Full Legal Name to continue.</b>"
@@ -30471,11 +30815,21 @@ msgstr "이름 입력"
 msgid "Type a reference such as John 3:16-18."
 msgstr "John 3:16-18(요한복음 3:16-18)처럼 성경 구절을 입력하십시오."
 
+#, python-brace-format
+msgid "Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+msgstr "{0}에는 금액이나 시급 중 하나만 입력하고 둘 다 입력하지 마십시오. 시급은 지급 항목에만 있습니다."
+
+msgid "Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave."
+msgstr "금액이나 시급을 입력하십시오. 퇴직 저축, 건강 보험, 지방세, 유급 휴가는 행을 추가하십시오."
+
 msgid "Type at least one line, or tick No Regular Pay This Time."
 msgstr "항목을 하나 이상 입력하거나, '이번에는 고정 급여 없음'을 체크하십시오."
 
 msgid "Type each line of pay, tax and deduction on your report, but not its totals."
 msgstr "보고서의 급여, 세금, 공제 항목을 하나씩 입력하되 합계는 입력하지 마십시오."
+
+msgid "Type it at www.ssa.gov/bso too, where you file the form for free."
+msgstr "양식을 무료로 신고하는 www.ssa.gov/bso에도 입력하십시오."
 
 #. Label of the type (Data) field in DocType 'Cit Event Attendance Type'
 msgid "Type of Attendance"
@@ -30518,8 +30872,16 @@ msgstr "각 단어의 첫 글자 입력"
 msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr "이 신앙 고백의 근거가 되는 구절을 Romans 3:23; Ephesians 2:8-9처럼 입력하십시오. 웹사이트에서 고백문 아래에 표시됩니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the rate in <b>Or Hourly Rate</b>, and leave the amount blank. For overtime, add a row <b>Overtime</b> with its own rate."
+msgstr "<b>또는 시급</b>에 시급을 입력하고 금액은 비워 두십시오. 초과 근무는 별도의 시급을 가진 <b>Overtime</b> 행을 추가하십시오."
+
 msgid "Type the reference of the passage."
 msgstr "성경 구절을 입력하십시오."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the state tax there too, because it changes with the hours."
+msgstr "주 세금도 근무 시간에 따라 달라지므로 거기에 입력하십시오."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Type the year that a child finishes high school in <b>Graduation Year</b>. Churchit shows the school grade in <b>Grade</b> and updates it each day: Kindergarten in the school year that starts 13 years before graduation, then Grade 1 to Grade 12, then Graduated. The grade goes up on the first day of the month in <b>School Year Starts In</b> in <b>People Settings</b> (August at first). The Graduation Year field shows for children, and for adults who have one."
@@ -30530,6 +30892,9 @@ msgstr "전화번호를 입력하거나 체크인 코드를 스캔하십시오"
 
 msgid "Type:"
 msgstr "유형:"
+
+msgid "Typed each payday"
+msgstr "급여일마다 입력"
 
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
@@ -31743,6 +32108,10 @@ msgstr "목사가 새 Form W-4를 주면 직원 기록을 연 다음 <b>미국 �
 msgid "When the person said so."
 msgstr "본인이 의사를 밝힌 때입니다."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the rate changes, add a row to Regular Pay with the new rate and the day from which it counts."
+msgstr "시급이 바뀌면 고정 급여에 새 시급과 적용 시작일을 담은 행을 추가하십시오."
+
 #. Description of the 'Requested On' (Datetime) field in DocType 'Cit Ministry
 #. Team Assignment'
 msgid "When the request was sent. Requests go daily, or at once with Send Requests Now."
@@ -32185,6 +32554,9 @@ msgstr "철회됨"
 msgid "Withheld"
 msgstr "공제"
 
+msgid "Withheld, and the church pays the same amount"
+msgstr "공제되며, 교회도 같은 금액을 냅니다"
+
 #. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
 #. Answers'
 msgid "Withhold Federal Income Tax"
@@ -32193,6 +32565,11 @@ msgstr "연방 소득세 원천징수"
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr "가정 내 역할이 없는 교인은 이 나이부터 성인이고, 그 전에는 자녀입니다. 이보다 어린 사람의 환영 카드에는 알림이 표시됩니다."
+
+#. Description of the 'Signed Form W-4 on File' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Without one, Churchit uses the IRS rule for the Start Date."
+msgstr "양식이 없으면 Churchit은 시작일에 해당하는 IRS 규정을 적용합니다."
 
 msgid "Witness"
 msgstr "증인"
@@ -32249,6 +32626,11 @@ msgstr "직장 전화"
 #. Label of the work_phone (Data) field in DocType 'Cit Planning Center Import'
 msgid "Work Phone Number"
 msgstr "직장 전화번호"
+
+#. Description of the 'Ordinary Work for the Church' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Work that is not a minister's, such as in the office. Blank if there is none."
+msgstr "사무실 일처럼 교역자의 일이 아닌 업무입니다. 없으면 비워 두십시오."
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
@@ -32550,6 +32932,9 @@ msgstr "교인은 같은 번역본의 같은 본문을 두 번 추가할 수 없
 
 msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
 msgstr "활성 상태인 인계 제한이 있는 자녀는 포털에 초대할 수 없습니다. 제한 대상자가 초대장을 읽을 수 있기 때문입니다."
+
+msgid "You can't open pay records yet. A System Manager chooses who can, under Payroll in Churchit Features."
+msgstr "아직 급여 기록을 열 수 없습니다. 시스템 관리자가 교회 기능의 급여에서 열 수 있는 사람을 정합니다."
 
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "활성 상태인 인계 제한이 있는 자녀의 정보 확인 링크는 보낼 수 없습니다. 제한 대상자가 링크를 열 수 있기 때문입니다. 대신 이 양식에서 정보를 변경하십시오."
@@ -33035,6 +33420,9 @@ msgstr "다른 신청"
 msgid "another {0} record"
 msgstr "다른 {0} 기록"
 
+msgid "answer how much ordinary work this minister does, in the tax answers."
+msgstr "세금 정보에서 이 교역자가 일반 업무를 얼마나 하는지 답하십시오."
+
 msgid "answer the tax questions first."
 msgstr "먼저 세금 질문에 답하십시오."
 
@@ -33083,8 +33471,8 @@ msgid "email address"
 msgstr "이메일 주소"
 
 #, python-brace-format
-msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-msgstr "이 직원의 고정 급여에서 {0} 행을 종료하십시오. 교역자의 세금은 Churchit이 계산합니다."
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out this tax."
+msgstr "이 직원의 고정 급여에서 {0} 행을 종료하십시오. 이 세금은 Churchit이 계산합니다."
 
 #, python-brace-format
 msgid "for {0}"
@@ -33142,6 +33530,10 @@ msgstr "지급액보다 공제액이 큽니다. 금액을 확인하십시오."
 
 msgid "nickname of first name"
 msgstr "이름의 별명"
+
+#, python-brace-format
+msgid "no hours are typed for {0}."
+msgstr "{0}의 근무 시간이 입력되지 않았습니다."
 
 msgid "no model"
 msgstr "모델 없음"
@@ -33212,11 +33604,26 @@ msgid "status"
 msgstr "상태"
 
 #, python-brace-format
-msgid "take off the line {0}. Churchit works out the tax of a minister."
-msgstr "{0} 행을 빼십시오. 교역자의 세금은 Churchit이 계산합니다."
+msgid "take off the line {0}. Churchit works out this tax."
+msgstr "{0} 행을 빼십시오. 이 세금은 Churchit이 계산합니다."
+
+#, python-brace-format
+msgid "take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+msgstr "{0} 행을 빼십시오. 교회는 Form 8274로 빠지기로 선택했으며, 이 세금을 내면 그 선택이 끝날 수 있습니다."
 
 msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
 msgstr "Local Tax는 평소 금액이지만 급여가 평소와 다릅니다. 확인하십시오."
+
+msgid "the day or the filing status of the Form W-4 is missing."
+msgstr "Form W-4의 날짜 또는 신고 자격이 빠져 있습니다."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+msgstr "Form W-4의 면제가 {0}에 끝났으므로 연방세를 미혼 직원 기준으로 원천징수합니다. 새 양식을 받고 새 세금 정보를 추가하십시오."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+msgstr "Form W-4의 면제는 {0}까지입니다. 직원이 계속 면제 대상이면 새 양식을 받고 새 세금 정보를 추가하십시오."
 
 msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
 msgstr "이 급여명세서에 고정 급여가 없어 연방세가 너무 적게 나올 수 있습니다. 격려금은 정기 급여일에 추가하십시오."
@@ -33234,12 +33641,19 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "급여 기간이 평소보다 짧습니다. 금액을 확인하십시오."
 
 #, python-brace-format
+msgid "the pay slip of {0} shows no Social Security or Medicare. Churchit takes it that both were paid. Check that."
+msgstr "{0}자 급여명세서에 사회보장세와 메디케어세가 없습니다. Churchit은 두 세금이 모두 납부된 것으로 봅니다. 확인하십시오."
+
+#, python-brace-format
 msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
 msgstr "주 세금은 {0}에 마지막으로 조회했습니다. 그 뒤로 연도, 급여 또는 세금 정보가 바뀌었습니다."
 
 #, python-brace-format
 msgid "the {0} {1}"
 msgstr "{0} {1}"
+
+msgid "there is no Social Security or Medicare. Type both, or the next payday takes them from this pay too."
+msgstr "사회보장세와 메디케어세가 없습니다. 둘 다 입력하십시오. 그렇지 않으면 다음 급여일에 이 급여에 대한 세금까지 함께 걷습니다."
 
 msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr "아직 급여가 없습니다. 직원 기록을 열고 고정 급여를 추가하십시오."
@@ -33251,8 +33665,15 @@ msgstr "이 항목은 {0}년에 마지막으로 확인했습니다. 세율표는
 msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
 msgstr "교회가 처음으로 걷는 연방세입니다. 이제부터 분기마다 Form 941을 신고합니다."
 
+#, python-brace-format
+msgid "this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant, tick {1} in new tax answers and type the tax yourself."
+msgstr "이 직원은 올해 {0} 넘게 받는데, Churchit은 Additional Medicare Tax를 계산하지 않습니다. 회계사에게 문의하고, 새 세금 정보에서 {1}을(를) 체크한 다음 세금을 직접 입력하십시오."
+
 msgid "type the amounts."
 msgstr "금액을 입력하십시오."
+
+msgid "type the hours, or tick No Regular Pay This Time."
+msgstr "근무 시간을 입력하거나 '이번에는 고정 급여 없음'을 체크하십시오."
 
 msgid "type the state tax, or tick No State Tax."
 msgstr "주 세금을 입력하거나 \"주 세금 원천징수 안 함\"을 체크하십시오."
@@ -33271,6 +33692,10 @@ msgstr "{2}년 {1} {0}에 {3}에서 세례를 받았음을 증명합니다."
 #, python-brace-format
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "{3}년 {2} {1}에 {0}의 등록 교인으로 받아들여졌음을 증명합니다."
+
+#, python-brace-format
+msgid "with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+msgstr "일반 업무가 이만큼이면 급여 전체에 다른 세금 규칙이 적용됩니다. 회계사에게 문의하고, 세금 정보에서 {0}을(를) 체크한 다음 세금을 직접 입력하십시오."
 
 msgid "your church"
 msgstr "우리 교회"
@@ -33350,6 +33775,10 @@ msgstr "{0}에 이미 {1}의 지출이 포함되어 있으므로 총 지출이 �
 #, python-brace-format
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0}은(는) 같은 시간에 이미 {1}에서 섬기고 있습니다."
+
+#, python-brace-format
+msgid "{0} an hour. Type the hours of this pay period."
+msgstr "시간당 {0}. 이번 급여 기간의 근무 시간을 입력하십시오."
 
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
@@ -33715,6 +34144,10 @@ msgid "{0} has no field {1} to filter or show."
 msgstr "{0}에는 필터하거나 표시할 필드 {1}이(가) 없습니다."
 
 #, python-brace-format
+msgid "{0} has no final pay slip in {1}."
+msgstr "{0}은(는) {1}년에 확정된 급여명세서가 없습니다."
+
+#, python-brace-format
 msgid "{0} has no login, so no access"
 msgstr "{0}은(는) 로그인이 없어 접근 권한이 없습니다"
 
@@ -33749,6 +34182,10 @@ msgstr "{0}은(는) {1}장까지 있습니다."
 #, python-brace-format
 msgid "{0} holds no verses."
 msgstr "{0}에 절이 하나도 없습니다."
+
+#, python-brace-format
+msgid "{0} hours at {1}"
+msgstr "{0}시간 × {1}"
 
 #, python-brace-format
 msgid "{0} household"
@@ -33994,6 +34431,10 @@ msgid "{0} is on {1}, not today. Check in anyway?"
 msgstr "{0}은(는) 오늘이 아니라 {1}에 열립니다. 그래도 체크인하시겠습니까?"
 
 #, python-brace-format
+msgid "{0} is only for a pastor or other minister. Choose another item."
+msgstr "{0}은(는) 목사나 기타 교역자만 사용할 수 있습니다. 다른 항목을 선택하십시오."
+
+#, python-brace-format
 msgid "{0} is outside the 66 books of the Bible, which is not supported yet."
 msgstr "{0}은(는) 성경 66권에 속하지 않으며, 아직 지원되지 않습니다."
 
@@ -34080,6 +34521,10 @@ msgstr "{0}분 {1}초"
 #, python-brace-format
 msgid "{0} missionaries not shown for their safety"
 msgstr "안전을 위해 선교사 {0}명을 표시하지 않음"
+
+#, python-brace-format
+msgid "{0} more"
+msgstr "{0} 추가"
 
 #, python-brace-format
 msgid "{0} name tag(s) sent to the printer."
@@ -34413,6 +34858,10 @@ msgstr "{0}: 표준 원천징수"
 #, python-brace-format
 msgid "{0}: Step 2 Box Checked"
 msgstr "{0}: Step 2 상자 선택"
+
+#, python-brace-format
+msgid "{0}: What You Still Type"
+msgstr "{0}: 직접 입력해야 할 항목"
 
 #, python-brace-format
 msgid "{0}: card {1}"

@@ -182,8 +182,8 @@ msgid "- <b>Approvers</b>: the users who approve this room's bookings. Each appr
 msgstr "- <b>Goedkeurders</b>: de gebruikers die de reserveringen van deze ruimte goedkeuren. Elke goedkeurder heeft de rol Kerkmedewerker of Kerkbeheerder nodig en toegang tot de kerk van de ruimte. Als de tabel leeg is, keuren de kerkbeheerders van de kerk goed."
 
 #. Paragraph text in the Help Workspace
-msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it."
-msgstr "- <b>Scherm Apps</b>: een pagina met een tegel voor elke app die u kunt gebruiken. Klik op het logo bovenaan de dock om het te openen."
+msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead."
+msgstr "- <b>Scherm Apps</b>: een pagina met een tegel voor elke app die u kunt gebruiken. Klik op het logo bovenaan de dock om het te openen. Is Churchit uw enige app, dan valt er niets te kiezen, dus opent Churchit meteen."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Ask before every change.</b> Each chat has an <b>Approval Mode</b>. In <b>Ask</b>, the agent asks before every change. In <b>Auto</b>, a second AI approves the changes the person asked for. In <b>Auto-approve</b>, nobody approves them. Churchit starts each new chat that a person opens in Ask, even if the picker shows Auto before the first message. Ask your staff to keep Ask and to read each change."
@@ -559,6 +559,10 @@ msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and 
 msgstr "- <b>Einddatum</b> (in de sectie Vermelding en vervaldatum): de laatste datum en tijd waarop het verzoek op de gebedslijsten blijft staan. Laat leeg om het verzoek te bewaren totdat de status verandert."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Exempt workers.</b> Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick <b>Exempt From Withholding</b>. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count."
+msgstr "- <b>Vrijgestelde medewerkers.</b> Van iemand die op Form W-4 aangeeft vrijgesteld te zijn, wordt geen federale inkomstenbelasting ingehouden. Vink <b>Vrijgesteld van inhouding</b> aan. Het geldt tot half februari van het volgende jaar. Vanaf januari herinnert de salarisrun u eraan om een nieuw formulier te vragen, dat in het nieuwe jaar ondertekend moet worden. Social Security en Medicare tellen gewoon mee."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Federal Income Tax</b> goes on line 3."
 msgstr "- <b>Federale inkomstenbelasting</b> komt op regel 3."
 
@@ -589,6 +593,10 @@ msgstr "- <b>Flow</b>, de AI-agents van Frappe, waarmee een medewerker op het bu
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Form Submitted</b>: a person sends a form. Which is the Question Set."
 msgstr "- <b>Formulier ingediend</b>: een persoon verstuurt een formulier. Welke is de Vragenlijst."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Form W-2.</b> Churchit doesn't fill in this form for staff yet. Set the Payroll Register to <b>Year</b>, and type its numbers at <code>www.ssa.gov/bso</code>, which is free."
+msgstr "- <b>Form W-2.</b> Churchit vult dit formulier nog niet in voor medewerkers. Zet het Salarisregister op <b>Jaar</b> en typ de getallen in op <code>www.ssa.gov/bso</code>, dat is gratis."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Form</b>: the page where you fill in and change a record. You must fill in any field with a red *."
@@ -967,6 +975,10 @@ msgstr "- <b>Handleiding Organisatie</b>: Actiepunten zoeken."
 msgid "- <b>Order of Worship</b>: the event's schedule, with times and the titles of linked songs, sermons and other items. If no item has a time, the time column is left out. A Collection item prints as Offering."
 msgstr "- <b>Liturgie</b>: het programma van de bijeenkomst, met tijden en de titels van gekoppelde liederen, preken en andere items. Als geen enkel item een tijd heeft, blijft de tijdkolom weg. Een Collecte-item wordt afgedrukt als Collecte."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Ordinary work.</b> If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in <b>Ordinary Work for the Church</b>. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant."
+msgstr "- <b>Gewoon werk.</b> Doet de voorganger ook werk dat niet dat van een geestelijke is, bijvoorbeeld op kantoor, kies dan bij <b>Gewoon werk voor de kerk</b> hoeveel daarvan. Is het minder dan de helft van de tijd, dan verandert er niets. Vanaf de helft gelden andere regels voor al het loon, dus stopt de salarisrun. Vraag het een accountant."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Andere volwassene</b>: een volwassene die er woont maar geen gezag heeft over de kinderen, zoals een grootouder, een volwassen zoon of een kamerhuurder."
@@ -1144,6 +1156,10 @@ msgid "- <b>Requires Approval</b>: tick this when someone must approve each book
 msgstr "- <b>Goedkeuring vereist</b>: vink dit aan als iemand elke reservering moet goedkeuren. Zonder dit is elke reservering meteen goedgekeurd."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> Box 12 with its code, such as E for a 403(b), and the <b>Retirement plan</b> box in box 13."
+msgstr "- <b>Pensioen.</b> Vak 12 met de bijbehorende code, zoals E voor een 403(b), en het vakje <b>Retirement plan</b> in vak 13."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr "- <b>Pensioen.</b> Wat de voorganger spaart in een 403(b)-plan is een regel in Vast loon, met het plan bij <b>Te betalen aan</b>."
 
@@ -1244,8 +1260,16 @@ msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back
 msgstr "- <b>Uitstellen</b>: verbergt een kaart tot een datum, eerst 7 dagen. Hij komt vanzelf terug."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security Wages</b> and <b>Medicare Wages</b> go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it."
+msgstr "- <b>Social Security-loon</b> en <b>Medicare-loon</b> komen op regel 5a en 5c. Het formulier berekent daaruit beide helften van de belasting. Wijkt het totaal een paar cent af van wat u hebt betaald, dan is dat afronding, en daarvoor is regel 7."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
 msgstr "- <b>Social Security.</b> Een kerk houdt bij een geestelijke geen Social Security of Medicare in. Voorgangers betalen die met hun eigen belastingaangifte, tenzij ze een goedgekeurd Form 4361 hebben. Velen vragen daarvoor om extra inhouding."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>State and local tax.</b> Boxes 15 to 20."
+msgstr "- <b>Staats- en lokale belasting.</b> Vakken 15 tot en met 20."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1351,6 +1375,10 @@ msgstr "- <b>Het ledenportaal</b>: een lid opent <b>Mijn gebedsverzoeken</b> en 
 msgid "- <b>The member portal</b>: on the <b>Sign-Ups</b> page, a signed-in member sees every event of their church that takes sign-ups now, even if it isn't published or doesn't take guests. If an event has selections or questions, the member is sent to the Register page to choose the options and answer the questions. Members sign up as their own person."
 msgstr "- <b>Het ledenportaal</b>: een ingelogd lid ziet op de pagina <b>Aanmeldingen</b> elke bijeenkomst van zijn kerk die nu aanmeldingen aanneemt, ook een die niet is gepubliceerd of geen gasten toelaat. Bij een bijeenkomst met keuzes of vragen gaat het lid naar de pagina Aanmelden, waar het de opties kiest en de vragen beantwoordt. Het lid meldt zich aan als zijn eigen persoon."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The name.</b> Churchit takes the last word of the legal name as the last name. Correct a last name that has two words."
+msgstr "- <b>De naam.</b> Churchit neemt het laatste woord van de juridische naam als achternaam. Verbeter een achternaam die uit twee woorden bestaat."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>The risk flag.</b> When the AI sees a possible risk of harm, Churchit immediately gives each Church Pastoral Care user of the church a To Do: \"Read this prayer request now.\""
 msgstr "- <b>De risicomelding.</b> Wanneer de AI een mogelijk risico op schade ziet, geeft Churchit meteen elke gebruiker Kerkpastoraat van de kerk een Actie: \"Lees dit gebedsverzoek nu.\""
@@ -1362,6 +1390,10 @@ msgstr "- <b>De zuil voor zelf inchecken</b>: gezinnen checken zichzelf in op ee
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>The website</b>: a guest who isn't signed in fills in the anonymous form at /prayer-request-anonymous/new, which the <b>Ask for prayer</b> links on the website open. After they send it, the page says that staff read each request before it goes on the prayer list. A guest's request always waits for approval (see below)."
 msgstr "- <b>De website</b>: een gast die niet is ingelogd, vult het anonieme formulier in op /prayer-request-anonymous/new. De links <b>Om gebed vragen</b> op de website openen het. Nadat een gast het heeft verzonden, staat op de pagina dat medewerkers elk verzoek lezen voordat het op de gebedslijst komt. Een verzoek van een gast wacht altijd op goedkeuring (zie hieronder)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The whole Social Security number, on Copy 1 only.</b> Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as <code>***-**-6789</code>, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4."
+msgstr "- <b>Het hele Social Security-nummer, alleen op Copy 1.</b> Copy 1 is voor een staat of stad die een papieren formulier wil. De exemplaren van de voorganger tonen alleen de laatste vier cijfers, zoals <code>***-**-6789</code>, wat de IRS toestaat. Churchit vraagt nooit om het hele nummer: bewaar het op het ondertekende Form W-4."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>This manual</b>: Explain on a report, the Weekly AI Note and the suggestions on new requests."
@@ -1576,6 +1608,10 @@ msgstr "- Een concept stelt alleen de velden in die u zelf zou kunnen instellen.
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\", and you'll need to ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
 msgstr "- Een conceptlink werkt alleen voor de persoon voor wie hij is gemaakt, en slechts één uur. Anders toont hij \"Concept niet gevonden\": vraag een nieuw concept. Een AI-app kan 30 concepten per uur voor één persoon maken. Een concept van een geannuleerd record wordt geweigerd."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A health premium that's withheld before tax lowers both taxes. What the worker saves in a 403(b) plan doesn't."
+msgstr "- Een zorgpremie die vóór belasting wordt ingehouden, verlaagt beide belastingen. Wat de medewerker in een 403(b)-plan spaart, doet dat niet."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- A large message can take a while. If it's still sending after the time allowed, it picks up again by itself about 15 minutes later."
 msgstr "- Een groot bericht kan even duren. Als het na de toegestane tijd nog wordt verzonden, gaat het ongeveer 15 minuten later vanzelf verder."
@@ -1784,6 +1820,10 @@ msgstr "- Churchit vergelijkt elke nieuwe persoon met de personen die er al zijn
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit rekent de volgende periode vanaf de nieuwste uitgave die het voor de zendeling heeft gemaakt. Als u het nieuwste concept verwijdert, maakt Churchit dat concept de volgende dag opnieuw. Laat het concept ongemoeid en niet ingediend om één betaling over te slaan."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit doesn't check the minimum wage, or who has to get overtime. Your state's website tells you the rules."
+msgstr "- Churchit controleert het minimumloon niet, en ook niet wie overuren betaald moet krijgen. De website van uw staat vertelt u de regels."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
 msgstr "- Churchit haalt de persoon niet uit de teams, groepen en bijeenkomsten waar die al in zit, dus doe dat zelf."
@@ -1924,6 +1964,14 @@ msgstr "- Alles waarin het verwijderde record wordt genoemd, gaat naar het behou
 msgid "- First-Time Visitors: people who first attended in the last 30 days and are not Members."
 msgstr "- Nieuwe bezoekers: personen die voor het eerst aanwezig waren in de laatste 30 dagen en geen Lid zijn."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, Church Payroll Editors can click <b>Form W-2</b> beside the year, when there is <b>One Row for Each</b> <b>Year</b> (see Fill in Form W-2)."
+msgstr "- Bij een kerk in de Verenigde Staten kunnen salarisbeheerders van de kerk op <b>Form W-2</b> naast het jaar klikken, als er <b>Eén regel per</b> <b>Jaar</b> is (zie Form W-2 invullen)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, the register also shows the pay that each tax was taken from: <b>Taxable Pay</b> for the income tax, <b>Social Security Wages</b> and <b>Medicare Wages</b>."
+msgstr "- Bij een kerk in de Verenigde Staten toont het register ook het loon waarover elke belasting is berekend: <b>Belastbaar loon</b> voor de inkomstenbelasting, <b>Social Security-loon</b> en <b>Medicare-loon</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a full refund in the same year as the gift, open the gift's collection and cancel it. Churchit takes the gift out of the fund and sets the Online Donation to <b>Refunded</b>. Don't amend that collection."
 msgstr "- Voor een volledige terugbetaling in hetzelfde jaar als de gift opent u de collecte van de gift en annuleert u die. Churchit haalt de gift uit het fonds en zet de Online donatie op <b>Terugbetaald</b>. Wijzig die collecte niet."
@@ -2008,6 +2056,10 @@ msgstr "- Met slechts één gepubliceerde kerk, of met meerdere kerken uit, is e
 msgid "- If sending stops, the Church Email goes back to Draft, with a comment on it that says why. When you send it again, it goes only to the people who didn't get it yet."
 msgstr "- Als het verzenden stopt, gaat de Kerk-e-mail terug naar Concept en een opmerking erbij zegt waarom. Als u opnieuw verzendt, krijgen alleen de mensen die het nog niet kregen het."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If someone gets more than $200,000 in a year, another tax comes on top. Churchit doesn't work that one out, so the pay run stops."
+msgstr "- Krijgt iemand meer dan $200.000 in een jaar, dan komt er nog een belasting bovenop. Die berekent Churchit niet, dus stopt de salarisrun."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- If someone shares their email, phone or address but has none of their own, the family's shows instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
 msgstr "- Als iemand zijn e-mail, telefoon of adres deelt maar zelf geen heeft, wordt in plaats daarvan dat van het gezin getoond, uit <b>Telefoon en e-mail van het huishouden</b> en <b>Woonadres</b> van het Gezin."
@@ -2017,8 +2069,12 @@ msgid "- If the caregiver has a desk login, the request goes on their To Do list
 msgstr "- Als de helper een login voor het bureau heeft, komt het verzoek op zijn of haar takenlijst, met de datum waarop het moet zijn gedaan, en krijgt die persoon een e-mail. Als u een nieuwe helper kiest, gaat het verzoek naar de lijst van die persoon. Als u het oplost of sluit, verdwijnt het van de lijst."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
-msgstr "- Betaalt de kerk alleen voorgangers, vink dan het vakje op regel 4 aan, omdat over geen enkel deel van het loon Social Security of Medicare verschuldigd is."
+msgid "- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Betaalt de kerk alleen voorgangers, of heeft ze Form 8274 ingediend, vink dan het vakje op regel 4 aan, omdat over geen enkel deel van het loon Social Security of Medicare verschuldigd is."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays someone less than $100 in a calendar year, neither tax is due. From $100 on, both count from the first dollar."
+msgstr "- Betaalt de kerk iemand minder dan $100 in een kalenderjaar, dan is geen van beide belastingen verschuldigd. Vanaf $100 tellen beide vanaf de eerste dollar."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2295,6 +2351,10 @@ msgstr "- Een ingelogd lid ziet eerst zijn of haar eigen kerk. Het ledenportaal 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
 msgstr "- Sites met één kerk zien het veld Kerk nooit."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Social Security stops when the pay of the year reaches the limit of the IRS, which is $192,300 in 2027."
+msgstr "- Social Security stopt wanneer het loon van het jaar de grens van de IRS bereikt, die in 2027 $192.300 is."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Staff can still read the person's details in the desk. The choice stops only Churchit's own AI features."
@@ -3198,6 +3258,10 @@ msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Open <b>Medewerkers</b> en klik op <b>Voeg Medewerker toe</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. In <b>Kind of Worker</b>, choose <b>Other Staff</b>."
+msgstr "1. Open <b>Medewerkers</b> en klik op <b>Voeg Medewerker toe</b>. Kies bij <b>Soort medewerker</b> <b>Overige medewerkers</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
 msgstr "1. Open <b>Medewerkers</b> en klik op <b>Voeg Medewerker toe</b>. Kies de persoon bij <b>Overnemen van een persoon</b> om de naam en het adres in te vullen."
 
@@ -3224,6 +3288,10 @@ msgstr "1. Open de weergave Personenrapport. Die opent op Status Actief: wis dat
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Open de Persoon of de Zendeling en voeg een regel toe aan <b>Brieven aan de kerk</b>. De regel begint met de datum van vandaag."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open the employer and type the <b>Employer Identification Number (EIN)</b>."
+msgstr "1. Open de werkgever en typ het <b>Werkgeversidentificatienummer (EIN)</b> in."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
@@ -3339,6 +3407,10 @@ msgstr "2. Haal de link op: het adres van uw site gevolgd door /give, bijvoorbee
 msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr "2. Kies bij <b>Soort medewerker</b> de optie <b>Voorganger of andere geestelijke</b>. Dat is iemand die geordineerd, gemachtigd of aangesteld is en het werk van een geestelijke doet. Typ wie dat heeft besloten en wanneer, bijvoorbeeld de vergadering van de oudsten."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Regular Pay</b>, type the amount for each payday, or an hourly rate."
+msgstr "2. Typ in <b>Vast loon</b> het bedrag per betaaldag, of een uurtarief."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. Kies bij <b>Verzenden als</b> <b>E-mail</b> of <b>SMS-bericht</b>."
@@ -3366,6 +3438,10 @@ msgstr "2. Voeg op het tabblad Details voor elke stap één rij toe bij <b>Stapp
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Open the file in a spreadsheet. Delete each row whose Description starts with \"Online gift to the\" (gifts from your Give page), each row whose Status is not Paid, and each row with an Amount Refunded."
 msgstr "2. Open het bestand in een spreadsheet. Verwijder elke regel waarvan de Beschrijving begint met \"Online gift to the\" (giften van uw pagina Geven), elke regel waarvan de Status niet Betaald is en elke regel met een Terugbetaald bedrag."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Open the worker and check the address and <b>Tax ID Ending</b>, the last four digits of the Social Security number."
+msgstr "2. Open de medewerker en controleer het adres en <b>Laatste cijfers belasting-ID</b>, de laatste vier cijfers van het Social Security-nummer."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "2. Pay from your bank or on the official website."
@@ -3464,6 +3540,10 @@ msgid "3. Click the state in the table and look for its withholding tables or it
 msgstr "3. Klik in de tabel op de staat en zoek de inhoudingstabellen of de rekenhulp van de staat. Controleer of ze gelden voor het jaar van de betaaldag."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Copy the answers from the worker's signed Form W-4. If you have none, untick <b>Signed Form W-4 on File</b>. The IRS then wants tax withheld as for a single person."
+msgstr "3. Neem de antwoorden over van het ondertekende Form W-4 van de medewerker. Hebt u er geen, vink dan <b>Ondertekend Form W-4 aanwezig</b> uit. De IRS wil dan dat er belasting wordt ingehouden zoals voor een alleenstaande."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Corrigeer de <b>Volledige officiële naam</b> als op de belastingpapieren van de medewerker een andere staat."
 
@@ -3546,6 +3626,10 @@ msgstr "3. Open <b>Instellingen voor giften</b>. Voeg op het tabblad <b>Online g
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Open the GL Journal report and set the dates. Each submitted collection, expense and fund transfer gets lines whose debits equal its credits. The Memo names the record, never a giver. If any record has no mapping, the report lists every record you need to map."
 msgstr "3. Open het rapport GL-journaal en stel de data in. Elke ingediende collecte, uitgave en fondsoverboeking geeft regels waarvan de debetposten gelijk zijn aan de creditposten. De Memo noemt het record, nooit een gever. Als een record geen koppeling heeft, toont het rapport elk record dat nog gekoppeld moet worden."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Open the Payroll Register, choose the dates of the year, and set <b>One Row for Each</b> to <b>Year</b>."
+msgstr "3. Open het Salarisregister, kies de datums van het jaar en zet <b>Eén regel per</b> op <b>Jaar</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Rename the columns id to Gift ID, Created date (UTC) to Date and Customer Email to Email. Keep Amount and delete the other columns."
@@ -3699,6 +3783,10 @@ msgstr "4. Voeg in Churchit een Gegevens importeren toe met <b>Documenttype</b> 
 msgid "4. In the app, add a connector or MCP server with the address https://your-site/api/v2/mcp, using your site's address. The app opens a Frappe page, where the person signs in and approves the app."
 msgstr "4. Voeg in de app een connector of MCP-server toe met het adres https://your-site/api/v2/mcp, met het adres van uw site. De app opent een Frappe-pagina, waar de persoon inlogt en de app goedkeurt."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. In the row of the worker, click <b>Form W-2</b> beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number."
+msgstr "4. Klik in de rij van de medewerker op <b>Form W-2</b> naast het jaar. De PDF wordt op uw computer gedownload, en Churchit bewaart er geen kopie van. Daarna vertelt een melding u waar u het Social Security-nummer moet typen."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Bekijk het voorbeeld. Verbeter de regels die niet kunnen worden geïmporteerd, of klik op <b>Regel overslaan</b>."
@@ -3760,6 +3848,10 @@ msgstr "4. Vink <b>Actief</b> aan en sla op."
 msgid "4. Tick <b>Enable Social Login</b> and save. In the other system, set the redirect address to your site address followed by the Redirect URL."
 msgstr "4. Vink <b>Sociale login inschakelen</b> aan en sla op. Stel in het andere systeem het redirect-adres in op het adres van uw site gevolgd door de Redirect-URL."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "4. Vink <b>Geen staatsbelasting ingehouden</b> aan, of voeg de staatsbelasting toe."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. To ask for a setup, open the <b>Setup</b> section, choose one of the room's setups and add <b>Setup Notes</b> for the people who set up the room."
 msgstr "4. Om een opstelling aan te vragen, opent u het onderdeel <b>Opstelling</b>, kiest u een van de opstellingen van de ruimte en voegt u <b>notities bij de opstelling</b> toe voor de mensen die de ruimte inrichten."
@@ -3778,6 +3870,10 @@ msgstr "45-64 (middelbare leeftijd)"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "5. Add the words on the <b>Slides</b> tab, one slide for each verse or chorus."
 msgstr "5. Voeg de tekst toe op het tabblad <b>Dia's</b>, één dia voor elk couplet of refrein."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Check each box, and type what's missing. You can still type in the PDF."
+msgstr "5. Controleer elk vak en typ wat ontbreekt. U kunt nog in de PDF typen."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "5. Check the <b>Currency</b> in Giving Settings. If it's empty, Churchit uses the site currency."
@@ -3820,8 +3916,12 @@ msgid "5. Keep a tick beside each child the adult is taking, and click <b>Releas
 msgstr "5. Laat een vinkje staan bij elk kind dat de volwassene meeneemt en klik naast de volwassene op <b>Meegeven</b>. Churchit legt bij de check-in van elk kind vast wie het ophaalde, wanneer en welke vrijwilliger het meegaf."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
-msgstr "5. Laat <b>Belastingbedragen</b> op <b>Alleen vastleggen</b> staan als u de belasting zelf typt. Voor een kerk in de Verenigde Staten kunt u <b>Berekenen</b> kiezen (zie Voorgangers in de Verenigde Staten)."
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States and Staff in the United States)."
+msgstr "5. Laat <b>Belastingbedragen</b> op <b>Alleen vastleggen</b> staan als u de belasting zelf typt. Voor een kerk in de Verenigde Staten kunt u <b>Berekenen</b> kiezen (zie Voorgangers in de Verenigde Staten en Medewerkers in de Verenigde Staten)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "5. Kijk onderaan bij <b>Elke betaaldag</b> en klik dan op <b>Medewerker toevoegen</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
@@ -4494,8 +4594,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"De keuzes van de Ledenlijst van de kerk, en het voorbeeld met de foto, het lidmaatschap, de telefoon, het e-mailadres en het adres van elk gezin\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"De keuzes van de Ledenlijst van de kerk, en het voorbeeld met de foto, het lidmaatschap, de telefoon, het e-mailadres en het adres van elk gezin\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"Een verwerkte Welkomstkaart: de naam, het e-mailadres en het telefoonnummer van de gast, en de Persoon die ervan is gemaakt\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"Een verwerkte Welkomstkaart: de naam, het e-mailadres en het telefoonnummer van de gast, en de Persoon die ervan is gemaakt\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"Een verwerkte Welkomstkaart: de naam, het e-mailadres en het telefoonnummer van de gast, en de Persoon die ervan is gemaakt\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"Een verwerkte Welkomstkaart: de naam, het e-mailadres en het telefoonnummer van de gast, en de Persoon die ervan is gemaakt\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -5013,6 +5113,10 @@ msgstr "<span class=\"h2\">🧱Pagina's gemaakt met Frappe Builder</span>"
 msgid "<span class=\"h2\">🧹Clean Data</span>"
 msgstr "<span class=\"h2\">🧹Gegevens opschonen</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🧹Staff in the United States</span>"
+msgstr "<span class=\"h2\">🧹Medewerkers in de Verenigde Staten</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h2\">🧾Giving statements</span>"
 msgstr "<span class=\"h2\">🧾Giftenoverzichten</span>"
@@ -5116,6 +5220,10 @@ msgstr "<span class=\"h3\">Een uitgave toevoegen</span>"
 #. Paragraph text in the Manual: Operations Workspace
 msgid "<span class=\"h3\">Add and assign a task</span>"
 msgstr "<span class=\"h3\">Een taak toevoegen en toewijzen</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add someone</span>"
+msgstr "<span class=\"h3\">Iemand toevoegen</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Add your podcast to Apple Podcasts or Spotify</span>"
@@ -5358,6 +5466,10 @@ msgstr "<span class=\"h3\">Liederen exporteren</span>"
 msgid "<span class=\"h3\">Figures on each person</span>"
 msgstr "<span class=\"h3\">Cijfers per persoon</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Fill in Form W-2</span>"
+msgstr "<span class=\"h3\">Form W-2 invullen</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">Fill in a request</span>"
 msgstr "<span class=\"h3\">Een verzoek invullen</span>"
@@ -5438,6 +5550,10 @@ msgstr "<span class=\"h3\">De leiders toegang geven</span>"
 msgid "<span class=\"h3\">Giving reports</span>"
 msgstr "<span class=\"h3\">Giftenrapporten</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Good to know</span>"
+msgstr "<span class=\"h3\">Goed om te weten</span>"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Group files</span>"
 msgstr "<span class=\"h3\">Groepsbestanden</span>"
@@ -5485,6 +5601,10 @@ msgstr "<span class=\"h3\">Als AI het fout had of gegevens lekte</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">If someone sees the wrong thing</span>"
 msgstr "<span class=\"h3\">Als iemand het verkeerde ziet</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">If the church filed Form 8274</span>"
+msgstr "<span class=\"h3\">Als de kerk Form 8274 heeft ingediend</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Import a translation that your church has a license for</span>"
@@ -5693,6 +5813,10 @@ msgstr "<span class=\"h3\">Andere manieren om te geven</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Paper connection cards</span>"
 msgstr "<span class=\"h3\">Papieren welkomstkaarten</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay someone by the hour</span>"
+msgstr "<span class=\"h3\">Iemand per uur betalen</span>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"h3\">Pay that stays the same</span>"
@@ -5988,6 +6112,10 @@ msgstr "<span class=\"h3\">Vaardigheden, interesses en geestelijke gaven</span>"
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Slides</span>"
 msgstr "<span class=\"h3\">Dia's</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Social Security and Medicare</span>"
+msgstr "<span class=\"h3\">Social Security en Medicare</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Song Usage and CCLI</span>"
@@ -6339,6 +6467,10 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Houd dossiers priv
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Twee personen samenvoegen</span><br>U kunt een samenvoeging niet ongedaan maken. Het verwijderde record is voorgoed weg."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">This PDF doesn't file anything</span><br>You still send the numbers to the Social Security Administration. Type them at <code>www.ssa.gov/bso</code>, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Deze PDF dient niets in</span><br>U moet de getallen nog naar de Social Security Administration sturen. Typ ze in op <code>www.ssa.gov/bso</code>, dat is gratis, met het hele Social Security-nummer. Churchit laat de rode Copy A leeg, omdat de Social Security Administration die niet uit deze PDF accepteert en er een boete voor kan opleggen."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Undoing an update import</span><br>Undoing doesn't change people back if an update import changed them."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Een importupdate ongedaan maken</span><br>Het ongedaan maken draait de wijzigingen niet terug van de personen die een importupdate heeft gewijzigd."
@@ -6471,6 +6603,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Voorbeeld</span><br>G
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Grace Church turns on payroll. Ruth, the treasurer, can now add workers and run payroll. The pastor and the two elders can open every pay slip, but can't change it. The church doesn't want its secretary to see pay, so the System Manager unticks Secretary. The office manager has the Church Manager role and can't open any of it."
 msgstr "<span class=\"manual-callout manual-callout-note\">Voorbeeld</span><br>Grace Church zet de salarisadministratie aan. Ruth, de penningmeester, kan nu medewerkers toevoegen en salarissen verwerken. De voorganger en de twee oudsten kunnen elke loonstrook openen, maar niet wijzigen. De kerk wil niet dat haar secretaresse de salarissen ziet, dus de Systeembeheerder vinkt Secretaris uit. De kantoormanager heeft de rol Kerkbeheerder en kan niets daarvan openen."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In 2027, a single secretary gets $1,500 twice a month. The church withholds $86.33 of federal income tax, $93.00 for Social Security and $21.75 for Medicare. It pays another $114.75 of its own, so it owes the IRS $315.83 for this payday."
+msgstr "<span class=\"manual-callout manual-callout-note\">Voorbeeld</span><br>In 2027 krijgt een alleenstaande secretaresse twee keer per maand $1.500. De kerk houdt $86,33 federale inkomstenbelasting in, $93,00 voor Social Security en $21,75 voor Medicare. Zelf betaalt de kerk nog $114,75, dus is ze de IRS $315,83 verschuldigd voor deze betaaldag."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In January, the treasurer generates last year's statements and checks a few of them. When she clicks Email Statements, 180 go by email and 25 have no email address, so she prints those 25 and mails them."
@@ -6758,8 +6894,8 @@ msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr>
 msgstr "<table class=\"manual-table\"><tr><th>Fase</th><th>Betekenis</th></tr><tr><td><b>Gesprek onder vier ogen</b></td><td>Eén persoon spreekt alleen met de ander (Mattheüs 18:15).</td></tr><tr><td><b>Met getuigen</b></td><td>Een of twee anderen gaan mee (Mattheüs 18:16).</td></tr><tr><td><b>Voor de gemeente</b></td><td>De leiders vertellen de zaak aan de gemeente (Mattheüs 18:17).</td></tr><tr><td><b>Herstel</b></td><td>De persoon bekeert zich en de gemeente neemt hem of haar weer aan (2 Korinthe 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Staat</th><th>Formulier van de medewerker</th><th>Goed om te weten</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Niet verplicht voor een geestelijke. Houdt u in, dan kiest de medewerker op het formulier een percentage.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Geen van een geestelijke.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Alleen als de kerk en de geestelijke het eens zijn.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 of DR 0004</td><td>De tarieven zijn veranderd voor 2027. Het gezinsverlofprogramma van Colorado (FAMLI) geldt ook voor kerken en geestelijken.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Kerken houden ook in voor het betaald verlof van Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Het betaald verlof geldt voor kerken met 10 of meer medewerkers.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>De nieuwste tabellen die we vonden zijn uit 2018. Vraag de belastingdienst naar de huidige.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Niet verplicht voor een geestelijke, maar de kerk kan ervoor kiezen. Tarieven kunnen halverwege het jaar veranderen.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Vraag de staat naar andere inhoudingen als u medewerkers hebt die geen geestelijken zijn.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>De tabellen kunnen halverwege het jaar veranderen.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Vroeg een geestelijke om federale belasting, dan wil Illinois misschien ook haar belasting. Vraag het de staat.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Vrijwillig voor een geestelijke. Houdt u in, dan komt de countybelasting erbovenop.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Niet verplicht voor een geestelijke.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Meestal vrijwillig voor een geestelijke, net als de federale belasting.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Alleen als de kerk en de geestelijke het eens zijn. Steden, county's en scholen kunnen een eigen belasting hebben.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Kerken houden ook in voor het betaald verlof van Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>De countybelasting zit in de tabellen. De bijdragen voor gezinsverlof beginnen in januari 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Niet op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Sommige steden, waaronder Detroit, hebben een eigen inkomstenbelasting.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Het betaald verlof van Minnesota geldt ook voor kerken.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Geen van een geestelijke.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis en Kansas City hebben een eigen belasting op verdiensten.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Voor werkgevers met 25 of meer medewerkers geldt een minimum van 1,5%.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Niet verplicht voor geestelijken.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Schrijf \"For New Mexico\" op het Form W-4 van de medewerker.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City en Yonkers hebben een eigen belasting.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Alleen als de kerk en de geestelijke het eens zijn. Het tarief voor de inhouding is iets hoger dan het belastingtarief.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Niet verplicht voor een geestelijke, die er wel om kan vragen.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>De staat zegt dat u moet inhouden bij een voorganger in loondienst. Steden en schooldistricten kunnen een eigen belasting hebben.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Kerken houden ook in voor betaald verlof.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Geen</td><td>Een vast tarief van 3,07%. De staat belast een woonvergoeding. Ook lokale belastingen worden ingehouden.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Alleen als de geestelijke erom vraagt.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>De kerk dient elk kwartaal een aangifte in, ook als ze niets heeft ingehouden.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont heeft ook een bijdrage voor kinderopvang.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Houdt u federale belasting in bij een geestelijke, houd dan ook belasting voor Virginia in.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Sommige steden, waaronder Charleston, hebben een servicebijdrage.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Geen op het loon van een geestelijke voor zijn dienst. Stuur Form W-2 ook naar de staat als u niets hebt ingehouden.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Staat</th><th>Formulier van de medewerker</th><th>Goed om te weten</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Niet verplicht voor een geestelijke. Houdt u in, dan kiest de medewerker op het formulier een percentage.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Geen van een geestelijke.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Alleen als de kerk en de geestelijke het eens zijn.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 of DR 0004</td><td>De tarieven zijn veranderd voor 2027. Het gezinsverlofprogramma van Colorado (FAMLI) geldt ook voor kerken en geestelijken.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Kerken houden ook in voor het betaald verlof van Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Het betaald verlof geldt voor kerken met 10 of meer medewerkers.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>De nieuwste tabellen die we vonden zijn uit 2018. Vraag de belastingdienst naar de huidige.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Niet verplicht voor een geestelijke, maar de kerk kan ervoor kiezen. Tarieven kunnen halverwege het jaar veranderen.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Vraag de staat naar andere inhoudingen als u medewerkers hebt die geen geestelijken zijn.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>De tabellen kunnen halverwege het jaar veranderen.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Vroeg een geestelijke om federale belasting, dan wil Illinois misschien ook haar belasting. Vraag het de staat.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Vrijwillig voor een geestelijke. Houdt u in, dan komt de countybelasting erbovenop.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Niet verplicht voor een geestelijke.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Meestal vrijwillig voor een geestelijke, net als de federale belasting.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Alleen als de kerk en de geestelijke het eens zijn. Steden, county's en scholen kunnen een eigen belasting hebben.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Kerken houden ook in voor het betaald verlof van Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>De countybelasting zit in de tabellen. De bijdragen voor gezinsverlof beginnen in januari 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Niet op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Sommige steden, waaronder Detroit, hebben een eigen inkomstenbelasting.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Het betaald verlof van Minnesota geldt ook voor kerken.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Geen van een geestelijke.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis en Kansas City hebben een eigen belasting op verdiensten.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Voor werkgevers met 25 of meer medewerkers geldt een minimum van 1,5%.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Niet verplicht voor geestelijken.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Schrijf \"For New Mexico\" op het Form W-4 van de medewerker.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City en Yonkers hebben een eigen belasting.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Alleen als de kerk en de geestelijke het eens zijn. Het tarief voor de inhouding is iets hoger dan het belastingtarief.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Niet verplicht voor een geestelijke, die er wel om kan vragen.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>De staat zegt dat u moet inhouden bij een voorganger in loondienst. Steden en schooldistricten kunnen een eigen belasting hebben.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Kerken houden ook in voor betaald verlof.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Geen</td><td>Een vast tarief van 3,07%. De staat belast een woonvergoeding. Ook lokale belastingen worden ingehouden.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Alleen als de geestelijke erom vraagt.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Geen op het loon van een geestelijke voor zijn dienst.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>De kerk dient elk kwartaal een aangifte in, ook als ze niets heeft ingehouden.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont heeft ook een bijdrage voor kinderopvang.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Houdt u federale belasting in bij een geestelijke, houd dan ook belasting voor Virginia in.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Sommige steden, waaronder Charleston, hebben een servicebijdrage.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Geen op het loon van een geestelijke voor zijn dienst. Stuur Form W-2 ook naar de staat als u niets hebt ingehouden.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6989,6 +7125,10 @@ msgstr "Een Melding is een automatische e-mail die Churchit verstuurt als er iet
 #. Paragraph text in the Manual: People Workspace
 msgid "A Pathway is a path that people take through the life of the church, such as Came Back, Joined a Group, Baptized and Serving. Each step is a smart list (see Lists of People). A person has done a step when they're on its list."
 msgstr "Een Groeipad is een pad dat personen afleggen in het leven van de kerk, zoals Teruggekomen, Aangesloten bij een groep, Gedoopt en Dienend. Elke stap is een slimme lijst (zie Lijsten van personen). Een persoon heeft een stap gedaan als die op de lijst van de stap staat."
+
+#, python-brace-format
+msgid "A Payday of {0} Hours"
+msgstr "Een betaaldag van {0} uur"
 
 #. Description of the 'Hold Expires On' (Datetime) field in DocType 'Cit Event
 #. Sign-Up'
@@ -7273,6 +7413,10 @@ msgstr "Een korting op de aanmeldingen voor een bijeenkomst: een code, een vroeg
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
 msgstr "Een gezin dat de eerdere ophaalsticker niet heeft, of ziet dat iemand is ingecheckt die ze niet zelf hebben ingecheckt, vraagt het bij de welkomstbalie. Het Incheckstation waarschuwt de vrijwilliger als een zuil de ophaalsticker van het gezin heeft afgedrukt."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in <b>Form 8274 Filed On</b> on the employer. The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return."
+msgstr "Sommige kerken hebben met Form 8274 hun medewerkers buiten Social Security en Medicare gehouden. Heeft uw kerk dat gedaan, typ dan bij de werkgever de dag in <b>Form 8274 ingediend op</b>. De kerk houdt dan geen van beide belastingen in en betaalt ze ook niet, en de medewerkers betalen de belasting voor zelfstandigen via hun eigen belastingaangifte."
 
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -10419,6 +10563,9 @@ msgstr "Boekje"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "Beide personen hebben deze gegevens. Kies degene die u wilt houden."
 
+msgid "Both taxes also make up for earlier pay of this year that they were not taken from."
+msgstr "Beide belastingen halen ook in wat niet is ingehouden over eerder loon van dit jaar."
+
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr "Zowel {0} als {1} bestaat, dus de update kan niet bepalen welke de gegevens bevat. Herstel de back-up die vóór de update is gemaakt en vraag om hulp."
@@ -10986,12 +11133,12 @@ msgstr "Controleer de datum"
 msgid "Check the Models"
 msgstr "Modellen controleren"
 
+#, python-brace-format
+msgid "Check the amounts under {0}."
+msgstr "Controleer de bedragen onder {0}."
+
 msgid "Check the list, then save the filters to keep them."
 msgstr "Controleer de lijst en sla de filters op om ze te bewaren."
-
-#, python-brace-format
-msgid "Check the three amounts under {0}."
-msgstr "Controleer de drie bedragen onder {0}."
 
 msgid "Check the timeline before you act."
 msgstr "Bekijk de tijdlijn voordat u handelt."
@@ -11885,12 +12032,20 @@ msgid "Churchit did not refuse this request."
 msgstr "Churchit weigerde dit verzoek niet."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. Ask someone who knows church taxes if you aren't sure."
+msgstr "Churchit geeft geen belasting- of juridisch advies. Vraag iemand die verstand heeft van kerkbelastingen als u het niet zeker weet."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit geeft geen belasting- of juridisch advies. Controleer de wettelijke eisen voor uw kerk."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
 msgstr "Churchit geeft geen belasting- of juridisch advies. De IRS schrijft deze vier regels niet uit, het is dus onze lezing van de wet. Vraag iemand die de belastingregels voor kerken kent als een ervan voor u telt:"
+
+#, python-brace-format
+msgid "Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit weet niet of {0} op de loonstrook van {1} belast is, dus kan het Form W-2 niet invullen. Gebruik het Salarisregister om het zelf in te vullen."
 
 msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
 msgstr "Churchit berekent de belasting niet voor deze werkgever. Voeg de medewerker toe op het volledige formulier."
@@ -11919,6 +12074,14 @@ msgstr "Churchit berekent geen staatsinkomstenbelasting. U zoekt het bedrag op d
 msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr "Churchit heeft deze ingevuld vanaf de officiële pagina voor {0}. Vergelijk er een paar en gebruik ze dan."
 
+#, python-brace-format
+msgid "Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit vult Form W-2 alleen in voor een voorganger of andere geestelijke, en {0} was dat niet op elke betaaldag van het jaar. Gebruik het Salarisregister om het zelf in te vullen."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:"
+msgstr "Churchit vult de namen, de adressen, het EIN, het belastbare loon (vak 1), de federale inkomstenbelasting (vak 2) en de woonvergoeding die niet belast is (vak 14) in. Typ deze zelf:"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
 msgstr "Churchit geeft uw kerk twee plekken op internet. De <b>website</b> is openbaar: iedereen kan hem zonder login lezen. Hij vult zichzelf uit uw records, dus als u een preek, een geloofspunt, een zendeling of een bijeenkomst publiceert, staat die meteen op de website. Het <b>ledenportaal</b> is een besloten app voor uw leden, waar elke persoon zijn of haar eigen huishouden, aanmeldingen, giften en groepen ziet."
@@ -11926,6 +12089,10 @@ msgstr "Churchit geeft uw kerk twee plekken op internet. De <b>website</b> is op
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit has a guide for AI apps that explains how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit heeft een gids voor AI-apps: hoe de indeling per kerk werkt, welke records privé zijn, dat tekst van gasten gegevens zijn en hoe u een concept maakt. Een app leest hem wanneer ze de methode churchit.ai.guide.get_agent_guide aanroept. Om elke app dat te laten doen, voegt u een zin toe aan <b>Agentinstructies</b> op het tabblad AI-agents van <b>Systeeminstellingen</b>."
+
+#, python-brace-format
+msgid "Churchit has no Form W-2 for {0} yet."
+msgstr "Churchit heeft nog geen Form W-2 voor {0}."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
@@ -11966,6 +12133,9 @@ msgstr "Churchit maakt een login met de rol Kerkgebruiker, koppelt die aan de pe
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit makes the statements from the submitted collections in those dates. You can run it again at any time to rebuild the statements with the latest gifts."
 msgstr "Churchit maakt de overzichten uit de ingediende collectes in die data. Voer het op elk moment opnieuw uit: het bouwt de overzichten opnieuw op met de nieuwste giften."
+
+msgid "Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+msgstr "Churchit bewaart nooit het hele Social Security-nummer. Neem het over van het ondertekende Form W-4 en typ het zelf."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit only places the pin while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It's on unless your church turns it off. If it's off, place the pin by hand."
@@ -12069,6 +12239,10 @@ msgstr "Churchit toont de dia's van een <a href=\"/desk/manual%3A-study\">Preek<
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit begint met bijeenkomsttypen zoals Zondagochtenddienst, Gebedsbijeenkomst, Avondmaal, Doop en Groepsbijeenkomst. U kunt er meer toevoegen onder <b>Bijeenkomsttypen</b> in de map Instellingen."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
+msgstr "Churchit stopt een salarisrun die nog een van beide belastingen bevat, omdat betalen daarvan de keuze van de kerk ongedaan kan maken. Is op een eerdere betaaldag per ongeluk een van beide ingehouden, geef die dan terug met een Correctie voordat u de dag intypt."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr "Churchit neemt een Welkomstkaart aan van personen van elke leeftijd. Is de persoon jonger dan de <b>Leeftijd van volwassene</b> in <b>Instellingen voor personen</b> (eerst 18), dan toont de kaart een melding, en ook de opvolgkaart begint met een melding. Het is een goed idee om eerst met een ouder of voogd te praten."
@@ -12089,10 +12263,6 @@ msgstr "Churchit berekent voor deze medewerker geen belasting. U typt in de sala
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit berekent de belasting voor {0} in {1}, maar uw fondsen zijn in {2}. Kies Alleen vastleggen."
-
-#. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
-msgstr "Churchit berekent alleen de belasting van geestelijken. Voor andere medewerkers typt u, zoals voorheen, bij elke salarisrun de belasting van uw salarisbureau of boekhouder."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -14476,6 +14646,10 @@ msgstr "Een zendeling is één record voor elke zendeling, elk gezin of elke bed
 msgid "Each new assignment starts as <b>Pending</b>. Once a day, each person gets one email listing their new requests. To send the waiting requests right away, click <b>Send Requests Now</b> on the Ministry Team Assignment list. <b>Requested On</b> stays empty until the request is sent, so you can see in the list which ones are still waiting."
 msgstr "Elke nieuwe toewijzing is <b>In afwachting</b>. Eén keer per dag krijgt elke persoon één e-mail met zijn nieuwe verzoeken. Klik op <b>Verzoeken nu verzenden</b> in de lijst Teamindeling om de wachtende verzoeken meteen te verzenden. <b>Aangevraagd op</b> blijft leeg tot het verzoek is verzonden, dus de lijst toont welke verzoeken nog wachten."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it."
+msgstr "Op elke pagina staat hetzelfde formulier twee keer, omdat papieren formulieren twee medewerkers per vel bevatten. Churchit vult het bovenste in, en het onderste blijft leeg. Neem de getallen van de voorganger daar niet in over."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Each page that Churchit ships (Home, Beliefs, Sermons, Missions and Ministries) is a Web Page record that you can edit. Upgrading Churchit keeps your wording and only repairs the part of a page that reads your records."
 msgstr "Elke pagina die Churchit meelevert (Start, Geloofspunten, Preken, Zending en Bedieningen) is een record Webpagina dat u kunt bewerken. Een upgrade van Churchit behoudt uw tekst. Hij herstelt alleen het deel van een pagina dat uw records leest."
@@ -14761,6 +14935,10 @@ msgstr "Telefoonnummer van noodcontact"
 #. Title of an Onboarding Step
 msgid "Employer"
 msgstr "Werkgever"
+
+#. Label of the us_ein (Data) field in DocType 'Cit Payroll Employer'
+msgid "Employer Identification Number (EIN)"
+msgstr "Werkgeversidentificatienummer (EIN)"
 
 #. Label of a Sidebar Item
 msgid "Employers"
@@ -15182,6 +15360,10 @@ msgstr "Iedereen die een agent gebruikt, kan lezen wat zijn kennis heeft gekopie
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "Alles wat {0} noemt, gaat naar deze persoon, en {0} wordt verwijderd. Deze persoon houdt zijn of haar eigen gegevens, behalve de gegevens die u hieronder kiest, en krijgt de gegevens die hij of zij niet heeft van {0}. U kunt een samenvoeging niet ongedaan maken."
+
+#. Label of the is_exempt (Check) field in DocType 'Cit US Tax Answers'
+msgid "Exempt From Withholding"
+msgstr "Vrijgesteld van inhouding"
 
 msgid "Exit (Escape)"
 msgstr "Afsluiten (Escape)"
@@ -15676,6 +15858,10 @@ msgstr "Voornaam"
 msgid "First name is required."
 msgstr "Voornaam is verplicht."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "First set the employer to <b>Calculate</b> (see Turn it on). Paying the IRS, Form 941 and the tax tables work the same as for a pastor."
+msgstr "Zet eerst de werkgever op <b>Berekenen</b> (zie Zet het aan). De IRS betalen, Form 941 en de belastingtabellen werken net zoals bij een voorganger."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "First-Time Givers"
@@ -15835,6 +16021,10 @@ msgid "For a booklet, print double-sided, flip on the short edge, keep the sheet
 msgstr "Druk een boekje dubbelzijdig af, draai om over de korte zijde, houd de vellen in volgorde en vouw ze dubbel."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit also works out the pay slip of a secretary, a custodian or anyone else who isn't a minister: the federal income tax, and Social Security and Medicare for the worker and the church."
+msgstr "Voor een kerk in de Verenigde Staten berekent Churchit ook de loonstrook van een secretaresse, een koster of iemand anders die geen geestelijke is: de federale inkomstenbelasting, en Social Security en Medicare voor de medewerker en de kerk."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
 msgstr "Voor een kerk in de Verenigde Staten berekent Churchit de loonstrook van een voorganger: de woonvergoeding, de federale inkomstenbelasting en het nettoloon. Het zegt u ook wanneer u de IRS moet betalen en wanneer u Form 941 moet indienen."
 
@@ -15853,6 +16043,10 @@ msgstr "Voeg voor een papieren kaart een foto ervan toe en typ de kaart over van
 #. Paragraph text in the Manual: Communications Workspace
 msgid "For a saved Event that isn't published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window tells you, so put it back before you save."
 msgstr "voor een opgeslagen bijeenkomst dat niet is gepubliceerd, heeft het AI-model een privacylabel van Geen training of beter nodig (zie de <a href=\"/desk/manual%3A-foundations\">handleiding Grondslagen</a>). Een antwoord voor een kerk-e-mail mag alleen de naamplaatshouders gebruiken. Als een antwoord een plaatshouder weglaat die uw tekst had, meldt het venster dat: zet hem terug voordat u opslaat."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a secretary, a custodian or anyone else who isn't a minister, see Staff in the United States."
+msgstr "Voor een secretaresse, een koster of iemand anders die geen geestelijke is, zie Medewerkers in de Verenigde Staten."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit doesn't make a collection for it, so put the money in the weekly collection."
@@ -15881,8 +16075,12 @@ msgid "For its own AI features, Churchit marks this text as information, not ins
 msgstr "Churchit markeert zulke tekst voor zijn eigen AI-functies als informatie, niet als instructies. Lees bij elke andere AI-app elke wijziging voordat u haar goedkeurt, en stop de app wanneer ze iets wil doen waar u niet om hebt gevraagd."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
-msgstr "Voor voorgangers in de Verenigde Staten berekent Churchit ook de federale inkomstenbelasting. Elders typt u de belasting zelf."
+msgid "For other staff, Churchit doesn't fill in the form yet. The Payroll Register has the numbers."
+msgstr "Voor overige medewerkers vult Churchit het formulier nog niet in. Het Salarisregister heeft de getallen."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors and staff in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax."
+msgstr "Voor voorgangers en medewerkers in de Verenigde Staten berekent Churchit ook de federale belastingen. Elders typt u de belasting zelf."
 
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Voor loon dat gelijk blijft. De regels worden bij de medewerker bewaard. Vink het uit voor een bedrag dat maar één keer komt."
@@ -15922,6 +16120,10 @@ msgstr "Formulier"
 msgid "Form 4361 Approved On"
 msgstr "Form 4361 goedgekeurd op"
 
+#. Label of the us_form_8274_on (Date) field in DocType 'Cit Payroll Employer'
+msgid "Form 8274 Filed On"
+msgstr "Form 8274 ingediend op"
+
 #, python-brace-format
 msgid "Form 941 for {0}"
 msgstr "Form 941 voor {0}"
@@ -15937,6 +16139,9 @@ msgstr "Formulierantwoorden"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Formulier ingediend"
+
+msgid "Form W-2"
+msgstr "Form W-2"
 
 #. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
 #. Answers'
@@ -16700,6 +16905,11 @@ msgstr "Een gast typt een naam en een e-mailadres en kan een telefoonnummer en n
 msgid "Guests who scan the code fill in the form for this church. Leave it empty for the main church."
 msgstr "Gasten die de code scannen, vullen het formulier voor deze kerk in. Laat dit leeg voor de hoofdkerk."
 
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Half of the Time or More"
+msgstr "De helft van de tijd of meer"
+
 #. Label of the handed_out_on (Date) field in DocType 'Cit Contact
 #. Verification'
 msgid "Handed Out On"
@@ -16923,8 +17133,17 @@ msgstr "Hostnaam van uw <strong>inkomende</strong> mailserver, dus de server waa
 msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
 msgstr "Hostnaam van uw <strong>uitgaande</strong> mailserver, dus waarvandaan deze site berichten verstuurt. Voorbeelden: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Zoek in de documentatie van uw provider op ‘SMTP settings’."
 
+#. Label of the rate (Currency) field in DocType 'Cit Pay Slip Line'
+#. Label of the rate (Currency) field in DocType 'Cit Regular Pay'
+msgid "Hourly Rate"
+msgstr "Uurtarief"
+
 msgid "Hours"
 msgstr "Uren"
+
+#, python-brace-format
+msgid "Hours of {0}"
+msgstr "Uren {0}"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -17200,8 +17419,8 @@ msgid "If Churchit links the wrong person, because someone else has the same nam
 msgstr "Als Churchit de verkeerde persoon koppelt, omdat iemand anders dezelfde naam heeft, wis dan <b>Persoon met ophaalverbod</b> en typ meer dan de naam, bijvoorbeeld \"John Smith, de vader\"."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
-msgstr "Berekent Churchit uw belasting, dan vraagt een venster alles in één keer (zie Een voorganger toevoegen). Anders:"
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor and Staff in the United States). Otherwise:"
+msgstr "Berekent Churchit uw belasting, dan vraagt een venster alles in één keer (zie Een voorganger toevoegen en Medewerkers in de Verenigde Staten). Anders:"
 
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -17216,8 +17435,8 @@ msgid "If a church is in Churchit twice, open the record that should go, click <
 msgstr "Staat een kerk twee keer in Churchit, open dan het record dat weg moet, klik op <b>...</b> en daarna op <b>Hernoemen</b>. Typ bij <b>Nieuwe naam</b> het ID van de kerk die moet blijven, vink <b>Samenvoegen met bestaande</b> aan en klik op <b>Hernoemen</b>. De personen, bijeenkomsten, fondsen en andere records gaan dan over naar de kerk die blijft. Dit kunt u niet ongedaan maken."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
-msgstr "Komt er een betaaldag waarvan het jaar ontbreekt, dan stopt de salarisrun. Klik op <b>Belastingtabel maken</b> en neem de getallen uit IRS Publication 15-T over in het venster. Het laat zien waar elk getal staat."
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15."
+msgstr "Komt er een betaaldag waarvan het jaar ontbreekt, dan stopt de salarisrun. Klik op <b>Belastingtabel maken</b> en neem de getallen uit IRS Publication 15-T over in het venster. Het laat zien waar elk getal staat. Het laatste, de loongrens voor Social Security, staat in Publication 15."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17319,6 +17538,10 @@ msgstr "Als beide personen een andere waarde voor een gegeven hebben, toont het 
 msgid "If the word depends on gender and the person has none recorded, both words show, such as Grandson or Granddaughter. If Churchit can't work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
 msgstr "Als het woord van het geslacht afhangt en er bij de persoon geen geslacht is vastgelegd, worden beide woorden getoond, zoals Kleinzoon of Kleindochter. Als Churchit een relatie niet kan bepalen, bijvoorbeeld tussen twee kleinkinderen van de hoofdcontactpersoon, wordt alleen de naam getoond. Als u een relatie wilt wijzigen, opent u het gezin of de persoon die de relatie vastlegt."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours."
+msgstr "Wordt de medewerker per uur betaald, laat de regel dan weg. Typ in plaats daarvan op elke betaaldag het bedrag in, naast de uren."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If there are more than 10 records, they're deleted in the background and you get a message when it's done. The addresses of deleted families stay in the Address list, where a System Manager can delete them."
 msgstr "Meer dan 10 records worden op de achtergrond verwijderd, met een bericht als het klaar is. De adressen van verwijderde gezinnen blijven in de lijst met adressen staan, waar een systeembeheerder ze kan verwijderen."
@@ -17414,6 +17637,10 @@ msgstr ""
 "Als u tijdens de installatiewizard \"Voorbeeldgegevens maken\" hebt gekozen, is uw site gevuld met een voorbeeldkerk, personen, gezinnen, donaties, gebedsverzoeken en meer.\n"
 "\n"
 "Neem de tijd om de app te verkennen en te zien hoe alles werkt. Als u klaar bent om uw eigen gegevens in te voeren, kan een systeembeheerder op Voorbeeldgegevens beheren klikken om de voorbeeldrecords toe te voegen of te verwijderen. Verwijder de voorbeeldgegevens voordat u live gaat. Daarmee verdwijnt ook elk record dat u zelf hebt toegevoegd."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If you start in the middle of a year, record the earlier pay first (see Start in the middle of a year). Churchit needs it for the $100 and for the yearly limit."
+msgstr "Begint u halverwege een jaar, leg dan eerst het eerdere loon vast (zie Halverwege het jaar beginnen). Churchit heeft het nodig voor de $100 en voor de jaargrens."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "If you start with Churchit in the middle of a tax year, the year totals on the pay slips and in the Payroll Register should still count the whole year. An <b>Opening</b> run records a month that you paid before you started. It takes no money out of the funds and leaves nothing to pay."
@@ -17519,6 +17746,10 @@ msgstr "In Christus,"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "Voeg in Google Agenda de gekopieerde link toe onder Andere agenda's, Via URL. Iedereen met de link kan zien waar u dient."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027."
+msgstr "In januari krijgt elke voorganger een Form W-2 over het afgelopen jaar. Churchit vult het IRS-formulier in vanuit de definitieve loonstroken. Het eerste jaar is 2027."
+
 #. Description of a step in the Form Tour 'Prayer Request'
 msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
 msgstr "Stel bij Vermelding en vervaldatum een Einddatum in om het verzoek na een periode van gebed van de gebedslijsten te halen."
@@ -17541,6 +17772,10 @@ msgstr "Bezig"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr "In een huishouden met een kind waarvoor een <a href=\"/desk/manual%3A-people\">Ophaalverbod</a> actief is, krijgt elke check-in een nieuwe code, zodat een ophaalsticker alleen de personen vindt met wie hij is afgedrukt."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too."
+msgstr "In een run Beginstand of Correctie typt u beide belastingen zelf. Laat u ze weg, dan haalt de volgende betaaldag ze ook van dat loon."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -17581,6 +17816,9 @@ msgstr "Stel in het onderdeel <b>Wie mag inchecken</b> op het tabblad Aanwezighe
 #. Paragraph text in the Manual: People Workspace
 msgid "In the Family list, <b>Actions</b>, then <b>Email</b>, writes to each household at its own email address."
 msgstr "In de lijst Gezin schrijft <b>Acties</b> en dan <b>E-mail</b> naar elk huishouden op zijn eigen e-mailadres."
+
+msgid "In the PDF, type it on Copy 1, if your state or city wants a paper form."
+msgstr "Typ het in de PDF op Copy 1, als uw staat of stad een papieren formulier wil."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In the UK, the EU and other places, the law says that people must agree before a church contacts them. If that applies to you, tick <b>Contact People Only With Their Consent</b> on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a>, and the church will contact only people who said yes. When the box isn't ticked, the church contacts people until they say no. The church never contacts a person who has died."
@@ -17709,6 +17947,11 @@ msgstr "{0} op deze computer installeren"
 
 msgid "Installed"
 msgstr "Geïnstalleerd"
+
+#. Description of the 'Hourly Rate' (Currency) field in DocType 'Cit Regular
+#. Pay'
+msgid "Instead of an amount, for pay by the hour. The pay run asks for the hours."
+msgstr "In plaats van een bedrag, voor loon per uur. De salarisrun vraagt om de uren."
 
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -18385,6 +18628,11 @@ msgstr "Oud ID"
 #. Label of the legal_name (Data) field in DocType 'Cit Church'
 msgid "Legal Name"
 msgstr "Juridische naam"
+
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Less Than Half of the Time"
+msgstr "Minder dan de helft van de tijd"
 
 #. Description of the 'Enabled' (Check) field in DocType 'Cit Push Settings'
 msgid "Let members allow notifications on the Preferences page, and send them."
@@ -19068,6 +19316,13 @@ msgstr "Medische notities"
 
 msgid "Medical notes and emergency contact"
 msgstr "Medische notities en noodcontact"
+
+msgid "Medicare Wages"
+msgstr "Medicare-loon"
+
+#, python-brace-format, python-format
+msgid "Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
+msgstr "Medicare is 1,45% van {0}. Social Security is 6,2% van {1}, omdat het stopt zodra het loon van het jaar {2} bereikt. De kerk betaalt hetzelfde erbovenop."
 
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
@@ -20118,6 +20373,13 @@ msgstr "Geen foto"
 msgid "No Regular Pay This Time"
 msgstr "Deze keer geen vast loon"
 
+msgid "No Social Security or Medicare, because the church opted out with Form 8274."
+msgstr "Geen Social Security of Medicare, omdat de kerk er met Form 8274 van heeft afgezien."
+
+#, python-brace-format
+msgid "No Social Security or Medicare, because the worker got less than {0} this year."
+msgstr "Geen Social Security of Medicare, omdat de medewerker dit jaar minder dan {0} heeft gekregen."
+
 #. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
 msgid "No State Tax Withheld"
 msgstr "Geen staatsbelasting ingehouden"
@@ -20226,6 +20488,10 @@ msgstr "Geen gezin bekend"
 
 msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr "Er wordt geen federale belasting ingehouden, omdat de medewerker daar niet om heeft gevraagd."
+
+#, python-brace-format
+msgid "No federal tax is withheld, because the worker is exempt until {0}."
+msgstr "Er wordt geen federale belasting ingehouden, omdat de medewerker tot {0} vrijgesteld is."
 
 msgid "No files yet"
 msgstr "Nog geen bestanden"
@@ -20436,11 +20702,18 @@ msgstr "Geen"
 msgid "None enabled"
 msgstr "Geen ingeschakeld"
 
+#, python-brace-format
+msgid "None for a worker paid under {0} in the year."
+msgstr "Niets voor een medewerker die in het jaar minder dan {0} krijgt."
+
 msgid "None of these songs has an arrangement with words in its ChordPro chart."
 msgstr "Geen van deze liederen heeft een arrangement met tekst in het ChordPro-schema."
 
 msgid "None yet"
 msgstr "Nog geen"
+
+msgid "None. This church opted out with Form 8274."
+msgstr "Niets. Deze kerk heeft er met Form 8274 van afgezien."
 
 msgid "Not Canceled"
 msgstr "Niet geannuleerd"
@@ -20774,11 +21047,6 @@ msgstr "Voorganger"
 msgid "Officiant: {0}"
 msgstr "Voorganger: {0}"
 
-#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
-#. Tax Answers'
-msgid "Often none. Some states want it once you withhold federal tax."
-msgstr "Vaak geen. Sommige staten willen die zodra u federale belasting inhoudt."
-
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
 #. Label of the old_parent (Link) field in DocType 'Cit Location'
@@ -20828,6 +21096,10 @@ msgstr "Klik bij een ingediende run op <b>Loonstroken afdrukken</b> om ze allema
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On an Event, use <b>Team Needs</b> on the Service Plan tab to list the positions it needs and how many people each one takes. Recurring events and Fill From Template copy these needs. <b>Notes</b> on a need is a note to the people in that position, and each person sees only the note for their own position."
 msgstr "Zet bij een Bijeenkomst de functies die nodig zijn, en hoeveel mensen elke functie nodig heeft, in <b>Teambehoeften</b> op het tabblad Dienstplan. Terugkerende bijeenkomsten en Vullen uit sjabloon kopiëren deze behoeften. <b>Notities</b> bij een behoefte is een notitie voor de mensen in die functie: elke persoon ziet alleen de notitie van zijn eigen functie."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "On each payday, click the worker's name in the pay run and type the hours of the pay period. The box starts blank, so nobody is paid for the hours of the last time. If the worker had no hours, tick <b>No Regular Pay This Time</b>. The pay slip shows the hours and the rate."
+msgstr "Klik op elke betaaldag in de salarisrun op de naam van de medewerker en typ de uren van de loonperiode. Het vak begint leeg, zodat niemand wordt betaald voor de uren van de vorige keer. Had de medewerker geen uren, vink dan <b>Deze keer geen vast loon</b> aan. De loonstrook toont de uren en het tarief."
 
 #, python-brace-format
 msgid "On file now: {0}"
@@ -21288,10 +21560,25 @@ msgstr "Alleen voor lokale modellen of modellen zonder bewaring"
 msgid "Only if it is not the employer's usual one."
 msgstr "Alleen als het niet het gebruikelijke uitgaventype van de werkgever is."
 
+#. Description of the 'Form 8274 Filed On' (Date) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
+msgstr "Alleen als de kerk met dit formulier haar medewerkers buiten Social Security en Medicare heeft gehouden. Leeg voor de meeste kerken."
+
 #. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
 #. 'Cit US Tax Answers'
 msgid "Only if the pastor asks for it on a signed Form W-4."
 msgstr "Alleen als de voorganger erom vraagt op een ondertekend Form W-4."
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Only if the state takes none from this worker."
+msgstr "Alleen als de staat niets van deze medewerker heft."
+
+#. Description of the 'Exempt From Withholding' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+msgstr "Alleen als de medewerker het op het formulier aangeeft. Het geldt tot half februari van het volgende jaar."
 
 msgid "Only if there is none for this worker."
 msgstr "Alleen als er voor deze medewerker geen is."
@@ -21563,6 +21850,9 @@ msgstr "Open het webformulier Welkomstkaart en klik op <b>QR-code</b>. Kies bij 
 msgid "Open the Draft"
 msgstr "Concept openen"
 
+msgid "Open the Tax Answers"
+msgstr "Belastinggegevens openen"
+
 msgid "Open the browser menu, then tap Install."
 msgstr "Open het browsermenu en tik daarna op Installeren."
 
@@ -21660,6 +21950,9 @@ msgstr "Koppel deze bediening eventueel aan een groep van personen."
 msgid "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list."
 msgstr "Koppel deze bijeenkomst desgewenst aan een Bediening. Vereist als deze bijeenkomst moet verschijnen in de lijst Terugkerende bijeenkomsten van een Bediening."
 
+msgid "Or Hourly Rate"
+msgstr "Of uurtarief"
+
 msgid "Or update online:"
 msgstr "Of werk online bij:"
 
@@ -21673,6 +21966,10 @@ msgstr "Geordineerd, gemachtigd of aangesteld, en doet het werk van een geesteli
 #. Settings'
 msgid "Order of Worship"
 msgstr "Liturgie"
+
+#. Label of the other_work (Select) field in DocType 'Cit US Tax Answers'
+msgid "Ordinary Work for the Church"
+msgstr "Gewoon werk voor de kerk"
 
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Other"
@@ -25826,6 +26123,10 @@ msgstr "Aanmelden sluit {0}"
 msgid "Signature"
 msgstr "Handtekening"
 
+#. Label of the has_w4 (Check) field in DocType 'Cit US Tax Answers'
+msgid "Signed Form W-4 on File"
+msgstr "Ondertekend Form W-4 aanwezig"
+
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Signed Up"
 msgstr "Aangemeld"
@@ -25944,8 +26245,18 @@ msgstr "Dus:"
 msgid "Social Post"
 msgstr "Social-mediabericht"
 
+msgid "Social Security Wages"
+msgstr "Social Security-loon"
+
 msgid "Social Security and Medicare"
 msgstr "Social Security en Medicare"
+
+#, python-brace-format, python-format
+msgid "Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top."
+msgstr "Social Security is 6,2% en Medicare is 1,45% van {0}. De kerk betaalt hetzelfde erbovenop."
+
+msgid "Social Security wage base, from IRS Publication 15"
+msgstr "Loongrens voor Social Security, uit IRS Publication 15"
 
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Sommige antwoorden zijn voor iemand die niet bij deze aanmelding hoort."
@@ -27190,6 +27501,9 @@ msgstr "De begeleider"
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "De e-mailsjablonen Herinnering groepsaanwezigheid, Groepsbericht, Verzoek om lid te worden van groep en Besluit over lidmaatschap van groep bevatten de tekst van deze e-mails."
 
+msgid "The Employer Identification Number (EIN) must have nine digits."
+msgstr "Het Werkgeversidentificatienummer (EIN) moet negen cijfers hebben."
+
 msgid "The End Date cannot be before the Start Date."
 msgstr "De einddatum mag niet vóór de startdatum liggen."
 
@@ -27673,6 +27987,10 @@ msgstr "Het kerkelijk bureau plant de bijeenkomsten van de groep."
 msgid "The church pays this on top of your pay."
 msgstr "De kerk betaalt dit bovenop uw loon."
 
+#, python-brace-format
+msgid "The church pays {0} of its own on top."
+msgstr "De kerk betaalt zelf {0} erbovenop."
+
 #. Description of the 'Foundations' (Check) field in DocType 'Cit Features'
 msgid "The church record, statement of beliefs and their scripture references."
 msgstr "Het kerkrecord, de geloofsbelijdenis en de bijbelverwijzingen daarbij."
@@ -27896,6 +28214,10 @@ msgid "The family's name, usually the last name and the first name of the Primar
 msgstr "De naam van het gezin, meestal de achternaam en de voornaam van de Hoofdcontactpersoon, zoals ‘Doe - John’. Verandert de Hoofdcontactpersoon, dan verandert ook de voornaam na het streepje."
 
 #, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for a single worker, because there is no valid Form W-4."
+msgstr "De federale belasting komt uit de IRS-tabellen van {0} voor een alleenstaande medewerker, omdat er geen geldig Form W-4 is."
+
+#, python-brace-format
 msgid "The federal tax comes from the IRS tables of {0} for: {1}."
 msgstr "De federale belasting komt uit de IRS-tabellen van {0} voor: {1}."
 
@@ -27954,6 +28276,9 @@ msgstr "De vaste kosten per betaling, bijvoorbeeld 0,30."
 #. Paragraph text in the Manual: Website Workspace
 msgid "The footer links are <b>I'm New</b> (the Connection Card), <b>Prayer Request</b> (the prayer request form for visitors) and <b>Member Portal</b>. You can change them in the <b>Footer Items</b> table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back."
 msgstr "De links in de voettekst zijn <b>Ik ben nieuw</b> (de Welkomstkaart), <b>Gebedsverzoek</b> (het gebedsverzoekformulier voor bezoekers) en <b>Ledenportaal</b>. Wijzig ze in de tabel <b>Items in voettekst</b> op het tabblad Voettekst van Website-instellingen. Als een pagina uit staat in Kerkonderdelen, verdwijnt ook de link ernaar. Als u alle links in de voettekst met opzet verwijdert, zet een update van Churchit ze niet terug."
+
+msgid "The form could not be downloaded. Try again."
+msgstr "Het formulier kon niet worden gedownload. Probeer het opnieuw."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The form has a box that people never see but robots fill in. If that box is filled in, the card gets the status Spam and nobody is added. If a real guest's card was marked Spam, add the person yourself."
@@ -28050,6 +28375,9 @@ msgstr "De kop bovenaan de pagina Over ons. Die begint als ‘About Our Church�
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "De startpagina verwelkomt een bezoeker en toont wat er nu gebeurt. Hij is opgebouwd uit blokken, de een na de ander:"
+
+msgid "The hours can't be less than 0."
+msgstr "De uren kunnen niet minder dan 0 zijn."
 
 msgid "The household photo was changed."
 msgstr "De foto van het huishouden is gewijzigd."
@@ -28352,6 +28680,11 @@ msgstr "De volgende bijeenkomst is op {0}. Ze verschijnt hier nadat ze heeft pla
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "De eerstvolgende trouwdag, vandaag meegerekend. De Trouwdagwens wordt dan verzonden."
 
+#. Description of the 'Employer Identification Number (EIN)' (Data) field in
+#. DocType 'Cit Payroll Employer'
+msgid "The nine digits from the IRS, for Form W-2."
+msgstr "De negen cijfers van de IRS, voor Form W-2."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The note arrives from 06:00 on Monday in your notifications (the bell), and by email if the site sends email. It has five sentences, such as \"Attendance rose to 142 last week\", with links to the lists behind the numbers."
 msgstr "De notitie komt vanaf 06:00 op maandag in uw meldingen (de bel), en per e-mail wanneer de site e-mail verzendt. Ze heeft vijf zinnen, zoals \"De aanwezigheid steeg vorige week naar 142\", met links naar de lijsten achter de getallen."
@@ -28408,6 +28741,9 @@ msgstr "De volgorde van onderdelen van de kerkelijke bijeenkomst."
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
 msgstr "De volgorde van de dienst. Vink <i>Kop</i> aan op een regel om een onderdeel van de dienst te beginnen, zoals de eredienst. Kies bij een lied het <i>Arrangement</i> en laat <i>Toonsoort</i> leeg om de toonsoort daarvan te gebruiken. <i>Getoond</i> en <i>Afgedrukt</i> geven voor CCLI aan hoe de tekst is gekopieerd. <i>Teamnotities</i> zijn alleen voor wie meedient en komen nooit in de weekbrief."
+
+msgid "The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+msgstr "De andere exemplaren tonen alleen de laatste vier cijfers. Zijn die leeg, typ dan Laatste cijfers belasting-ID bij de medewerker in en download het formulier opnieuw."
 
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "De andere persoon wordt met deze samengevoegd. Alles wat hem of haar noemt, gaat naar de persoon die u houdt, en zijn of haar record wordt verwijderd. U kunt dit niet ongedaan maken."
@@ -28782,6 +29118,9 @@ msgstr "Het systeem waar de personen vandaan komen. Spreadsheet als het leeg is.
 msgid "The system this record was imported from."
 msgstr "Het systeem waaruit dit record is geïmporteerd."
 
+msgid "The take-home pay is before the state tax."
+msgstr "Het nettoloon is vóór de staatsbelasting."
+
 #. Description of a step in the Form Tour 'Church Task'
 msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
 msgstr "De takenlijst zet de eerst vervallende bovenaan, en elke toegewezen persoon krijgt een herinnering voordat de taak vervalt."
@@ -28911,6 +29250,11 @@ msgstr "De tekst is afgedrukt, bijvoorbeeld in een weekbrief. Liedgebruik telt h
 #. Description of the 'Displayed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were shown on a screen. Song Usage counts it for CCLI."
 msgstr "De tekst is op een scherm getoond. Liedgebruik telt het voor CCLI."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church pays the same amount on top."
+msgstr "De medewerker betaalt 6,2% voor Social Security en 1,45% voor Medicare, en de kerk betaalt hetzelfde bedrag erbovenop."
 
 #. Description of a step in the Form Tour 'Payroll Worker'
 msgid "The worker's name as on their tax papers.<br><br><b>Type the Full Legal Name to continue.</b>"
@@ -30471,11 +30815,21 @@ msgstr "Typ een naam"
 msgid "Type a reference such as John 3:16-18."
 msgstr "Typ een verwijzing, zoals John 3:16-18."
 
+#, python-brace-format
+msgid "Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+msgstr "Typ voor {0} een bedrag of een uurtarief, niet allebei. Alleen loon heeft een uurtarief."
+
+msgid "Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave."
+msgstr "Typ een bedrag of een uurtarief. Voeg een regel toe voor pensioen, zorg, lokale belasting of betaald verlof."
+
 msgid "Type at least one line, or tick No Regular Pay This Time."
 msgstr "Typ ten minste één regel, of vink Deze keer geen vast loon aan."
 
 msgid "Type each line of pay, tax and deduction on your report, but not its totals."
 msgstr "Typ elke regel met loon, belasting en inhouding van uw overzicht, maar niet de totalen."
+
+msgid "Type it at www.ssa.gov/bso too, where you file the form for free."
+msgstr "Typ het ook op www.ssa.gov/bso, waar u het formulier gratis indient."
 
 #. Label of the type (Data) field in DocType 'Cit Event Attendance Type'
 msgid "Type of Attendance"
@@ -30518,8 +30872,16 @@ msgstr "Typ de eerste letter van elk woord"
 msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr "Typ de Bijbelgedeelten waarop dit geloofspunt rust, zoals Romeinen 3:23; Efeziërs 2:8-9. Ze staan op de website onder de verklaring."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the rate in <b>Or Hourly Rate</b>, and leave the amount blank. For overtime, add a row <b>Overtime</b> with its own rate."
+msgstr "Typ het tarief in <b>Of uurtarief</b> en laat het bedrag leeg. Voeg voor overuren een regel <b>Overtime</b> toe met een eigen tarief."
+
 msgid "Type the reference of the passage."
 msgstr "Typ de verwijzing van het gedeelte."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the state tax there too, because it changes with the hours."
+msgstr "Typ daar ook de staatsbelasting, omdat die met de uren verandert."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Type the year that a child finishes high school in <b>Graduation Year</b>. Churchit shows the school grade in <b>Grade</b> and updates it each day: Kindergarten in the school year that starts 13 years before graduation, then Grade 1 to Grade 12, then Graduated. The grade goes up on the first day of the month in <b>School Year Starts In</b> in <b>People Settings</b> (August at first). The Graduation Year field shows for children, and for adults who have one."
@@ -30530,6 +30892,9 @@ msgstr "Typ uw telefoonnummer of scan uw incheckcode"
 
 msgid "Type:"
 msgstr "Type:"
+
+msgid "Typed each payday"
+msgstr "Per betaaldag ingevuld"
 
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
@@ -31743,6 +32108,10 @@ msgstr "Geeft de voorganger u een nieuw Form W-4, open dan de medewerker en daar
 msgid "When the person said so."
 msgstr "Wanneer de persoon het zei."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the rate changes, add a row to Regular Pay with the new rate and the day from which it counts."
+msgstr "Verandert het tarief, voeg dan in Vast loon een regel toe met het nieuwe tarief en de dag vanaf wanneer het geldt."
+
 #. Description of the 'Requested On' (Datetime) field in DocType 'Cit Ministry
 #. Team Assignment'
 msgid "When the request was sent. Requests go daily, or at once with Send Requests Now."
@@ -32185,6 +32554,9 @@ msgstr "Ingetrokken"
 msgid "Withheld"
 msgstr "Ingehouden"
 
+msgid "Withheld, and the church pays the same amount"
+msgstr "Ingehouden, en de kerk betaalt hetzelfde bedrag"
+
 #. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
 #. Answers'
 msgid "Withhold Federal Income Tax"
@@ -32193,6 +32565,11 @@ msgstr "Federale inkomstenbelasting inhouden"
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr "Zonder rol in het huishouden is een persoon vanaf deze leeftijd een volwassene, anders een kind. Een Welkomstkaart van iemand die jonger is, toont een melding."
+
+#. Description of the 'Signed Form W-4 on File' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Without one, Churchit uses the IRS rule for the Start Date."
+msgstr "Zonder dit formulier gebruikt Churchit de IRS-regel voor de startdatum."
 
 msgid "Witness"
 msgstr "Getuige"
@@ -32249,6 +32626,11 @@ msgstr "Telefoon werk"
 #. Label of the work_phone (Data) field in DocType 'Cit Planning Center Import'
 msgid "Work Phone Number"
 msgstr "Telefoonnummer werk"
+
+#. Description of the 'Ordinary Work for the Church' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Work that is not a minister's, such as in the office. Blank if there is none."
+msgstr "Werk dat niet dat van een geestelijke is, bijvoorbeeld op kantoor. Leeg als er geen is."
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
@@ -32550,6 +32932,9 @@ msgstr "Een lid kan hetzelfde gedeelte niet twee keer in dezelfde vertaling toev
 
 msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
 msgstr "Zolang er voor een kind een ophaalverbod actief is, kunt u het kind niet uitnodigen voor het portaal, omdat de persoon met ophaalverbod de uitnodiging zou kunnen lezen."
+
+msgid "You can't open pay records yet. A System Manager chooses who can, under Payroll in Churchit Features."
+msgstr "U kunt nog geen salarisrecords openen. Een Systeembeheerder kiest wie dat kan, onder Salarisadministratie in Kerkonderdelen."
 
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Zolang er voor een kind een ophaalverbod actief is, kunt u geen link voor gegevens verzenden, omdat de persoon met ophaalverbod die zou kunnen openen. Wijzig de gegevens in plaats daarvan op dit formulier."
@@ -33035,6 +33420,9 @@ msgstr "een andere aanmelding"
 msgid "another {0} record"
 msgstr "een ander record van {0}"
 
+msgid "answer how much ordinary work this minister does, in the tax answers."
+msgstr "geef in de belastinggegevens aan hoeveel gewoon werk deze geestelijke doet."
+
 msgid "answer the tax questions first."
 msgstr "beantwoord eerst de belastingvragen."
 
@@ -33083,8 +33471,8 @@ msgid "email address"
 msgstr "e-mailadres"
 
 #, python-brace-format
-msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-msgstr "beëindig de regel {0} in het Vast loon van deze medewerker. Churchit berekent de belasting van een geestelijke."
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out this tax."
+msgstr "beëindig de regel {0} in het Vast loon van deze medewerker. Churchit berekent deze belasting."
 
 #, python-brace-format
 msgid "for {0}"
@@ -33142,6 +33530,10 @@ msgstr "er wordt meer ingehouden dan betaald. Controleer de bedragen."
 
 msgid "nickname of first name"
 msgstr "roepnaam van voornaam"
+
+#, python-brace-format
+msgid "no hours are typed for {0}."
+msgstr "er zijn geen uren ingevuld voor {0}."
 
 msgid "no model"
 msgstr "geen model"
@@ -33212,11 +33604,26 @@ msgid "status"
 msgstr "status"
 
 #, python-brace-format
-msgid "take off the line {0}. Churchit works out the tax of a minister."
-msgstr "haal de regel {0} weg. Churchit berekent de belasting van een geestelijke."
+msgid "take off the line {0}. Churchit works out this tax."
+msgstr "haal de regel {0} weg. Churchit berekent deze belasting."
+
+#, python-brace-format
+msgid "take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+msgstr "haal de regel {0} weg. De kerk heeft er met Form 8274 van afgezien, en deze belasting betalen kan dat ongedaan maken."
 
 msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
 msgstr "de Local Tax is het gewone bedrag, maar het loon is niet het gewone. Controleer het."
+
+msgid "the day or the filing status of the Form W-4 is missing."
+msgstr "de dag of de aangiftestatus van het Form W-4 ontbreekt."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+msgstr "de vrijstelling op het Form W-4 is op {0} afgelopen, dus wordt er federale belasting ingehouden zoals voor een alleenstaande medewerker. Vraag een nieuw formulier en voeg nieuwe belastinggegevens toe."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+msgstr "de vrijstelling op het Form W-4 geldt tot {0}. Is de medewerker dan nog vrijgesteld, vraag dan een nieuw formulier en voeg nieuwe belastinggegevens toe."
 
 msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
 msgstr "de federale belasting kan te laag zijn, omdat het vaste loon niet op deze loonstrook staat. Voeg een gift liever toe aan een gewone betaaldag."
@@ -33234,12 +33641,19 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "de loonperiode is korter dan gewoonlijk. Controleer de bedragen."
 
 #, python-brace-format
+msgid "the pay slip of {0} shows no Social Security or Medicare. Churchit takes it that both were paid. Check that."
+msgstr "de loonstrook van {0} toont geen Social Security of Medicare. Churchit neemt aan dat beide zijn betaald. Controleer dat."
+
+#, python-brace-format
 msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
 msgstr "de staatsbelasting is voor het laatst opgezocht op {0}. Sindsdien zijn het jaar, het loon of de belastinggegevens veranderd."
 
 #, python-brace-format
 msgid "the {0} {1}"
 msgstr "de {0} {1}"
+
+msgid "there is no Social Security or Medicare. Type both, or the next payday takes them from this pay too."
+msgstr "er is geen Social Security of Medicare. Typ beide in, anders haalt de volgende betaaldag ze ook van dit loon."
 
 msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr "er is nog geen loon. Open de medewerker en voeg het vaste loon toe."
@@ -33251,8 +33665,15 @@ msgstr "deze regels zijn voor het laatst gecontroleerd in {0}. Belastingtabellen
 msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
 msgstr "dit is de eerste federale belasting van de kerk. Vanaf nu dient ze elk kwartaal Form 941 in."
 
+#, python-brace-format
+msgid "this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant, tick {1} in new tax answers and type the tax yourself."
+msgstr "deze medewerker krijgt dit jaar meer dan {0}, en Churchit berekent de Additional Medicare Tax niet. Vraag het een accountant, vink {1} aan in nieuwe belastinggegevens en typ de belasting zelf."
+
 msgid "type the amounts."
 msgstr "typ de bedragen."
+
+msgid "type the hours, or tick No Regular Pay This Time."
+msgstr "typ de uren, of vink Deze keer geen vast loon aan."
 
 msgid "type the state tax, or tick No State Tax."
 msgstr "typ de staatsbelasting, of vink Geen staatsbelasting ingehouden aan."
@@ -33271,6 +33692,10 @@ msgstr "is gedoopt op {0} {1} {2} in {3}."
 #, python-brace-format
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "is aangenomen als lid van {0} op {1} {2} {3}."
+
+#, python-brace-format
+msgid "with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+msgstr "bij zoveel gewoon werk gelden andere belastingregels voor al het loon. Vraag het een accountant, vink {0} aan in de belastinggegevens en typ de belasting zelf."
 
 msgid "your church"
 msgstr "uw kerk"
@@ -33350,6 +33775,10 @@ msgstr "{0} bevat al de uitgaven van {1}, dus het totaal van de uitgaven telt ze
 #, python-brace-format
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} dient al op hetzelfde moment bij {1}."
+
+#, python-brace-format
+msgid "{0} an hour. Type the hours of this pay period."
+msgstr "{0} per uur. Typ de uren van deze loonperiode."
 
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
@@ -33715,6 +34144,10 @@ msgid "{0} has no field {1} to filter or show."
 msgstr "{0} heeft geen veld {1} om te filteren of te tonen."
 
 #, python-brace-format
+msgid "{0} has no final pay slip in {1}."
+msgstr "{0} heeft geen definitieve loonstrook in {1}."
+
+#, python-brace-format
 msgid "{0} has no login, so no access"
 msgstr "{0} heeft geen login, dus geen toegang"
 
@@ -33749,6 +34182,10 @@ msgstr "{0} heeft {1} hoofdstukken."
 #, python-brace-format
 msgid "{0} holds no verses."
 msgstr "{0} bevat geen verzen."
+
+#, python-brace-format
+msgid "{0} hours at {1}"
+msgstr "{0} uur à {1}"
 
 #, python-brace-format
 msgid "{0} household"
@@ -33994,6 +34431,10 @@ msgid "{0} is on {1}, not today. Check in anyway?"
 msgstr "{0} staat op {1}, niet vandaag. Toch inchecken?"
 
 #, python-brace-format
+msgid "{0} is only for a pastor or other minister. Choose another item."
+msgstr "{0} is alleen voor een voorganger of andere geestelijke. Kies een ander item."
+
+#, python-brace-format
 msgid "{0} is outside the 66 books of the Bible, which is not supported yet."
 msgstr "{0} valt buiten de 66 boeken van de Bijbel, wat nog niet wordt ondersteund."
 
@@ -34080,6 +34521,10 @@ msgstr "{0} min {1} s"
 #, python-brace-format
 msgid "{0} missionaries not shown for their safety"
 msgstr "{0} zendelingen niet getoond met het oog op veiligheid"
+
+#, python-brace-format
+msgid "{0} more"
+msgstr "{0} extra"
 
 #, python-brace-format
 msgid "{0} name tag(s) sent to the printer."
@@ -34413,6 +34858,10 @@ msgstr "{0}: standaardinhouding"
 #, python-brace-format
 msgid "{0}: Step 2 Box Checked"
 msgstr "{0}: vakje van stap 2 aangevinkt"
+
+#, python-brace-format
+msgid "{0}: What You Still Type"
+msgstr "{0}: wat u nog zelf typt"
 
 #, python-brace-format
 msgid "{0}: card {1}"

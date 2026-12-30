@@ -182,8 +182,8 @@ msgid "- <b>Approvers</b>: the users who approve this room's bookings. Each appr
 msgstr "- <b>Aprobatori</b>: utilizatorii care aprobă rezervările acestei săli. Fiecare aprobator are nevoie de rolul Personalul bisericii sau Administrator al bisericii și de acces la biserica sălii. Când tabelul este gol, aprobă Administratorii bisericii."
 
 #. Paragraph text in the Help Workspace
-msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it."
-msgstr "- <b>Ecranul Aplicații</b>: o pagină cu o placă pentru fiecare aplicație pe care o puteți folosi. Faceți clic pe sigla din partea de sus a dock-ului pentru a o deschide."
+msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead."
+msgstr "- <b>Ecranul Aplicații</b>: o pagină cu o placă pentru fiecare aplicație pe care o puteți folosi. Faceți clic pe sigla din partea de sus a dock-ului pentru a o deschide. Când Churchit este singura dumneavoastră aplicație, nu aveți ce alege, așa că se deschide direct Churchit."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Ask before every change.</b> Each chat has an <b>Approval Mode</b>. In <b>Ask</b>, the agent asks before every change. In <b>Auto</b>, a second AI approves the changes the person asked for. In <b>Auto-approve</b>, nobody approves them. Churchit starts each new chat that a person opens in Ask, even if the picker shows Auto before the first message. Ask your staff to keep Ask and to read each change."
@@ -559,6 +559,10 @@ msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and 
 msgstr "- <b>Data de sfârșit</b> (în secțiunea Listare și expirare): ultima dată și oră la care cererea rămâne pe listele de rugăciune. Lăsați gol pentru a păstra cererea până când se schimbă starea ei."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Exempt workers.</b> Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick <b>Exempt From Withholding</b>. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count."
+msgstr "- <b>Angajați scutiți.</b> Cui declară pe Form W-4 că este scutit nu i se reține impozit federal pe venit. Bifați <b>Scutit de reținere</b>. Scutirea durează până la mijlocul lunii februarie a anului următor. Din ianuarie, statul de plată vă amintește să cereți un formular nou, care trebuie semnat în anul nou. Social Security și Medicare se plătesc în continuare."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Federal Income Tax</b> goes on line 3."
 msgstr "- <b>Impozit federal pe venit</b> se trece pe rândul 3."
 
@@ -589,6 +593,10 @@ msgstr "- <b>Flow</b>, agenții IA ai Frappe, unde un membru al personalului con
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Form Submitted</b>: a person sends a form. Which is the Question Set."
 msgstr "- <b>Formular trimis</b>: o persoană trimite un formular. Care este Chestionarul."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Form W-2.</b> Churchit doesn't fill in this form for staff yet. Set the Payroll Register to <b>Year</b>, and type its numbers at <code>www.ssa.gov/bso</code>, which is free."
+msgstr "- <b>Form W-2.</b> Churchit nu completează încă acest formular pentru personal. Setați Registrul de salarii la <b>An</b> și scrieți cifrele pe <code>www.ssa.gov/bso</code>, care este gratuit."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Form</b>: the page where you fill in and change a record. You must fill in any field with a red *."
@@ -967,6 +975,10 @@ msgstr "- <b>Manualul Operațiuni</b>: Găsește acțiuni de întreprins."
 msgid "- <b>Order of Worship</b>: the event's schedule, with times and the titles of linked songs, sermons and other items. If no item has a time, the time column is left out. A Collection item prints as Offering."
 msgstr "- <b>Ordinea serviciului divin</b>: programul întâlnirii, cu orele și titlurile cântărilor, predicilor și altor elemente legate. Când niciun element nu are oră, coloana de oră este omisă. Un element Colectă se imprimă ca Ofrandă."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Ordinary work.</b> If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in <b>Ordinary Work for the Church</b>. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant."
+msgstr "- <b>Muncă obișnuită.</b> Dacă pastorul face și o muncă ce nu este de slujitor, de exemplu la secretariat, alegeți cât de mult în <b>Muncă obișnuită pentru biserică</b>. Pentru mai puțin de jumătate din timpul lui, nu se schimbă nimic. De la jumătate în sus, pentru tot venitul se aplică alte reguli, așa că statul de plată se oprește. Întrebați un contabil."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>Alt adult</b>: un adult care locuiește acolo, dar nu are autoritate asupra copiilor, de exemplu un bunic, un fiu adult sau un chiriaș."
@@ -1144,6 +1156,10 @@ msgid "- <b>Requires Approval</b>: tick this when someone must approve each book
 msgstr "- <b>Necesită aprobare</b>: bifați când cineva trebuie să aprobe fiecare rezervare. Fără ea, fiecare rezervare este aprobată imediat."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> Box 12 with its code, such as E for a 403(b), and the <b>Retirement plan</b> box in box 13."
+msgstr "- <b>Pensie.</b> Caseta 12 cu codul ei, de ex. E pentru un 403(b), și căsuța <b>Retirement plan</b> din caseta 13."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr "- <b>Pensie.</b> Ce economisește pastorul într-un plan 403(b) este un rând în plata obișnuită, cu planul în <b>De plătit către</b>."
 
@@ -1244,8 +1260,16 @@ msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back
 msgstr "- <b>Amână</b>: ascunde o fișă până la o dată, inițial 7 zile. Revine singură."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security Wages</b> and <b>Medicare Wages</b> go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it."
+msgstr "- <b>Venit supus Social Security</b> și <b>Venit supus Medicare</b> merg pe rândurile 5a și 5c. Formularul calculează din ele ambele jumătăți ale contribuției. Dacă totalul din formular diferă cu câțiva cenți de ce ați plătit, este o rotunjire, iar rândul 7 este pentru asta."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
 msgstr "- <b>Social Security.</b> O biserică nu reține Social Security sau Medicare de la un slujitor. Pastorii le plătesc odată cu propria declarație fiscală, dacă nu au un Form 4361 aprobat. Mulți cer o reținere suplimentară ca să le acopere."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>State and local tax.</b> Boxes 15 to 20."
+msgstr "- <b>Impozitul de stat și cel local.</b> Casetele 15 până la 20."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1351,6 +1375,10 @@ msgstr "- <b>Portalul membrilor</b>: un membru deschide <b>Cererile mele de rug�
 msgid "- <b>The member portal</b>: on the <b>Sign-Ups</b> page, a signed-in member sees every event of their church that takes sign-ups now, even if it isn't published or doesn't take guests. If an event has selections or questions, the member is sent to the Register page to choose the options and answer the questions. Members sign up as their own person."
 msgstr "- <b>Portalul membrilor</b>: un membru autentificat vede, pe pagina <b>Înscrieri</b>, toate întâlnirile bisericii sale care primesc înscrieri acum, chiar și una care nu este publicată sau nu primește oaspeți. O întâlnire cu selecții sau întrebări îl trimite pe membru la pagina Înscriere, unde alege opțiunile și răspunde la întrebări. Membrul se înscrie ca propria persoană."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The name.</b> Churchit takes the last word of the legal name as the last name. Correct a last name that has two words."
+msgstr "- <b>Numele.</b> Churchit ia ultimul cuvânt din numele din acte drept nume de familie. Corectați un nume de familie format din două cuvinte."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>The risk flag.</b> When the AI sees a possible risk of harm, Churchit immediately gives each Church Pastoral Care user of the church a To Do: \"Read this prayer request now.\""
 msgstr "- <b>Semnalul de risc.</b> Când IA observă un posibil risc de vătămare, Churchit dă imediat fiecărui utilizator Îngrijire pastorală a bisericii al bisericii o sarcină De făcut: „Citiți acum această cerere de rugăciune.”"
@@ -1362,6 +1390,10 @@ msgstr "- <b>Chioșcul de check-in individual</b>: familiile își fac singure c
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>The website</b>: a guest who isn't signed in fills in the anonymous form at /prayer-request-anonymous/new, which the <b>Ask for prayer</b> links on the website open. After they send it, the page says that staff read each request before it goes on the prayer list. A guest's request always waits for approval (see below)."
 msgstr "- <b>Site-ul web</b>: un oaspete care nu este autentificat completează formularul anonim la /prayer-request-anonymous/new. Linkurile <b>Cereți rugăciune</b> de pe site îl deschid. După ce un oaspete îl trimite, pagina spune că personalul citește fiecare cerere înainte ca aceasta să intre pe lista de rugăciune. O cerere de la un oaspete așteaptă întotdeauna aprobarea (vezi mai jos)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The whole Social Security number, on Copy 1 only.</b> Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as <code>***-**-6789</code>, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4."
+msgstr "- <b>Numărul Social Security întreg, doar pe Copy 1.</b> Copy 1 este pentru un stat sau un oraș care vrea un formular pe hârtie. Exemplarele pastorului arată doar ultimele patru cifre, de ex. <code>***-**-6789</code>, lucru permis de IRS. Churchit nu cere niciodată numărul întreg: păstrați-l pe Form W-4 semnat."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>This manual</b>: Explain on a report, the Weekly AI Note and the suggestions on new requests."
@@ -1576,6 +1608,10 @@ msgstr "- O ciornă setează doar câmpurile pe care le-ați putea seta dumneavo
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\", and you'll need to ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
 msgstr "- Un link de ciornă funcționează doar pentru persoana pentru care a fost făcut și doar o oră. Altfel afișează „Ciornă negăsită”: cereți o ciornă nouă. O aplicație IA poate face 30 de ciorne pe oră pentru o persoană. O ciornă a unei înregistrări anulate este refuzată."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A health premium that's withheld before tax lowers both taxes. What the worker saves in a 403(b) plan doesn't."
+msgstr "- O primă de asigurare de sănătate reținută înainte de impozit micșorează ambele contribuții. Ce economisește angajatul într-un plan 403(b) nu le micșorează."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- A large message can take a while. If it's still sending after the time allowed, it picks up again by itself about 15 minutes later."
 msgstr "- Un mesaj mare poate dura puțin. Dacă încă se trimite după timpul permis, continuă singur după aproximativ 15 minute."
@@ -1784,6 +1820,10 @@ msgstr "- Churchit compară fiecare persoană nouă cu persoanele deja existente
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- Churchit numără perioada următoare pornind de la cea mai nouă cheltuială creată pentru misionar. Dacă ștergeți cea mai nouă ciornă, Churchit o creează din nou a doua zi. Pentru a omite o plată, lăsați ciorna ei nevalidată."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit doesn't check the minimum wage, or who has to get overtime. Your state's website tells you the rules."
+msgstr "- Churchit nu verifică salariul minim și nici cine trebuie să primească ore suplimentare. Site-ul statului dumneavoastră vă spune regulile."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
 msgstr "- Churchit nu scoate persoana din echipele, grupurile și întâlnirile în care se află deja, așa că faceți acest lucru dumneavoastră."
@@ -1924,6 +1964,14 @@ msgstr "- Tot ce indică înregistrarea eliminată se mută la cea păstrată: p
 msgid "- First-Time Visitors: people who first attended in the last 30 days and are not Members."
 msgstr "- Vizitatori pentru prima dată: persoane care au participat prima dată în ultimele 30 de zile și nu sunt Membri."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, Church Payroll Editors can click <b>Form W-2</b> beside the year, when there is <b>One Row for Each</b> <b>Year</b> (see Fill in Form W-2)."
+msgstr "- Pentru o biserică din Statele Unite, Editorii de salarizare ai bisericii pot face clic pe <b>Form W-2</b> lângă an, când <b>Un rând pentru fiecare</b> este setat la <b>An</b> (vedeți Completați Form W-2)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, the register also shows the pay that each tax was taken from: <b>Taxable Pay</b> for the income tax, <b>Social Security Wages</b> and <b>Medicare Wages</b>."
+msgstr "- Pentru o biserică din Statele Unite, registrul arată și venitul din care s-a calculat fiecare impozit: <b>Venit impozabil</b> pentru impozitul pe venit, <b>Venit supus Social Security</b> și <b>Venit supus Medicare</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a full refund in the same year as the gift, open the gift's collection and cancel it. Churchit takes the gift out of the fund and sets the Online Donation to <b>Refunded</b>. Don't amend that collection."
 msgstr "- Pentru o rambursare integrală în același an cu darul, deschideți colecta darului și anulați-o. Churchit scoate darul din fond și setează Donația online la <b>Rambursat</b>. Nu modificați acea colectă."
@@ -2008,6 +2056,10 @@ msgstr "- Cu o singură biserică publicată sau cu opțiunea mai multe biserici
 msgid "- If sending stops, the Church Email goes back to Draft, with a comment on it that says why. When you send it again, it goes only to the people who didn't get it yet."
 msgstr "- Dacă trimiterea se oprește, E-mailul bisericii revine la Ciornă, iar un comentariu la el spune de ce. Când îl trimiteți din nou, îl primesc doar persoanele care nu l-au primit încă."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If someone gets more than $200,000 in a year, another tax comes on top. Churchit doesn't work that one out, so the pay run stops."
+msgstr "- Dacă cineva primește peste $200,000 într-un an, se mai adaugă o contribuție. Churchit nu o calculează, așa că statul de plată se oprește."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- If someone shares their email, phone or address but has none of their own, the family's shows instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
 msgstr "- Dacă cineva își partajează e-mailul, telefonul sau adresa, dar nu are unele proprii, se afișează în schimb cele ale familiei, din <b>Telefon și e-mail ale gospodăriei</b> și <b>Adresa de domiciliu</b> ale familiei."
@@ -2017,8 +2069,12 @@ msgid "- If the caregiver has a desk login, the request goes on their To Do list
 msgstr "- Când îngrijitorul are autentificare în birou, cererea merge în lista lui De făcut, cu data termenului, și primește un e-mail. Când alegeți un îngrijitor nou, cererea se mută în lista acelei persoane. Când o rezolvați sau o închideți, iese din listă."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
-msgstr "- Dacă biserica plătește doar pastori, bifați căsuța de pe rândul 4, pentru că nicio parte din venit nu este supusă Social Security sau Medicare."
+msgid "- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- Dacă biserica plătește doar pastori sau a depus Form 8274, bifați căsuța de pe rândul 4, pentru că nicio parte din venit nu este supusă Social Security sau Medicare."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays someone less than $100 in a calendar year, neither tax is due. From $100 on, both count from the first dollar."
+msgstr "- Dacă biserica plătește cuiva mai puțin de $100 într-un an calendaristic, nu se datorează niciuna dintre cele două contribuții. De la $100 în sus, ambele se calculează de la primul dolar."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2295,6 +2351,10 @@ msgstr "- Un membru autentificat își vede mai întâi propria biserică. Porta
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
 msgstr "- Site-urile cu o singură biserică nu văd niciodată câmpul Biserică."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Social Security stops when the pay of the year reaches the limit of the IRS, which is $192,300 in 2027."
+msgstr "- Social Security se oprește când venitul din an ajunge la limita stabilită de IRS, care este de $192,300 în 2027."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Staff can still read the person's details in the desk. The choice stops only Churchit's own AI features."
@@ -3198,6 +3258,10 @@ msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. Deschideți <b>Angajați</b> și faceți clic pe <b>Adaugă angajat</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. In <b>Kind of Worker</b>, choose <b>Other Staff</b>."
+msgstr "1. Deschideți <b>Angajați</b> și faceți clic pe <b>Adaugă Angajat</b>. La <b>Fel de angajat</b>, alegeți <b>Alt personal</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
 msgstr "1. Deschideți <b>Angajați</b> și faceți clic pe <b>Adaugă Angajat</b>. Pentru a completa numele și adresa, alegeți persoana în <b>Copiază de la o persoană</b>."
 
@@ -3224,6 +3288,10 @@ msgstr "1. Deschideți vizualizarea Raport despre persoane. Se deschide pe Stare
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. Deschideți Persoana sau Misionarul și adăugați un rând în <b>Scrisori către biserică</b>. Rândul începe cu data de astăzi."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open the employer and type the <b>Employer Identification Number (EIN)</b>."
+msgstr "1. Deschideți angajatorul și completați câmpul <b>Număr de identificare al angajatorului (EIN)</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
@@ -3339,6 +3407,10 @@ msgstr "2. Obțineți linkul: adresa site-ului dumneavoastră urmată de /give, 
 msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr "2. În <b>Fel de angajat</b>, alegeți <b>Pastor sau alt slujitor</b>. Este cineva ordinat, autorizat sau numit, care face lucrarea unui slujitor. Scrieți cine a hotărât acest lucru și când, de exemplu ședința prezbiterilor."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Regular Pay</b>, type the amount for each payday, or an hourly rate."
+msgstr "2. În <b>Plată obișnuită</b>, scrieți suma pentru fiecare zi de plată sau un tarif pe oră."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. În <b>Trimite ca</b>, alegeți <b>E-mail</b> sau <b>Mesaj SMS</b>."
@@ -3366,6 +3438,10 @@ msgstr "2. În fila Detalii, adăugați câte un rând în <b>Pași</b> pentru f
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Open the file in a spreadsheet. Delete each row whose Description starts with \"Online gift to the\" (gifts from your Give page), each row whose Status is not Paid, and each row with an Amount Refunded."
 msgstr "2. Deschideți fișierul într-o foaie de calcul. Ștergeți fiecare rând a cărui Description începe cu \"Online gift to the\" (daruri de pe pagina dumneavoastră Dăruiește), fiecare rând al cărui Status nu este Paid și fiecare rând cu o valoare la Amount Refunded."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Open the worker and check the address and <b>Tax ID Ending</b>, the last four digits of the Social Security number."
+msgstr "2. Deschideți angajatul și verificați adresa și <b>Ultimele cifre ale codului fiscal</b>, adică ultimele patru cifre ale numărului Social Security."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "2. Pay from your bank or on the official website."
@@ -3464,6 +3540,10 @@ msgid "3. Click the state in the table and look for its withholding tables or it
 msgstr "3. Faceți clic pe stat în tabel și căutați tabelele de reținere sau calculatorul lui. Verificați că sunt pentru anul zilei de plată."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Copy the answers from the worker's signed Form W-4. If you have none, untick <b>Signed Form W-4 on File</b>. The IRS then wants tax withheld as for a single person."
+msgstr "3. Copiați răspunsurile din Form W-4 semnat de angajat. Dacă nu aveți unul, debifați <b>Form W-4 semnat la dosar</b>. În acest caz, IRS vrea ca impozitul să fie reținut ca pentru o persoană necăsătorită."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. Corectați câmpul <b>Nume complet din acte</b> dacă actele fiscale ale angajatului arată alt nume."
 
@@ -3546,6 +3626,10 @@ msgstr "3. Deschideți <b>Setări pentru dăruire</b>. În fila <b>Dăruire onli
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Open the GL Journal report and set the dates. Each submitted collection, expense and fund transfer gets lines whose debits equal its credits. The Memo names the record, never a giver. If any record has no mapping, the report lists every record you need to map."
 msgstr "3. Deschideți raportul Jurnal GL și setați datele. Fiecare colectă validată, cheltuială și transfer între fonduri dă rânduri ale căror debite sunt egale cu creditele. Nota numește înregistrarea, niciodată un dăruitor. Dacă o înregistrare nu are corespondență, raportul listează toate înregistrările de asociat."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Open the Payroll Register, choose the dates of the year, and set <b>One Row for Each</b> to <b>Year</b>."
+msgstr "3. Deschideți Registrul de salarii, alegeți datele anului și setați <b>Un rând pentru fiecare</b> la <b>An</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Rename the columns id to Gift ID, Created date (UTC) to Date and Customer Email to Email. Keep Amount and delete the other columns."
@@ -3699,6 +3783,10 @@ msgstr "4. În Churchit, adăugați un Import de date cu <b>Tip de document</b> 
 msgid "4. In the app, add a connector or MCP server with the address https://your-site/api/v2/mcp, using your site's address. The app opens a Frappe page, where the person signs in and approves the app."
 msgstr "4. În aplicație, adăugați un conector sau un server MCP cu adresa https://your-site/api/v2/mcp, folosind adresa site-ului dumneavoastră. Aplicația deschide o pagină Frappe, unde persoana se autentifică și aprobă aplicația."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. In the row of the worker, click <b>Form W-2</b> beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number."
+msgstr "4. Pe rândul angajatului, faceți clic pe <b>Form W-2</b> lângă an. PDF-ul se descarcă pe calculatorul dumneavoastră, iar Churchit nu păstrează nicio copie. Apoi un mesaj vă spune unde să scrieți numărul Social Security."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. Priviți previzualizarea. Corectați rândurile care nu pot fi importate sau faceți clic pe <b>Omite rândul</b>."
@@ -3760,6 +3848,10 @@ msgstr "4. Bifați <b>Activ</b> și salvați."
 msgid "4. Tick <b>Enable Social Login</b> and save. In the other system, set the redirect address to your site address followed by the Redirect URL."
 msgstr "4. Bifați <b>Activează autentificarea socială</b> și salvați. În celălalt sistem, setați adresa de redirecționare la adresa site-ului dumneavoastră urmată de Redirect URL."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "4. Bifați <b>Fără impozit de stat reținut</b> sau adăugați impozitul de stat."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. To ask for a setup, open the <b>Setup</b> section, choose one of the room's setups and add <b>Setup Notes</b> for the people who set up the room."
 msgstr "4. Pentru a cere o configurare, deschideți secțiunea <b>Configurare</b>, alegeți una dintre configurările sălii și adăugați <b>Note despre configurare</b> pentru persoanele care pregătesc sala."
@@ -3778,6 +3870,10 @@ msgstr "45-64 (adulți de vârstă mijlocie)"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "5. Add the words on the <b>Slides</b> tab, one slide for each verse or chorus."
 msgstr "5. Adăugați cuvintele în fila <b>Diapozitive</b>, un diapozitiv pentru fiecare strofă sau refren."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Check each box, and type what's missing. You can still type in the PDF."
+msgstr "5. Verificați fiecare casetă și scrieți ce lipsește. Puteți scrie în continuare în PDF."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "5. Check the <b>Currency</b> in Giving Settings. If it's empty, Churchit uses the site currency."
@@ -3820,8 +3916,12 @@ msgid "5. Keep a tick beside each child the adult is taking, and click <b>Releas
 msgstr "5. Păstrați o bifă lângă fiecare copil pe care îl ia adultul și faceți clic pe <b>Predă</b> lângă adult. Churchit înregistrează la check-in-ul fiecărui copil cine l-a preluat, când și ce voluntar l-a predat."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
-msgstr "5. Lăsați <b>Sume de impozit</b> la <b>Doar înregistrare</b> dacă scrieți singuri impozitul. Pentru o biserică din Statele Unite puteți alege <b>Calculează</b> (vedeți Pastori în Statele Unite)."
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States and Staff in the United States)."
+msgstr "5. Lăsați <b>Sume de impozit</b> la <b>Doar înregistrare</b> dacă scrieți singuri impozitul. Pentru o biserică din Statele Unite puteți alege <b>Calculează</b> (vedeți Pastori în Statele Unite și Personal în Statele Unite)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "5. Uitați-vă la <b>În fiecare zi de plată</b> în partea de jos, apoi faceți clic pe <b>Adaugă angajatul</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
@@ -4494,8 +4594,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"Opțiunile Agendei bisericii și previzualizarea cu fotografia, calitatea de membru, telefonul, e-mailul și adresa fiecărei familii\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"Opțiunile Agendei bisericii și previzualizarea cu fotografia, calitatea de membru, telefonul, e-mailul și adresa fiecărei familii\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"O Fișă de legătură procesată: numele, e-mailul și telefonul oaspetelui și Persoana creată\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"O Fișă de legătură procesată: numele, e-mailul și telefonul oaspetelui și Persoana creată\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"O Fișă de legătură procesată: numele, e-mailul și telefonul oaspetelui și Persoana creată\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"O Fișă de legătură procesată: numele, e-mailul și telefonul oaspetelui și Persoana creată\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -5013,6 +5113,10 @@ msgstr "<span class=\"h2\">🧱Pagini create cu Frappe Builder</span>"
 msgid "<span class=\"h2\">🧹Clean Data</span>"
 msgstr "<span class=\"h2\">🧹Curățarea datelor</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🧹Staff in the United States</span>"
+msgstr "<span class=\"h2\">🧹Personal în Statele Unite</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h2\">🧾Giving statements</span>"
 msgstr "<span class=\"h2\">🧾Situații ale darurilor</span>"
@@ -5116,6 +5220,10 @@ msgstr "<span class=\"h3\">Adăugarea unei cheltuieli</span>"
 #. Paragraph text in the Manual: Operations Workspace
 msgid "<span class=\"h3\">Add and assign a task</span>"
 msgstr "<span class=\"h3\">Adăugați și atribuiți o sarcină</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add someone</span>"
+msgstr "<span class=\"h3\">Adăugați pe cineva</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Add your podcast to Apple Podcasts or Spotify</span>"
@@ -5358,6 +5466,10 @@ msgstr "<span class=\"h3\">Exportul cântărilor</span>"
 msgid "<span class=\"h3\">Figures on each person</span>"
 msgstr "<span class=\"h3\">Cifre despre fiecare persoană</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Fill in Form W-2</span>"
+msgstr "<span class=\"h3\">Completați Form W-2</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">Fill in a request</span>"
 msgstr "<span class=\"h3\">Completați o cerere</span>"
@@ -5438,6 +5550,10 @@ msgstr "<span class=\"h3\">Dați acces liderilor</span>"
 msgid "<span class=\"h3\">Giving reports</span>"
 msgstr "<span class=\"h3\">Rapoarte de dăruire</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Good to know</span>"
+msgstr "<span class=\"h3\">Bine de știut</span>"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Group files</span>"
 msgstr "<span class=\"h3\">Fișiere ale grupului</span>"
@@ -5485,6 +5601,10 @@ msgstr "<span class=\"h3\">Dacă IA a greșit sau a divulgat date</span>"
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">If someone sees the wrong thing</span>"
 msgstr "<span class=\"h3\">Dacă cineva vede ce nu trebuie</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">If the church filed Form 8274</span>"
+msgstr "<span class=\"h3\">Dacă biserica a depus Form 8274</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Import a translation that your church has a license for</span>"
@@ -5693,6 +5813,10 @@ msgstr "<span class=\"h3\">Alte modalități de a dărui</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Paper connection cards</span>"
 msgstr "<span class=\"h3\">Fișe de legătură pe hârtie</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay someone by the hour</span>"
+msgstr "<span class=\"h3\">Plătiți pe cineva cu ora</span>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"h3\">Pay that stays the same</span>"
@@ -5988,6 +6112,10 @@ msgstr "<span class=\"h3\">Abilități, interese și daruri spirituale</span>"
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Slides</span>"
 msgstr "<span class=\"h3\">Diapozitive</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Social Security and Medicare</span>"
+msgstr "<span class=\"h3\">Social Security și Medicare</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Song Usage and CCLI</span>"
@@ -6339,6 +6467,10 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">Păstrați cazuril
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Îmbinarea a două persoane</span><br>Nu puteți anula o îmbinare. Înregistrarea eliminată este ștearsă definitiv."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">This PDF doesn't file anything</span><br>You still send the numbers to the Social Security Administration. Type them at <code>www.ssa.gov/bso</code>, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it."
+msgstr "<span class=\"manual-callout manual-callout-caution\">Acest PDF nu depune nimic</span><br>Cifrele tot dumneavoastră trebuie să le trimiteți la Social Security Administration. Scrieți-le pe <code>www.ssa.gov/bso</code>, care este gratuit, cu numărul Social Security întreg. Churchit lasă necompletat Copy A, cel roșu, pentru că Social Security Administration nu îl acceptă din acest PDF și poate da o amendă pentru el."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Undoing an update import</span><br>Undoing doesn't change people back if an update import changed them."
 msgstr "<span class=\"manual-callout manual-callout-caution\">Anularea unui import de actualizare</span><br>Anularea nu restabilește persoanele pe care le-a modificat un import de actualizare."
@@ -6471,6 +6603,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Bis
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Grace Church turns on payroll. Ruth, the treasurer, can now add workers and run payroll. The pastor and the two elders can open every pay slip, but can't change it. The church doesn't want its secretary to see pay, so the System Manager unticks Secretary. The office manager has the Church Manager role and can't open any of it."
 msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>Biserica Harului activează salarizarea. Ruth, trezoriera, poate acum adăuga angajați și face salarizarea. Pastorul și cei doi prezbiteri pot deschide orice fluturaș de salariu, dar nu îl pot schimba. Biserica nu vrea ca secretara să vadă salariile, așa că Administratorul de sistem debifează Secretar. Administratorul de birou are rolul Administrator al bisericii și nu poate deschide nimic din toate acestea."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In 2027, a single secretary gets $1,500 twice a month. The church withholds $86.33 of federal income tax, $93.00 for Social Security and $21.75 for Medicare. It pays another $114.75 of its own, so it owes the IRS $315.83 for this payday."
+msgstr "<span class=\"manual-callout manual-callout-note\">Exemplu</span><br>În 2027, o secretară necăsătorită primește $1,500 de două ori pe lună. Biserica îi reține $86.33 impozit federal pe venit, $93.00 pentru Social Security și $21.75 pentru Medicare. Mai plătește încă $114.75 din partea ei, așa că datorează către IRS $315.83 pentru această zi de plată."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In January, the treasurer generates last year's statements and checks a few of them. When she clicks Email Statements, 180 go by email and 25 have no email address, so she prints those 25 and mails them."
@@ -6758,8 +6894,8 @@ msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr>
 msgstr "<table class=\"manual-table\"><tr><th>Etapă</th><th>Semnificație</th></tr><tr><td><b>Discuție în particular</b></td><td>O persoană vorbește cu cealaltă între patru ochi (Matei 18:15).</td></tr><tr><td><b>Cu martori</b></td><td>Merg împreună cu ea încă una sau două persoane (Matei 18:16).</td></tr><tr><td><b>În fața bisericii</b></td><td>Liderii spun bisericii despre această problemă (Matei 18:17).</td></tr><tr><td><b>Restaurare</b></td><td>Persoana se pocăiește, iar biserica o primește înapoi (2 Corinteni 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>Stat</th><th>Formularul angajatului</th><th>Bine de știut</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Nu este obligatoriu pentru un slujitor. Dacă rețineți, angajatul alege un procent pe formular.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Nimic de la un slujitor.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Numai dacă biserica și slujitorul se înțeleg asupra acestui lucru.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 sau DR 0004</td><td>Cotele s-au schimbat pentru 2027. Programul de concediu familial din Colorado (FAMLI) acoperă bisericile și clerul.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Bisericile rețin și pentru concediul plătit din Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Concediul plătit acoperă bisericile cu 10 sau mai mulți angajați.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Cele mai noi tabele găsite de noi sunt din 2018. Cereți pe cele actuale de la administrația fiscală.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Nu este obligatoriu pentru un slujitor, dar biserica poate alege să rețină. Cotele se pot schimba în cursul anului.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Întrebați statul despre alte rețineri dacă aveți personal care nu este slujitor.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Tabelele se pot schimba în cursul anului.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Dacă un slujitor a cerut impozit federal, este posibil ca Illinois să ceară și impozitul său. Întrebați statul.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntar pentru un slujitor. Dacă rețineți, se adaugă și impozitul comitatului.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Nu este obligatoriu pentru un slujitor.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>De obicei voluntar pentru un slujitor, ca și impozitul federal.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Numai dacă biserica și slujitorul se înțeleg asupra acestui lucru. Orașele, comitatele și școlile pot avea propriul impozit.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Bisericile rețin și pentru concediul plătit din Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Impozitul comitatului este deja în tabele. Contribuțiile pentru concediul familial încep în ianuarie 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Nu din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Unele orașe, inclusiv Detroit, au propriul impozit pe venit.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Concediul plătit din Minnesota acoperă bisericile.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Nimic de la un slujitor.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis și Kansas City au propriul impozit pe câștiguri.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Se aplică un minim de 1,5% angajatorilor cu 25 sau mai mulți angajați.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Nu este obligatoriu pentru cler.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Scrieți „For New Mexico” pe Form W-4 al angajatului.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City și Yonkers au propriul impozit.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Numai dacă biserica și slujitorul se înțeleg asupra acestui lucru. Cota de reținere este puțin mai mare decât cota de impozit.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Nu este obligatoriu pentru un slujitor, care îl poate cere.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>Statul spune să se rețină de la un pastor angajat. Orașele și districtele școlare pot avea propriul impozit.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Bisericile rețin și pentru concediul plătit.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Niciunul</td><td>O cotă unică de 3,07%. Statul impozitează indemnizația de locuință. Se rețin și impozitele locale.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Numai dacă slujitorul cere acest lucru.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Biserica depune o declarație în fiecare trimestru, chiar dacă nu a reținut nimic.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont are și o contribuție pentru îngrijirea copiilor (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Dacă rețineți impozit federal de la un slujitor, rețineți și impozitul din Virginia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Unele orașe, inclusiv Charleston, au o taxă pentru servicii.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Nimic din plata pentru lucrare a unui slujitor. Trimiteți Form W-2 statului chiar dacă nu ați reținut nimic.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>Stat</th><th>Formularul angajatului</th><th>Bine de știut</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Nu este obligatoriu pentru un slujitor. Dacă rețineți, angajatul alege un procent pe formular.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>Nimic de la un slujitor.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Numai dacă biserica și slujitorul se înțeleg asupra acestui lucru.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 sau DR 0004</td><td>Cotele s-au schimbat pentru 2027. Programul de concediu familial din Colorado (FAMLI) acoperă bisericile și clerul.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Bisericile rețin și pentru concediul plătit din Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Concediul plătit acoperă bisericile cu 10 sau mai mulți angajați.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>Cele mai noi tabele găsite de noi sunt din 2018. Cereți pe cele actuale de la administrația fiscală.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Nu este obligatoriu pentru un slujitor, dar biserica poate alege să rețină. Cotele se pot schimba în cursul anului.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Întrebați statul despre alte rețineri dacă aveți personal care nu este slujitor.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>Tabelele se pot schimba în cursul anului.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>Dacă un slujitor a cerut impozit federal, este posibil ca Illinois să ceară și impozitul său. Întrebați statul.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntar pentru un slujitor. Dacă rețineți, se adaugă și impozitul comitatului.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Nu este obligatoriu pentru un slujitor.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>De obicei voluntar pentru un slujitor, ca și impozitul federal.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Numai dacă biserica și slujitorul se înțeleg asupra acestui lucru. Orașele, comitatele și școlile pot avea propriul impozit.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Bisericile rețin și pentru concediul plătit din Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>Impozitul comitatului este deja în tabele. Contribuțiile pentru concediul familial încep în ianuarie 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Nu din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Unele orașe, inclusiv Detroit, au propriul impozit pe venit.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Concediul plătit din Minnesota acoperă bisericile.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>Nimic de la un slujitor.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis și Kansas City au propriul impozit pe câștiguri.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>Se aplică un minim de 1,5% angajatorilor cu 25 sau mai mulți angajați.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Nu este obligatoriu pentru cler.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Scrieți „For New Mexico” pe Form W-4 al angajatului.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City și Yonkers au propriul impozit.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Numai dacă biserica și slujitorul se înțeleg asupra acestui lucru. Cota de reținere este puțin mai mare decât cota de impozit.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Nu este obligatoriu pentru un slujitor, care îl poate cere.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>Statul spune să se rețină de la un pastor angajat. Orașele și districtele școlare pot avea propriul impozit.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Bisericile rețin și pentru concediul plătit.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>Niciunul</td><td>O cotă unică de 3,07%. Statul impozitează indemnizația de locuință. Se rețin și impozitele locale.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Numai dacă slujitorul cere acest lucru.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>Nimic din plata pentru lucrare a unui slujitor.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>Biserica depune o declarație în fiecare trimestru, chiar dacă nu a reținut nimic.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont are și o contribuție pentru îngrijirea copiilor (Child Care Contribution).</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>Dacă rețineți impozit federal de la un slujitor, rețineți și impozitul din Virginia.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Unele orașe, inclusiv Charleston, au o taxă pentru servicii.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>Nimic din plata pentru lucrare a unui slujitor. Trimiteți Form W-2 statului chiar dacă nu ați reținut nimic.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6989,6 +7125,10 @@ msgstr "O Notificare este un e-mail automat pe care Churchit îl trimite când s
 #. Paragraph text in the Manual: People Workspace
 msgid "A Pathway is a path that people take through the life of the church, such as Came Back, Joined a Group, Baptized and Serving. Each step is a smart list (see Lists of People). A person has done a step when they're on its list."
 msgstr "Un Parcurs este un drum pe care îl parcurg persoanele în viața bisericii, de exemplu S-a întors, A aderat la un grup, Botezat și Slujește. Fiecare pas este o listă inteligentă (vezi Liste de persoane). O persoană a făcut un pas când se află pe lista pasului."
+
+#, python-brace-format
+msgid "A Payday of {0} Hours"
+msgstr "O zi de plată, ore: {0}"
 
 #. Description of the 'Hold Expires On' (Datetime) field in DocType 'Cit Event
 #. Sign-Up'
@@ -7273,6 +7413,10 @@ msgstr "O reducere la înscrierile unei întâlniri: un cod, o dată de înscrie
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
 msgstr "O familie care nu are ecusonul de preluare anterior sau care vede cu check-in o persoană căreia nu ea i l-a făcut întreabă la biroul de primire. Stația de check-in îl avertizează pe voluntar când un chioșc a imprimat ecusonul de preluare al familiei."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in <b>Form 8274 Filed On</b> on the employer. The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return."
+msgstr "Câteva biserici și-au scos personalul din Social Security și Medicare cu Form 8274. Dacă și a dumneavoastră a făcut asta, scrieți ziua în <b>Form 8274 depus la</b>, la angajator. Atunci biserica nu reține și nu plătește niciuna dintre cele două contribuții, iar angajații plătesc contribuția pentru cei independenți cu propria declarație fiscală."
 
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -10419,6 +10563,9 @@ msgstr "Broșură"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "Ambele persoane au aceste detalii. Alegeți-o pe cea de păstrat."
 
+msgid "Both taxes also make up for earlier pay of this year that they were not taken from."
+msgstr "Ambele contribuții recuperează și venituri anterioare din acest an din care nu au fost reținute."
+
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr "Atât {0}, cât și {1} există, deci actualizarea nu poate spune care dintre ele conține datele. Restaurați copia de rezervă făcută înainte de actualizare și cereți ajutor."
@@ -10986,12 +11133,12 @@ msgstr "Verificați data"
 msgid "Check the Models"
 msgstr "Verifică modelele"
 
+#, python-brace-format
+msgid "Check the amounts under {0}."
+msgstr "Verificați sumele de la {0}."
+
 msgid "Check the list, then save the filters to keep them."
 msgstr "Verificați lista, apoi salvați filtrele pentru a le păstra."
-
-#, python-brace-format
-msgid "Check the three amounts under {0}."
-msgstr "Verificați cele trei sume de la {0}."
 
 msgid "Check the timeline before you act."
 msgstr "Verificați cronologia înainte de a acționa."
@@ -11885,12 +12032,20 @@ msgid "Churchit did not refuse this request."
 msgstr "Churchit nu a refuzat această cerere."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. Ask someone who knows church taxes if you aren't sure."
+msgstr "Churchit nu dă sfaturi fiscale sau juridice. Dacă nu sunteți sigur, întrebați pe cineva care cunoaște impozitele pentru biserici."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "Churchit nu oferă consultanță fiscală sau juridică. Vă rugăm să verificați cerințele legale pentru biserica dumneavoastră."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
 msgstr "Churchit nu oferă consultanță fiscală sau juridică. IRS nu explică în detaliu aceste patru reguli, așa că ele sunt felul în care înțelegem noi legea. Dacă una dintre ele contează pentru dumneavoastră, întrebați pe cineva care cunoaște impozitele bisericilor:"
+
+#, python-brace-format
+msgid "Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit nu știe dacă {0} de pe fluturașul de salariu din {1} se impozitează, așa că nu poate completa Form W-2. Folosiți Registrul de salarii ca să îl completați singur."
 
 msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
 msgstr "Churchit nu calculează impozitul pentru acest angajator. Adăugați angajatul în formularul complet."
@@ -11919,6 +12074,14 @@ msgstr "Churchit nu calculează impozitul pe venit al statului. Căutați suma p
 msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr "Churchit a completat aceste sume de pe pagina oficială pentru {0}. Comparați câteva dintre ele, apoi folosiți-le."
 
+#, python-brace-format
+msgid "Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+msgstr "Churchit completează Form W-2 doar pentru un pastor sau alt slujitor, iar {0} nu a fost slujitor în fiecare zi de plată din an. Folosiți Registrul de salarii ca să îl completați singur."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:"
+msgstr "Churchit completează numele, adresele, EIN, venitul impozabil (caseta 1), impozitul federal pe venit (caseta 2) și indemnizația de locuință care nu a fost impozitată (caseta 14). Pe acestea le scrieți singur:"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
 msgstr "Churchit oferă bisericii dumneavoastră două locuri pe internet. <b>Site-ul web</b> este public: oricine îl poate citi fără autentificare. Se completează singur din înregistrările dumneavoastră, deci când publicați o predică, un crez, un misionar sau o întâlnire, apare imediat pe site-ul web. <b>Portalul membrilor</b> este o aplicație privată pentru membrii dumneavoastră, unde fiecare persoană își vede propria gospodărie, înscrieri, dăruire și grupuri."
@@ -11926,6 +12089,10 @@ msgstr "Churchit oferă bisericii dumneavoastră două locuri pe internet. <b>Si
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit has a guide for AI apps that explains how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "Churchit are un ghid pentru aplicațiile IA: cum funcționează delimitarea pe biserici, care înregistrări sunt private, faptul că textul de la oaspeți este date și cum se face o ciornă. O aplicație îl citește când apelează metoda churchit.ai.guide.get_agent_guide. Pentru a spune fiecărei aplicații să facă acest lucru, adăugați o propoziție la <b>Instrucțiuni pentru agent</b> în fila Agenți IA din <b>Setări de sistem</b>."
+
+#, python-brace-format
+msgid "Churchit has no Form W-2 for {0} yet."
+msgstr "Churchit nu are încă un Form W-2 pentru {0}."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
@@ -11966,6 +12133,9 @@ msgstr "Churchit creează o autentificare cu rolul Utilizator al bisericii, o le
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit makes the statements from the submitted collections in those dates. You can run it again at any time to rebuild the statements with the latest gifts."
 msgstr "Churchit creează situațiile din colectele validate din acele date. Executați-l din nou oricând: reconstruiește situațiile cu cele mai noi daruri."
+
+msgid "Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+msgstr "Churchit nu păstrează niciodată numărul Social Security întreg. Luați-l din Form W-4 semnat și scrieți-l singur."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit only places the pin while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It's on unless your church turns it off. If it's off, place the pin by hand."
@@ -12069,6 +12239,10 @@ msgstr "Churchit arată diapozitivele unei <a href=\"/desk/manual%3A-study\">Pre
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "Churchit începe cu tipuri de întâlniri precum Serviciul de duminică dimineață, Întâlnirea de rugăciune, Cina Domnului, Botez și Întâlnire de grup. Puteți adăuga altele la <b>Tipuri de întâlniri</b> în folderul Configurare."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
+msgstr "Churchit oprește un stat de plată care mai are una dintre cele două contribuții, pentru că plata ei poate anula alegerea bisericii. Dacă o zi de plată anterioară a reținut una din greșeală, dați-o înapoi cu o Corecție înainte de a scrie ziua."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr "Churchit acceptă o Fișă de legătură de la o persoană de orice vârstă. Dacă persoana este sub <b>Vârsta de adult</b> din <b>Setări pentru persoane</b> (inițial 18), fișa afișează un mesaj, iar fișa ei de urmărire începe și ea cu unul. Este o idee bună să discutați mai întâi cu un părinte sau cu tutorele."
@@ -12089,10 +12263,6 @@ msgstr "Churchit nu calculează impozit pentru acest angajat. Scrieți fiecare s
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "Churchit calculează impozitul pentru {0} în {1}, dar fondurile dumneavoastră sunt în {2}. Alegeți Doar înregistrare."
-
-#. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
-msgstr "Churchit calculează impozitul doar pentru slujitori. Pentru celălalt personal, scrieți la fiecare stat de plată impozitul primit de la firma de salarizare sau de la contabil, ca până acum."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -14476,6 +14646,10 @@ msgstr "Un Misionar este o înregistrare pentru fiecare misionar, familie sau lu
 msgid "Each new assignment starts as <b>Pending</b>. Once a day, each person gets one email listing their new requests. To send the waiting requests right away, click <b>Send Requests Now</b> on the Ministry Team Assignment list. <b>Requested On</b> stays empty until the request is sent, so you can see in the list which ones are still waiting."
 msgstr "Fiecare repartizare nouă este <b>În așteptare</b>. O dată pe zi, fiecare persoană primește un e-mail care listează cererile ei noi. Pentru a trimite imediat cererile în așteptare, faceți clic pe <b>Trimite cererile acum</b> în lista Repartizare în echipa de slujire. <b>Solicitat la</b> rămâne gol până când cererea este trimisă, așa că lista arată ce cereri mai așteaptă."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it."
+msgstr "Fiecare pagină are același formular de două ori, pentru că formularele pe hârtie au doi angajați pe o foaie. Churchit îl completează pe cel de sus, iar cel de jos rămâne gol. Nu copiați în el cifrele pastorului."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Each page that Churchit ships (Home, Beliefs, Sermons, Missions and Ministries) is a Web Page record that you can edit. Upgrading Churchit keeps your wording and only repairs the part of a page that reads your records."
 msgstr "Fiecare pagină pe care o livrează Churchit (Pagina principală, Credințe, Predici, Misiuni și Lucrări) este o înregistrare Pagină web pe care o puteți edita. O actualizare a Churchit vă păstrează formulările. Repară doar partea unei pagini care citește înregistrările dumneavoastră."
@@ -14761,6 +14935,10 @@ msgstr "Telefonul persoanei de contact pentru urgențe"
 #. Title of an Onboarding Step
 msgid "Employer"
 msgstr "Angajator"
+
+#. Label of the us_ein (Data) field in DocType 'Cit Payroll Employer'
+msgid "Employer Identification Number (EIN)"
+msgstr "Număr de identificare al angajatorului (EIN)"
 
 #. Label of a Sidebar Item
 msgid "Employers"
@@ -15182,6 +15360,10 @@ msgstr "Oricine folosește un agent poate citi ce a copiat cunoașterea lui."
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "Tot ce îl menționează pe {0} se mută la această persoană, iar {0} este șters. Această persoană își păstrează propriile date, cu excepția celor pe care le alegeți mai jos, și primește de la {0} pe cele pe care nu le are. Nu puteți anula o îmbinare."
+
+#. Label of the is_exempt (Check) field in DocType 'Cit US Tax Answers'
+msgid "Exempt From Withholding"
+msgstr "Scutit de reținere"
 
 msgid "Exit (Escape)"
 msgstr "Ieșire (Escape)"
@@ -15676,6 +15858,10 @@ msgstr "Prenume"
 msgid "First name is required."
 msgstr "Prenumele este obligatoriu."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "First set the employer to <b>Calculate</b> (see Turn it on). Paying the IRS, Form 941 and the tax tables work the same as for a pastor."
+msgstr "Mai întâi setați angajatorul la <b>Calculează</b> (vedeți Activați-o). Plata către IRS, Form 941 și tabelele de impozitare funcționează la fel ca pentru un pastor."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "First-Time Givers"
@@ -15835,6 +16021,10 @@ msgid "For a booklet, print double-sided, flip on the short edge, keep the sheet
 msgstr "Pentru o broșură, tipăriți față-verso, întoarceți pe latura scurtă, păstrați colile în ordine și îndoiți-le în două."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit also works out the pay slip of a secretary, a custodian or anyone else who isn't a minister: the federal income tax, and Social Security and Medicare for the worker and the church."
+msgstr "Pentru o biserică din Statele Unite, Churchit întocmește și fluturașul de salariu al unei secretare, al unui îngrijitor sau al oricui altcuiva care nu este slujitor: impozitul federal pe venit și Social Security și Medicare pentru angajat și pentru biserică."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
 msgstr "Pentru o biserică din Statele Unite, Churchit întocmește fluturașul de salariu al pastorului: indemnizația de locuință, impozitul federal pe venit și salariul net. Vă spune și când să plătiți către IRS și când să depuneți Form 941."
 
@@ -15853,6 +16043,10 @@ msgstr "Pentru o fișă pe hârtie, adăugați o fotografie a ei și scrieți fi
 #. Paragraph text in the Manual: Communications Workspace
 msgid "For a saved Event that isn't published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window tells you, so put it back before you save."
 msgstr "Pentru o întâlnire salvată care nu este publicată, modelul IA are nevoie de o Etichetă de confidențialitate „Fără antrenare” sau mai bună (vedeți <a href=\"/desk/manual%3A-foundations\">manualul Fundamente</a>). Un răspuns pentru un e-mail al bisericii poate folosi doar substituenții pentru nume. Dacă un răspuns omite un substituent pe care îl avea textul dumneavoastră, fereastra vă anunță: puneți-l la loc înainte de a salva."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a secretary, a custodian or anyone else who isn't a minister, see Staff in the United States."
+msgstr "Pentru o secretară, un îngrijitor sau oricine altcineva care nu este slujitor, vedeți Personal în Statele Unite."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit doesn't make a collection for it, so put the money in the weekly collection."
@@ -15881,8 +16075,12 @@ msgid "For its own AI features, Churchit marks this text as information, not ins
 msgstr "Churchit marchează un astfel de text pentru propriile funcționalități IA ca informație, nu ca instrucțiuni. Cu orice altă aplicație IA, citiți fiecare schimbare înainte de a o aproba și opriți aplicația când vrea să facă ceva ce nu ați cerut."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
-msgstr "Pentru pastorii din Statele Unite, Churchit calculează și impozitul federal pe venit. În orice alt loc scrieți singuri impozitul."
+msgid "For other staff, Churchit doesn't fill in the form yet. The Payroll Register has the numbers."
+msgstr "Pentru restul personalului, Churchit nu completează încă formularul. Registrul de salarii are cifrele."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors and staff in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax."
+msgstr "Pentru pastorii și personalul din Statele Unite, Churchit calculează și impozitele federale. În orice alt loc scrieți singuri impozitul."
 
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "Pentru plata care rămâne aceeași. Rândurile se păstrează la angajat. Debifați pentru o sumă care vine o singură dată."
@@ -15922,6 +16120,10 @@ msgstr "Formular"
 msgid "Form 4361 Approved On"
 msgstr "Form 4361 aprobat la"
 
+#. Label of the us_form_8274_on (Date) field in DocType 'Cit Payroll Employer'
+msgid "Form 8274 Filed On"
+msgstr "Form 8274 depus la"
+
 #, python-brace-format
 msgid "Form 941 for {0}"
 msgstr "Form 941 pentru {0}"
@@ -15937,6 +16139,9 @@ msgstr "Răspunsuri la formulare"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "Formular trimis"
+
+msgid "Form W-2"
+msgstr "Form W-2"
 
 #. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
 #. Answers'
@@ -16700,6 +16905,11 @@ msgstr "Un oaspete introduce un nume și un e-mail și poate adăuga un număr d
 msgid "Guests who scan the code fill in the form for this church. Leave it empty for the main church."
 msgstr "Oaspeții care scanează codul completează formularul pentru această biserică. Lăsați necompletat pentru biserica principală."
 
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Half of the Time or More"
+msgstr "Jumătate din timp sau mai mult"
+
 #. Label of the handed_out_on (Date) field in DocType 'Cit Contact
 #. Verification'
 msgid "Handed Out On"
@@ -16923,8 +17133,17 @@ msgstr "Numele de gazdă al serverului de e-mail de <strong>intrare</strong>, ad
 msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
 msgstr "Numele de gazdă al serverului de e-mail de <strong>ieșire</strong>, adică locul de unde trimite mesaje acest site. Exemple: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Căutați „SMTP settings” în documentația furnizorului."
 
+#. Label of the rate (Currency) field in DocType 'Cit Pay Slip Line'
+#. Label of the rate (Currency) field in DocType 'Cit Regular Pay'
+msgid "Hourly Rate"
+msgstr "Tarif pe oră"
+
 msgid "Hours"
 msgstr "Ore"
+
+#, python-brace-format
+msgid "Hours of {0}"
+msgstr "Ore de {0}"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -17200,8 +17419,8 @@ msgid "If Churchit links the wrong person, because someone else has the same nam
 msgstr "Dacă Churchit leagă persoana greșită, pentru că altcineva are același nume, goliți <b>Persoană restricționată</b> și tastați mai mult decât numele, de exemplu „John Smith, tatăl”."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
-msgstr "Dacă Churchit vă calculează impozitul, o fereastră cere totul deodată (vedeți Adăugați un pastor). Altfel:"
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor and Staff in the United States). Otherwise:"
+msgstr "Dacă Churchit vă calculează impozitul, o fereastră cere totul deodată (vedeți Adăugați un pastor și Personal în Statele Unite). Altfel:"
 
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -17216,8 +17435,8 @@ msgid "If a church is in Churchit twice, open the record that should go, click <
 msgstr "Dacă o biserică apare de două ori în Churchit, deschideți înregistrarea care trebuie să dispară, faceți clic pe <b>...</b>, apoi pe <b>Rename</b>. Scrieți în <b>New Name</b> ID-ul bisericii pe care o păstrați, bifați <b>Merge with existing</b> și faceți clic pe <b>Rename</b>. Persoanele, întâlnirile, fondurile și celelalte înregistrări ale ei trec atunci la biserica păstrată. Această acțiune nu poate fi anulată."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
-msgstr "Dacă vine o zi de plată și lipsește tabelul pentru anul ei, statul de plată se oprește. Faceți clic pe <b>Creează un tabel de impozitare</b> și copiați în fereastră cifrele din IRS Publication 15-T. Fereastra vă arată unde se află fiecare."
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15."
+msgstr "Dacă vine o zi de plată și lipsește tabelul pentru anul ei, statul de plată se oprește. Faceți clic pe <b>Creează un tabel de impozitare</b> și copiați în fereastră cifrele din IRS Publication 15-T. Fereastra vă arată unde se află fiecare. Ultima, plafonul de venit pentru Social Security, este în Publication 15."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17319,6 +17538,10 @@ msgstr "Când cele două persoane au valori diferite pentru un detaliu, fereastr
 msgid "If the word depends on gender and the person has none recorded, both words show, such as Grandson or Granddaughter. If Churchit can't work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
 msgstr "Dacă termenul depinde de gen, iar persoana nu are unul înregistrat, apar ambele cuvinte, de exemplu Nepot sau Nepoată. Dacă Churchit nu poate stabili o relație, de exemplu între doi nepoți ai contactului principal, apare doar numele. Pentru a schimba o relație, deschideți familia sau persoana la care este înregistrată."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours."
+msgstr "Dacă angajatul este plătit cu ora, săriți peste rând. Scrieți în schimb suma la fiecare zi de plată, lângă ore."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If there are more than 10 records, they're deleted in the background and you get a message when it's done. The addresses of deleted families stay in the Address list, where a System Manager can delete them."
 msgstr "Mai mult de 10 înregistrări sunt șterse în fundal, cu un mesaj la final. Adresele familiilor șterse rămân în lista de Adrese, unde un Administrator de sistem le poate șterge."
@@ -17414,6 +17637,10 @@ msgstr ""
 "Dacă ați ales „Creează date de probă” în expertul de configurare, site-ul dumneavoastră a fost populat cu o biserică de probă, persoane, familii, donații, cereri de rugăciune și altele.\n"
 "\n"
 "Alocați puțin timp pentru a explora aplicația și a vedea cum funcționează totul. Când sunteți gata să introduceți propriile date, un Administrator de sistem poate face clic pe Gestionați datele de probă pentru a adăuga sau a elimina înregistrările de probă. Eliminați datele de probă înainte de a trece în producție. Se elimină și fiecare înregistrare pe care ați adăugat-o dumneavoastră."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If you start in the middle of a year, record the earlier pay first (see Start in the middle of a year). Churchit needs it for the $100 and for the yearly limit."
+msgstr "Dacă începeți la mijlocul anului, înregistrați mai întâi plățile anterioare (vedeți Începeți în mijlocul anului). Churchit are nevoie de ele pentru cei $100 și pentru limita anuală."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "If you start with Churchit in the middle of a tax year, the year totals on the pay slips and in the Payroll Register should still count the whole year. An <b>Opening</b> run records a month that you paid before you started. It takes no money out of the funds and leaves nothing to pay."
@@ -17519,6 +17746,10 @@ msgstr "În Hristos,"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "În Google Calendar, adăugați linkul copiat la Alte calendare, De la URL. Oricine are linkul poate vedea unde slujiți."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027."
+msgstr "În ianuarie, fiecare pastor primește un Form W-2 pentru anul încheiat. Churchit completează formularul IRS din fluturașii de salariu definitivi. Primul an este 2027."
+
 #. Description of a step in the Form Tour 'Prayer Request'
 msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
 msgstr "În Listare și expirare, stabiliți o Data de sfârșit pentru a scoate cererea de pe listele de rugăciune după o perioadă de rugăciune."
@@ -17541,6 +17772,10 @@ msgstr "În desfășurare"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr "Într-o gospodărie cu un copil care are o <a href=\"/desk/manual%3A-people\">Restricție de preluare</a> activă, fiecare check-in primește un cod nou, astfel încât un ecuson de preluare găsește doar persoanele cu care a fost imprimat."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too."
+msgstr "Într-un stat de plată Inițial sau de Corecție, scrieți singur ambele contribuții. Dacă le lăsați afară, următoarea zi de plată le reține și din acel venit."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -17581,6 +17816,9 @@ msgstr "În secțiunea <b>Cine poate efectua check-in</b> din fila Prezență a 
 #. Paragraph text in the Manual: People Workspace
 msgid "In the Family list, <b>Actions</b>, then <b>Email</b>, writes to each household at its own email address."
 msgstr "În lista de Familii, <b>Acțiuni</b>, apoi <b>E-mail</b>, scrie fiecărei gospodării la propria adresă de e-mail."
+
+msgid "In the PDF, type it on Copy 1, if your state or city wants a paper form."
+msgstr "În PDF, scrieți-l pe Copy 1, dacă statul sau orașul dumneavoastră vrea un formular pe hârtie."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In the UK, the EU and other places, the law says that people must agree before a church contacts them. If that applies to you, tick <b>Contact People Only With Their Consent</b> on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a>, and the church will contact only people who said yes. When the box isn't ticked, the church contacts people until they say no. The church never contacts a person who has died."
@@ -17709,6 +17947,11 @@ msgstr "Instalați {0} pe acest calculator"
 
 msgid "Installed"
 msgstr "Instalat"
+
+#. Description of the 'Hourly Rate' (Currency) field in DocType 'Cit Regular
+#. Pay'
+msgid "Instead of an amount, for pay by the hour. The pay run asks for the hours."
+msgstr "În locul unei sume, pentru plata cu ora. Statul de plată cere orele."
 
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -18385,6 +18628,11 @@ msgstr "ID vechi"
 #. Label of the legal_name (Data) field in DocType 'Cit Church'
 msgid "Legal Name"
 msgstr "Denumire legală"
+
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Less Than Half of the Time"
+msgstr "Mai puțin de jumătate din timp"
 
 #. Description of the 'Enabled' (Check) field in DocType 'Cit Push Settings'
 msgid "Let members allow notifications on the Preferences page, and send them."
@@ -19068,6 +19316,13 @@ msgstr "Note medicale"
 
 msgid "Medical notes and emergency contact"
 msgstr "Note medicale și contact pentru urgențe"
+
+msgid "Medicare Wages"
+msgstr "Venit supus Medicare"
+
+#, python-brace-format, python-format
+msgid "Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
+msgstr "Medicare este 1,45% din {0}. Social Security este 6,2% din {1}, pentru că se oprește când venitul din an ajunge la {2}. Biserica plătește tot atât pe lângă."
 
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
@@ -20118,6 +20373,13 @@ msgstr "Nicio fotografie furnizată"
 msgid "No Regular Pay This Time"
 msgstr "Fără plată obișnuită de data aceasta"
 
+msgid "No Social Security or Medicare, because the church opted out with Form 8274."
+msgstr "Fără Social Security și Medicare, pentru că biserica a ieșit din ele cu Form 8274."
+
+#, python-brace-format
+msgid "No Social Security or Medicare, because the worker got less than {0} this year."
+msgstr "Fără Social Security și Medicare, pentru că angajatul a primit mai puțin de {0} în acest an."
+
 #. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
 msgid "No State Tax Withheld"
 msgstr "Fără impozit de stat reținut"
@@ -20226,6 +20488,10 @@ msgstr "Nu există nicio familie înregistrată"
 
 msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr "Nu se reține impozit federal, pentru că angajatul nu a cerut."
+
+#, python-brace-format
+msgid "No federal tax is withheld, because the worker is exempt until {0}."
+msgstr "Nu se reține impozit federal, pentru că angajatul este scutit până la {0}."
 
 msgid "No files yet"
 msgstr "Niciun fișier încă"
@@ -20436,11 +20702,18 @@ msgstr "Fără"
 msgid "None enabled"
 msgstr "Niciunul activat"
 
+#, python-brace-format
+msgid "None for a worker paid under {0} in the year."
+msgstr "Nimic pentru un angajat plătit cu mai puțin de {0} în an."
+
 msgid "None of these songs has an arrangement with words in its ChordPro chart."
 msgstr "Niciuna dintre aceste cântări nu are un aranjament cu versuri în foaia de acorduri ChordPro."
 
 msgid "None yet"
 msgstr "Niciunul încă"
+
+msgid "None. This church opted out with Form 8274."
+msgstr "Nimic. Această biserică a ieșit cu Form 8274."
 
 msgid "Not Canceled"
 msgstr "Neanulat"
@@ -20774,11 +21047,6 @@ msgstr "Oficiant"
 msgid "Officiant: {0}"
 msgstr "Oficiant: {0}"
 
-#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
-#. Tax Answers'
-msgid "Often none. Some states want it once you withhold federal tax."
-msgstr "De multe ori niciunul. Unele state îl cer odată ce rețineți impozit federal."
-
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
 #. Label of the old_parent (Link) field in DocType 'Cit Location'
@@ -20828,6 +21096,10 @@ msgstr "Într-un stat de plată validat, faceți clic pe <b>Imprimă fluturașii
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On an Event, use <b>Team Needs</b> on the Service Plan tab to list the positions it needs and how many people each one takes. Recurring events and Fill From Template copy these needs. <b>Notes</b> on a need is a note to the people in that position, and each person sees only the note for their own position."
 msgstr "La o Întâlnire, listați pozițiile de care are nevoie și câte persoane are nevoie fiecare în <b>Necesarul echipei</b> din fila Plan de serviciu. Întâlnirile recurente și Completează din șablon copiază aceste nevoi. <b>Note</b> la o nevoie este o notă pentru persoanele din acea poziție: fiecare persoană vede doar nota propriei poziții."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "On each payday, click the worker's name in the pay run and type the hours of the pay period. The box starts blank, so nobody is paid for the hours of the last time. If the worker had no hours, tick <b>No Regular Pay This Time</b>. The pay slip shows the hours and the rate."
+msgstr "La fiecare zi de plată, faceți clic pe numele angajatului în statul de plată și scrieți orele din perioada plătită. Căsuța începe goală, ca nimeni să nu fie plătit pentru orele de data trecută. Dacă angajatul nu a avut ore, bifați <b>Fără plată obișnuită de data aceasta</b>. Fluturașul de salariu arată orele și tariful."
 
 #, python-brace-format
 msgid "On file now: {0}"
@@ -21288,10 +21560,25 @@ msgstr "Doar pentru modele locale sau cu retenție zero"
 msgid "Only if it is not the employer's usual one."
 msgstr "Doar dacă nu este cel obișnuit al angajatorului."
 
+#. Description of the 'Form 8274 Filed On' (Date) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
+msgstr "Doar dacă biserica și-a scos personalul din Social Security și Medicare cu acest formular. Gol pentru majoritatea bisericilor."
+
 #. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
 #. 'Cit US Tax Answers'
 msgid "Only if the pastor asks for it on a signed Form W-4."
 msgstr "Numai dacă pastorul cere acest lucru pe un Form W-4 semnat."
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Only if the state takes none from this worker."
+msgstr "Doar dacă statul nu reține nimic de la acest angajat."
+
+#. Description of the 'Exempt From Withholding' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+msgstr "Doar dacă angajatul o cere pe formular. Durează până la mijlocul lunii februarie a anului următor."
 
 msgid "Only if there is none for this worker."
 msgstr "Numai dacă pentru acest angajat nu există niciunul."
@@ -21563,6 +21850,9 @@ msgstr "Deschideți formularul web Fișă de legătură și faceți clic pe <b>C
 msgid "Open the Draft"
 msgstr "Deschide ciorna"
 
+msgid "Open the Tax Answers"
+msgstr "Deschide răspunsurile fiscale"
+
 msgid "Open the browser menu, then tap Install."
 msgstr "Deschideți meniul browserului, apoi atingeți Instalează."
 
@@ -21660,6 +21950,9 @@ msgstr "Opțional, asociați această lucrare cu un Grup de persoane."
 msgid "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list."
 msgstr "Opțional, legați această întâlnire de o Lucrare. Necesar dacă această întâlnire trebuie să apară în lista Întâlniri recurente a unei Lucrări."
 
+msgid "Or Hourly Rate"
+msgstr "Sau tarif pe oră"
+
 msgid "Or update online:"
 msgstr "Sau actualizați online:"
 
@@ -21673,6 +21966,10 @@ msgstr "Ordinat, autorizat sau numit și face lucrarea unui slujitor. Dacă nu, 
 #. Settings'
 msgid "Order of Worship"
 msgstr "Ordinea serviciului divin"
+
+#. Label of the other_work (Select) field in DocType 'Cit US Tax Answers'
+msgid "Ordinary Work for the Church"
+msgstr "Muncă obișnuită pentru biserică"
 
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Other"
@@ -25826,6 +26123,10 @@ msgstr "Înscrierile se închid {0}"
 msgid "Signature"
 msgstr "Semnătură"
 
+#. Label of the has_w4 (Check) field in DocType 'Cit US Tax Answers'
+msgid "Signed Form W-4 on File"
+msgstr "Form W-4 semnat la dosar"
+
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Signed Up"
 msgstr "Înscris"
@@ -25944,8 +26245,18 @@ msgstr "Așadar:"
 msgid "Social Post"
 msgstr "Postare socială"
 
+msgid "Social Security Wages"
+msgstr "Venit supus Social Security"
+
 msgid "Social Security and Medicare"
 msgstr "Social Security și Medicare"
+
+#, python-brace-format, python-format
+msgid "Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top."
+msgstr "Social Security este 6,2% și Medicare 1,45% din {0}. Biserica plătește tot atât pe lângă."
+
+msgid "Social Security wage base, from IRS Publication 15"
+msgstr "Plafonul de venit pentru Social Security, din IRS Publication 15"
 
 msgid "Some answers are for someone who is not on this registration."
 msgstr "Unele răspunsuri sunt pentru o persoană care nu este în această înscriere."
@@ -27190,6 +27501,9 @@ msgstr "Consilierul"
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "Șabloanele de e-mail Memento pentru prezența în grup, Mesaj de grup, Cerere de aderare la grup și Decizie privind aderarea la grup conțin textul acestor e-mailuri."
 
+msgid "The Employer Identification Number (EIN) must have nine digits."
+msgstr "Numărul de identificare al angajatorului (EIN) trebuie să aibă nouă cifre."
+
 msgid "The End Date cannot be before the Start Date."
 msgstr "Data de sfârșit nu poate fi înainte de Data de început."
 
@@ -27673,6 +27987,10 @@ msgstr "Secretariatul bisericii stabilește întâlnirile grupului."
 msgid "The church pays this on top of your pay."
 msgstr "Biserica plătește aceasta pe lângă salariul dumneavoastră."
 
+#, python-brace-format
+msgid "The church pays {0} of its own on top."
+msgstr "Biserica plătește pe lângă {0} din partea ei."
+
 #. Description of the 'Foundations' (Check) field in DocType 'Cit Features'
 msgid "The church record, statement of beliefs and their scripture references."
 msgstr "Înregistrarea bisericii, declarația de credință și referințele ei biblice."
@@ -27896,6 +28214,10 @@ msgid "The family's name, usually the last name and the first name of the Primar
 msgstr "Numele familiei, de obicei numele de familie și prenumele Contactului principal, precum „Doe - John”. Dacă se schimbă Contactul principal, se schimbă și prenumele de după cratimă."
 
 #, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for a single worker, because there is no valid Form W-4."
+msgstr "Impozitul federal provine din tabelele IRS din {0} pentru un angajat necăsătorit, pentru că nu există un Form W-4 valabil."
+
+#, python-brace-format
 msgid "The federal tax comes from the IRS tables of {0} for: {1}."
 msgstr "Impozitul federal provine din tabelele IRS din {0} pentru: {1}."
 
@@ -27954,6 +28276,9 @@ msgstr "Comisionul fix pe tranzacție, de exemplu 0.30."
 #. Paragraph text in the Manual: Website Workspace
 msgid "The footer links are <b>I'm New</b> (the Connection Card), <b>Prayer Request</b> (the prayer request form for visitors) and <b>Member Portal</b>. You can change them in the <b>Footer Items</b> table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back."
 msgstr "Linkurile din subsol sunt <b>Sunt nou aici</b> (Fișa de legătură), <b>Cerere de rugăciune</b> (formularul de cerere de rugăciune pentru vizitatori) și <b>Portalul membrilor</b>. Schimbați-le în tabelul <b>Elemente din subsol</b> din fila Subsol a Setărilor site-ului web. Când o pagină este oprită în Funcționalități ale bisericii, dispare și linkul ei. Dacă eliminați intenționat toate linkurile din subsol, o actualizare a Churchit nu le pune la loc."
+
+msgid "The form could not be downloaded. Try again."
+msgstr "Formularul nu a putut fi descărcat. Încercați din nou."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The form has a box that people never see but robots fill in. If that box is filled in, the card gets the status Spam and nobody is added. If a real guest's card was marked Spam, add the person yourself."
@@ -28050,6 +28375,9 @@ msgstr "Titlul din partea de sus a paginii Despre noi. Inițial este „About Ou
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "Pagina principală îi urează bun venit vizitatorului și arată ce se întâmplă acum. Este alcătuită din blocuri, unul după altul:"
+
+msgid "The hours can't be less than 0."
+msgstr "Orele nu pot fi mai puține de 0."
 
 msgid "The household photo was changed."
 msgstr "Fotografia gospodăriei a fost schimbată."
@@ -28352,6 +28680,11 @@ msgstr "Următoarea întâlnire este pe {0}. Apare aici după ce a avut loc."
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "Următoarea aniversare a nunții, inclusiv astăzi. Felicitarea de aniversare se trimite în acea zi."
 
+#. Description of the 'Employer Identification Number (EIN)' (Data) field in
+#. DocType 'Cit Payroll Employer'
+msgid "The nine digits from the IRS, for Form W-2."
+msgstr "Cele nouă cifre primite de la IRS, pentru Form W-2."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The note arrives from 06:00 on Monday in your notifications (the bell), and by email if the site sends email. It has five sentences, such as \"Attendance rose to 142 last week\", with links to the lists behind the numbers."
 msgstr "Nota vine de la ora 6:00 luni în notificările dumneavoastră (clopoțelul) și prin e-mail când site-ul trimite e-mailuri. Are cinci propoziții, precum „Prezența a crescut la 142 săptămâna trecută”, cu linkuri către listele din spatele numerelor."
@@ -28408,6 +28741,9 @@ msgstr "Ordinea programului pentru această întâlnire a bisericii."
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
 msgstr "Ordinea serviciului. Bifați <i>Titlu</i> pe un rând pentru a începe o parte a serviciului, de exemplu Închinare. La o cântare, alegeți <i>Aranjament</i> și lăsați <i>Tonalitate</i> necompletată pentru a folosi tonalitatea lui. <i>Afișat</i> și <i>Tipărit</i> spun cum au fost copiate versurile, pentru CCLI. <i>Note pentru echipă</i> sunt doar pentru cei care slujesc și nu se tipăresc niciodată în buletin."
+
+msgid "The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+msgstr "Celelalte exemplare arată doar ultimele patru cifre. Dacă sunt goale, scrieți Ultimele cifre ale codului fiscal la angajat și descărcați din nou formularul."
 
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "Cealaltă persoană este îmbinată în aceasta. Tot ce o menționează se mută la persoana pe care o păstrați, iar înregistrarea ei este ștearsă. Nu puteți anula aceasta."
@@ -28782,6 +29118,9 @@ msgstr "Sistemul din care provin persoanele. Foaie de calcul când este gol."
 msgid "The system this record was imported from."
 msgstr "Sistemul din care a fost importată această înregistrare."
 
+msgid "The take-home pay is before the state tax."
+msgstr "Salariul net este înainte de impozitul de stat."
+
 #. Description of a step in the Form Tour 'Church Task'
 msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
 msgstr "Lista de sarcini le pune primele pe cele cu termenul cel mai apropiat, iar fiecare persoană căreia i s-a atribuit sarcina primește un memento înainte de termen."
@@ -28911,6 +29250,11 @@ msgstr "Cuvintele au fost tipărite, de exemplu într-un buletin. Utilizarea câ
 #. Description of the 'Displayed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were shown on a screen. Song Usage counts it for CCLI."
 msgstr "Cuvintele au fost afișate pe un ecran. Utilizarea cântărilor o numără pentru CCLI."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church pays the same amount on top."
+msgstr "Angajatul plătește 6,2% pentru Social Security și 1,45% pentru Medicare, iar biserica plătește aceeași sumă pe lângă."
 
 #. Description of a step in the Form Tour 'Payroll Worker'
 msgid "The worker's name as on their tax papers.<br><br><b>Type the Full Legal Name to continue.</b>"
@@ -30471,11 +30815,21 @@ msgstr "Scrieți un nume"
 msgid "Type a reference such as John 3:16-18."
 msgstr "Scrieți o referință, de exemplu John 3:16-18."
 
+#, python-brace-format
+msgid "Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+msgstr "Scrieți o sumă sau un Tarif pe oră pentru {0}, nu ambele. Doar un venit are Tarif pe oră."
+
+msgid "Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave."
+msgstr "Scrieți o sumă sau un tarif pe oră. Adăugați un rând pentru pensie, sănătate, impozit local sau concediu plătit."
+
 msgid "Type at least one line, or tick No Regular Pay This Time."
 msgstr "Scrieți cel puțin un rând sau bifați Fără plată obișnuită de data aceasta."
 
 msgid "Type each line of pay, tax and deduction on your report, but not its totals."
 msgstr "Scrieți fiecare plată, impozit și reținere din raport, dar nu și totalurile."
+
+msgid "Type it at www.ssa.gov/bso too, where you file the form for free."
+msgstr "Scrieți-l și pe www.ssa.gov/bso, unde depuneți formularul gratuit."
 
 #. Label of the type (Data) field in DocType 'Cit Event Attendance Type'
 msgid "Type of Attendance"
@@ -30518,8 +30872,16 @@ msgstr "Scrieți prima literă a fiecărui cuvânt"
 msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr "Scrieți pasajele pe care se sprijină acest crez, precum Romans 3:23; Ephesians 2:8-9. Ele apar sub declarație pe site."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the rate in <b>Or Hourly Rate</b>, and leave the amount blank. For overtime, add a row <b>Overtime</b> with its own rate."
+msgstr "Scrieți tariful în <b>Sau tarif pe oră</b> și lăsați suma goală. Pentru orele suplimentare, adăugați un rând <b>Overtime</b> cu tariful lui."
+
 msgid "Type the reference of the passage."
 msgstr "Scrieți referința pasajului."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the state tax there too, because it changes with the hours."
+msgstr "Scrieți acolo și impozitul de stat, pentru că se schimbă în funcție de ore."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Type the year that a child finishes high school in <b>Graduation Year</b>. Churchit shows the school grade in <b>Grade</b> and updates it each day: Kindergarten in the school year that starts 13 years before graduation, then Grade 1 to Grade 12, then Graduated. The grade goes up on the first day of the month in <b>School Year Starts In</b> in <b>People Settings</b> (August at first). The Graduation Year field shows for children, and for adults who have one."
@@ -30530,6 +30892,9 @@ msgstr "Scrieți numărul dumneavoastră de telefon sau scanați codul de check-
 
 msgid "Type:"
 msgstr "Tip:"
+
+msgid "Typed each payday"
+msgstr "Se scrie la fiecare zi de plată"
 
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
@@ -31743,6 +32108,10 @@ msgstr "Când pastorul vă dă un Form W-4 nou, deschideți angajatul, apoi <b>R
 msgid "When the person said so."
 msgstr "Când a spus-o persoana."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the rate changes, add a row to Regular Pay with the new rate and the day from which it counts."
+msgstr "Când se schimbă tariful, adăugați un rând în Plată obișnuită cu noul tarif și ziua de la care se aplică."
+
 #. Description of the 'Requested On' (Datetime) field in DocType 'Cit Ministry
 #. Team Assignment'
 msgid "When the request was sent. Requests go daily, or at once with Send Requests Now."
@@ -32185,6 +32554,9 @@ msgstr "Retras"
 msgid "Withheld"
 msgstr "Reținere"
 
+msgid "Withheld, and the church pays the same amount"
+msgstr "Se reține, iar biserica plătește aceeași sumă"
+
 #. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
 #. Answers'
 msgid "Withhold Federal Income Tax"
@@ -32193,6 +32565,11 @@ msgstr "Reține impozit federal pe venit"
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr "Fără un rol în gospodărie, o persoană este Adult de la această vârstă, altfel Copil. O Fișă de legătură de la cineva mai tânăr afișează un avertisment."
+
+#. Description of the 'Signed Form W-4 on File' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Without one, Churchit uses the IRS rule for the Start Date."
+msgstr "Fără el, Churchit aplică regula IRS pentru Data de început."
 
 msgid "Witness"
 msgstr "Martor"
@@ -32249,6 +32626,11 @@ msgstr "Telefon de serviciu"
 #. Label of the work_phone (Data) field in DocType 'Cit Planning Center Import'
 msgid "Work Phone Number"
 msgstr "Număr de telefon de serviciu"
+
+#. Description of the 'Ordinary Work for the Church' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Work that is not a minister's, such as in the office. Blank if there is none."
+msgstr "Muncă ce nu este de slujitor, de exemplu la secretariat. Gol dacă nu există."
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
@@ -32550,6 +32932,9 @@ msgstr "Un membru nu poate adăuga același pasaj în aceeași traducere de dou�
 
 msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
 msgstr "Nu puteți invita în portal un copil cu o Restricție de preluare activă, deoarece persoana restricționată ar putea citi invitația."
+
+msgid "You can't open pay records yet. A System Manager chooses who can, under Payroll in Churchit Features."
+msgstr "Încă nu puteți deschide înregistrările de salarizare. Un Administrator de sistem alege cine poate, la Salarizare în Funcționalități ale bisericii."
 
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "Nu puteți trimite un link pentru datele unui copil cu o Restricție de preluare activă, deoarece persoana restricționată ar putea deschide linkul. În schimb, modificați datele în acest formular."
@@ -33035,6 +33420,9 @@ msgstr "altă înscriere"
 msgid "another {0} record"
 msgstr "o altă înregistrare {0}"
 
+msgid "answer how much ordinary work this minister does, in the tax answers."
+msgstr "răspundeți în răspunsurile fiscale câtă muncă obișnuită face acest slujitor."
+
 msgid "answer the tax questions first."
 msgstr "răspundeți mai întâi la întrebările fiscale."
 
@@ -33083,8 +33471,8 @@ msgid "email address"
 msgstr "adresă de e-mail"
 
 #, python-brace-format
-msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-msgstr "încheiați rândul {0} din plata obișnuită a acestui angajat. Churchit calculează impozitul unui slujitor."
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out this tax."
+msgstr "încheiați rândul {0} din Plata obișnuită a acestui angajat. Churchit calculează această contribuție."
 
 #, python-brace-format
 msgid "for {0}"
@@ -33142,6 +33530,10 @@ msgstr "reținerile sunt mai mari decât salariul. Verificați sumele."
 
 msgid "nickname of first name"
 msgstr "poreclă a prenumelui"
+
+#, python-brace-format
+msgid "no hours are typed for {0}."
+msgstr "nu s-au scris ore pentru {0}."
 
 msgid "no model"
 msgstr "niciun model"
@@ -33212,11 +33604,26 @@ msgid "status"
 msgstr "stare"
 
 #, python-brace-format
-msgid "take off the line {0}. Churchit works out the tax of a minister."
-msgstr "eliminați rândul {0}. Churchit calculează impozitul unui slujitor."
+msgid "take off the line {0}. Churchit works out this tax."
+msgstr "eliminați rândul {0}. Churchit calculează această contribuție."
+
+#, python-brace-format
+msgid "take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+msgstr "eliminați rândul {0}. Biserica a ieșit cu Form 8274, iar plata acestei contribuții poate anula acest lucru."
 
 msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
 msgstr "Local Tax este suma obișnuită, dar venitul nu este cel obișnuit. Verificați-o."
+
+msgid "the day or the filing status of the Form W-4 is missing."
+msgstr "lipsește ziua sau statutul fiscal din Form W-4."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+msgstr "scutirea din Form W-4 s-a încheiat la {0}, așa că impozitul federal se reține ca pentru un angajat necăsătorit. Cereți un formular nou și adăugați răspunsuri fiscale noi."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+msgstr "scutirea din Form W-4 durează până la {0}. Dacă angajatul este în continuare scutit, cereți un formular nou și adăugați răspunsuri fiscale noi."
 
 msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
 msgstr "impozitul federal poate fi prea mic, pentru că plata obișnuită nu este pe acest fluturaș de salariu. Mai bine adăugați un dar la o zi de plată obișnuită."
@@ -33234,12 +33641,19 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "perioada plătită este mai scurtă decât de obicei. Verificați sumele."
 
 #, python-brace-format
+msgid "the pay slip of {0} shows no Social Security or Medicare. Churchit takes it that both were paid. Check that."
+msgstr "fluturașul de salariu din {0} nu arată Social Security sau Medicare. Churchit consideră că ambele au fost plătite. Verificați asta."
+
+#, python-brace-format
 msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
 msgstr "impozitul de stat a fost căutat ultima dată la {0}. De atunci s-au schimbat anul, venitul sau răspunsurile fiscale."
 
 #, python-brace-format
 msgid "the {0} {1}"
 msgstr "{0} {1}"
+
+msgid "there is no Social Security or Medicare. Type both, or the next payday takes them from this pay too."
+msgstr "nu există Social Security sau Medicare. Scrieți-le pe amândouă, altfel următoarea zi de plată le reține și din acest venit."
 
 msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr "încă nu există venit. Deschideți angajatul și adăugați plata lui obișnuită."
@@ -33251,8 +33665,15 @@ msgstr "aceste rânduri au fost verificate ultima dată în {0}. Tabelele de imp
 msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
 msgstr "acesta este primul impozit federal al bisericii. De acum, depune Form 941 în fiecare trimestru."
 
+#, python-brace-format
+msgid "this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant, tick {1} in new tax answers and type the tax yourself."
+msgstr "acest angajat primește peste {0} în acest an, iar Churchit nu calculează contribuția Medicare suplimentară (Additional Medicare Tax). Întrebați un contabil, bifați {1} în răspunsuri fiscale noi și scrieți singur impozitul."
+
 msgid "type the amounts."
 msgstr "completați sumele."
+
+msgid "type the hours, or tick No Regular Pay This Time."
+msgstr "scrieți orele sau bifați Fără plată obișnuită de data aceasta."
 
 msgid "type the state tax, or tick No State Tax."
 msgstr "scrieți impozitul de stat sau bifați Fără impozit de stat reținut."
@@ -33271,6 +33692,10 @@ msgstr "a primit botezul la {0} {1} {2}, la {3}."
 #, python-brace-format
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "a fost primit ca membru la {0} la {1} {2} {3}."
+
+#, python-brace-format
+msgid "with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+msgstr "cu atât de multă muncă obișnuită, pentru tot venitul se aplică alte reguli fiscale. Întrebați un contabil, bifați {0} în răspunsurile fiscale și scrieți singur impozitul."
 
 msgid "your church"
 msgstr "bisericii dumneavoastră"
@@ -33350,6 +33775,10 @@ msgstr "{0} include deja cheltuielile din {1}, deci totalul cheltuit le numără
 #, python-brace-format
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} slujește deja la {1} în același timp."
+
+#, python-brace-format
+msgid "{0} an hour. Type the hours of this pay period."
+msgstr "{0} pe oră. Scrieți orele din această perioadă plătită."
 
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
@@ -33715,6 +34144,10 @@ msgid "{0} has no field {1} to filter or show."
 msgstr "{0} nu are câmpul {1} pentru filtrare sau afișare."
 
 #, python-brace-format
+msgid "{0} has no final pay slip in {1}."
+msgstr "{0} nu are niciun fluturaș de salariu definitiv în {1}."
+
+#, python-brace-format
 msgid "{0} has no login, so no access"
 msgstr "{0} nu are cont de autentificare, deci nu are acces"
 
@@ -33749,6 +34182,10 @@ msgstr "{0} are {1} capitole."
 #, python-brace-format
 msgid "{0} holds no verses."
 msgstr "{0} nu conține niciun verset."
+
+#, python-brace-format
+msgid "{0} hours at {1}"
+msgstr "Ore: {0} × {1}"
 
 #, python-brace-format
 msgid "{0} household"
@@ -33994,6 +34431,10 @@ msgid "{0} is on {1}, not today. Check in anyway?"
 msgstr "{0} este la {1}, nu astăzi. Efectuați check-in oricum?"
 
 #, python-brace-format
+msgid "{0} is only for a pastor or other minister. Choose another item."
+msgstr "{0} este doar pentru un pastor sau alt slujitor. Alegeți alt element."
+
+#, python-brace-format
 msgid "{0} is outside the 66 books of the Bible, which is not supported yet."
 msgstr "{0} este în afara celor 66 de cărți ale Bibliei, ceea ce nu este încă acceptat."
 
@@ -34080,6 +34521,10 @@ msgstr "{0} min {1} s"
 #, python-brace-format
 msgid "{0} missionaries not shown for their safety"
 msgstr "{0} misionari nu sunt afișați pentru siguranța lor"
+
+#, python-brace-format
+msgid "{0} more"
+msgstr "încă {0}"
 
 #, python-brace-format
 msgid "{0} name tag(s) sent to the printer."
@@ -34413,6 +34858,10 @@ msgstr "{0}: reținere standard"
 #, python-brace-format
 msgid "{0}: Step 2 Box Checked"
 msgstr "{0}: căsuța de la pasul 2 bifată"
+
+#, python-brace-format
+msgid "{0}: What You Still Type"
+msgstr "{0}: ce mai scrieți dumneavoastră"
 
 #, python-brace-format
 msgid "{0}: card {1}"

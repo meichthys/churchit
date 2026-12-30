@@ -182,8 +182,8 @@ msgid "- <b>Approvers</b>: the users who approve this room's bookings. Each appr
 msgstr "- <b>مسؤولو الموافقة</b>: المستخدمون الذين يوافقون على حجوزات هذه القاعة. يحتاج كل مسؤول موافقة إلى صلاحية طاقم الكنيسة أو مدير الكنيسة وإلى الوصول إلى كنيسة القاعة. عندما يكون الجدول فارغًا، يوافق مديرو الكنيسة."
 
 #. Paragraph text in the Help Workspace
-msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it."
-msgstr "- <b>شاشة التطبيقات</b>: صفحة فيها مربع لكل تطبيق تستطيع استخدامه. انقر على الشعار في أعلى Dock لفتحها."
+msgid "- <b>Apps screen</b>: a page with a tile for each app you can use. Click the logo at the top of the dock to open it. When Churchit is your only app, there is nothing to choose, so Churchit opens instead."
+msgstr "- <b>شاشة التطبيقات</b>: صفحة فيها مربع لكل تطبيق تستطيع استخدامه. انقر على الشعار في أعلى Dock لفتحها. وعندما يكون Churchit تطبيقك الوحيد، لا يوجد ما تختار منه، فيُفتح Churchit بدلًا منها."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>Ask before every change.</b> Each chat has an <b>Approval Mode</b>. In <b>Ask</b>, the agent asks before every change. In <b>Auto</b>, a second AI approves the changes the person asked for. In <b>Auto-approve</b>, nobody approves them. Churchit starts each new chat that a person opens in Ask, even if the picker shows Auto before the first message. Ask your staff to keep Ask and to read each change."
@@ -559,6 +559,10 @@ msgid "- <b>End Date</b> (in the Listing and Expiry section): the last date and 
 msgstr "- <b>تاريخ الانتهاء</b> (في قسم الإدراج والانتهاء): آخر تاريخ ووقت يبقى فيهما الطلب في قوائم الصلاة. اتركه فارغًا للإبقاء على الطلب إلى أن تتغير حالته."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Exempt workers.</b> Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick <b>Exempt From Withholding</b>. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count."
+msgstr "- <b>الموظفون المعفيون.</b> من يصرّح في Form W-4 بأنه معفى لا تُستقطع منه ضريبة دخل فيدرالية. ضع علامة على <b>معفى من الاستقطاع</b>. يستمر الإعفاء حتى منتصف فبراير من السنة التالية. ومنذ يناير، يذكّرك مسير الرواتب بطلب نموذج جديد، ويجب توقيعه في السنة الجديدة. أما الضمان الاجتماعي وMedicare فيظلان يُحتسبان."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Federal Income Tax</b> goes on line 3."
 msgstr "- <b>ضريبة الدخل الفيدرالية</b> تُكتب في السطر 3."
 
@@ -589,6 +593,10 @@ msgstr "- <b>Flow</b>، وكلاء الذكاء الاصطناعي في Frappe،
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Form Submitted</b>: a person sends a form. Which is the Question Set."
 msgstr "- <b>إرسال النموذج</b>: يرسل شخص نموذجًا. ويحدد الاستبيان."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Form W-2.</b> Churchit doesn't fill in this form for staff yet. Set the Payroll Register to <b>Year</b>, and type its numbers at <code>www.ssa.gov/bso</code>, which is free."
+msgstr "- <b>Form W-2.</b> لا يملأ Churchit هذا النموذج للموظفين بعد. اضبط سجل الرواتب على <b>السنة</b>، واكتب أرقامه في <code>www.ssa.gov/bso</code>، وهو مجاني."
 
 #. Paragraph text in the Help Workspace
 msgid "- <b>Form</b>: the page where you fill in and change a record. You must fill in any field with a red *."
@@ -967,6 +975,10 @@ msgstr "- <b>دليل العمليات</b>: إيجاد بنود الإجراءا
 msgid "- <b>Order of Worship</b>: the event's schedule, with times and the titles of linked songs, sermons and other items. If no item has a time, the time column is left out. A Collection item prints as Offering."
 msgstr "- <b>ترتيب العبادة</b>: برنامج الفعالية، مع الأوقات وعناوين الترانيم والعظات والبنود الأخرى المرتبطة. عندما لا يكون لأي بند وقت، يُستبعد عمود الوقت. وبند حصيلة التقدمات يُطبع تقدمة."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Ordinary work.</b> If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in <b>Ordinary Work for the Church</b>. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant."
+msgstr "- <b>العمل العادي.</b> إذا كان القس يقوم أيضًا بعمل ليس من عمل الخادم، مثل العمل في المكتب، فاختر مقداره في <b>العمل العادي للكنيسة</b>. إذا كان أقل من نصف وقته، فلا يتغير شيء. أما من النصف فأكثر، فتنطبق قواعد أخرى على الأجر كله، لذا يتوقف مسير الرواتب. اسأل محاسبًا."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>Other Adult</b>: an adult who lives there but has no authority over the children, such as a grandparent, a grown son or a lodger."
 msgstr "- <b>بالغ آخر</b>: بالغ يسكن هناك لكن ليست له سلطة على الأطفال، مثل جد أو ابن راشد أو مستأجر."
@@ -1144,6 +1156,10 @@ msgid "- <b>Requires Approval</b>: tick this when someone must approve each book
 msgstr "- <b>تتطلب موافقة</b>: ضع عليها علامة عندما يجب أن يوافق أحد على كل حجز. بدونها تتم الموافقة على كل حجز فورًا."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Retirement.</b> Box 12 with its code, such as E for a 403(b), and the <b>Retirement plan</b> box in box 13."
+msgstr "- <b>التقاعد.</b> الخانة 12 مع رمزها، مثل E لخطة 403(b)، ومربع <b>Retirement plan</b> في الخانة 13."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Retirement.</b> What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in <b>Owed To</b>."
 msgstr "- <b>التقاعد.</b> ما يدّخره القس في خطة 403(b) هو صف في الراتب الثابت، مع اسم الخطة في <b>مستحق لـ</b>."
 
@@ -1244,8 +1260,16 @@ msgid "- <b>Snooze</b>: hide a card until a date, 7 days at first. It comes back
 msgstr "- <b>تأجيل</b>: يخفي بطاقة حتى تاريخ، وهو 7 أيام في البداية. وتعود من تلقاء نفسها."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>Social Security Wages</b> and <b>Medicare Wages</b> go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it."
+msgstr "- توضع <b>أجور الضمان الاجتماعي</b> و<b>أجور Medicare</b> في السطرين 5a و5c. ويحسب النموذج منها نصفي الضريبة. إذا اختلف مجموعه ببضعة سنتات عما دفعته، فهذا من التقريب، والسطر 7 مخصص له."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "- <b>Social Security.</b> A church takes no Social Security or Medicare from a minister. Pastors pay it with their own tax return, unless they have an approved Form 4361. Many ask for extra withholding to cover it."
 msgstr "- <b>الضمان الاجتماعي.</b> لا تأخذ الكنيسة الضمان الاجتماعي أو Medicare من الخادم. يدفعهما القساوسة مع إقرارهم الضريبي، ما لم يكن لديهم Form 4361 معتمد. ويطلب كثيرون استقطاعًا إضافيًا لتغطيتهما."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>State and local tax.</b> Boxes 15 to 20."
+msgstr "- <b>ضريبة الولاية والضريبة المحلية.</b> الخانات من 15 إلى 20."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "- <b>State/Province</b> on an address in the United States, Canada or Australia: choose it from the list, or type its code. Churchit keeps the full name, so IL becomes Illinois, and refuses a state the country doesn't have. For addresses in other countries, you can type any text."
@@ -1351,6 +1375,10 @@ msgstr "- <b>بوابة الأعضاء</b>: يفتح العضو <b>طلبات ا
 msgid "- <b>The member portal</b>: on the <b>Sign-Ups</b> page, a signed-in member sees every event of their church that takes sign-ups now, even if it isn't published or doesn't take guests. If an event has selections or questions, the member is sent to the Register page to choose the options and answer the questions. Members sign up as their own person."
 msgstr "- <b>بوابة الأعضاء</b>: يرى العضو الذي سجّل دخوله في صفحة <b>التسجيلات</b> كل فعالية في كنيسته تقبل التسجيل الآن، حتى التي لم تُنشر أو لا تقبل الضيوف. الفعالية التي فيها خيارات أو أسئلة تنقل العضو إلى صفحة التسجيل، حيث يختار الخيارات ويجيب عن الأسئلة. يسجّل العضو بوصفه شخصه هو."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The name.</b> Churchit takes the last word of the legal name as the last name. Correct a last name that has two words."
+msgstr "- <b>الاسم.</b> يعدّ Churchit الكلمة الأخيرة من الاسم القانوني اسم العائلة. صحّح اسم العائلة المكوّن من كلمتين."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>The risk flag.</b> When the AI sees a possible risk of harm, Churchit immediately gives each Church Pastoral Care user of the church a To Do: \"Read this prayer request now.\""
 msgstr "- <b>علامة الخطر.</b> عندما يرى الذكاء الاصطناعي خطرًا محتملًا، تعطي Churchit فورًا كل مستخدم للرعاية الرعوية في الكنيسة مهمة: \"اقرأ طلب الصلاة هذا الآن.\""
@@ -1362,6 +1390,10 @@ msgstr "- <b>جهاز تسجيل الوصول الذاتي</b>: تسجّل ال�
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "- <b>The website</b>: a guest who isn't signed in fills in the anonymous form at /prayer-request-anonymous/new, which the <b>Ask for prayer</b> links on the website open. After they send it, the page says that staff read each request before it goes on the prayer list. A guest's request always waits for approval (see below)."
 msgstr "- <b>الموقع الإلكتروني</b>: يملأ الضيف الذي لم يسجل الدخول النموذج المجهول في /prayer-request-anonymous/new. تفتحه روابط <b>اطلب الصلاة</b> في الموقع الإلكتروني. بعد أن يرسل الضيف الطلب، تقول الصفحة إن الطاقم يقرأ كل طلب قبل أن يُدرج في قائمة الصلاة. الطلب من ضيف ينتظر الموافقة دائمًا (انظر أدناه)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- <b>The whole Social Security number, on Copy 1 only.</b> Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as <code>***-**-6789</code>, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4."
+msgstr "- <b>رقم الضمان الاجتماعي كاملًا، في Copy 1 فقط.</b> Copy 1 مخصصة لولاية أو مدينة تريد نموذجًا ورقيًا. تُظهر نسخ القس الأرقام الأربعة الأخيرة فقط، مثل <code>***-**-6789</code>، وهذا يسمح به IRS. لا يطلب Churchit الرقم كاملًا أبدًا: احتفظ به في Form W-4 الموقّع."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- <b>This manual</b>: Explain on a report, the Weekly AI Note and the suggestions on new requests."
@@ -1576,6 +1608,10 @@ msgstr "- المسودة تحدد فقط الحقول التي تستطيع تح
 msgid "- A draft link works only for the person it was made for, and only for one hour. Otherwise it shows \"Draft not found\", and you'll need to ask for a new draft. An AI app can make 30 drafts an hour for one person. A draft of a cancelled record is refused."
 msgstr "- رابط المسودة يعمل فقط للشخص الذي أُنشئ له، ولمدة ساعة واحدة فقط. وإلا يعرض \"المسودة غير موجودة\": اطلب مسودة جديدة. يستطيع تطبيق ذكاء اصطناعي أن ينشئ 30 مسودة في الساعة لشخص واحد. ويُرفض أي مسودة لسجل ملغى."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- A health premium that's withheld before tax lowers both taxes. What the worker saves in a 403(b) plan doesn't."
+msgstr "- قسط التأمين الصحي المستقطع قبل الضريبة يخفض الضريبتين. أما ما يدخره الموظف في خطة 403(b) فلا يخفضهما."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "- A large message can take a while. If it's still sending after the time allowed, it picks up again by itself about 15 minutes later."
 msgstr "- قد تستغرق الرسالة الكبيرة بعض الوقت. وإذا كانت ما زالت تُرسل بعد المدة المسموح بها، فتستمر من تلقاء نفسها بعد نحو 15 دقيقة."
@@ -1784,6 +1820,10 @@ msgstr "- يقارن Churchit كل شخص جديد بالأشخاص الموجو
 msgid "- Churchit counts the next period from the newest expense it made for the missionary. If you delete the newest draft, Churchit makes it again the next day, so to skip one payment, leave its draft unsubmitted."
 msgstr "- يحسب Churchit الفترة التالية من أحدث مصروف أنشأه للمرسَل. إذا حذفت أحدث مسودة، ينشئها من جديد في اليوم التالي. لتخطي دفعة واحدة، اترك مسودتها بلا اعتماد."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Churchit doesn't check the minimum wage, or who has to get overtime. Your state's website tells you the rules."
+msgstr "- لا يتحقق Churchit من الحد الأدنى للأجور، ولا ممن يجب أن يحصل على أجر العمل الإضافي. يخبرك موقع ولايتك بالقواعد."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- Churchit doesn't take the person off the teams, groups and events they're already on, so do that yourself."
 msgstr "- لا يزيل Churchit الشخص من الفرق والمجموعات والفعاليات التي هو فيها بالفعل، لذا قم بذلك بنفسك."
@@ -1924,6 +1964,14 @@ msgstr "- كل ما يذكر السجل المحذوف ينتقل إلى الس�
 msgid "- First-Time Visitors: people who first attended in the last 30 days and are not Members."
 msgstr "- الزوار لأول مرة: أشخاص حضروا لأول مرة في آخر 30 يومًا وليسوا أعضاء."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, Church Payroll Editors can click <b>Form W-2</b> beside the year, when there is <b>One Row for Each</b> <b>Year</b> (see Fill in Form W-2)."
+msgstr "- للكنيسة في الولايات المتحدة، يستطيع محررو رواتب الكنيسة النقر على <b>Form W-2</b> بجانب السنة، عندما يكون <b>صف لكل</b> هو <b>السنة</b> (انظر ملء Form W-2)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- For a church in the United States, the register also shows the pay that each tax was taken from: <b>Taxable Pay</b> for the income tax, <b>Social Security Wages</b> and <b>Medicare Wages</b>."
+msgstr "- للكنيسة في الولايات المتحدة، يُظهر السجل أيضًا الأجر الذي حُسبت منه كل ضريبة: <b>الأجر الخاضع للضريبة</b> لضريبة الدخل، و<b>أجور الضمان الاجتماعي</b> و<b>أجور Medicare</b>."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- For a full refund in the same year as the gift, open the gift's collection and cancel it. Churchit takes the gift out of the fund and sets the Online Donation to <b>Refunded</b>. Don't amend that collection."
 msgstr "- لاسترداد كامل في السنة نفسها التي قُدمت فيها العطية، افتح حصيلة تقدمات العطية وألغها. يُخرج Churchit العطية من الصندوق ويضبط التبرع عبر الإنترنت على <b>مُسترَد</b>. لا تعدّل حصيلة التقدمات هذه."
@@ -2008,6 +2056,10 @@ msgstr "- مع كنيسة منشورة واحدة فقط، أو عند إيقا�
 msgid "- If sending stops, the Church Email goes back to Draft, with a comment on it that says why. When you send it again, it goes only to the people who didn't get it yet."
 msgstr "- إذا توقف الإرسال، تعود رسالة الكنيسة مسودة ويذكر تعليق عليها السبب. وعندما ترسلها مرة أخرى، لا يحصل عليها إلا من لم يحصل عليها بعد."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If someone gets more than $200,000 in a year, another tax comes on top. Churchit doesn't work that one out, so the pay run stops."
+msgstr "- إذا حصل أحد على أكثر من $200,000 في السنة، تُضاف ضريبة أخرى. لا يحسب Churchit هذه الضريبة، لذا يتوقف مسير الرواتب."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "- If someone shares their email, phone or address but has none of their own, the family's shows instead, from the Family's <b>Household Phone and Email</b> and <b>Home Address</b>."
 msgstr "- إذا شارك شخص بريده الإلكتروني أو هاتفه أو عنوانه ولم يكن لديه واحد خاص به، تظهر بيانات العائلة بدلًا منه، من <b>هاتف الأسرة وبريدها الإلكتروني</b> و<b>عنوان المنزل</b> في سجل العائلة."
@@ -2017,8 +2069,12 @@ msgid "- If the caregiver has a desk login, the request goes on their To Do list
 msgstr "- عندما يكون لمقدم الرعاية حساب في المكتب، يذهب الطلب إلى قائمة المهام لديه، بتاريخ استحقاقه، ويتلقى رسالة بريد إلكتروني. وعندما تختار مقدم رعاية جديدًا ينتقل الطلب إلى قائمة ذلك الشخص. وعندما تحل الطلب أو تغلقه يغادر القائمة."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
-msgstr "- إذا كانت الكنيسة تدفع للقساوسة فقط، فضع علامة في المربع في السطر 4، لأن أيًّا من الأجر لا يخضع للضمان الاجتماعي أو Medicare."
+msgid "- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare."
+msgstr "- إذا كانت الكنيسة تدفع للقساوسة فقط، أو قدّمت Form 8274، فضع علامة في المربع في السطر 4، لأن أيًّا من الأجر لا يخضع للضمان الاجتماعي أو Medicare."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- If the church pays someone less than $100 in a calendar year, neither tax is due. From $100 on, both count from the first dollar."
+msgstr "- إذا دفعت الكنيسة لشخص أقل من $100 في السنة الميلادية، فلا تُستحق أي من الضريبتين. ومن $100 فأكثر، تُحتسب الضريبتان من أول دولار."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "- If the event won't happen on a certain day, add that date to <b>Skip Dates</b>. When you delete an occurrence, its room bookings are deleted and its date is added to Skip Dates, so it isn't made again."
@@ -2295,6 +2351,10 @@ msgstr "- يرى العضو المسجل الدخول كنيسته أولًا. �
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Single-church sites never see the Church field."
 msgstr "- مواقع الكنيسة الواحدة لا ترى أبدًا حقل الكنيسة."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "- Social Security stops when the pay of the year reaches the limit of the IRS, which is $192,300 in 2027."
+msgstr "- يتوقف الضمان الاجتماعي عندما يبلغ أجر السنة الحد الذي يحدده IRS، وهو $192,300 في 2027."
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- Staff can still read the person's details in the desk. The choice stops only Churchit's own AI features."
@@ -3198,6 +3258,10 @@ msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>."
 msgstr "1. افتح <b>الموظفون</b> وانقر على <b>أضِف موظف</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. In <b>Kind of Worker</b>, choose <b>Other Staff</b>."
+msgstr "1. افتح <b>الموظفون</b> وانقر على <b>أضِف موظف</b>. في <b>نوع الموظف</b>، اختر <b>موظف آخر</b>."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open <b>Workers</b> and click <b>Add Payroll Worker</b>. To fill in the name and address, choose the person in <b>Copy from a Person</b>."
 msgstr "1. افتح <b>الموظفون</b> وانقر على <b>أضِف موظف</b>. لملء الاسم والعنوان، اختر الشخص في <b>نسخ من شخص</b>."
 
@@ -3224,6 +3288,10 @@ msgstr "1. افتح عرض تقرير الأشخاص. يفتح على الحال
 #. Paragraph text in the Manual: Communications Workspace
 msgid "1. Open the Person or the Missionary and add a row to <b>Letters to the Church</b>. The row starts with today's date."
 msgstr "1. افتح الشخص أو المرسَل وأضف صفًا إلى <b>خطابات إلى الكنيسة</b>. يبدأ الصف بتاريخ اليوم."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "1. Open the employer and type the <b>Employer Identification Number (EIN)</b>."
+msgstr "1. افتح جهة العمل واكتب <b>رقم تعريف جهة العمل (EIN)</b>."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "1. Open your employer and set <b>Tax Amounts</b> to <b>Calculate</b>."
@@ -3339,6 +3407,10 @@ msgstr "2. احصل على الرابط: عنوان موقعك متبوعًا ب
 msgid "2. In <b>Kind of Worker</b>, choose <b>Pastor or Other Minister</b>. That's someone who is ordained, licensed or commissioned and does a minister's work. Type who decided it and when, such as the elders' meeting."
 msgstr "2. في <b>نوع الموظف</b>، اختر <b>قس أو خادم آخر</b>. وهو شخص مرسوم أو مرخّص أو مكلّف ويقوم بعمل الخادم. اكتب من قرّر ذلك ومتى، مثل اجتماع الشيوخ."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. In <b>Regular Pay</b>, type the amount for each payday, or an hourly rate."
+msgstr "2. في <b>الراتب الثابت</b>، اكتب المبلغ لكل يوم دفع، أو أجر الساعة."
+
 #. Paragraph text in the Manual: Communications Workspace
 msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. في <b>إرسال بصفة</b>، اختر <b>البريد الإلكتروني</b> أو <b>رسالة نصية</b>."
@@ -3366,6 +3438,10 @@ msgstr "2. في علامة التبويب التفاصيل، أضف صفًا ف�
 #. Paragraph text in the Manual: Finances Workspace
 msgid "2. Open the file in a spreadsheet. Delete each row whose Description starts with \"Online gift to the\" (gifts from your Give page), each row whose Status is not Paid, and each row with an Amount Refunded."
 msgstr "2. افتح الملف في جدول بيانات. احذف كل صف يبدأ وصفه بـ \"Online gift to the\" (عطايا من صفحة تقديم العطاء لديك)، وكل صف حالته ليست Paid، وكل صف فيه مبلغ مُسترد."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "2. Open the worker and check the address and <b>Tax ID Ending</b>, the last four digits of the Social Security number."
+msgstr "2. افتح سجل الموظف وراجع العنوان و<b>آخر أرقام الرقم الضريبي</b>، وهي الأرقام الأربعة الأخيرة من رقم الضمان الاجتماعي."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "2. Pay from your bank or on the official website."
@@ -3464,6 +3540,10 @@ msgid "3. Click the state in the table and look for its withholding tables or it
 msgstr "3. انقر على الولاية في الجدول وابحث عن جداول الاستقطاع أو الحاسبة الخاصة بها. تأكد من أنها لسنة يوم الدفع."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Copy the answers from the worker's signed Form W-4. If you have none, untick <b>Signed Form W-4 on File</b>. The IRS then wants tax withheld as for a single person."
+msgstr "3. انسخ الإجابات من Form W-4 الموقّع من الموظف. إذا لم يكن لديك، فأزل العلامة عن <b>Form W-4 موقّع محفوظ</b>. عندها يريد IRS استقطاع الضريبة كما للشخص الأعزب."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "3. Correct the <b>Full Legal Name</b> if the worker's tax papers show another one."
 msgstr "3. صحّح <b>الاسم الرسمي الكامل</b> إذا كانت الأوراق الضريبية للموظف تُظهر اسمًا آخر."
 
@@ -3546,6 +3626,10 @@ msgstr "3. افتح <b>إعدادات العطاء</b>. في علامة التب
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Open the GL Journal report and set the dates. Each submitted collection, expense and fund transfer gets lines whose debits equal its credits. The Memo names the record, never a giver. If any record has no mapping, the report lists every record you need to map."
 msgstr "3. افتح تقرير دفتر يومية GL واضبط التواريخ. كل حصيلة تقدمات ومصروف وتحويل بين الصناديق معتمد يعطي سطورًا مجموع مدينها يساوي مجموع دائنها. يذكر البيان السجل، ولا يذكر معطيًا أبدًا. وإذا لم يكن لسجل ربط، يعرض التقرير كل سجل يجب ربطه."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "3. Open the Payroll Register, choose the dates of the year, and set <b>One Row for Each</b> to <b>Year</b>."
+msgstr "3. افتح سجل الرواتب، واختر تواريخ السنة، واضبط <b>صف لكل</b> على <b>السنة</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "3. Rename the columns id to Gift ID, Created date (UTC) to Date and Customer Email to Email. Keep Amount and delete the other columns."
@@ -3699,6 +3783,10 @@ msgstr "4. في Churchit، أضف استيراد بيانات مع <b>نوع ا�
 msgid "4. In the app, add a connector or MCP server with the address https://your-site/api/v2/mcp, using your site's address. The app opens a Frappe page, where the person signs in and approves the app."
 msgstr "4. في التطبيق، أضف موصّلًا أو خادم MCP بالعنوان https://your-site/api/v2/mcp, مع عنوان موقعك. يفتح التطبيق صفحة Frappe، يسجل فيها الشخص دخوله ويوافق على التطبيق."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. In the row of the worker, click <b>Form W-2</b> beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number."
+msgstr "4. في صف الموظف، انقر على <b>Form W-2</b> بجانب السنة. يُنزَّل ملف PDF إلى حاسوبك، ولا يحتفظ Churchit بنسخة منه. ثم تخبرك رسالة أين تكتب رقم الضمان الاجتماعي."
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "4. Look over the preview. Correct any rows that can't be imported, or click <b>Skip Row</b>."
 msgstr "4. انظر إلى المعاينة. صحّح الصفوف التي لا يمكن استيرادها، أو انقر على <b>تخطي الصف</b>."
@@ -3760,6 +3848,10 @@ msgstr "4. حدّد <b>نشط</b> واحفظ."
 msgid "4. Tick <b>Enable Social Login</b> and save. In the other system, set the redirect address to your site address followed by the Redirect URL."
 msgstr "4. حدّد <b>تفعيل تسجيل الدخول الاجتماعي</b> واحفظ. في النظام الآخر، اضبط عنوان إعادة التوجيه على عنوان موقعك متبوعًا بعنوان إعادة التوجيه."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "4. Tick <b>No State Tax Withheld</b>, or add the state tax."
+msgstr "4. ضع علامة على <b>عدم استقطاع ضريبة الولاية</b>، أو أضف ضريبة الولاية."
+
 #. Paragraph text in the Manual: Operations Workspace
 msgid "4. To ask for a setup, open the <b>Setup</b> section, choose one of the room's setups and add <b>Setup Notes</b> for the people who set up the room."
 msgstr "4. لطلب تجهيز، افتح قسم <b>التجهيزات</b>، واختر أحد تجهيزات القاعة وأضف <b>ملاحظات التجهيز</b> للأشخاص الذين يجهزون القاعة."
@@ -3778,6 +3870,10 @@ msgstr "45-64 (بالغون في منتصف العمر)"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "5. Add the words on the <b>Slides</b> tab, one slide for each verse or chorus."
 msgstr "5. أضف الكلمات في علامة التبويب <b>الشرائح</b>، شريحة لكل مقطع أو لازمة."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Check each box, and type what's missing. You can still type in the PDF."
+msgstr "5. راجع كل خانة، واكتب ما ينقص. لا تزال تستطيع الكتابة في ملف PDF."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "5. Check the <b>Currency</b> in Giving Settings. If it's empty, Churchit uses the site currency."
@@ -3820,8 +3916,12 @@ msgid "5. Keep a tick beside each child the adult is taking, and click <b>Releas
 msgstr "5. أبقِ علامة بجانب كل طفل يأخذه البالغ، وانقر على <b>تسليم</b> بجانب البالغ. يسجّل Churchit في تسجيل وصول كل طفل من استلمه، ومتى، وأي متطوع سلّمه."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States)."
-msgstr "5. اترك <b>مبالغ الضريبة</b> على <b>تسجيل فقط</b> إذا كنت تكتب الضريبة بنفسك. أما الكنيسة في الولايات المتحدة فيمكنها اختيار <b>حساب تلقائي</b> (انظر القساوسة في الولايات المتحدة)."
+msgid "5. Leave <b>Tax Amounts</b> at <b>Record Only</b> if you type the tax. For a church in the United States you can choose <b>Calculate</b> (see Pastors in the United States and Staff in the United States)."
+msgstr "5. اترك <b>مبالغ الضريبة</b> على <b>تسجيل فقط</b> إذا كنت تكتب الضريبة بنفسك. أما الكنيسة في الولايات المتحدة فيمكنها اختيار <b>حساب تلقائي</b> (انظر القساوسة في الولايات المتحدة والموظفون في الولايات المتحدة)."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "5. Look at <b>Each Payday</b> at the bottom, then click <b>Add Worker</b>."
+msgstr "5. انظر إلى <b>كل يوم دفع</b> في الأسفل، ثم انقر على <b>إضافة موظف</b>."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "5. Map any values Churchit doesn't know, such as the Connection Status Attendee to Regular Attender, and click <b>Import</b>."
@@ -4494,8 +4594,8 @@ msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/man
 msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/church-directory-light.webp?v=eb9ebb66\" alt=\"خيارات دليل الكنيسة، والمعاينة التي تعرض صورة كل عائلة وعضويتها وهاتفها وبريدها الإلكتروني وعنوانها\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/church-directory-dark.webp?v=b64cd1a6\" alt=\"خيارات دليل الكنيسة، والمعاينة التي تعرض صورة كل عائلة وعضويتها وهاتفها وبريدها الإلكتروني وعنوانها\">"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
-msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=fd7413c5\" alt=\"بطاقة تواصل مُعالَجة: اسم الضيف وبريده الإلكتروني وهاتفه، والشخص الذي أنشأته\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=64c1f6a8\" alt=\"بطاقة تواصل مُعالَجة: اسم الضيف وبريده الإلكتروني وهاتفه، والشخص الذي أنشأته\">"
+msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"A processed Connection Card: the guest's name, email and phone, and the Person it made\">"
+msgstr "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/connection-cards-light.webp?v=43a676d0\" alt=\"بطاقة تواصل مُعالَجة: اسم الضيف وبريده الإلكتروني وهاتفه، والشخص الذي أنشأته\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/connection-cards-dark.webp?v=caa76dab\" alt=\"بطاقة تواصل مُعالَجة: اسم الضيف وبريده الإلكتروني وهاتفه، والشخص الذي أنشأته\">"
 
 #. Paragraph text in the Manual: People Workspace
 msgid "<img class=\"manual-image manual-image-light\" src=\"/assets/churchit/manual/people/family-light.webp?v=69e55311\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\"><img class=\"manual-image manual-image-dark\" src=\"/assets/churchit/manual/people/family-dark.webp?v=c5303492\" alt=\"A Family: its name and primary contact, and the Family Members table with each household role\">"
@@ -5013,6 +5113,10 @@ msgstr "<span class=\"h2\">🧱صفحات مصممة بـ Frappe Builder</span>"
 msgid "<span class=\"h2\">🧹Clean Data</span>"
 msgstr "<span class=\"h2\">🧹تنظيف البيانات</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h2\">🧹Staff in the United States</span>"
+msgstr "<span class=\"h2\">🧹الموظفون في الولايات المتحدة</span>"
+
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"h2\">🧾Giving statements</span>"
 msgstr "<span class=\"h2\">🧾كشوف العطاء</span>"
@@ -5116,6 +5220,10 @@ msgstr "<span class=\"h3\">إضافة مصروف</span>"
 #. Paragraph text in the Manual: Operations Workspace
 msgid "<span class=\"h3\">Add and assign a task</span>"
 msgstr "<span class=\"h3\">إضافة مهمة وإسنادها</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Add someone</span>"
+msgstr "<span class=\"h3\">إضافة شخص</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Add your podcast to Apple Podcasts or Spotify</span>"
@@ -5358,6 +5466,10 @@ msgstr "<span class=\"h3\">تصدير الترانيم</span>"
 msgid "<span class=\"h3\">Figures on each person</span>"
 msgstr "<span class=\"h3\">أرقام كل شخص</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Fill in Form W-2</span>"
+msgstr "<span class=\"h3\">ملء Form W-2</span>"
+
 #. Paragraph text in the Manual: Prayers Workspace
 msgid "<span class=\"h3\">Fill in a request</span>"
 msgstr "<span class=\"h3\">ملء طلب</span>"
@@ -5438,6 +5550,10 @@ msgstr "<span class=\"h3\">منح القادة إمكانية الوصول</span
 msgid "<span class=\"h3\">Giving reports</span>"
 msgstr "<span class=\"h3\">تقارير العطاء</span>"
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Good to know</span>"
+msgstr "<span class=\"h3\">جدير بالمعرفة</span>"
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Group files</span>"
 msgstr "<span class=\"h3\">ملفات المجموعة</span>"
@@ -5485,6 +5601,10 @@ msgstr "<span class=\"h3\">إذا أخطأ الذكاء الاصطناعي أو 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "<span class=\"h3\">If someone sees the wrong thing</span>"
 msgstr "<span class=\"h3\">إذا رأى شخص ما لا ينبغي له أن يراه</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">If the church filed Form 8274</span>"
+msgstr "<span class=\"h3\">إذا قدّمت الكنيسة Form 8274</span>"
 
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Import a translation that your church has a license for</span>"
@@ -5693,6 +5813,10 @@ msgstr "<span class=\"h3\">طرق أخرى للعطاء</span>"
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"h3\">Paper connection cards</span>"
 msgstr "<span class=\"h3\">بطاقات التواصل الورقية</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Pay someone by the hour</span>"
+msgstr "<span class=\"h3\">الدفع لشخص بالساعة</span>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"h3\">Pay that stays the same</span>"
@@ -5988,6 +6112,10 @@ msgstr "<span class=\"h3\">المهارات والاهتمامات والموا�
 #. Paragraph text in the Manual: Study Workspace
 msgid "<span class=\"h3\">Slides</span>"
 msgstr "<span class=\"h3\">الشرائح</span>"
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"h3\">Social Security and Medicare</span>"
+msgstr "<span class=\"h3\">الضمان الاجتماعي وMedicare</span>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<span class=\"h3\">Song Usage and CCLI</span>"
@@ -6339,6 +6467,10 @@ msgstr "<span class=\"manual-callout manual-callout-caution\">حافظ على س
 msgid "<span class=\"manual-callout manual-callout-caution\">Merging two people</span><br>You can't undo a merge. The removed record is deleted for good."
 msgstr "<span class=\"manual-callout manual-callout-caution\">دمج شخصين</span><br>لا يمكنك التراجع عن الدمج. يُحذف السجل المزال نهائيًا."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-caution\">This PDF doesn't file anything</span><br>You still send the numbers to the Social Security Administration. Type them at <code>www.ssa.gov/bso</code>, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it."
+msgstr "<span class=\"manual-callout manual-callout-caution\">ملف PDF هذا لا يقدّم أي شيء</span><br>عليك أنت أن ترسل الأرقام إلى Social Security Administration. اكتبها في <code>www.ssa.gov/bso</code>، وهو مجاني، مع رقم الضمان الاجتماعي كاملًا. يترك Churchit النسخة الحمراء Copy A فارغة، لأن Social Security Administration لا تقبلها من ملف PDF هذا ويمكن أن تفرض عليها غرامة."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "<span class=\"manual-callout manual-callout-caution\">Undoing an update import</span><br>Undoing doesn't change people back if an update import changed them."
 msgstr "<span class=\"manual-callout manual-callout-caution\">التراجع عن استيراد تحديث</span><br>لا يعيد التراجع الأشخاص الذين غيّرهم استيراد التحديث إلى ما كانوا عليه."
@@ -6471,6 +6603,10 @@ msgstr "<span class=\"manual-callout manual-callout-note\">مثال</span><br>ل
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>Grace Church turns on payroll. Ruth, the treasurer, can now add workers and run payroll. The pastor and the two elders can open every pay slip, but can't change it. The church doesn't want its secretary to see pay, so the System Manager unticks Secretary. The office manager has the Church Manager role and can't open any of it."
 msgstr "<span class=\"manual-callout manual-callout-note\">مثال</span><br>تفعّل كنيسة النعمة الرواتب. تستطيع راعوث، أمينة الصندوق، الآن أن تضيف موظفين وتدير الرواتب. ويستطيع القس والشيخان فتح كل قسيمة راتب، لكن لا يستطيعون تغييرها. ولا تريد الكنيسة أن يرى سكرتيرها الرواتب، فيلغي مدير النظام تحديد السكرتير. أما مدير المكتب فله صلاحية مدير الكنيسة ولا يستطيع فتح أي شيء منها."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In 2027, a single secretary gets $1,500 twice a month. The church withholds $86.33 of federal income tax, $93.00 for Social Security and $21.75 for Medicare. It pays another $114.75 of its own, so it owes the IRS $315.83 for this payday."
+msgstr "<span class=\"manual-callout manual-callout-note\">مثال</span><br>في 2027، تحصل سكرتيرة عزباء على $1,500 مرتين في الشهر. تستقطع الكنيسة $86.33 ضريبة دخل فيدرالية، و$93.00 للضمان الاجتماعي و$21.75 لـ Medicare. وتدفع من مالها $114.75 أخرى، فتكون مدينة لـ IRS بمبلغ $315.83 عن يوم الدفع هذا."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "<span class=\"manual-callout manual-callout-note\">Example</span><br>In January, the treasurer generates last year's statements and checks a few of them. When she clicks Email Statements, 180 go by email and 25 have no email address, so she prints those 25 and mails them."
@@ -6758,8 +6894,8 @@ msgid "<table class=\"manual-table\"><tr><th>Stage</th><th>Meaning</th></tr><tr>
 msgstr "<table class=\"manual-table\"><tr><th>المرحلة</th><th>المعنى</th></tr><tr><td><b>حديث على انفراد</b></td><td>يتحدث شخص واحد مع الآخر على انفراد (متى 18:15).</td></tr><tr><td><b>مع شهود</b></td><td>يذهب معه واحد أو اثنان آخران (متى 18:16).</td></tr><tr><td><b>أمام الكنيسة</b></td><td>يخبر القادة الكنيسة بالأمر (متى 18:17).</td></tr><tr><td><b>الرد إلى الشركة</b></td><td>يتوب الشخص وتقبله الكنيسة من جديد (2 كورنثوس 2:6-8).</td></tr></table>"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
-msgstr "<table class=\"manual-table\"><tr><th>الولاية</th><th>نموذج الموظف</th><th>جدير بالمعرفة</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>غير مطلوبة للخادم. إذا استقطعت، يختار الموظف نسبة مئوية في النموذج.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>لا ضريبة على الخادم.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>فقط إذا اتفقت الكنيسة والخادم على ذلك.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 أو DR 0004</td><td>تغيّرت النسب لسنة 2027. يشمل برنامج الإجازة العائلية في Colorado (FAMLI) الكنائس ورجال الدين.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>تستقطع الكنائس أيضًا للإجازة المدفوعة في Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>تشمل الإجازة المدفوعة الكنائس التي لديها 10 موظفين أو أكثر.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>أحدث الجداول التي وجدناها من سنة 2018. اطلب الجداول الحالية من مصلحة الضرائب.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>غير مطلوبة للخادم، لكن للكنيسة أن تختار ذلك. قد تتغير النسب في منتصف السنة.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>اسأل الولاية عن استقطاعات أخرى إذا كان لديك موظفون ليسوا خدامًا.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>قد تتغير الجداول في منتصف السنة.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>إذا طلب خادم ضريبة فيدرالية، فقد تريد Illinois ضريبتها أيضًا. اسأل الولاية.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>اختيارية للخادم. إذا استقطعت، تُضاف ضريبة المقاطعة.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>غير مطلوبة للخادم.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>تكون عادة اختيارية للخادم، مثل الضريبة الفيدرالية.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>فقط إذا اتفقت الكنيسة والخادم على ذلك. يمكن أن تكون للمدن والمقاطعات والمدارس ضرائبها الخاصة.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>تستقطع الكنائس أيضًا للإجازة المدفوعة في Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>ضريبة المقاطعة داخل الجداول. تبدأ المساهمات للإجازة العائلية في يناير 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>لا ضريبة من أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>لبعض المدن، ومنها Detroit، ضريبة دخل خاصة بها.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>تشمل الإجازة المدفوعة في Minnesota الكنائس.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>لا ضريبة على الخادم.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>لمدينتي St. Louis وKansas City ضريبة خاصة على الأجور.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>ينطبق حد أدنى قدره 1.5% على جهات العمل التي لديها 25 موظفًا أو أكثر.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>غير مطلوبة لرجال الدين.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>اكتب \"For New Mexico\" على Form W-4 الخاص بالموظف.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>لمدينة New York City ومدينة Yonkers ضرائبهما الخاصة.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>فقط إذا اتفقت الكنيسة والخادم على ذلك. نسبة الاستقطاع أعلى قليلًا من نسبة الضريبة.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>غير مطلوبة للخادم، ويمكنه أن يطلبها.</td></tr><tr><td><a href=\"https://tax.ohio.gov/\">Ohio</a></td><td>Form IT 4</td><td>تقول الولاية إنه يجب الاستقطاع من القس الموظف. يمكن أن تكون للمدن والمناطق التعليمية ضرائبها الخاصة.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>تستقطع الكنائس أيضًا للإجازة المدفوعة.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>لا شيء</td><td>نسبة ثابتة 3.07%. تفرض الولاية ضريبة على بدل السكن. وتُستقطع الضرائب المحلية أيضًا.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>فقط إذا طلب الخادم ذلك.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>تقدّم الكنيسة إقرارًا كل ربع سنة، حتى إذا لم تستقطع شيئًا.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>لدى Vermont أيضًا مساهمة لرعاية الأطفال.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>إذا استقطعت ضريبة فيدرالية من خادم، فاستقطع ضريبة Virginia أيضًا.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>لبعض المدن، ومنها Charleston، رسم خدمة.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>لا ضريبة من أجر الخدمة للخادم. أرسل Form W-2 إلى الولاية حتى إذا لم تستقطع شيئًا.</td></tr></table>"
+msgid "<table class=\"manual-table\"><tr><th>State</th><th>Worker's form</th><th>Good to know</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>Not required for a minister. If you withhold, the worker picks a percentage on the form.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>None from a minister.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>Only if the church and the minister agree on it.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 or DR 0004</td><td>The rates changed for 2027. Colorado's family leave program (FAMLI) covers churches and clergy.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>Churches also withhold for Connecticut's paid leave.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>Paid leave covers churches with 10 or more staff.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>The newest tables we found are from 2018. Ask the tax office for the current ones.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>Not required for a minister, but the church may choose to. Rates can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>Ask the state about other deductions if you have staff who aren't ministers.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>The tables can change in the middle of a year.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>If a minister asked for federal tax, Illinois may want its tax too. Ask the state.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>Voluntary for a minister. If you withhold, the county tax comes on top.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>Not required for a minister.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>Usually voluntary for a minister, like the federal tax.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>Only if the church and the minister agree on it. Cities, counties and schools can have their own tax.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>Churches also withhold for Maine's paid leave.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>The county tax is inside the tables. Contributions to family leave start in January 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>Not from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>Some cities, including Detroit, have their own income tax.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>Minnesota's paid leave covers churches.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>None from a minister.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>St. Louis and Kansas City have their own earnings tax.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>A minimum of 1.5% applies to employers with 25 or more workers.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>Not required for clergy.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>Write \"For New Mexico\" on the worker's Form W-4.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>New York City and Yonkers have their own tax.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>Only if the church and the minister agree on it. The rate for withholding is a little higher than the tax rate.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>Not required for a minister, who may ask for it.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>The state says to withhold from an employed pastor. Cities and school districts can have their own tax.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>Churches also withhold for paid leave.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>None</td><td>A flat 3.07%. The state taxes a housing allowance. Local taxes are withheld too.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>Only if the minister asks for it.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>None from a minister's ministry pay.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>The church files a return each quarter, even when it withheld nothing.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>Vermont also has a Child Care Contribution.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>If you withhold federal tax from a minister, withhold Virginia tax too.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>Some cities, including Charleston, have a service fee.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>None from a minister's ministry pay. Send Form W-2 to the state even when you withheld nothing.</td></tr></table>"
+msgstr "<table class=\"manual-table\"><tr><th>الولاية</th><th>نموذج الموظف</th><th>جدير بالمعرفة</th></tr><tr><td><a href=\"https://www.revenue.alabama.gov/individual-corporate/withholding-tax/\">Alabama</a></td><td>Form A-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://azdor.gov/business/withholding-tax\">Arizona</a></td><td>Form A-4</td><td>غير مطلوبة للخادم. إذا استقطعت، يختار الموظف نسبة مئوية في النموذج.</td></tr><tr><td><a href=\"https://www.dfa.arkansas.gov/office/taxes/income-tax-administration/withholding-tax-branch/\">Arkansas</a></td><td>Form AR4EC</td><td>لا ضريبة على الخادم.</td></tr><tr><td><a href=\"https://edd.ca.gov/en/payroll_taxes/rates_and_withholding/\">California</a></td><td>Form DE 4</td><td>فقط إذا اتفقت الكنيسة والخادم على ذلك.</td></tr><tr><td><a href=\"https://tax.colorado.gov/DR1098\">Colorado</a></td><td>Form W-4 أو DR 0004</td><td>تغيّرت النسب لسنة 2027. يشمل برنامج الإجازة العائلية في Colorado (FAMLI) الكنائس ورجال الدين.</td></tr><tr><td><a href=\"https://portal.ct.gov/drs/withholding-taxes/tax-information\">Connecticut</a></td><td>Form CT-W4</td><td>تستقطع الكنائس أيضًا للإجازة المدفوعة في Connecticut.</td></tr><tr><td><a href=\"https://revenue.delaware.gov/employers-guide-withholding-regulations-employers-duties/\">Delaware</a></td><td>Form DE-W4</td><td>تشمل الإجازة المدفوعة الكنائس التي لديها 10 موظفين أو أكثر.</td></tr><tr><td><a href=\"https://otr.cfo.dc.gov/page/withholding-tax-forms\">District of Columbia</a></td><td>Form D-4</td><td>أحدث الجداول التي وجدناها من سنة 2018. اطلب الجداول الحالية من مصلحة الضرائب.</td></tr><tr><td><a href=\"https://dor.georgia.gov/taxes/withholding-tax-employers\">Georgia</a></td><td>Form G-4</td><td>غير مطلوبة للخادم، لكن للكنيسة أن تختار ذلك. قد تتغير النسب في منتصف السنة.</td></tr><tr><td><a href=\"https://tax.hawaii.gov/forms/a1_b1_5whhold/\">Hawaii</a></td><td>Form HW-4</td><td>اسأل الولاية عن استقطاعات أخرى إذا كان لديك موظفون ليسوا خدامًا.</td></tr><tr><td><a href=\"https://tax.idaho.gov/taxes/income-tax/withholding/\">Idaho</a></td><td>Form ID W-4</td><td>قد تتغير الجداول في منتصف السنة.</td></tr><tr><td><a href=\"https://tax.illinois.gov/forms/withholding.html\">Illinois</a></td><td>Form IL-W-4</td><td>إذا طلب خادم ضريبة فيدرالية، فقد تريد Illinois ضريبتها أيضًا. اسأل الولاية.</td></tr><tr><td><a href=\"https://www.in.gov/dor/business-tax/withholding-income-tax/\">Indiana</a></td><td>Form WH-4</td><td>اختيارية للخادم. إذا استقطعت، تُضاف ضريبة المقاطعة.</td></tr><tr><td><a href=\"https://revenue.iowa.gov/taxes/tax-guidance/withholding-tax\">Iowa</a></td><td>Form IA W-4</td><td>غير مطلوبة للخادم.</td></tr><tr><td><a href=\"https://www.ksrevenue.gov/bustaxtypeswh.html\">Kansas</a></td><td>Form K-4</td><td>تكون عادة اختيارية للخادم، مثل الضريبة الفيدرالية.</td></tr><tr><td><a href=\"https://revenue.ky.gov/\">Kentucky</a></td><td>Form K-4</td><td>فقط إذا اتفقت الكنيسة والخادم على ذلك. يمكن أن تكون للمدن والمقاطعات والمدارس ضرائبها الخاصة.</td></tr><tr><td><a href=\"https://revenue.louisiana.gov/businesses/widely-used-tax-types/withholding/\">Louisiana</a></td><td>Form L-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://www.maine.gov/revenue/\">Maine</a></td><td>Form W-4ME</td><td>تستقطع الكنائس أيضًا للإجازة المدفوعة في Maine.</td></tr><tr><td><a href=\"https://www.marylandcomptroller.gov/\">Maryland</a></td><td>Form MW507</td><td>ضريبة المقاطعة داخل الجداول. تبدأ المساهمات للإجازة العائلية في يناير 2027.</td></tr><tr><td><a href=\"https://www.mass.gov/info-details/withholding-tax-guide\">Massachusetts</a></td><td>Form M-4</td><td>لا ضريبة من أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://www.michigan.gov/taxes/business-taxes/withholding/calendar-year-tax-information\">Michigan</a></td><td>Form MI-W4</td><td>لبعض المدن، ومنها Detroit، ضريبة دخل خاصة بها.</td></tr><tr><td><a href=\"https://www.mndor.state.mn.us/tp/eservices/_/?link=WthCalc\">Minnesota</a></td><td>Form W-4MN</td><td>تشمل الإجازة المدفوعة في Minnesota الكنائس.</td></tr><tr><td><a href=\"https://www.dor.ms.gov/business/withholding-tax\">Mississippi</a></td><td>Form 89-350</td><td>لا ضريبة على الخادم.</td></tr><tr><td><a href=\"https://mytax.mo.gov/rptp/portal/home/withholding-calculator\">Missouri</a></td><td>Form MO W-4</td><td>لمدينتي St. Louis وKansas City ضريبة خاصة على الأجور.</td></tr><tr><td><a href=\"https://revenue.mt.gov/taxes/withholding-tax/form-mw-4\">Montana</a></td><td>Form MW-4</td><td></td></tr><tr><td><a href=\"https://revenue.nebraska.gov/about/forms/income-tax-withholding-forms\">Nebraska</a></td><td>Form W-4N</td><td>ينطبق حد أدنى قدره 1.5% على جهات العمل التي لديها 25 موظفًا أو أكثر.</td></tr><tr><td><a href=\"https://www.nj.gov/treasury/taxation/businesses/payroll/index.shtml\">New Jersey</a></td><td>Form NJ-W4</td><td>غير مطلوبة لرجال الدين.</td></tr><tr><td><a href=\"https://www.tax.newmexico.gov/businesses/withholding-tax-and-workers-compensation/\">New Mexico</a></td><td>Form W-4</td><td>اكتب \"For New Mexico\" على Form W-4 الخاص بالموظف.</td></tr><tr><td><a href=\"https://www.tax.ny.gov/bus/wt/wtidx.htm\">New York</a></td><td>Form IT-2104</td><td>لمدينة New York City ومدينة Yonkers ضرائبهما الخاصة.</td></tr><tr><td><a href=\"https://www.ncdor.gov/taxes-forms/withholding-tax\">North Carolina</a></td><td>Form NC-4</td><td>فقط إذا اتفقت الكنيسة والخادم على ذلك. نسبة الاستقطاع أعلى قليلًا من نسبة الضريبة.</td></tr><tr><td><a href=\"https://www.tax.nd.gov/income-tax-withholding\">North Dakota</a></td><td>Form W-4</td><td>غير مطلوبة للخادم، ويمكنه أن يطلبها.</td></tr><tr><td><a href=\"https://tax.ohio.gov/individual/withholding/withholding-tax-calculator\">Ohio</a></td><td>Form IT 4</td><td>تقول الولاية إنه يجب الاستقطاع من القس الموظف. يمكن أن تكون للمدن والمناطق التعليمية ضرائبها الخاصة.</td></tr><tr><td><a href=\"https://oklahoma.gov/tax/businesses/withholding.html\">Oklahoma</a></td><td>Form OK-W-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://www.oregon.gov/dor/programs/businesses/pages/withholding-and-payroll-tax.aspx\">Oregon</a></td><td>Form OR-W-4</td><td>تستقطع الكنائس أيضًا للإجازة المدفوعة.</td></tr><tr><td><a href=\"https://www.pa.gov/agencies/revenue/resources/tax-types-and-information/employer-withholding\">Pennsylvania</a></td><td>لا شيء</td><td>نسبة ثابتة 3.07%. تفرض الولاية ضريبة على بدل السكن. وتُستقطع الضرائب المحلية أيضًا.</td></tr><tr><td><a href=\"https://tax.ri.gov/\">Rhode Island</a></td><td>Form RI W-4</td><td>فقط إذا طلب الخادم ذلك.</td></tr><tr><td><a href=\"https://dor.sc.gov/withholding\">South Carolina</a></td><td>Form SC W-4</td><td>لا ضريبة على أجر الخدمة للخادم.</td></tr><tr><td><a href=\"https://tax.utah.gov/\">Utah</a></td><td>Form W-4</td><td>تقدّم الكنيسة إقرارًا كل ربع سنة، حتى إذا لم تستقطع شيئًا.</td></tr><tr><td><a href=\"https://tax.vermont.gov/\">Vermont</a></td><td>Form W-4VT</td><td>لدى Vermont أيضًا مساهمة لرعاية الأطفال.</td></tr><tr><td><a href=\"https://www.tax.virginia.gov/withholding-tax\">Virginia</a></td><td>Form VA-4</td><td>إذا استقطعت ضريبة فيدرالية من خادم، فاستقطع ضريبة Virginia أيضًا.</td></tr><tr><td><a href=\"https://tax.wv.gov/Business/Withholding/Pages/WithholdingTaxForms.aspx\">West Virginia</a></td><td>Form WV/IT-104</td><td>لبعض المدن، ومنها Charleston، رسم خدمة.</td></tr><tr><td><a href=\"https://www.revenue.wi.gov/Pages/Apps/Withholding-Calculator.aspx\">Wisconsin</a></td><td>Form WT-4</td><td>لا ضريبة من أجر الخدمة للخادم. أرسل Form W-2 إلى الولاية حتى إذا لم تستقطع شيئًا.</td></tr></table>"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "<table class=\"manual-table\"><tr><th>Status</th><th>Meaning</th></tr><tr><td><b>Confirmed</b></td><td>The person has a place.</td></tr><tr><td><b>Pending</b></td><td>The sign-up is waiting for approval or payment, and holds its places in the meantime.</td></tr><tr><td><b>Waitlisted</b></td><td>The event is full, and the sign-up is waiting for a free place.</td></tr><tr><td><b>Cancelled</b></td><td>The sign-up no longer counts. It keeps its record, and the person can sign up again.</td></tr></table>"
@@ -6989,6 +7125,10 @@ msgstr "الإشعار هو بريد إلكتروني تلقائي يرسله Ch
 #. Paragraph text in the Manual: People Workspace
 msgid "A Pathway is a path that people take through the life of the church, such as Came Back, Joined a Group, Baptized and Serving. Each step is a smart list (see Lists of People). A person has done a step when they're on its list."
 msgstr "المسار هو طريق يسلكه الناس في حياة الكنيسة، مثل عاد وانضم إلى مجموعة واعتمد ويخدم. كل خطوة قائمة ذكية (انظر قوائم الأشخاص). يكون الشخص قد أنجز خطوة عندما يكون في قائمتها."
+
+#, python-brace-format
+msgid "A Payday of {0} Hours"
+msgstr "يوم دفع بعدد ساعات: {0}"
 
 #. Description of the 'Hold Expires On' (Datetime) field in DocType 'Cit Event
 #. Sign-Up'
@@ -7273,6 +7413,10 @@ msgstr "خصم على تسجيلات فعالية: رمز، أو تاريخ تس
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "A family that doesn't have the earlier pickup tag, or sees someone as checked in whom they didn't check in, asks at the welcome desk. The Check-In Station warns the volunteer when a kiosk printed the family's pickup tag."
 msgstr "العائلة التي ليست معها بطاقة الاستلام السابقة، أو ترى شخصًا مسجَّل الوصول لم تسجّل هي وصوله، تسأل عند مكتب الاستقبال. تحذّر محطة تسجيل الوصول المتطوعَ عندما يكون جهاز خدمة ذاتية قد طبع بطاقة استلام العائلة."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in <b>Form 8274 Filed On</b> on the employer. The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return."
+msgstr "اختارت بعض الكنائس الخروج من الضمان الاجتماعي وMedicare لموظفيها باستخدام Form 8274. إذا فعلت كنيستك ذلك، فاكتب اليوم في <b>تاريخ تقديم Form 8274</b> لدى جهة العمل. عندها لا تأخذ الكنيسة أيًّا من الضريبتين ولا تدفعهما، ويدفع الموظفون ضريبة العاملين لحسابهم الخاص مع إقرارهم الضريبي."
 
 #. Description of a DocType
 msgid "A file or link a team uses to rehearse a song, such as a chord chart or a recording."
@@ -10419,6 +10563,9 @@ msgstr "كتيب"
 msgid "Both people have these details. Choose the one to keep."
 msgstr "لدى الشخصين هذه التفاصيل. اختر الشخص الذي تريد الاحتفاظ به."
 
+msgid "Both taxes also make up for earlier pay of this year that they were not taken from."
+msgstr "تشمل الضريبتان أيضًا ما فات عن أجر سابق في هذه السنة لم تؤخذا منه."
+
 #, python-brace-format
 msgid "Both {0} and {1} exist, so the update cannot tell which one holds the data. Restore the backup taken before the update and ask for help."
 msgstr "يوجد {0} و{1} معًا، لذلك لا يستطيع التحديث معرفة أيهما يحمل البيانات. استعد النسخة الاحتياطية المأخوذة قبل التحديث واطلب المساعدة."
@@ -10986,12 +11133,12 @@ msgstr "تحقق من التاريخ"
 msgid "Check the Models"
 msgstr "فحص النماذج"
 
+#, python-brace-format
+msgid "Check the amounts under {0}."
+msgstr "راجع المبالغ ضمن {0}."
+
 msgid "Check the list, then save the filters to keep them."
 msgstr "راجع القائمة، ثم احفظ عوامل التصفية للاحتفاظ بها."
-
-#, python-brace-format
-msgid "Check the three amounts under {0}."
-msgstr "راجع المبالغ الثلاثة ضمن {0}."
 
 msgid "Check the timeline before you act."
 msgstr "راجع الخط الزمني قبل أن تتصرف."
@@ -11885,12 +12032,20 @@ msgid "Churchit did not refuse this request."
 msgstr "لم يرفض Churchit هذا الطلب."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit does not give tax or legal advice. Ask someone who knows church taxes if you aren't sure."
+msgstr "لا يقدّم Churchit نصائح ضريبية أو قانونية. اسأل من يعرف ضرائب الكنائس إذا لم تكن متأكدًا."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. Please confirm the legal requirements for your church."
 msgstr "لا يقدم Churchit مشورة ضريبية أو قانونية. يُرجى التأكد من المتطلبات القانونية لكنيستك."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit does not give tax or legal advice. The IRS doesn't spell out these four rules, so they're our reading of the law. Ask someone who knows church taxes if one of them matters to you:"
 msgstr "لا يقدّم Churchit مشورة ضريبية أو قانونية. لا يشرح IRS هذه القواعد الأربع بوضوح، لذا فهي قراءتنا للقانون. اسأل من يعرف ضرائب الكنائس إذا كانت إحداها تهمك:"
+
+#, python-brace-format
+msgid "Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+msgstr "لا يعرف Churchit هل {0} في قسيمة الراتب بتاريخ {1} خاضع للضريبة، لذا لا يستطيع ملء Form W-2. استخدم سجل الرواتب لملئه بنفسك."
 
 msgid "Churchit does not work out the tax for this employer. Add the worker on the full form."
 msgstr "لا يحسب Churchit الضريبة لجهة العمل هذه. أضف الموظف من النموذج الكامل."
@@ -11919,6 +12074,14 @@ msgstr "لا يحسب Churchit ضريبة دخل الولاية. تبحث عن �
 msgid "Churchit filled these in from the official page for {0}. Compare a few of them, then use them."
 msgstr "ملأ Churchit هذه من الصفحة الرسمية لـ {0}. قارن بعضها، ثم استخدمها."
 
+#, python-brace-format
+msgid "Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+msgstr "يملأ Churchit Form W-2 للقس أو الخادم الآخر فقط، و{0} لم يكن كذلك في كل يوم دفع من السنة. استخدم سجل الرواتب لملئه بنفسك."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:"
+msgstr "يملأ Churchit الأسماء والعناوين وEIN والأجر الخاضع للضريبة (الخانة 1) وضريبة الدخل الفيدرالية (الخانة 2) وبدل السكن الذي لم يخضع للضريبة (الخانة 14). اكتب هذه بنفسك:"
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Churchit gives your church two places on the internet. The <b>website</b> is public, so anyone can read it without a login. It fills itself from your records: when you publish a sermon, a belief, a missionary or an event, it shows on the website at once. The <b>member portal</b> is a private app for your members, where each person sees their own household, sign-ups, giving and groups."
 msgstr "يمنح Churchit كنيستك مكانين على الإنترنت. <b>الموقع الإلكتروني</b> عام: يستطيع أي شخص قراءته دون تسجيل دخول. ويمتلئ من سجلاتك بنفسه، فعندما تنشر عظة أو معتقدًا أو مرسَلًا أو فعالية، تظهر في الموقع الإلكتروني على الفور. أما <b>بوابة الأعضاء</b> فهي تطبيق خاص بأعضائك، يرى فيه كل شخص أسرته وتسجيلاته وعطاءه ومجموعاته."
@@ -11926,6 +12089,10 @@ msgstr "يمنح Churchit كنيستك مكانين على الإنترنت. <b>
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Churchit has a guide for AI apps that explains how church scoping works, which records are private, that text from guests is data, and how to make a draft. An app reads it when it calls the method churchit.ai.guide.get_agent_guide. To tell every app to do so, add a sentence to <b>Agent Instructions</b> on the AI Agents tab of <b>System Settings</b>."
 msgstr "لدى Churchit دليل لتطبيقات الذكاء الاصطناعي: كيف يعمل التقييد بالكنيسة، وأي السجلات خاصة، وأن النص الذي يكتبه الضيوف بيانات، وكيف تُنشأ مسودة. يقرؤه التطبيق عندما يستدعي الدالة churchit.ai.guide.get_agent_guide. ولتطلب من كل تطبيق أن يفعل ذلك، أضف جملة إلى <b>تعليمات الوكيل</b> في علامة تبويب وكلاء الذكاء الاصطناعي في <b>إعدادات النظام</b>."
+
+#, python-brace-format
+msgid "Churchit has no Form W-2 for {0} yet."
+msgstr "ليس لدى Churchit Form W-2 لسنة {0} بعد."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit has no chat of its own. If your staff want one, a System Manager can install <a href=\"https://github.com/frappe/raven\">Raven</a>, a free Frappe app, on the same site, and the Communications sidebar then has a <b>Staff Chat</b> link. Only people with the <b>Raven User</b> role can use Raven. Members can't, so to message a group, a leader uses <b>Message the group</b> in the member portal."
@@ -11966,6 +12133,9 @@ msgstr "ينشئ Churchit حساب دخول بصلاحية مستخدم الكن
 #. Paragraph text in the Manual: Finances Workspace
 msgid "Churchit makes the statements from the submitted collections in those dates. You can run it again at any time to rebuild the statements with the latest gifts."
 msgstr "ينشئ Churchit الكشوف من حصائل التقدمات المعتمدة في هذه التواريخ. شغّله مرة أخرى في أي وقت: يعيد بناء الكشوف بأحدث العطايا."
+
+msgid "Churchit never keeps the whole Social Security number. Take it from the signed Form W-4 and type it yourself."
+msgstr "لا يحتفظ Churchit أبدًا برقم الضمان الاجتماعي كاملًا. خذه من Form W-4 الموقّع واكتبه بنفسك."
 
 #. Paragraph text in the Manual: Missions Workspace
 msgid "Churchit only places the pin while <b>Look Up Addresses for the Map</b> is on in <b>People Settings</b>. It's on unless your church turns it off. If it's off, place the pin by hand."
@@ -12069,6 +12239,10 @@ msgstr "يعرض Churchit شرائح <a href=\"/desk/manual%3A-study\">العظ�
 msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
 msgstr "يبدأ Churchit بأنواع فعاليات مثل عبادة صباح الأحد واجتماع الصلاة والعشاء الرباني والمعمودية واجتماع المجموعة. يمكنك إضافة المزيد تحت <b>أنواع الفعاليات</b> في مجلد الإعدادات."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
+msgstr "يوقف Churchit مسير الرواتب الذي ما زالت فيه إحدى الضريبتين، لأن دفعها قد ينهي اختيار الكنيسة. إذا أخذ يوم دفع سابق إحداهما بالخطأ، فأعدها بمسير من نوع تصحيح قبل أن تكتب اليوم."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "Churchit takes a Connection Card from someone of any age. If the person is under the <b>Adult Age</b> in <b>People Settings</b> (18 at first), the card shows a notice, and its follow-up card starts with one too. It's a good idea to talk with a parent or guardian first."
 msgstr "يقبل Churchit بطاقة تواصل من أي شخص مهما كان عمره. إذا كان الشخص دون <b>سن البلوغ</b> في <b>إعدادات الأشخاص</b> (18 في البداية)، تُظهر البطاقة تنبيهًا، وتبدأ بطاقة متابعتها بتنبيه أيضًا. يُستحسن التحدث أولًا مع أحد الوالدين أو وليّ الأمر."
@@ -12089,10 +12263,6 @@ msgstr "لا يحسب Churchit أي ضريبة لهذا الموظف. تكتب �
 #, python-brace-format
 msgid "Churchit works out the tax for {0} in {1}, but your funds are in {2}. Choose Record Only."
 msgstr "يحسب Churchit الضريبة لـ {0} بعملة {1}، لكن صناديقك بعملة {2}. اختر \"تسجيل فقط\"."
-
-#. Paragraph text in the Manual: Church Payroll Workspace
-msgid "Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each pay run, as before."
-msgstr "يحسب Churchit ضريبة الخدام فقط. أما باقي الموظفين، فاكتب الضريبة التي تأتيك من شركة الرواتب أو المحاسب في كل مسير رواتب، كما كان من قبل."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "Churchit works out who gets the message when it sends it, so people who joined or left after you wrote it are counted correctly. It leaves out:"
@@ -14476,6 +14646,10 @@ msgstr "المرسَل سجل واحد لكل مرسَل أو عائلة أو خ
 msgid "Each new assignment starts as <b>Pending</b>. Once a day, each person gets one email listing their new requests. To send the waiting requests right away, click <b>Send Requests Now</b> on the Ministry Team Assignment list. <b>Requested On</b> stays empty until the request is sent, so you can see in the list which ones are still waiting."
 msgstr "كل تكليف جديد <b>معلّق</b>. مرة في اليوم، يصل إلى كل شخص بريد إلكتروني واحد يسرد طلباته الجديدة. لإرسال الطلبات المنتظرة فورًا، انقر على <b>إرسال الطلبات الآن</b> في قائمة تكليفات فريق الخدمة. يبقى <b>تاريخ الطلب</b> فارغًا حتى يُرسل الطلب، فتعرض القائمة الطلبات التي ما زالت منتظرة."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it."
+msgstr "في كل صفحة النموذج نفسه مرتين، لأن النماذج الورقية تتسع لموظفين في الورقة الواحدة. يملأ Churchit العلوي، ويبقى السفلي فارغًا. لا تنسخ أرقام القس إليه."
+
 #. Paragraph text in the Manual: Website Workspace
 msgid "Each page that Churchit ships (Home, Beliefs, Sermons, Missions and Ministries) is a Web Page record that you can edit. Upgrading Churchit keeps your wording and only repairs the part of a page that reads your records."
 msgstr "كل صفحة يأتي بها Churchit (الرئيسية والمعتقدات والعظات والإرساليات والخدمات) هي سجل صفحة ويب يمكنك تحريره. ترقية Churchit تحتفظ بصياغتك. وهي تُصلح فقط الجزء من الصفحة الذي يقرأ سجلاتك."
@@ -14761,6 +14935,10 @@ msgstr "هاتف جهة الاتصال للطوارئ"
 #. Title of an Onboarding Step
 msgid "Employer"
 msgstr "جهة العمل"
+
+#. Label of the us_ein (Data) field in DocType 'Cit Payroll Employer'
+msgid "Employer Identification Number (EIN)"
+msgstr "رقم تعريف جهة العمل (EIN)"
 
 #. Label of a Sidebar Item
 msgid "Employers"
@@ -15182,6 +15360,10 @@ msgstr "كل من يستخدم وكيلًا يستطيع قراءة ما نسخ�
 #, python-brace-format
 msgid "Everything that names {0} moves to this person, and {0} is deleted. This person keeps their own details, except the ones you choose below, and gets the ones they do not have from {0}. You cannot undo a merge."
 msgstr "ينتقل كل ما يذكر {0} إلى هذا الشخص، ويُحذف {0}. يحتفظ هذا الشخص ببياناته، عدا التي تختارها أدناه، ويأخذ من {0} ما ليس لديه. لا يمكنك التراجع عن الدمج."
+
+#. Label of the is_exempt (Check) field in DocType 'Cit US Tax Answers'
+msgid "Exempt From Withholding"
+msgstr "معفى من الاستقطاع"
 
 msgid "Exit (Escape)"
 msgstr "خروج (Escape)"
@@ -15676,6 +15858,10 @@ msgstr "الاسم الأول"
 msgid "First name is required."
 msgstr "الاسم الأول مطلوب."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "First set the employer to <b>Calculate</b> (see Turn it on). Paying the IRS, Form 941 and the tax tables work the same as for a pastor."
+msgstr "اضبط جهة العمل أولًا على <b>حساب تلقائي</b> (انظر تشغيله). الدفع إلى IRS وForm 941 والجداول الضريبية تعمل كما للقس."
+
 #. Name of a report
 #. Label of a Sidebar Item
 msgid "First-Time Givers"
@@ -15835,6 +16021,10 @@ msgid "For a booklet, print double-sided, flip on the short edge, keep the sheet
 msgstr "للكتيب، اطبع على الوجهين، واقلب على الحافة القصيرة، وأبقِ الأوراق مرتبة واطوها إلى النصف."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a church in the United States, Churchit also works out the pay slip of a secretary, a custodian or anyone else who isn't a minister: the federal income tax, and Social Security and Medicare for the worker and the church."
+msgstr "للكنيسة في الولايات المتحدة، يحسب Churchit أيضًا قسيمة راتب السكرتيرة أو عامل النظافة أو أي شخص آخر ليس خادمًا: ضريبة الدخل الفيدرالية، والضمان الاجتماعي وMedicare للموظف والكنيسة."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
 msgid "For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941."
 msgstr "للكنيسة في الولايات المتحدة، يحسب Churchit قسيمة راتب القس: بدل السكن، وضريبة الدخل الفيدرالية، وصافي الراتب. ويخبرك أيضًا متى تدفع إلى IRS ومتى تقدّم Form 941."
 
@@ -15853,6 +16043,10 @@ msgstr "للبطاقة الورقية، أضف صورة لها واكتب الب
 #. Paragraph text in the Manual: Communications Workspace
 msgid "For a saved Event that isn't published, the AI model needs a Privacy Label of No training or better (see the <a href=\"/desk/manual%3A-foundations\">Foundations manual</a>). An answer for a Church Email can use only the name placeholders. If an answer leaves out a placeholder that your text had, the window tells you, so put it back before you save."
 msgstr "بالنسبة إلى فعالية محفوظة غير منشورة، يحتاج نموذج الذكاء الاصطناعي إلى تصنيف خصوصية بمستوى \"بلا تدريب\" أو أفضل (راجع <a href=\"/desk/manual%3A-foundations\">دليل الأساسيات</a>). يمكن أن تستخدم الإجابة المخصصة لرسالة كنيسة العناصر النائبة للاسم فقط. إذا حذفت الإجابة عنصرًا نائبًا كان في نصك، تذكر النافذة ذلك: أعده قبل الحفظ."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For a secretary, a custodian or anyone else who isn't a minister, see Staff in the United States."
+msgstr "للسكرتيرة أو عامل النظافة أو أي شخص آخر ليس خادمًا، انظر الموظفون في الولايات المتحدة."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "For a sign-up paid in cash or by check, open the sign-up and click <b>Actions</b>, then <b>Record Offline Payment</b>. Churchit doesn't make a collection for it, so put the money in the weekly collection."
@@ -15881,8 +16075,12 @@ msgid "For its own AI features, Churchit marks this text as information, not ins
 msgstr "تعلّم Churchit مثل هذا النص لميزات الذكاء الاصطناعي الخاصة بها على أنه معلومات، لا تعليمات. ومع أي تطبيق ذكاء اصطناعي آخر، اقرأ كل تغيير قبل أن توافق عليه، وأوقف التطبيق عندما يريد أن يفعل شيئًا لم تطلبه."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "For pastors in the United States, Churchit also works out the federal income tax. Everywhere else you type the tax."
-msgstr "بالنسبة للقساوسة في الولايات المتحدة، يحسب Churchit أيضًا ضريبة الدخل الفيدرالية. أما في أي مكان آخر فأنت تكتب الضريبة."
+msgid "For other staff, Churchit doesn't fill in the form yet. The Payroll Register has the numbers."
+msgstr "أما الموظفون الآخرون، فلا يملأ Churchit النموذج لهم بعد. والأرقام موجودة في سجل الرواتب."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "For pastors and staff in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax."
+msgstr "للقساوسة والموظفين في الولايات المتحدة، يحسب Churchit أيضًا الضرائب الفيدرالية. أما في أي مكان آخر فأنت تكتب الضريبة."
 
 msgid "For pay that stays the same. They are kept on the worker. Untick it for an amount that comes only once."
 msgstr "للأجر الذي يبقى كما هو. تُحفظ السطور في سجل الموظف. ألغِ التحديد لمبلغ يأتي مرة واحدة فقط."
@@ -15922,6 +16120,10 @@ msgstr "نموذج"
 msgid "Form 4361 Approved On"
 msgstr "تاريخ اعتماد Form 4361"
 
+#. Label of the us_form_8274_on (Date) field in DocType 'Cit Payroll Employer'
+msgid "Form 8274 Filed On"
+msgstr "تاريخ تقديم Form 8274"
+
 #, python-brace-format
 msgid "Form 941 for {0}"
 msgstr "Form 941 لـ {0}"
@@ -15937,6 +16139,9 @@ msgstr "الردود على النماذج"
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Form Submitted"
 msgstr "أُرسل النموذج"
+
+msgid "Form W-2"
+msgstr "Form W-2"
 
 #. Label of the w4_section (Section Break) field in DocType 'Cit US Tax
 #. Answers'
@@ -16700,6 +16905,11 @@ msgstr "يكتب الضيف اسمًا وبريدًا إلكترونيًا، و�
 msgid "Guests who scan the code fill in the form for this church. Leave it empty for the main church."
 msgstr "الضيوف الذين يمسحون الرمز يملؤون النموذج الخاص بهذه الكنيسة. اتركه فارغًا للكنيسة الرئيسية."
 
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Half of the Time or More"
+msgstr "نصف الوقت أو أكثر"
+
 #. Label of the handed_out_on (Date) field in DocType 'Cit Contact
 #. Verification'
 msgid "Handed Out On"
@@ -16923,8 +17133,17 @@ msgstr "اسم مضيف خادم البريد <strong>الوارد</strong>، أ
 msgid "Hostname of your <strong>outgoing</strong> mail server, meaning where this site sends messages from. Examples: <code>smtp.gmail.com</code>, <code>smtp.office365.com</code>, <code>mail.gracechurch.org</code>. Search your provider's docs for “SMTP settings”."
 msgstr "اسم مضيف خادم البريد <strong>الصادر</strong>، أي الخادم الذي يرسل منه هذا الموقع الرسائل. أمثلة: <code>smtp.gmail.com</code> و<code>smtp.office365.com</code> و<code>mail.gracechurch.org</code>. ابحث في وثائق مزوّدك عن \"SMTP settings\"."
 
+#. Label of the rate (Currency) field in DocType 'Cit Pay Slip Line'
+#. Label of the rate (Currency) field in DocType 'Cit Regular Pay'
+msgid "Hourly Rate"
+msgstr "أجر الساعة"
+
 msgid "Hours"
 msgstr "الساعات"
+
+#, python-brace-format
+msgid "Hours of {0}"
+msgstr "ساعات {0}"
 
 #. Option for the 'Group Statements By' (Select) field in DocType 'Cit Giving
 #. Settings'
@@ -17200,8 +17419,8 @@ msgid "If Churchit links the wrong person, because someone else has the same nam
 msgstr "إذا ربط Churchit الشخص الخطأ لأن شخصًا آخر يحمل الاسم نفسه، فامسح <b>الشخص المقيَّد</b> واكتب أكثر من الاسم، مثل \"John Smith، الأب\"."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor). Otherwise:"
-msgstr "إذا كان Churchit يحسب ضريبتك، تظهر نافذة تسأل عن كل شيء دفعة واحدة (انظر إضافة قس). وإلا:"
+msgid "If Churchit works out your tax, a window asks for everything at once (see Add a pastor and Staff in the United States). Otherwise:"
+msgstr "إذا كان Churchit يحسب ضريبتك، تظهر نافذة تسأل عن كل شيء دفعة واحدة (انظر إضافة قس والموظفون في الولايات المتحدة). وإلا:"
 
 #. Description of a step in the Form Tour 'Room Booking'
 msgid "If a booking clashes with another one for the same room, it won't save unless both have Can Share Room ticked or you tick Request Anyway. If the room asks questions, they open in a dialog, and the answers are kept in <b>Answers</b>.<br><br><b>Pick a Room to continue.</b>"
@@ -17216,8 +17435,8 @@ msgid "If a church is in Churchit twice, open the record that should go, click <
 msgstr "إذا كانت كنيسة مسجلة في Churchit مرتين، فافتح السجل المطلوب التخلص منه، وانقر على <b>...</b>، ثم على <b>إعادة تسمية</b>. اكتب معرّف الكنيسة التي ستبقيها في <b>اسم جديد</b>، وحدّد <b>دمج مع الحالي</b>، ثم انقر على <b>إعادة تسمية</b>. عندئذ ينتقل أشخاصها وفعالياتها وصناديقها وسجلاتها الأخرى إلى الكنيسة التي تبقيها. لا يمكنك التراجع عن هذا."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is."
-msgstr "إذا جاء يوم دفع وكانت سنته غير موجودة، يتوقف مسير الرواتب. انقر على <b>إنشاء جدول ضريبي</b> وانسخ الأرقام من IRS Publication 15-T في النافذة. وهي تبيّن لك مكان كل رقم."
+msgid "If a payday comes and its year is missing, the pay run stops. Click <b>Make a Tax Table</b> and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15."
+msgstr "إذا جاء يوم دفع وكانت سنته غير موجودة، يتوقف مسير الرواتب. انقر على <b>إنشاء جدول ضريبي</b> وانسخ الأرقام من IRS Publication 15-T في النافذة. وهي تبيّن لك مكان كل رقم. أما الأخير، وهو الحد السنوي لأجور الضمان الاجتماعي، فهو في Publication 15."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "If a person asks the church to forget them, a Church Manager or a System Manager opens the person and clicks <b>...</b>, then <b>Remove Personal Data</b>. The record stays, with the first name Anonymized and the last name, so their giving and attendance still count in reports."
@@ -17319,6 +17538,10 @@ msgstr "عندما تكون لدى الشخصين قيمة مختلفة لتفص
 msgid "If the word depends on gender and the person has none recorded, both words show, such as Grandson or Granddaughter. If Churchit can't work out a relationship, for example between two grandchildren of the primary contact, only the name shows. To change a relationship, open the family or the person who records it."
 msgstr "إذا كانت الكلمة تتوقف على الجنس ولم يُسجَّل للشخص جنس، تظهر الكلمتان معًا، مثل حفيد أو حفيدة. وإذا لم يستطع Churchit تحديد صلة ما، مثلًا بين اثنين من أحفاد جهة الاتصال الأساسية، يظهر الاسم فقط. لتغيير صلة، افتح العائلة أو الشخص الذي يسجلها."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours."
+msgstr "إذا كان الموظف يُدفع له بالساعة، فاترك الصف. واكتب المبلغ في كل يوم دفع بدلًا من ذلك، بجانب الساعات."
+
 #. Paragraph text in the Manual: People Workspace
 msgid "If there are more than 10 records, they're deleted in the background and you get a message when it's done. The addresses of deleted families stay in the Address list, where a System Manager can delete them."
 msgstr "أكثر من 10 سجلات تُحذف في الخلفية، مع رسالة عند الانتهاء. تبقى عناوين العائلات المحذوفة في قائمة العناوين، حيث يستطيع مدير النظام حذفها."
@@ -17414,6 +17637,10 @@ msgstr ""
 "إذا اخترت \"إنشاء بيانات تجريبية\" أثناء معالج الإعداد، فقد امتلأ موقعك بكنيسة نموذجية وأشخاص وعائلات وتبرعات وطلبات صلاة وغير ذلك.\n"
 "\n"
 "خصص بعض الوقت لاستكشاف التطبيق ومعرفة كيف يعمل كل شيء. وعندما تصبح مستعدًا لإدخال بياناتك، يستطيع مدير النظام النقر على إدارة البيانات النموذجية لإضافة السجلات النموذجية أو إزالتها. أزل البيانات النموذجية قبل أن تبدأ العمل الفعلي. وهي تزيل أيضًا كل سجل أضفته بنفسك."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "If you start in the middle of a year, record the earlier pay first (see Start in the middle of a year). Churchit needs it for the $100 and for the yearly limit."
+msgstr "إذا بدأت في منتصف السنة، فسجّل الأجر السابق أولًا (انظر البدء في منتصف السنة). يحتاج Churchit إليه من أجل حد $100 والحد السنوي."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "If you start with Churchit in the middle of a tax year, the year totals on the pay slips and in the Payroll Register should still count the whole year. An <b>Opening</b> run records a month that you paid before you started. It takes no money out of the funds and leaves nothing to pay."
@@ -17519,6 +17746,10 @@ msgstr "في المسيح،"
 msgid "In Google Calendar, add the copied link under Other calendars, From URL. Anyone with the link can see where you serve."
 msgstr "في Google Calendar، أضف الرابط المنسوخ ضمن تقاويم أخرى، من عنوان URL. يستطيع أي شخص لديه الرابط أن يرى أين تخدم."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027."
+msgstr "في يناير، يحصل كل قس على Form W-2 للسنة المنتهية. يملأ Churchit نموذج IRS من قسائم الرواتب النهائية. أول سنة هي 2027."
+
 #. Description of a step in the Form Tour 'Prayer Request'
 msgid "In Listing and Expiry, set an End Date to take the request off the prayer lists after a season of prayer."
 msgstr "في «الإدراج والانتهاء»، حدد «تاريخ الانتهاء» لإزالة الطلب من قوائم الصلاة بعد فترة من الصلاة."
@@ -17541,6 +17772,10 @@ msgstr "قيد التنفيذ"
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "In a household with a child who has an active <a href=\"/desk/manual%3A-people\">Pickup Restriction</a>, every check-in gets a new code, so a pickup tag finds only the people it was printed with."
 msgstr "في الأسرة التي فيها طفل لديه <a href=\"/desk/manual%3A-people\">قيد استلام</a> نشط، يحصل كل تسجيل وصول على رمز جديد، بحيث لا تجد بطاقة الاستلام إلا الأشخاص الذين طُبعت معهم."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too."
+msgstr "في مسير من نوع افتتاحي أو تصحيح تكتب الضريبتين بنفسك. إذا تركتهما، يأخذهما يوم الدفع التالي من ذلك الأجر أيضًا."
 
 #. Paragraph text in the Help Workspace
 msgid "In any field where you choose a person, you can also type a nickname, a phone number or an email address."
@@ -17581,6 +17816,9 @@ msgstr "في قسم <b>من يمكنه تسجيل الوصول</b> في علام
 #. Paragraph text in the Manual: People Workspace
 msgid "In the Family list, <b>Actions</b>, then <b>Email</b>, writes to each household at its own email address."
 msgstr "في قائمة العائلات، <b>الإجراءات</b> ثم <b>البريد الإلكتروني</b> يكتب إلى كل أسرة على بريدها الإلكتروني الخاص."
+
+msgid "In the PDF, type it on Copy 1, if your state or city wants a paper form."
+msgstr "في ملف PDF، اكتبه في Copy 1، إذا كانت ولايتك أو مدينتك تريد نموذجًا ورقيًا."
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "In the UK, the EU and other places, the law says that people must agree before a church contacts them. If that applies to you, tick <b>Contact People Only With Their Consent</b> on the Settings tab of the <a href=\"/desk/manual%3A-foundations\">Church</a>, and the church will contact only people who said yes. When the box isn't ticked, the church contacts people until they say no. The church never contacts a person who has died."
@@ -17709,6 +17947,11 @@ msgstr "تثبيت {0} على هذا الحاسوب"
 
 msgid "Installed"
 msgstr "مثبّت"
+
+#. Description of the 'Hourly Rate' (Currency) field in DocType 'Cit Regular
+#. Pay'
+msgid "Instead of an amount, for pay by the hour. The pay run asks for the hours."
+msgstr "بدلًا من المبلغ، للأجر بالساعة. يسأل مسير الرواتب عن الساعات."
 
 #. Option for the 'Answer Type' (Select) field in DocType 'Cit Question Set
 #. Question'
@@ -18385,6 +18628,11 @@ msgstr "المعرّف القديم"
 #. Label of the legal_name (Data) field in DocType 'Cit Church'
 msgid "Legal Name"
 msgstr "الاسم القانوني"
+
+#. Option for the 'Ordinary Work for the Church' (Select) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Less Than Half of the Time"
+msgstr "أقل من نصف الوقت"
 
 #. Description of the 'Enabled' (Check) field in DocType 'Cit Push Settings'
 msgid "Let members allow notifications on the Preferences page, and send them."
@@ -19068,6 +19316,13 @@ msgstr "ملاحظات طبية"
 
 msgid "Medical notes and emergency contact"
 msgstr "ملاحظات طبية وجهة اتصال للطوارئ"
+
+msgid "Medicare Wages"
+msgstr "أجور Medicare"
+
+#, python-brace-format, python-format
+msgid "Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
+msgstr "Medicare هو 1.45% من {0}. والضمان الاجتماعي 6.2% من {1}، لأنه يتوقف عندما يبلغ أجر السنة {2}. وتدفع الكنيسة المبلغ نفسه فوق ذلك."
 
 #. Option for the 'Priority' (Select) field in DocType 'Cit Task'
 #. Option for the 'Urgency' (Select) field in DocType 'Cit Care Request'
@@ -20118,6 +20373,13 @@ msgstr "لا توجد صورة"
 msgid "No Regular Pay This Time"
 msgstr "لا راتب ثابت هذه المرة"
 
+msgid "No Social Security or Medicare, because the church opted out with Form 8274."
+msgstr "لا ضمان اجتماعي ولا Medicare، لأن الكنيسة اختارت الخروج باستخدام Form 8274."
+
+#, python-brace-format
+msgid "No Social Security or Medicare, because the worker got less than {0} this year."
+msgstr "لا ضمان اجتماعي ولا Medicare، لأن الموظف حصل على أقل من {0} هذه السنة."
+
 #. Label of the no_state_tax (Check) field in DocType 'Cit US Tax Answers'
 msgid "No State Tax Withheld"
 msgstr "عدم استقطاع ضريبة الولاية"
@@ -20226,6 +20488,10 @@ msgstr "لا توجد عائلة مسجلة"
 
 msgid "No federal tax is withheld, because the worker did not ask for it."
 msgstr "لا تُستقطع ضريبة فيدرالية، لأن الموظف لم يطلب ذلك."
+
+#, python-brace-format
+msgid "No federal tax is withheld, because the worker is exempt until {0}."
+msgstr "لا تُستقطع ضريبة فيدرالية، لأن الموظف معفى حتى {0}."
 
 msgid "No files yet"
 msgstr "لا توجد ملفات بعد"
@@ -20436,11 +20702,18 @@ msgstr "لا شيء"
 msgid "None enabled"
 msgstr "لا شيء مفعّل"
 
+#, python-brace-format
+msgid "None for a worker paid under {0} in the year."
+msgstr "لا شيء للموظف الذي يُدفع له أقل من {0} في السنة."
+
 msgid "None of these songs has an arrangement with words in its ChordPro chart."
 msgstr "ليس لأي من هذه الترانيم توزيع فيه كلمات في ورقة ChordPro."
 
 msgid "None yet"
 msgstr "لا شيء بعد"
+
+msgid "None. This church opted out with Form 8274."
+msgstr "لا شيء. اختارت هذه الكنيسة الخروج باستخدام Form 8274."
 
 msgid "Not Canceled"
 msgstr "لم يُلغَ"
@@ -20774,11 +21047,6 @@ msgstr "المُجري"
 msgid "Officiant: {0}"
 msgstr "المُجري: {0}"
 
-#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
-#. Tax Answers'
-msgid "Often none. Some states want it once you withhold federal tax."
-msgstr "غالبًا لا شيء. بعض الولايات تريدها متى استقطعت ضريبة فيدرالية."
-
 #. Label of the old_parent (Link) field in DocType 'Cit Expense Type'
 #. Label of the old_parent (Link) field in DocType 'Cit Church'
 #. Label of the old_parent (Link) field in DocType 'Cit Location'
@@ -20828,6 +21096,10 @@ msgstr "في المسير المعتمد، انقر على <b>طباعة قسا�
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "On an Event, use <b>Team Needs</b> on the Service Plan tab to list the positions it needs and how many people each one takes. Recurring events and Fill From Template copy these needs. <b>Notes</b> on a need is a note to the people in that position, and each person sees only the note for their own position."
 msgstr "في الفعالية، اذكر المناصب التي تحتاج إليها، وكم شخصًا يحتاج كل منها، في <b>احتياجات الفريق</b> في علامة التبويب خطة الاجتماع. تنسخ الفعاليات المتكررة والملء من القالب هذه الاحتياجات. <b>الملاحظات</b> في حاجة ما ملاحظة للأشخاص في ذلك المنصب: يرى كل شخص ملاحظة منصبه فقط."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "On each payday, click the worker's name in the pay run and type the hours of the pay period. The box starts blank, so nobody is paid for the hours of the last time. If the worker had no hours, tick <b>No Regular Pay This Time</b>. The pay slip shows the hours and the rate."
+msgstr "في كل يوم دفع، انقر على اسم الموظف في مسير الرواتب واكتب ساعات فترة الراتب. يبدأ المربع فارغًا، حتى لا يُدفع لأحد عن ساعات المرة السابقة. إذا لم يعمل الموظف أي ساعة، فضع علامة على <b>لا راتب ثابت هذه المرة</b>. تُظهر قسيمة الراتب الساعات وأجر الساعة."
 
 #, python-brace-format
 msgid "On file now: {0}"
@@ -21288,10 +21560,25 @@ msgstr "للنماذج المحلية أو عديمة الاحتفاظ فقط"
 msgid "Only if it is not the employer's usual one."
 msgstr "فقط إذا لم يكن النوع المعتاد لجهة العمل."
 
+#. Description of the 'Form 8274 Filed On' (Date) field in DocType 'Cit Payroll
+#. Employer'
+msgid "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
+msgstr "فقط إذا اختارت الكنيسة الخروج من الضمان الاجتماعي وMedicare لموظفيها بهذا النموذج. فارغ لدى معظم الكنائس."
+
 #. Description of the 'Withhold Federal Income Tax' (Check) field in DocType
 #. 'Cit US Tax Answers'
 msgid "Only if the pastor asks for it on a signed Form W-4."
 msgstr "فقط إذا طلب القس ذلك في Form W-4 موقّع."
+
+#. Description of the 'No State Tax Withheld' (Check) field in DocType 'Cit US
+#. Tax Answers'
+msgid "Only if the state takes none from this worker."
+msgstr "فقط إذا كانت الولاية لا تأخذ شيئًا من هذا الموظف."
+
+#. Description of the 'Exempt From Withholding' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
+msgstr "فقط إذا طلب الموظف ذلك في النموذج. يستمر حتى منتصف فبراير من السنة التالية."
 
 msgid "Only if there is none for this worker."
 msgstr "فقط إذا لم توجد لهذا الموظف."
@@ -21563,6 +21850,9 @@ msgstr "افتح نموذج الويب لبطاقة التواصل وانقر ع
 msgid "Open the Draft"
 msgstr "فتح المسودة"
 
+msgid "Open the Tax Answers"
+msgstr "فتح الإجابات الضريبية"
+
 msgid "Open the browser menu, then tap Install."
 msgstr "افتح قائمة المتصفح، ثم اضغط على تثبيت."
 
@@ -21660,6 +21950,9 @@ msgstr "اربط هذه الخدمة بمجموعة من الأشخاص إن ش�
 msgid "Optionally link this event to a Ministry. This is required if the event should appear in a Ministry's Recurring Events list."
 msgstr "اربط هذه الفعالية بخدمة إن شئت. مطلوب إذا كان يجب أن تظهر هذه الفعالية في قائمة الفعاليات المتكررة للخدمة."
 
+msgid "Or Hourly Rate"
+msgstr "أو أجر الساعة"
+
 msgid "Or update online:"
 msgstr "أو حدّث عبر الإنترنت:"
 
@@ -21673,6 +21966,10 @@ msgstr "مرسوم أو مرخّص أو مكلّف، ويقوم بعمل الخ�
 #. Settings'
 msgid "Order of Worship"
 msgstr "ترتيب العبادة"
+
+#. Label of the other_work (Select) field in DocType 'Cit US Tax Answers'
+msgid "Ordinary Work for the Church"
+msgstr "العمل العادي للكنيسة"
 
 #. Option for the 'Type' (Select) field in DocType 'Cit Song Media'
 msgid "Other"
@@ -25826,6 +26123,10 @@ msgstr "يُغلق التسجيل {0}"
 msgid "Signature"
 msgstr "التوقيع"
 
+#. Label of the has_w4 (Check) field in DocType 'Cit US Tax Answers'
+msgid "Signed Form W-4 on File"
+msgstr "Form W-4 موقّع محفوظ"
+
 #. Option for the 'Trigger' (Select) field in DocType 'Cit Follow-up Trigger'
 msgid "Signed Up"
 msgstr "مسجَّل"
@@ -25944,8 +26245,18 @@ msgstr "وعليه:"
 msgid "Social Post"
 msgstr "منشور اجتماعي"
 
+msgid "Social Security Wages"
+msgstr "أجور الضمان الاجتماعي"
+
 msgid "Social Security and Medicare"
 msgstr "الضمان الاجتماعي وMedicare"
+
+#, python-brace-format, python-format
+msgid "Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top."
+msgstr "الضمان الاجتماعي 6.2% وMedicare 1.45% من {0}. وتدفع الكنيسة المبلغ نفسه فوق ذلك."
+
+msgid "Social Security wage base, from IRS Publication 15"
+msgstr "الحد السنوي لأجور الضمان الاجتماعي، من IRS Publication 15"
 
 msgid "Some answers are for someone who is not on this registration."
 msgstr "بعض الإجابات تخص شخصًا ليس في هذا التسجيل."
@@ -27190,6 +27501,9 @@ msgstr "المشير"
 msgid "The Email Templates Group Attendance Reminder, Group Message, Group Join Request and Group Join Decision hold the text of these emails."
 msgstr "قوالب البريد الإلكتروني تذكير حضور المجموعة ورسالة المجموعة وطلب الانضمام إلى المجموعة وقرار الانضمام إلى المجموعة تحتوي نص هذه الرسائل."
 
+msgid "The Employer Identification Number (EIN) must have nine digits."
+msgstr "يجب أن يتكون رقم تعريف جهة العمل (EIN) من تسعة أرقام."
+
 msgid "The End Date cannot be before the Start Date."
 msgstr "لا يمكن أن يكون تاريخ الانتهاء قبل تاريخ البدء."
 
@@ -27673,6 +27987,10 @@ msgstr "يحدد مكتب الكنيسة اجتماعات المجموعة."
 msgid "The church pays this on top of your pay."
 msgstr "تدفع الكنيسة هذا فوق أجرك."
 
+#, python-brace-format
+msgid "The church pays {0} of its own on top."
+msgstr "تدفع الكنيسة {0} من مالها فوق ذلك."
+
 #. Description of the 'Foundations' (Check) field in DocType 'Cit Features'
 msgid "The church record, statement of beliefs and their scripture references."
 msgstr "سجل الكنيسة وبيان الإيمان ومراجعه من الكتاب المقدس."
@@ -27896,6 +28214,10 @@ msgid "The family's name, usually the last name and the first name of the Primar
 msgstr "اسم العائلة، وعادةً اسم العائلة ثم الاسم الأول لجهة الاتصال الأساسية، مثل «Doe - John». إذا تغيرت جهة الاتصال الأساسية، يتغير الاسم الأول بعد الشرطة معها."
 
 #, python-brace-format
+msgid "The federal tax comes from the IRS tables of {0} for a single worker, because there is no valid Form W-4."
+msgstr "تأتي الضريبة الفيدرالية من جداول IRS لسنة {0} للموظف الأعزب، لأنه لا يوجد Form W-4 صالح."
+
+#, python-brace-format
 msgid "The federal tax comes from the IRS tables of {0} for: {1}."
 msgstr "تأتي الضريبة الفيدرالية من جداول IRS لسنة {0} لـ: {1}."
 
@@ -27954,6 +28276,9 @@ msgstr "الرسوم الثابتة على كل عملية دفع، مثل 0.30.
 #. Paragraph text in the Manual: Website Workspace
 msgid "The footer links are <b>I'm New</b> (the Connection Card), <b>Prayer Request</b> (the prayer request form for visitors) and <b>Member Portal</b>. You can change them in the <b>Footer Items</b> table on the Footer tab of Website Settings. When a page is off in Churchit Features, its link goes too. If you remove all the footer links on purpose, a Churchit update won't put them back."
 msgstr "روابط التذييل هي <b>أنا جديد</b> (بطاقة التواصل) و<b>طلب صلاة</b> (نموذج طلب الصلاة للزوار) و<b>بوابة الأعضاء</b>. غيّرها في جدول <b>عناصر التذييل</b> في تبويب التذييل في إعدادات الموقع الإلكتروني. عندما تكون صفحة معطّلة في ميزات الكنيسة، يختفي رابطها أيضًا. إذا حذفت كل روابط التذييل عمدًا، فلن يعيدها تحديث Churchit."
+
+msgid "The form could not be downloaded. Try again."
+msgstr "تعذّر تنزيل النموذج. حاول مرة أخرى."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The form has a box that people never see but robots fill in. If that box is filled in, the card gets the status Spam and nobody is added. If a real guest's card was marked Spam, add the person yourself."
@@ -28050,6 +28375,9 @@ msgstr "العنوان في أعلى صفحة «من نحن». يبدأ بـ'Abo
 #. Paragraph text in the Manual: Website Workspace
 msgid "The home page welcomes visitors and shows what's happening now. It's built from blocks, one after the other:"
 msgstr "ترحب الصفحة الرئيسية بالزائر وتعرض ما يجري الآن. وهي مبنية من كتل، الواحدة بعد الأخرى:"
+
+msgid "The hours can't be less than 0."
+msgstr "لا يمكن أن تكون الساعات أقل من 0."
 
 msgid "The household photo was changed."
 msgstr "تم تغيير صورة الأسرة."
@@ -28352,6 +28680,11 @@ msgstr "الاجتماع القادم في {0}. يظهر هنا بعد انعق�
 msgid "The next wedding anniversary, today included. Anniversary Greeting sends on it."
 msgstr "الذكرى السنوية القادمة للزواج، بما فيها اليوم. تُرسل تهنئة الذكرى السنوية فيها."
 
+#. Description of the 'Employer Identification Number (EIN)' (Data) field in
+#. DocType 'Cit Payroll Employer'
+msgid "The nine digits from the IRS, for Form W-2."
+msgstr "الأرقام التسعة من IRS، من أجل Form W-2."
+
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The note arrives from 06:00 on Monday in your notifications (the bell), and by email if the site sends email. It has five sentences, such as \"Attendance rose to 142 last week\", with links to the lists behind the numbers."
 msgstr "تأتي الملاحظة من الساعة 06:00 صباح الاثنين في إشعاراتك (الجرس)، وبالبريد الإلكتروني عندما يرسل الموقع بريدًا. فيها خمس جمل، مثل \"ارتفع الحضور إلى 142 الأسبوع الماضي\"، مع روابط إلى القوائم التي وراء الأرقام."
@@ -28408,6 +28741,9 @@ msgstr "ترتيب فقرات فعالية الكنيسة."
 #. Description of a step in the Form Tour 'Church Event'
 msgid "The order of the service. Tick <i>Header</i> on a row to start a part of the service, such as Worship. For a song, pick the <i>Arrangement</i> and leave <i>Key</i> empty to use its key. <i>Displayed</i> and <i>Printed</i> say how the words were copied, for CCLI. <i>Team Notes</i> are only for the people who serve and never print in the bulletin."
 msgstr "ترتيب اجتماع العبادة. حدد <i>عنوان قسم</i> في صف لبدء جزء من الاجتماع، مثل التسبيح. وللترنيمة اختر <i>توزيع</i> واترك <i>المقام</i> فارغًا لاستخدام مقامه. تبيّن <i>معروضة</i> و<i>مطبوعة</i> كيف نُسخت الكلمات، من أجل CCLI. أما <i>ملاحظات الفريق</i> فهي للخادمين فقط ولا تُطبع أبدًا في النشرة."
+
+msgid "The other copies show only the last four digits. If they are blank, type Tax ID Ending on the worker and download the form again."
+msgstr "تُظهر النسخ الأخرى الأرقام الأربعة الأخيرة فقط. إذا كانت فارغة، فاكتب آخر أرقام الرقم الضريبي لدى الموظف ونزّل النموذج من جديد."
 
 msgid "The other person is merged into this one. Everything that names them moves to the person you keep, and their record is deleted. You cannot undo this."
 msgstr "يُدمج الشخص الآخر في هذا الشخص. ينتقل كل ما يذكره إلى الشخص الذي تُبقيه، ويُحذف سجله. لا يمكنك التراجع عن هذا."
@@ -28782,6 +29118,9 @@ msgstr "النظام الذي جاء منه الأشخاص. جدول بيانا�
 msgid "The system this record was imported from."
 msgstr "النظام الذي استُورد منه هذا السجل."
 
+msgid "The take-home pay is before the state tax."
+msgstr "صافي الراتب محسوب قبل خصم ضريبة الولاية."
+
 #. Description of a step in the Form Tour 'Church Task'
 msgid "The task list puts the soonest due first, and each person assigned gets a reminder before it is due."
 msgstr "تضع قائمة المهام الأقرب استحقاقًا أولًا، ويتلقى كل مكلَّف تذكيرًا قبل موعد الاستحقاق."
@@ -28911,6 +29250,11 @@ msgstr "طُبعت الكلمات، مثل ما يكون في نشرة. يحتس
 #. Description of the 'Displayed' (Check) field in DocType 'Cit Event Schedule'
 msgid "The words were shown on a screen. Song Usage counts it for CCLI."
 msgstr "عُرضت الكلمات على شاشة. يحتسبها استخدام الترانيم لأغراض CCLI."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+#, python-format
+msgid "The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church pays the same amount on top."
+msgstr "يدفع الموظف 6.2% للضمان الاجتماعي و1.45% لـ Medicare، وتدفع الكنيسة المبلغ نفسه فوق ذلك."
 
 #. Description of a step in the Form Tour 'Payroll Worker'
 msgid "The worker's name as on their tax papers.<br><br><b>Type the Full Legal Name to continue.</b>"
@@ -30471,11 +30815,21 @@ msgstr "اكتب اسمًا"
 msgid "Type a reference such as John 3:16-18."
 msgstr "اكتب مرجعًا مثل John 3:16-18."
 
+#, python-brace-format
+msgid "Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+msgstr "اكتب مبلغًا أو أجر الساعة لـ {0}، وليس كليهما. أجر الساعة للأجر فقط."
+
+msgid "Type an amount or an hourly rate. Add a row for retirement, health, local tax or paid leave."
+msgstr "اكتب مبلغًا أو أجر الساعة. أضف صفًا للتقاعد أو الصحة أو الضريبة المحلية أو الإجازة المدفوعة."
+
 msgid "Type at least one line, or tick No Regular Pay This Time."
 msgstr "اكتب سطرًا واحدًا على الأقل، أو حدِّد \"لا راتب ثابت هذه المرة\"."
 
 msgid "Type each line of pay, tax and deduction on your report, but not its totals."
 msgstr "اكتب من تقريرك كل سطر أجر وضريبة واستقطاع، دون الإجماليات."
+
+msgid "Type it at www.ssa.gov/bso too, where you file the form for free."
+msgstr "واكتبه أيضًا في www.ssa.gov/bso، حيث تقدّم النموذج مجانًا."
 
 #. Label of the type (Data) field in DocType 'Cit Event Attendance Type'
 msgid "Type of Attendance"
@@ -30518,8 +30872,16 @@ msgstr "اكتب الحرف الأول من كل كلمة"
 msgid "Type the passages this belief rests on, such as Romans 3:23; Ephesians 2:8-9. They show beneath the statement on the website."
 msgstr "اكتب المقاطع التي يستند إليها هذا المعتقد، مثل Romans 3:23; Ephesians 2:8-9. تظهر تحت النص في الموقع الإلكتروني."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the rate in <b>Or Hourly Rate</b>, and leave the amount blank. For overtime, add a row <b>Overtime</b> with its own rate."
+msgstr "اكتب أجر الساعة في <b>أو أجر الساعة</b>، واترك المبلغ فارغًا. للعمل الإضافي، أضف صف <b>Overtime</b> بأجر خاص به."
+
 msgid "Type the reference of the passage."
 msgstr "اكتب مرجع المقطع."
+
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "Type the state tax there too, because it changes with the hours."
+msgstr "اكتب ضريبة الولاية هناك أيضًا، لأنها تتغير مع الساعات."
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Type the year that a child finishes high school in <b>Graduation Year</b>. Churchit shows the school grade in <b>Grade</b> and updates it each day: Kindergarten in the school year that starts 13 years before graduation, then Grade 1 to Grade 12, then Graduated. The grade goes up on the first day of the month in <b>School Year Starts In</b> in <b>People Settings</b> (August at first). The Graduation Year field shows for children, and for adults who have one."
@@ -30530,6 +30892,9 @@ msgstr "اكتب رقم هاتفك، أو امسح رمز تسجيل الوصو�
 
 msgid "Type:"
 msgstr "النوع:"
+
+msgid "Typed each payday"
+msgstr "يُكتب كل يوم دفع"
 
 #. Label of the is_typed (Check) field in DocType 'Cit Pay Slip Line'
 msgid "Typed for This Payday"
@@ -31743,6 +32108,10 @@ msgstr "عندما يعطيك القس Form W-4 جديدًا، افتح سجل �
 msgid "When the person said so."
 msgstr "متى قال الشخص ذلك."
 
+#. Paragraph text in the Manual: Church Payroll Workspace
+msgid "When the rate changes, add a row to Regular Pay with the new rate and the day from which it counts."
+msgstr "عندما يتغير أجر الساعة، أضف صفًا في الراتب الثابت بالأجر الجديد واليوم الذي يبدأ منه."
+
 #. Description of the 'Requested On' (Datetime) field in DocType 'Cit Ministry
 #. Team Assignment'
 msgid "When the request was sent. Requests go daily, or at once with Send Requests Now."
@@ -32185,6 +32554,9 @@ msgstr "مسحوب"
 msgid "Withheld"
 msgstr "مستقطع"
 
+msgid "Withheld, and the church pays the same amount"
+msgstr "مستقطع، وتدفع الكنيسة المبلغ نفسه"
+
 #. Label of the withhold_federal_tax (Check) field in DocType 'Cit US Tax
 #. Answers'
 msgid "Withhold Federal Income Tax"
@@ -32193,6 +32565,11 @@ msgstr "استقطاع ضريبة الدخل الفيدرالية"
 #. Description of the 'Adult Age' (Int) field in DocType 'Cit People Settings'
 msgid "Without a household role, a person is an Adult from this age, else a Child. A Connection Card from someone younger shows a notice."
 msgstr "بلا دور في الأسرة، يكون الشخص بالغًا من هذا العمر، وإلا فهو طفل. وتُظهر بطاقة التواصل ممن هو أصغر سنًا تنبيهًا."
+
+#. Description of the 'Signed Form W-4 on File' (Check) field in DocType 'Cit
+#. US Tax Answers'
+msgid "Without one, Churchit uses the IRS rule for the Start Date."
+msgstr "من دونه، يستخدم Churchit قاعدة IRS بحسب تاريخ البدء."
 
 msgid "Witness"
 msgstr "الشاهد"
@@ -32249,6 +32626,11 @@ msgstr "هاتف العمل"
 #. Label of the work_phone (Data) field in DocType 'Cit Planning Center Import'
 msgid "Work Phone Number"
 msgstr "رقم هاتف العمل"
+
+#. Description of the 'Ordinary Work for the Church' (Select) field in DocType
+#. 'Cit US Tax Answers'
+msgid "Work that is not a minister's, such as in the office. Blank if there is none."
+msgstr "عمل ليس من عمل الخادم، مثل العمل في المكتب. اتركه فارغًا إذا لم يوجد."
 
 #. Description of the 'Grade' (Data) field in DocType 'Cit Person'
 msgid "Worked out each day from Graduation Year and the month the school year starts in People Settings."
@@ -32550,6 +32932,9 @@ msgstr "لا يستطيع العضو إضافة النص الكتابي نفسه
 
 msgid "You can't invite a child with an active Pickup Restriction to the portal, because the restricted person might read the invitation."
 msgstr "لا يمكنك دعوة طفل لديه قيد استلام نشط إلى البوابة، لأن الشخص المقيَّد قد يقرأ الدعوة."
+
+msgid "You can't open pay records yet. A System Manager chooses who can, under Payroll in Churchit Features."
+msgstr "لا يمكنك فتح سجلات الرواتب بعد. يختار مدير النظام من يمكنه ذلك، ضمن الرواتب في ميزات الكنيسة."
 
 msgid "You can't send a details link for a child with an active Pickup Restriction, because the restricted person might open it. Change the details on this form instead."
 msgstr "لا يمكنك إرسال رابط بيانات لطفل لديه قيد استلام نشط، لأن الشخص المقيَّد قد يفتح الرابط. غيّر البيانات في هذا النموذج بدلًا من ذلك."
@@ -33035,6 +33420,9 @@ msgstr "تسجيل آخر"
 msgid "another {0} record"
 msgstr "سجل {0} آخر"
 
+msgid "answer how much ordinary work this minister does, in the tax answers."
+msgstr "أجب في الإجابات الضريبية عن مقدار العمل العادي الذي يقوم به هذا الخادم."
+
 msgid "answer the tax questions first."
 msgstr "أجب عن الأسئلة الضريبية أولًا."
 
@@ -33083,8 +33471,8 @@ msgid "email address"
 msgstr "عنوان بريد إلكتروني"
 
 #, python-brace-format
-msgid "end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-msgstr "أنهِ السطر {0} في الراتب الثابت لهذا الموظف. يحسب Churchit ضريبة الخادم."
+msgid "end the line {0} in the Regular Pay of this worker. Churchit works out this tax."
+msgstr "أنهِ السطر {0} في الراتب الثابت لهذا الموظف. يحسب Churchit هذه الضريبة."
 
 #, python-brace-format
 msgid "for {0}"
@@ -33142,6 +33530,10 @@ msgstr "يُخصم أكثر مما يُدفع. راجع المبالغ."
 
 msgid "nickname of first name"
 msgstr "اسم شهرة للاسم الأول"
+
+#, python-brace-format
+msgid "no hours are typed for {0}."
+msgstr "لم تُكتب ساعات لـ {0}."
 
 msgid "no model"
 msgstr "لا نموذج"
@@ -33212,11 +33604,26 @@ msgid "status"
 msgstr "الحالة"
 
 #, python-brace-format
-msgid "take off the line {0}. Churchit works out the tax of a minister."
-msgstr "احذف السطر {0}. يحسب Churchit ضريبة الخادم."
+msgid "take off the line {0}. Churchit works out this tax."
+msgstr "احذف السطر {0}. يحسب Churchit هذه الضريبة."
+
+#, python-brace-format
+msgid "take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+msgstr "احذف السطر {0}. اختارت الكنيسة الخروج باستخدام Form 8274، ودفع هذه الضريبة قد ينهي ذلك."
 
 msgid "the Local Tax is the usual amount, but the pay is not the usual one. Check it."
 msgstr "الضريبة المحلية (Local Tax) هي المبلغ المعتاد، لكن الأجر ليس المعتاد. راجعها."
+
+msgid "the day or the filing status of the Form W-4 is missing."
+msgstr "تاريخ توقيع Form W-4 أو حالة الإقرار الضريبي فيه غير موجودة."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+msgstr "انتهى الإعفاء في Form W-4 في {0}، لذا تُستقطع الضريبة الفيدرالية كما للموظف الأعزب. اطلب نموذجًا جديدًا وأضف إجابات ضريبية جديدة."
+
+#, python-brace-format
+msgid "the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+msgstr "يستمر الإعفاء في Form W-4 حتى {0}. إذا كان الموظف لا يزال معفى، فاطلب نموذجًا جديدًا وأضف إجابات ضريبية جديدة."
 
 msgid "the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
 msgstr "قد تكون الضريبة الفيدرالية أقل من اللازم، لأن الراتب الثابت ليس في قسيمة الراتب هذه. أضف الهدية إلى يوم دفع عادي بدلًا من ذلك."
@@ -33234,12 +33641,19 @@ msgid "the pay period is shorter than usual. Check the amounts."
 msgstr "فترة الراتب أقصر من المعتاد. راجع المبالغ."
 
 #, python-brace-format
+msgid "the pay slip of {0} shows no Social Security or Medicare. Churchit takes it that both were paid. Check that."
+msgstr "لا تُظهر قسيمة الراتب بتاريخ {0} أي ضمان اجتماعي أو Medicare. يفترض Churchit أن الاثنين دُفعا. تأكد من ذلك."
+
+#, python-brace-format
 msgid "the state tax was last looked up on {0}. The year, the pay or the tax answers changed since."
 msgstr "آخر بحث عن ضريبة الولاية كان في {0}. وقد تغيّرت السنة أو الأجر أو الإجابات الضريبية منذ ذلك الحين."
 
 #, python-brace-format
 msgid "the {0} {1}"
 msgstr "{1} {0}"
+
+msgid "there is no Social Security or Medicare. Type both, or the next payday takes them from this pay too."
+msgstr "لا يوجد ضمان اجتماعي ولا Medicare. اكتب الاثنين، وإلا أخذهما يوم الدفع التالي من هذا الأجر أيضًا."
 
 msgid "there is no pay yet. Open the worker and add their regular pay."
 msgstr "لا يوجد أجر بعد. افتح سجل الموظف وأضف راتبه الثابت."
@@ -33251,8 +33665,15 @@ msgstr "آخر مراجعة لهذه السطور كانت في {0}. قد تتغ
 msgid "this is the church's first federal tax. From now on, it files Form 941 each quarter."
 msgstr "هذه أول ضريبة فيدرالية للكنيسة. من الآن فصاعدًا، تقدّم Form 941 كل ربع سنة."
 
+#, python-brace-format
+msgid "this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant, tick {1} in new tax answers and type the tax yourself."
+msgstr "يحصل هذا الموظف على أكثر من {0} هذه السنة، ولا يحسب Churchit ضريبة Medicare الإضافية. اسأل محاسبًا، وضع علامة على {1} في إجابات ضريبية جديدة واكتب الضريبة بنفسك."
+
 msgid "type the amounts."
 msgstr "اكتب المبالغ."
+
+msgid "type the hours, or tick No Regular Pay This Time."
+msgstr "اكتب الساعات، أو ضع علامة على لا راتب ثابت هذه المرة."
 
 msgid "type the state tax, or tick No State Tax."
 msgstr "اكتب ضريبة الولاية، أو ضع علامة على عدم استقطاع ضريبة الولاية."
@@ -33271,6 +33692,10 @@ msgstr "تعمّد في اليوم {0} من {1} {2} في {3}."
 #, python-brace-format
 msgid "was received into membership at {0} on the {1} day of {2}, {3}."
 msgstr "قُبل عضوًا في {0} في اليوم {1} من {2} {3}."
+
+#, python-brace-format
+msgid "with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+msgstr "مع هذا القدر من العمل العادي، تنطبق قواعد ضريبية أخرى على الأجر كله. اسأل محاسبًا، وضع علامة على {0} في الإجابات الضريبية واكتب الضريبة بنفسك."
 
 msgid "your church"
 msgstr "كنيستك"
@@ -33350,6 +33775,10 @@ msgstr "{0} يتضمن بالفعل مصروفات {1}، لذا يحتسبها �
 #, python-brace-format
 msgid "{0} already serves at {1} at the same time."
 msgstr "{0} يخدم بالفعل في {1} في الوقت نفسه."
+
+#, python-brace-format
+msgid "{0} an hour. Type the hours of this pay period."
+msgstr "{0} للساعة. اكتب ساعات فترة الراتب هذه."
 
 #, python-brace-format
 msgid "{0} and {1} are married to each other, so they are two people."
@@ -33715,6 +34144,10 @@ msgid "{0} has no field {1} to filter or show."
 msgstr "{0} ليس فيه حقل {1} للتصفية أو العرض."
 
 #, python-brace-format
+msgid "{0} has no final pay slip in {1}."
+msgstr "ليس لـ {0} قسيمة راتب نهائية في {1}."
+
+#, python-brace-format
 msgid "{0} has no login, so no access"
 msgstr "{0} ليس لديه حساب دخول، فلا وصول له"
 
@@ -33749,6 +34182,10 @@ msgstr "{0} فيه {1} من الإصحاحات."
 #, python-brace-format
 msgid "{0} holds no verses."
 msgstr "{0} لا تحتوي على آيات."
+
+#, python-brace-format
+msgid "{0} hours at {1}"
+msgstr "{0} ساعة بأجر {1}"
 
 #, python-brace-format
 msgid "{0} household"
@@ -33994,6 +34431,10 @@ msgid "{0} is on {1}, not today. Check in anyway?"
 msgstr "{0} مسجَّل في {1} وليس اليوم. هل تريد تسجيل الوصول رغم ذلك؟"
 
 #, python-brace-format
+msgid "{0} is only for a pastor or other minister. Choose another item."
+msgstr "{0} للقس أو الخادم الآخر فقط. اختر بندًا آخر."
+
+#, python-brace-format
 msgid "{0} is outside the 66 books of the Bible, which is not supported yet."
 msgstr "{0} خارج أسفار الكتاب المقدس الستة والستين، وهذا غير مدعوم بعد."
 
@@ -34080,6 +34521,10 @@ msgstr "{0} د {1} ث"
 #, python-brace-format
 msgid "{0} missionaries not shown for their safety"
 msgstr "{0} من المرسلين غير ظاهرين لسلامتهم"
+
+#, python-brace-format
+msgid "{0} more"
+msgstr "و{0} إضافية"
 
 #, python-brace-format
 msgid "{0} name tag(s) sent to the printer."
@@ -34413,6 +34858,10 @@ msgstr "{0}: الاستقطاع القياسي"
 #, python-brace-format
 msgid "{0}: Step 2 Box Checked"
 msgstr "{0}: مربع الخطوة 2 محدد"
+
+#, python-brace-format
+msgid "{0}: What You Still Type"
+msgstr "{0}: ما عليك كتابته بنفسك"
 
 #, python-brace-format
 msgid "{0}: card {1}"
