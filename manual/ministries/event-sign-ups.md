@@ -46,7 +46,7 @@ Guests type a name and an email, and can add a phone number and notes. They neve
 
 - While a sign-up is Confirmed, each attendee is on the event's attendance with the type Signed-Up. If the sign-up stops being Confirmed, Churchit removes that row only if it still says Signed-Up.
 
-- **Sign-Up Items** are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the **Quantity Needed**. People choose items and quantities on their sign-up, and **Quantity Signed Up** on the event adds them up. Tick **Limited** on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under **Sign-Up Items** in the Setup folder.
+- **Sign-Up Items** are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the **Quantity Needed**. People choose items and quantities on their sign-up, and **Quantity Signed Up** on the event adds them up. Tick **Limited** on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under **Sign-Up Items** in the Events & Ministries folder of the Settings sidebar.
 
 ## Status
 

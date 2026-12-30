@@ -113,7 +113,7 @@ When the pastor gives you a new Form W-4, open the worker, then **US Tax Answers
 
 ## Tax tables
 
-The IRS sets new rates each year. Churchit gets them by itself in December, and **Tax Tables** (in the Setup folder) shows which years are there. In **Payroll Settings** you can turn this off.
+The IRS sets new rates each year. Churchit gets them by itself in December, and **Tax Tables** shows which years are there. In **Payroll Settings** you can turn this off.
 
 If a payday comes and its year is missing, the pay run stops. Click **Make a Tax Table** and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15.
 

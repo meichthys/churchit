@@ -5,7 +5,8 @@
 
 An entry is empty for a user when the user opens no workspace of its module and reads no
 Churchit page of its sidebar. Frappe still shows such an entry when the user reads one Frappe
-page of it, such as Email Templates. The state is owned here: the entries this module hid are
+page of it, such as Email Templates. Settings is stricter: it shows only to the roles of its workspace,
+because many roles read a list of choices, such as Skills, and change none. The state is owned here: the entries this module hid are
 kept in a user default, so only those are shown again when a role gives the user a page.
 Church Features owns the entries of a module that is switched off and calls `sync_user_dock`
 for every layer, so a switched-off module is never shown again from here.
@@ -19,6 +20,9 @@ from frappe.utils import cint
 
 APP = "churchit"
 DEFAULT_KEY = "churchit_empty_dock_entries"
+
+# Sidebars that show only to the roles of their workspace. Reading one page of them is not enough.
+WORKSPACE_ONLY_SIDEBARS = {"Settings"}
 
 
 def get_empty_sidebars(user: str, by_roles: dict | None = None) -> set[str]:
@@ -46,8 +50,10 @@ def find_empty_sidebars(user: str, roles: set[str]) -> set[str]:
 		if entry["link_type"] != "Sidebar":
 			continue
 		sidebar = frappe.get_cached_doc("Sidebar", entry["link_to"])
-		if not (
-			has_workspace(sidebar.module, roles) or has_readable_page(sidebar, user, roles, churchit_modules)
+		if has_workspace(sidebar.module, roles):
+			continue
+		if sidebar.name in WORKSPACE_ONLY_SIDEBARS or not has_readable_page(
+			sidebar, user, roles, churchit_modules
 		):
 			empty.add(entry["link_to"])
 

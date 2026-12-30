@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>Bočna traka</b>: popis pokraj docka. Prikazuje stranice modula u kojem se nalazite. Stranice koje koristite svaki dan su pri vrhu, a ostale u mapama."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>Stavke prijave</b> su stvari ili poslovi koje okupljanje treba, poput hrane ili postavljanja stolica. Dodajte ih u tablicu Stavke prijave na okupljanju s <b>Potrebnom količinom</b>. Ljudi biraju stavke i količine u svojoj prijavi, a <b>Količina prijavljena</b> na okupljanju ih zbraja. Označite <b>Ograničeno</b> na stavci da odbijete prijave kad se njezina količina dosegne. Prijava koja samo donosi stavke, s neoznačenim Dolazi, ne zauzima mjesto. Popis stavki izradite pod <b>Stavke prijave</b> u mapi Postavljanje."
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- Kliknite <b>Ostala imena</b> da dodate <b>Titulu</b> (g., gđa, dr., vlč.), <b>Sufiks</b> (Jr., Sr., III) i <b>Prethodno prezime</b>, na primjer djevojačko. Pretraga osobe pronalazi i nadimak i prethodno prezime."
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- Kliknite modul u docku da ga otvorite. U njegovoj bočnoj traci kliknite mapu da je otvorite. Popisi iz kojih drugi zapisi biraju, kao tipovi i statusi, nalaze se u mapi <b>Postavljanje</b> pri dnu."
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- Mjesto za check-in odbija predati dijete osobi s ograničenjem. Samo Upravitelj crkve to može nadjačati i mora navesti razlog, koji Churchit bilježi s imenom upravitelja."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- Status je <b>Početna procjena</b>, <b>Aktivno</b>, <b>Zatvoreno</b> ili <b>Upućeno dalje</b> (proslijeđeno drugom savjetniku ili službi).<br>- U mapi Postavljanje možete dodati još Tipova slučaja.<br>- Kod podružnih crkava samo crkva same osobe može za nju otvoriti slučaj savjetovanja."
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. U sustavu Rock otvorite <b>Tools</b>, zatim <b>Reports</b>, i dodajte izvješće za entitet Person."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. Na popisu Potvrde o darivanju kliknite <b>Pošalji potvrde e-poštom</b>.<br>2. Unesite isti Od datuma i Do datuma i kliknite <b>E-pošta</b>."
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. U mapi Postavljanje na bočnoj traci kliknite <b>Uvoz podataka</b>, pa <b>Dodaj uvoz podataka</b>. Postavite <b>Tip dokumenta</b> na <b>Uvoz darivanja</b> i ostavite <b>Umetni nove zapise</b>."
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. Na popisu Potvrde o darivanju kliknite <b>Pošalji potvrde e-poštom</b>.<br>2. Unesite isti Od datuma i Do datuma i kliknite <b>E-pošta</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. Otvorite <b>Slučajevi crkvene stege</b> (u mapi Članstvo) i kliknite <b>Dodaj slučaj crkvene stege</b>.<br>2. Odaberite <b>Osobu</b>.<br>3. U <b>Sažetak</b> napišite o čemu je riječ, u nekoliko činjeničnih riječi.<br>4. Spremite."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. Otvorite <b>Poslodavci</b> (u mapi Postavljanje) i kliknite gumb <b>Poslodavac</b>."
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. Otvorite <b>Poslodavci</b> i kliknite gumb <b>Poslodavac</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. Otvorite <b>Tijekovi praćenja</b> i kliknite <b>Dodaj tijek praćenja</b>. Dajte mu naziv."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. Otvorite <b>Mapiranja GL računa</b> i dodajte po jedno mapiranje za svaki zapis. <b>Mapiranje za</b> kaže što je zapis, <b>Zapis</b> je fond, način plaćanja, tip troška ili crkva, a <b>Račun</b> je račun točno onako kako ga prikazuje vaš računovodstveni sustav."
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. U <b>Pošalji kao</b> odaberite <b>E-pošta</b> ili <b>SMS poruka</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. U sustavu Churchit otvorite <b>Uvoz podataka</b> u mapi Podaci i kliknite <b>Dodaj uvoz podataka</b>. Postavite <b>Tip dokumenta</b> na <b>Uvoz iz sustava Planning Center</b>."
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7083,8 +7083,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "Grupa je skup osoba sa zajedničkom svrhom: mala grupa, razred nedjeljne škole, zbor, odbor. Grupe imaju članove s ulogama kao što je Voditelj, sastaju se u redovitim terminima i mogu dopustiti članovima da se pridruže s portala za članove ili web-mjesta."
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "Lokacija je mjesto na kojem se nalaze prostorije i imovina, npr. zgrada, kat ili spremište. Lokacije mogu biti jedna u drugoj: Glavna zgrada sadrži Prizemlje, koje sadrži učionice. Lokacije su u mapi <b>Postavljanje</b> bočne trake."
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8175,6 +8175,10 @@ msgstr "Tijek može sam obavljati posao kada se kartica otvori, dosegne korak il
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "Zapis tipa {0} zadržava svoj ID. Da spojite dva zapisa istog tipa {0}, spojite jedan u drugi."
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "UI"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "UI pristup"
@@ -8258,8 +8262,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "UI u drugim aplikacijama na ovom web-mjestu, kao što su Frappe Builder, Frappe Assistant Core i Raven."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "UI-jem upravlja <b>Koristi UI u Churchitu</b> u UI postavkama (u mapi Postavke modula u bočnoj traci Postavke). Na novom web-mjestu je isključen, a ažuriranje Churchita isključilo ga je na starijim web-mjestima. Osoblje crkve može čitati UI postavke, ali ih mogu mijenjati samo Upravitelji crkve i upravitelji sustava (System Manager)."
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "UI je isključen na ovom web-mjestu. Ovaj izbor vrijedi kad netko uključi UI."
@@ -10340,20 +10344,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "Vjerovanja bilježe vaše doktrinarne izjave i mogu se objaviti na javnom web-mjestu."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "Ispod njih grafikoni prikazuju tjedno darivanje, darivanje po fondu, troškove i sažetak proračuna. Bočna traka navodi <b>Prikupljanja</b>, <b>Internetske donacije</b>, <b>Troškove</b>, <b>Fondove</b>, <b>Obećanja</b> i <b>Zahtjeve za financijsku pomoć</b>. Izvješća su u mapama <b>Darivanje</b>, <b>Pregled fondova</b>, <b>Troškovi i proračuni</b> i <b>Računovodstvo</b>. Postavke darivanja, Načini plaćanja, Tipovi troškova i Uvoz podataka nalaze se u mapi <b>Postavljanje</b>."
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Ispod njih kartice broje članove, obitelji i grupe, posjetitelje prvi put, nove članove zadnjih 30 dana i osobe koje su možda prestale dolaziti. Grafikoni prikazuju nove članove po mjesecima i krštenja po godinama."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "Ispod njih kartice broje službe i pjesme, a grafikon prikazuje tjednu prisutnost zadnja tri mjeseca. Bočna traka navodi <b>Okupljanja</b>, <b>Slijedi ovaj tjedan</b>, <b>Službe</b>, <b>Mjesto za check-in</b>, <b>Pjesme</b> i <b>Slučajeve savjetovanja</b>. Mape sadrže <b>Planiranje okupljanja</b> (prijave i njihova izvješća), <b>Prisutnost</b>, <b>Timovi službe</b>, <b>Izvješća</b> i <b>Postavljanje</b>."
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "Ispod njih grafikoni prikazuju otvorene zadatke po prioritetu te odobrene i završene rezervacije prostorija za svaki tjedan. Bočna traka navodi <b>Prostorije</b>, <b>Rezervacije prostorija</b>, <b>Imovinu</b>, <b>Zadatke</b> i <b>Zapisnike sastanaka</b>. Mapa <b>Izvješća</b> sadrži Korištenje prostorija, Posuđenu imovinu i Otvorene radne naloge crkve. <b>Lokacije</b> su u mapi <b>Postavljanje</b>."
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "Zahtjevi za financijsku pomoć"
@@ -10954,10 +10958,6 @@ msgstr "Tip slučaja"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "Tip slučaja drži temu na općoj razini (brak, žalovanje, financije), pa se popis slučajeva može čitati i brojati bez otvaranja bilješki."
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "Tipovi slučajeva"
 
 msgid "Cash"
 msgstr "Gotovina"
@@ -11682,11 +11682,6 @@ msgstr "Crkveno okupljanje"
 msgid "Church Events"
 msgstr "Okupljanja crkve"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "Značajke crkve"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "Značajke crkve vrijede za svaku crkvu. Mijenjati ih može samo netko tko radi u svim crkvama."
 
@@ -11966,6 +11961,11 @@ msgstr "UI u Churchitu"
 msgid "Churchit AI actions"
 msgstr "Churchitove UI radnje"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Značajke Churchita"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Churchitov priručnik u Flow znanju"
 
@@ -12236,8 +12236,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "Churchit prikazuje slajdove <a href=\"/desk/manual%3A-study\">Propovijedi</a> preko cijelog zaslona u pregledniku: otvorite propovijed i kliknite <b>Prikaži</b>. Priručnik Proučavanje objašnjava kako izraditi slajdove i što posjetitelji vide na objavljenoj propovijedi. Bilješke slajda prikazuju se na zaslonu, pa tamo ne pišite privatne bilješke. Za prikaz pjesama ili složenija bogoslužja preporučujemo <a href=\"https://freeshow.app/\">FreeShow</a>."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "Churchit počinje s tipovima okupljanja poput Nedjeljnog jutarnjeg bogoslužja, Molitvenog sastanka, Gospodnje večere, Krštenja i Sastanka grupe. Možete dodati još pod <b>Tipovi okupljanja</b> u mapi Postavljanje."
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13659,6 +13659,10 @@ msgstr "Plaćanje se nije moglo pokrenuti. Pokušajte ponovno."
 msgid "Counseling Case"
 msgstr "Savjetodavni slučaj"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "Tipovi slučajeva savjetovanja"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14554,8 +14558,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "Svaka radnja izvršava se jednom za svaku karticu i događaj. Nikada se ne ponavlja."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "Svaki odgovor je Odgovor na obrazac, u mapi Obrasci na bočnoj traci Postavki i na kartici Veze njegova Upitnika. Nakon što gost pošalje obrazac, Churchit pronalazi osobu s istim imenom i e-poštom ili je dodaje kao Posjetitelja s Izvorom Obrazac. Odgovor tada prikazuje <b>Obrađeno</b>. Odgovor koji ostane <b>Novo</b> još treba svoju osobu."
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14612,8 +14616,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "Svaki nositelj ove dužnosti koji ima prijavu dobiva ove profile uloga dok dužnost traje, a gubi ih kada dužnost završi. Samo ih Upravitelj sustava može promijeniti."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "Svaki uvoz prolazi kroz Frappeov alat <b>Uvoz podataka</b>, u mapi Podaci bočne trake Osobe. Čita datoteku, prikazuje pregled i dodaje osobe u pozadini."
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15186,6 +15190,10 @@ msgstr "Okupljanje: {0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "Okupljanja"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "Okupljanja & Službe"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15772,6 +15780,10 @@ msgstr "Financijski sažetak"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "Financije"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "Financije & Plaće"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16863,6 +16875,10 @@ msgstr "Grupa {0} pripada drugoj crkvi."
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "Grupe"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "Grupe & Skrb"
 
 msgid "Groups I Lead"
 msgstr "Grupe koje vodim"
@@ -19894,10 +19910,6 @@ msgstr "Provjera modela"
 msgid "Module Profile"
 msgstr "Profil Modula"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "Postavke modula"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "Moduli"
@@ -21714,8 +21726,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "Otvorite <b>Značajke crkve</b> i odjeljak <b>Web-stranice</b>. Svaka stranica koju Churchit stavlja na web-mjesto ima redak. Očistite <b>Omogućeno</b> na retku i spremite da tu stranicu uklonite s web-mjesta. Posjetitelji tada dobivaju \"Stranica nije pronađena\", njezin obrazac ne prima nove unose, a njezine poveznice nestaju iz izbornika, podnožja, portala za članove i karte web-mjesta. Ništa se ne briše. Ponovno označite Omogućeno da vratite stranicu."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "Otvorite <b>Upitnici</b> (u mapi Obrasci na bočnoj traci Postavki), kliknite <b>Dodaj upitnik</b> i dajte mu <b>Naslov</b>. Zatim dodajte po jedan redak za svako pitanje:"
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23172,6 +23184,14 @@ msgstr "Molitvena potreba"
 msgid "Prayer Request (Anonymous)"
 msgstr "Molitvena potreba (anonimno)"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "Statusi molitvenih potreba"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "Tipovi molitvenih potreba"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23250,6 +23270,10 @@ msgstr "Molitvene potrebe, molitvene teme i praćenje uslišanih molitava."
 
 msgid "Prayer team only"
 msgstr "Samo molitveni tim"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "Molitva, Proučavanje & Misije"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24455,17 +24479,9 @@ msgstr "Zatraži svejedno"
 msgid "Request Sent"
 msgstr "Molba poslana"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "Statusi molbi"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
 msgstr "Tip molbe"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
-msgstr "Tipovi molbi"
 
 msgid "Request deleted."
 msgstr "Zahtjev je izbrisan."
@@ -25972,11 +25988,6 @@ msgstr "Prikazuje se na javnom web-mjestu: {0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "Prikazuje se u podnožju web-mjesta, na stranici Kontaktirajte nas, na ispisanim zaglavljima pisama i biltenima."
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "Prikazuje se samo kad zapis Crkve nema tekst O nama. Temelji > Crkve > O nama mjesto je za uvod vaše crkve."
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "Prikazuje se prijavljenim članovima: {0}"
@@ -26844,6 +26855,10 @@ msgstr "Prijeđi na radnu površinu"
 msgid "Switch light or dark mode"
 msgstr "Promijeni svijetli ili tamni način"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "Sustav"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "Upravitelj sustava"
@@ -27037,6 +27052,10 @@ msgstr "Raspored tima"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "Voditelji tima vide ove datume, a raspored vas preskače kada popunjava mjesta."
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "Tehničko"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "Recite nam nešto o sebi, a mi ćemo vam se javiti."
 
@@ -27228,24 +27247,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "<b>Ploča skrbi</b> prikazuje otvorene zahtjeve kao kartice u stupcu za svaki status. Povucite karticu u drugi stupac da promijenite njezin status. Otvorite je iz prečaca Ploča skrbi u radnom prostoru Osobe ili odaberite <b>Kanban</b> u izborniku prikaza popisa. Napišite što je učinjeno u <b>Napomene o rješenju</b>. Ponovnim otvaranjem riješenog zahtjeva vraća se na popis zadataka pružatelja skrbi."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "Radni prostor <b>Plaće crkve</b> prikazuje <b>Plaćanja i obrasci</b> (što još morate platiti ili predati), <b>Plaće: još neplaćeno</b> (ukupan iznos) i grafikon troška plaća po mjesecima. Bočna traka navodi <b>Obračuni plaća</b>, <b>Djelatnici</b>, <b>Plaćanja i obrasci</b> i <b>Registar plaća</b>. Vaši su poslodavci u mapi <b>Postavljanje</b>."
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "Radni prostor <b>Komunikacija</b> ima dvije prečace: <b>Zakazane poruke e-pošte</b> (poruke koje čekaju slanje, najranije prve) i <b>Pisma za dijeljenje</b>. Ispod njih grafikon prikazuje Poruke crkve poslane svakog mjeseca. Bočna traka navodi <b>Poruke crkve</b>, <b>Bilteni</b>, <b>Predlošci e-pošte</b>, <b>Pisma za dijeljenje</b>, <b>Privole za komunikaciju</b> i, kad je Raven instaliran, <b>Chat osoblja</b>. Pisma misionara i Pisma osoba nalaze se u mapi <b>Pisma</b>. Postavke biltena, Svrhe komunikacije, Postavke push obavijesti i Postavke SMS-a nalaze se u mapi <b>Postavljanje</b>."
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "Izvješće <b>Povezane UI aplikacije</b> (bočna traka Postavke, Postavke modula) navodi svaku osobu i aplikaciju s aktivnom vezom: kada se povezala, kada je njezin token zadnji put osvježen i koliko aktivnih tokena ima. Nikada ne prikazuje token. Da odjavite aplikaciju, koristite poveznicu u obavijesti ili otvorite <b>OAuth token nositelja</b>, filtrirajte po osobi i aplikaciji te izbrišite tokene ili postavite njihov Status na Revoked. Osoba može opozvati aplikaciju i na vlastitoj stranici Third Party Apps."
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "Stranica <b>Kontakt</b> prikazuje adresu crkve, osim ako u <b>Postavkama Kontakt</b> označite <b>Kontaktna adresa razlikuje se od adrese crkve</b> i upišete drugu. Poruka iz kontaktnog obrasca ide na <b>Proslijedi na e-poštu</b> u Postavkama Kontakt ili na e-poštu Crkve kada je ono prazno."
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "Kartica <b>Trenutni misionari</b> broji svakog misionara koji nije neaktivan, pa se računaju i misionari na čekanju. Kliknite karticu da otvorite popis Trenutni misionari. Bočna traka navodi <b>Misionare</b>, <b>Misijske agencije</b>, <b>Pisma misionara</b> i <b>Nepročitana pisma</b>. <b>Statusi misionara</b> i <b>Učestalosti potpore</b> nalaze se u mapi <b>Postavljanje</b>."
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27288,8 +27307,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "Dio <b>Privatni zapisi</b> u UI postavkama prikazuje se na web-mjestu s Flowom. Njegov popis <b>Samo za lokalne modele ili modele bez zadržavanja</b> navodi vrste zapisa (DocTypeove) koje Churchitovi UI gumbi šalju samo preko Private Work, i to samo modelu s oznakom Bez zadržavanja ili Lokalno."
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "Mapa <b>Izvješća</b> sadrži Aktivni molitveni popis, Hitne molitvene potrebe, Završava ovaj tjedan, Nedavno stvoreno i Nedavno uslišano. Statusi molbi i Tipovi molbi su u mapi <b>Postavljanje</b>. Radni prostor Sažetak također prikazuje kartice <b>Aktivne molitvene potrebe</b> i <b>Molitve uslišane ovog mjeseca</b>."
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27590,8 +27609,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Primarni kontakt kućanstva postaje Primarni kontakt obitelji. Osoba s postavljenim Dijete je Dijete, a ostali su Odrasli."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "IRS svake godine određuje nove stope. Churchit ih sam preuzima u prosincu, a <b>Porezne tablice</b> (u mapi Postavljanje) pokazuju koje godine već postoje. U <b>Postavke plaća</b> to možete isključiti."
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27734,8 +27753,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "Modul Proučavanje sadrži Bibliju i vaše propovijedi. Osoblje i članovi čitaju Bibliju u aplikaciji, pastor čuva svaku propovijed s napomenama, slajdovima i snimkom, a članovi uče Pismo napamet u portalu za članove. Objavljene propovijedi pojavljuju se na vašem web-mjestu, a u podcastu kada imaju zvuk."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "Radni prostor Proučavanje ima prečac do Biblije, broj vaših propovijedi i grafikon propovijedi po mjesecima. Bočna traka navodi <b>Biblija</b>, <b>Propovijedi</b>, <b>Serije propovijedi</b>, <b>Radni listići propovijedi</b>, <b>Odlomci za učenje napamet</b> i izvješće <b>Učenje Biblije napamet</b>. <b>Prijevodi Biblije</b> nalaze se u mapi <b>Postavljanje</b>."
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27746,8 +27765,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "Datum završetka potpore ne može biti prije datuma početka potpore."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "Radni prostor Web-mjesto crkve prikazuje broj web-stranica, grafikon web-stranica po tipu i pregled vaše početne stranice. Kliknite pregled da otvorite web-mjesto u novoj kartici. Bočna traka navodi <b>Web-stranice</b>, <b>Web-obrasce</b>, <b>Postavke web-mjesta</b>, <b>Teme web-mjesta</b>, <b>Postavke O nama</b> i <b>Postavke Kontakt</b>. <b>Postavke portala</b>, <b>Skripta web-mjesta</b>, <b>Bočne trake web-mjesta</b> i <b>Meta rute web-mjesta</b> nalaze se u mapi <b>Postavljanje</b>."
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28542,8 +28561,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "Članovi obitelji {0} i sve što je navodi prelaze u ovu obitelj, a {0} se briše. Ova obitelj zadržava vlastite podatke i preuzima od {0} one koje nema. Spajanje se ne može poništiti."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "Izbornik je tablica <b>Izbornik</b> u <b>Postavkama portala</b> (u mapi Postavljanje bočne trake Web-mjesto crkve). <b>Uloga</b> u svakom retku određuje tko ga vidi. Da biste dodali, uklonili ili preimenovali stranicu u izborniku, promijenite tu tablicu. Redak za stranicu izvan aplikacije, poput stranice samo za članove, otvara tu stranicu. Stranica isključena u Značajkama crkve nestaje iz izbornika."
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28765,8 +28784,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "Stranice o crkvi vrijede i za članove: Početna, Vjerovanja, Propovijedi, Misije, Službe, O nama, Kontakt, Lokacije, Gledaj uživo, Pronađi grupu, Kartica za povezivanje, obrazac za molitvene potrebe za posjetitelje i vaše vlastite Web-stranice koje nisu Samo za članove."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "Bočna traka Osobe na vrhu ima stranice koje koristite svaki dan: <b>Osobe</b>, <b>Obitelji</b>, <b>Grupe</b>, <b>Rolodex</b> i <b>Imenik crkve</b>. Ostale stranice su u mapama: <b>Skrb</b>, <b>Posjetitelji i praćenje</b>, <b>Alati za grupe</b>, <b>Članstvo</b>, <b>Datumi</b>, <b>Pisma</b>, <b>Podaci</b> i <b>Postavljanje</b>. Svaka mapa završava svojim izvješćima."
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29507,8 +29526,8 @@ msgid "They were baptized on {0}."
 msgstr "Kršten je {0}."
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "Frappeovi vlastiti alati su u aplikaciji Framework, koju zaslon Aplikacije prikazuje samo upraviteljima sustava (System Manager). Bočna traka <b>Postavke</b> navodi postavke koje crkva treba, kao Korisnici, Računi e-pošte (u mapi E-pošta) i Postavke ispisa (u mapi Ispis). Čarobnjak za postavljanje pita koje ćete dijelove Churchita vaša crkva koristiti. Da kasnije sakrijete modul, odznačite ga u <b>Značajke crkve</b>."
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29945,11 +29964,11 @@ msgstr "Ova prijava je plaćena, pa je može izbrisati samo Upravitelj crkve. Um
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Ovo web-mjesto još ne može slati e-poštu. Obratite se crkvenom uredu."
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "Ovo web-mjesto još ne može slati e-poštu. Zamolite Upravitelja sustava da doda odlazni Račun e-pošte (Postavke > E-pošta > Računi e-pošte)."
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "Ovo web-mjesto još ne može slati e-poštu. Zamolite Upravitelja sustava da doda odlazni Račun e-pošte (Postavke > Komunikacija > Računi e-pošte)."
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "Ovo web-mjesto još ne može slati SMS poruke. Zamolite Upravitelja sustava da ispuni SMS postavke (Postavke > Postavke modula > SMS postavke)."
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "Ovo web-mjesto još ne može slati SMS poruke. Zamolite Upravitelja sustava da ispuni SMS postavke (Postavke > Komunikacija > SMS postavke)."
 
 msgid "This site cannot send texts."
 msgstr "Ovo web-mjesto ne može slati SMS poruke."
@@ -30469,8 +30488,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "Da osobu poslije ponovno primite u članstvo, zamolite crkveni ured da joj postavi Status na Aktivno i doda životnu prekretnicu Članstvo na njezin zapis Osoba."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "Da vidite što se izvodilo, otvorite karticu Povezanosti tijeka ili Pokretanja radnji praćenja u mapi Postavljanje. <b>Gotovo</b> znači da se radnja izvela, <b>Preskočeno</b> da nije bilo ničega za učiniti (na primjer osoba nema adresu ili je već u grupi), a <b>Neuspješno</b> prikazuje pogrešku. Neuspjela radnja ne izvodi se ponovno."
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31703,8 +31722,8 @@ msgid "Weekly Metrics"
 msgstr "Tjedni pokazatelji"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "Tjedni pokazatelji čuvaju brojke svakog tjedna, pa možete vidjeti kako crkva napreduje kroz vrijeme: prisutnost, posjetitelje prvi put, aktivne članove, osobe u grupama, osobe koje služe te darivanje i darovatelje. Churchit sam svake noći piše jedan zapis za svaki tjedan (i za svaku crkvu, kada ih je više). Nalazite ga u mapi Postavljanje bočne trake Sažetak."
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "Dobrodošli"
@@ -32767,8 +32786,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "Da. Churchit dolazi na engleskom i na svakom jeziku koji Frappe prevodi, uz svahili: afrikaans, arapski, bosanski, bugarski, burmanski, hrvatski, češki, danski, nizozemski, finski, francuski, njemački, hindski, mađarski, indonezijski, talijanski, kmerski, korejski, mongolski, norveški bokmål, perzijski, poljski, portugalski, brazilski portugalski, rumunjski, ruski, srpski (ćirilica i latinica), pojednostavljeni kineski, slovenski, španjolski, svahili, švedski, tamilski, tajlandski, tradicionalni kineski, turski, ukrajinski, uzbečki, vijetnamski. Upravitelj sustava (System Manager) postavlja jezik za cijelo web-mjesto u <b>Postavkama sustava</b>. Član osoblja može odabrati vlastiti jezik u <b>Postavkama</b> u korisničkom izborniku, a upravitelj sustava može postaviti jezik člana na njegovu korisniku. Posjetitelj javnog web-mjesta vidi jezik svog preglednika. Frappe prema zadanim postavkama isključuje neke jezike. Da ponudite jedan od njih, upravitelj sustava prvo označava <b>Enabled</b> na tom jeziku na popisu <b>Language</b>. Prve prijevode napravio je UI, pa izvorni govornik može naći riječ za poboljšanje. Javite nam na <a href=\"https://github.com/meichthys/churchit/issues\">GitHubu</a>."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "Da. Većina popisa izbora, kao tipovi i statusi, nudi <b>Izradi novo ...</b> na kraju. Upravitelj crkve može dodavati izbore i u mapi Postavljanje svakog modula. Da dodate vlastita polja na obrazac Osobe ili Obitelji, vidi <a href=\"/desk/manual%3A-people\">Polja crkve</a> u Priručniku: Osobe."
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "Prihvatili ste."

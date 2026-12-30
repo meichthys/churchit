@@ -46,6 +46,14 @@ class TestUserDock(RollbackEachTest):
 		self.assertTrue({"Ministries", "People", "Help"}.isdisjoint(empty))
 		self.assertIn("Communications", empty)
 
+	def test_settings_shows_only_to_the_roles_of_its_workspace(self):
+		"""Church Staff read the lists of choices and change none, so Settings is no use to them."""
+		staff = self.make_user("staff", roles=("Church Staff", "Inbox User"))
+		treasurer = self.make_user("treasurer", roles=("Church Staff", "Church Finance", "Inbox User"))
+
+		self.assertIn("Settings", get_empty_sidebars(staff))
+		self.assertNotIn("Settings", get_empty_sidebars(treasurer))
+
 	def test_a_church_manager_hides_nothing(self):
 		user = self.make_user("manager", roles=("Church Manager", "Workspace Manager"))
 

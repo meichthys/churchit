@@ -15,7 +15,7 @@ A couple asks the pastor for marriage counseling. The pastor opens a Counseling 
 :::
 
 - The status is **Intake**, **Active**, **Closed** or **Referred** (passed on to another counselor or service).
-- You can add more Case Types in the Setup folder.
+- You can add more under **Counseling Case Types**, in the Events & Ministries folder of the Settings sidebar.
 - If you have branch churches, only the person's own church can open a counseling case for them.
 
 Counseling cases are kept more private than other records:

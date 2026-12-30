@@ -1792,14 +1792,28 @@ These add to the rules in "Desk navigation".
   folder is a Section Break with `indent`, `collapsible`, `keep_closed` and an icon. Its items set
   `child` and have no icon
   (`test_sections_are_closed_folders_with_icons_and_their_items_are_children`). Reports go at the
-  end of their feature folder, and 'Setup' and 'Data' are closed folders at the end. With its
-  folders closed, a sidebar shows 16 rows or fewer. A heading that stays open, such as Needs
-  Attention on Summary, goes in `OPEN_SECTIONS` with the reason. A folder label differs from the
+  end of their feature folder, and 'Data' is a closed folder at the end. No module sidebar has a 'Setup'
+  folder (see the next rule). With its folders closed, a sidebar shows 16 rows or fewer. A heading that
+  stays open, such as Needs Attention on Summary, goes in `OPEN_SECTIONS` with the reason. A folder label differs from the
   label of every item above it in the sidebar. Frappe opens the folder of the active item by the
   first item with the folder's label, so a top-level 'Funds' link keeps the 'Funds' folder closed on
   arrival (`test_no_folder_shares_its_label_with_an_earlier_item`). A module with few pages (Study,
-  Missions, Foundations and Web Site) lists its pages and reports at the top and has at most a Setup
-  folder. Help lists each module's manual as an item, with the icon that the module has in the dock.
+  Missions, Foundations and Web Site) lists its pages and reports at the top and has no folder, except
+  Technical in Web Site.
+  Help lists each module's manual as an item, with the icon that the module has in the dock.
+- Every setting is in the Settings sidebar and nowhere else: each Single, each list of choices that other
+  records pick from (types, statuses, categories) and each Frappe setup page. Settings has one folder for
+  each area of church life, in the order of the dock, then AI and System. A new settings page goes in the
+  folder of its area, with a label that stands alone there, such as 'Prayer Request Types'. A record that
+  staff add, or that Churchit writes, such as a Location, a Payroll Employer or Weekly Metrics, is no
+  setting and stays in its module. The website is the exception: whoever works on the site changes its
+  settings along with its pages, so they are in the Web Site sidebar (`SIDEBARS_WITH_THEIR_OWN_SETTINGS`), and
+  Settings holds one link to the Web Site workspace. Church is the one page in two sidebars: Foundations lists every church,
+  and Settings opens the church's own details (`test_settings_are_only_in_the_settings_sidebar`).
+- The roles of the Settings workspace decide who sees Settings in the dock (`user_dock`,
+  `WORKSPACE_ONLY_SIDEBARS`). Give the workspace each role that can change a page in the sidebar
+  (`test_every_role_that_changes_a_setting_sees_settings`). A role that only reads a list of choices, such as
+  Church Staff, does not see Settings, and still opens the list from the search bar or a form.
 - A label is 24 characters at most, so the sidebar does not cut it off
   (`test_labels_fit_the_sidebar`). A report entry may use the full report name when `LONG_LABELS` lists it with the reason. Every icon exists in a sprite that the desk loads
   (`test_every_icon_is_in_a_sprite_the_desk_loads`): sidebar items, sidebar header icons and dock

@@ -9,4 +9,4 @@ Church Managers can add and change everything in this module. Church Staff can r
 
 The Operations workspace starts with the work that's waiting for you. **Open Tasks** shows how many tasks aren't Completed. **Booking Requests** shows how many room bookings are waiting for a decision (Requested or Conflict) and opens them as a table. **Tasks Board** shows the open tasks as cards, with a column for each status.
 
-Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists **Rooms**, **Room Bookings**, **Assets**, **Tasks** and **Meeting Minutes**. The **Reports** folder holds Room Usage, Assets on Loan and Open Church Work Orders. **Locations** is in the **Setup** folder.
+Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists **Rooms**, **Room Bookings**, **Assets**, **Tasks**, **Meeting Minutes** and **Locations**. The **Reports** folder holds Room Usage, Assets on Loan and Open Church Work Orders.

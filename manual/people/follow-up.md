@@ -85,7 +85,7 @@ A workflow can do work by itself when a card opens, reaches a step or closes. On
 
 A message can use {{ first_name }}, {{ last_name }}, {{ display_name }}, {{ full_name }} and {{ step }}. You can't save a workflow with any other placeholder. A message goes only to people who allow the Purpose, and a text only to people who said yes to texts. Each action runs once for each card, event and step.
 
-To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. **Done** means the action ran, **Skipped** means there was nothing to do (for example, the person has no address or is already in the group), and **Failed** shows the error. A failed action doesn't run again.
+To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors & Follow-up folder. **Done** means the action ran, **Skipped** means there was nothing to do (for example, the person has no address or is already in the group), and **Failed** shows the error. A failed action doesn't run again.
 
 ## Follow-up volunteers
 

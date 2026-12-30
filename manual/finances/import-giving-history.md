@@ -25,7 +25,7 @@ You must fill in **Gift ID**, **Date**, **Amount**, **Fund** and **Payment Type*
 
 ## Import it
 
-1. In the Setup folder of the sidebar, click **Data Imports**, then **Add Data Import**. Set **Document Type** to **Giving Import** and keep **Insert New Records**.
+1. In the **Settings** sidebar, click **Data Imports**, then **Add Data Import**. Set **Document Type** to **Giving Import** and keep **Insert New Records**.
 
 2. Save, and click **Download Template** to get the columns.
 

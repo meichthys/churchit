@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>Postranní panel</b>: seznam vedle docku. Ukazuje stránky modulu, ve kterém jste. Stránky, které používáte každý den, jsou nahoře a ostatní jsou ve složkách."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>Položky přihlášky</b> jsou věci nebo úkoly, které setkání potřebuje, například jídlo nebo rozestavění židlí. Přidejte je do tabulky Položky přihlášky u setkání s údajem <b>Potřebné množství</b>. Lidé si v přihlášce vyberou položky a množství a <b>Množství přihlášeno</b> u setkání je sečte. Zaškrtněte <b>Omezeno</b> u položky, aby se přihlášky odmítly, když je dosaženo jejího množství. Přihláška, která jen přináší položky a nemá zaškrtnuto Zúčastní se, nezabírá žádné místo. Seznam položek vytvoříte v části <b>Položky přihlášek</b> ve složce Nastavení."
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- Klikněte na <b>Další jména</b> a přidejte <b>Titul před jménem</b> (pan, paní, Dr., Rev.), <b>Příponu</b> (Jr., Sr., III) a <b>Předchozí příjmení</b>, například dívčí jméno. Hledání osoby najde také přezdívku a předchozí příjmení."
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- Kliknutím na modul v docku ho otevřete. V jeho postranním panelu kliknutím na složku ji otevřete. Seznamy, ze kterých si jiné záznamy vybírají, například typy a stavy, jsou ve složce <b>Nastavení</b> dole."
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- Stanoviště odmítne vydat dítě osobě se zákazem. Tento zákaz může přepsat jen Správce sboru a musí uvést důvod, který Churchit zaznamená se jménem správce."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- Stav je <b>Úvodní posouzení</b>, <b>Aktivní</b>, <b>Uzavřeno</b> nebo <b>Předáno dál</b> (předáno jinému poradci nebo službě).<br>- Další Typy případů můžete přidat ve složce Nastavení.<br>- Při více pobočných sborech může poradenský případ osoby otevřít jen její vlastní sbor."
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. V Rock otevřete <b>Tools</b>, pak <b>Reports</b> a přidejte sestavu pro entitu Person."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. V seznamu Potvrzení o darech klikněte na <b>Odeslat potvrzení e-mailem</b>.<br>2. Zadejte stejné Od data a Do data a klikněte na <b>E-mail</b>."
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. Ve složce Nastavení v postranním panelu klikněte na <b>Import dat</b>, potom na <b>Přidat import dat</b>. Nastavte <b>Typ dokumentu</b> na <b>Import darů</b> a ponechte <b>Vložit nové záznamy</b>."
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. V seznamu Potvrzení o darech klikněte na <b>Odeslat potvrzení e-mailem</b>.<br>2. Zadejte stejné Od data a Do data a klikněte na <b>E-mail</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. Otevřete <b>Případy církevní kázně</b> (ve složce Členství) a klikněte na <b>Přidat Případ církevní kázně</b>.<br>2. Vyberte <b>Osobu</b>.<br>3. Do pole <b>Souhrn</b> popište problém několika věcnými slovy.<br>4. Uložte."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. Otevřete <b>Zaměstnavatelé</b> (ve složce Nastavení) a klikněte na <b>Přidat Zaměstnavatel</b>."
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. Otevřete <b>Zaměstnavatelé</b> a klikněte na <b>Přidat Zaměstnavatel</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. Otevřete <b>Postupy následného kontaktu</b> a klikněte na <b>Přidat postup následného kontaktu</b>. Dejte mu název."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. Otevřete <b>Mapování účtů GL</b> a přidejte jedno mapování pro každý záznam. <b>Mapování pro</b> říká, co záznam je, <b>Záznam</b> je fond, způsob platby, typ výdaje nebo sbor a <b>Účet</b> je účet přesně tak, jak ho ukazuje váš účetní systém."
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. V poli <b>Odeslat jako</b> vyberte <b>E-mail</b> nebo <b>SMS zpráva</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. V Churchit otevřete <b>Importy dat</b> ve složce Data a klikněte na <b>Přidat import dat</b>. Nastavte <b>Typ dokumentu</b> na <b>Import z Planning Center</b>."
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7083,8 +7083,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "Skupina je soubor lidí se společným cílem: skupinka, třída nedělní školy, pěvecký sbor, výbor. Skupiny mají členy s rolemi, například Vedoucí, scházejí se v pravidelných časech a mohou členům dovolit, aby se připojili z členského portálu nebo z webu."
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "Místo je místo, kde jsou místnosti a majetek, například budova, patro nebo kůlna. Místa mohou být uvnitř sebe: Hlavní budova obsahuje Přízemí, které obsahuje učebny. Místa jsou ve složce <b>Nastavení</b> v postranním panelu."
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8175,6 +8175,10 @@ msgstr "Postup může sám pracovat, když se karta otevře, dosáhne kroku nebo
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "Záznam typu {0} si ponechává své ID. Chcete-li spojit dva záznamy typu {0}, sloučte jeden do druhého."
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "AI"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "Přístup AI"
@@ -8258,8 +8262,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "AI v jiných aplikacích na tomto webu, například Frappe Builder, Frappe Assistant Core a Raven."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "AI řídí <b>Použít AI v Churchitu</b> v Nastavení AI sboru (ve složce Module Settings v postranním panelu Nastavení). Na novém webu je vypnuta a aktualizace Churchitu ji na starších webech vypnula. Pracovníci sboru mohou Nastavení AI sboru číst, ale měnit ho mohou jen Správci sboru a Systémoví správci."
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "AI je na tomto webu vypnutá. Tato volba se uplatní, až někdo AI zapne."
@@ -10340,20 +10344,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "Články víry zachycují vaše nauková prohlášení a lze je zveřejnit na veřejných webových stránkách."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "Pod nimi grafy ukazují týdenní dary, dary podle fondů, výdaje a souhrn rozpočtu. Postranní panel uvádí <b>Sbírky</b>, <b>Online dary</b>, <b>Výdaje</b>, <b>Fondy</b>, <b>Přísliby</b> a <b>Žádosti o finanční pomoc</b>. Sestavy jsou ve složkách <b>Dárcovství</b>, <b>Přehled fondů</b>, <b>Výdaje a rozpočty</b> a <b>Účetnictví</b>. Nastavení dárcovství, Způsoby platby, Typy výdajů a Importy dat jsou ve složce <b>Nastavení</b>."
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Pod nimi karty počítají členy, rodiny a skupiny, nové návštěvníky, nové členy za posledních 30 dní a lidi, kteří možná přestali chodit. Grafy ukazují nové členy podle měsíců a křty podle let."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "Pod nimi karty počítají služby a písně a graf ukazuje týdenní účast za poslední tři měsíce. Postranní panel uvádí <b>Setkání</b>, <b>Tento týden nás čeká</b>, <b>Služby</b>, <b>Stanoviště check-inu</b>, <b>Písně</b> a <b>Poradenské případy</b>. Složky obsahují <b>Plánování setkání</b> (přihlášky a jejich sestavy), <b>Účast</b>, <b>Týmy služby</b>, <b>Sestavy</b> a <b>Nastavení</b>."
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "Pod nimi grafy ukazují otevřené úkoly podle priority a schválené a dokončené rezervace místností v každém týdnu. Postranní panel uvádí <b>Místnosti</b>, <b>Rezervace místností</b>, <b>Majetek</b>, <b>Úkoly</b> a <b>Zápisy ze schůzí</b>. Složka <b>Sestavy</b> obsahuje Využití místností, Zapůjčený majetek a Otevřené požadavky na údržbu sboru. <b>Místa</b> jsou ve složce <b>Nastavení</b>."
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "Žádosti o finanční pomoc"
@@ -10954,10 +10958,6 @@ msgstr "Typ případu"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "Typ případu udržuje téma jen v hrubých rysech (manželství, zármutek, finance), takže seznam případů lze číst a počítat, aniž by kdokoli otevíral poznámky."
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "Typy případů"
 
 msgid "Cash"
 msgstr "Hotovost"
@@ -11682,11 +11682,6 @@ msgstr "Sborové setkání"
 msgid "Church Events"
 msgstr "Setkání sboru"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "Moduly sboru"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "Moduly sboru platí pro všechny sbory. Změnit je může jen ten, kdo pracuje napříč všemi sbory."
 
@@ -11966,6 +11961,11 @@ msgstr "Churchit AI"
 msgid "Churchit AI actions"
 msgstr "Akce AI v Churchit"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Moduly Churchit"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Příručka Churchit ve znalostech Flow"
 
@@ -12236,8 +12236,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "Churchit zobrazí snímky <a href=\"/desk/manual%3A-study\">Kázání</a> na celou obrazovku v prohlížeči: otevřete kázání a klikněte na <b>Prezentovat</b>. Příručka Studium vysvětluje, jak snímky vytvořit a co vidí návštěvníci u zveřejněného kázání. Poznámky ke snímkům se zobrazují na obrazovce, proto do nich nepište soukromé poznámky. K promítání písní nebo pro složitější bohoslužby doporučujeme <a href=\"https://freeshow.app/\">FreeShow</a>."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "Churchit začíná s typy setkání, jako jsou Nedělní ranní bohoslužba, Modlitební shromáždění, Večeře Páně, Křest a Schůzka skupiny. Další můžete přidat v části <b>Typy setkání</b> ve složce Nastavení."
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13659,6 +13659,10 @@ msgstr "Platbu se nepodařilo zahájit. Zkuste to prosím znovu."
 msgid "Counseling Case"
 msgstr "Případ poradenství"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "Typy poradenských případů"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14554,8 +14558,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "Každá akce se spustí jednou pro každou kartu a setkání. Nikdy se neopakuje."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "Každá odpověď je Odpověď na formulář ve složce Formuláře v postranním panelu Nastavení a na záložce Propojení u jejího Dotazníku. Poté, co host formulář odešle, Churchit najde osobu se stejným jménem a e-mailem nebo ji přidá jako Návštěvníka se zdrojem Formulář. Odpověď pak ukazuje <b>Zpracováno</b>. Odpověď, která zůstane <b>Nová</b>, ještě potřebuje svou osobu."
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14612,8 +14616,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "Každý, kdo zastává tuto funkci a má přihlášení, dostane tyto profily rolí, dokud je funkce otevřená, a ztratí je, když funkce skončí. Změnit je může jen Systémový správce."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "Každý import prochází nástrojem Frappe <b>Import dat</b> ve složce Data v postranním panelu Lidé. Přečte soubor, ukáže náhled a přidá lidi na pozadí."
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15186,6 +15190,10 @@ msgstr "Setkání: {0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "Setkání"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "Setkání & Služby"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15772,6 +15780,10 @@ msgstr "Souhrn financí"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "Finance"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "Finance & Mzdy"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16863,6 +16875,10 @@ msgstr "Skupina {0} patří jinému sboru."
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "Skupiny"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "Skupiny & Péče"
 
 msgid "Groups I Lead"
 msgstr "Skupiny, které vedu"
@@ -19894,10 +19910,6 @@ msgstr "Kontrola modelu"
 msgid "Module Profile"
 msgstr "Profil modulu"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "Nastavení modulů"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "Moduly"
@@ -21714,8 +21726,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "Otevřete <b>Moduly sboru</b> a otevřete část <b>Webové stránky</b>. Každá stránka, kterou Churchit dává na web, má řádek. Zrušte u řádku zaškrtnutí <b>Aktivováno</b> a uložte, čímž stránku z webu odstraníte. Návštěvníci pak dostanou „Stránka nenalezena“, její formulář nepřijímá nové záznamy a její odkazy zmizí z nabídky, zápatí, členského portálu a mapy webu. Nic se nesmaže. Opětovným zaškrtnutím Aktivováno stránku vrátíte."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "Otevřete <b>Dotazníky</b> (ve složce Formuláře v postranním panelu Nastavení), klikněte na <b>Přidat dotazník</b> a zadejte <b>Název</b>. Potom přidejte jeden řádek pro každou otázku:"
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23172,6 +23184,14 @@ msgstr "Prosba o modlitbu"
 msgid "Prayer Request (Anonymous)"
 msgstr "Prosba o modlitbu (anonymní)"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "Stavy proseb o modlitbu"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "Typy proseb o modlitbu"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23250,6 +23270,10 @@ msgstr "Prosby o modlitbu, modlitební témata a sledování vyslyšených modli
 
 msgid "Prayer team only"
 msgstr "Jen modlitební tým"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "Modlitba, Studium & Misie"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24455,17 +24479,9 @@ msgstr "Požádat i přesto"
 msgid "Request Sent"
 msgstr "Prosba odeslána"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "Stavy prosby"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
 msgstr "Typ prosby"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
-msgstr "Typy prosby"
 
 msgid "Request deleted."
 msgstr "Žádost byla smazána."
@@ -25972,11 +25988,6 @@ msgstr "Zobrazeno na veřejných webových stránkách: {0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "Zobrazuje se v patičce webu, na stránce Kontaktujte nás, na tištěných hlavičkových papírech a ve zpravodajích."
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "Zobrazí se jen tehdy, když záznam Sbor nemá text O nás. Místem pro představení vašeho sboru je Základy > Sbory > O nás."
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "Zobrazeno přihlášeným členům: {0}"
@@ -26844,6 +26855,10 @@ msgstr "Přepnout na plochu"
 msgid "Switch light or dark mode"
 msgstr "Přepnout světlý nebo tmavý režim"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "Systém"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "Systémový správce"
@@ -27037,6 +27052,10 @@ msgstr "Rozpis týmu"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "Vedoucí týmů tato data vidí a rozpis vás při obsazování míst přeskočí."
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "Technické"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "Řekněte nám něco o sobě a my se vám ozveme."
 
@@ -27228,24 +27247,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "<b>Nástěnka péče</b> ukazuje otevřené žádosti jako karty ve sloupci pro každý stav. Přetažením karty do jiného sloupce změníte její stav. Otevřete ji ze zkratky Nástěnka péče v pracovním prostoru Lidé nebo vyberte <b>Kanban</b> v nabídce zobrazení seznamu. Do <b>Poznámek k vyřešení</b> napište, co se udělalo. Znovuotevření vyřešené žádosti ji vrátí do seznamu úkolů pečovatele."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "Pracovní prostor <b>Mzdy sboru</b> ukazuje <b>Platby a formuláře</b> (co ještě musíte zaplatit nebo podat), <b>Mzdy: zbývá zaplatit</b> (celkovou částku) a graf nákladů na mzdy po měsících. Postranní panel obsahuje <b>Výplatní listiny</b>, <b>Pracovníci</b>, <b>Platby a formuláře</b> a <b>Mzdový přehled</b>. Zaměstnavatelé jsou ve složce <b>Nastavení</b>."
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "Pracovní prostor <b>Komunikace</b> má dvě zkratky: <b>Naplánované e-maily</b> (e-maily čekající na odeslání, nejbližší první) a <b>Dopisy ke sdílení</b>. Pod nimi graf ukazuje e-maily sboru odeslané v jednotlivých měsících. Postranní panel uvádí <b>E-maily sboru</b>, <b>Zpravodaje</b>, <b>Šablony e-mailů</b>, <b>Dopisy ke sdílení</b>, <b>Souhlasy s komunikací</b> a, je-li nainstalován Raven, <b>Chat pracovníků</b>. Dopisy misionářů a Dopisy osob jsou ve složce <b>Dopisy</b>. Nastavení zpravodaje, Účely komunikace, Nastavení push oznámení a Nastavení SMS jsou ve složce <b>Nastavení</b>."
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "Sestava <b>Připojené AI aplikace</b> (postranní panel Nastavení, Module Settings) vypisuje každou osobu a aplikaci s aktivním připojením: kdy se připojila, kdy se naposledy obnovil její token a kolik aktivních tokenů má. Nikdy neukazuje token. Chcete-li aplikaci odhlásit, použijte odkaz v oznámení, nebo otevřete <b>OAuth Bearer Token</b>, filtrujte podle osoby a aplikace a smažte tokeny nebo nastavte jejich Status na Revoked. Osoba může aplikaci odvolat i na své stránce Third Party Apps."
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "Stránka <b>Kontakt</b> zobrazuje adresu sboru, pokud v <b>Nastavení kontaktního formuláře</b> nezaškrtnete <b>Kontaktní adresa se liší od adresy sboru</b> a nenapíšete jinou. Zpráva z kontaktního formuláře jde na <b>Přeposlat na e-mail</b> v Nastavení kontaktního formuláře, nebo na e-mail Sboru, když je pole prázdné."
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "Karta <b>Současní misionáři</b> počítá každého misionáře, který není neaktivní, takže se počítají i misionáři, kteří čekají na vyřízení. Kliknutím na kartu otevřete seznam Současní misionáři. Postranní panel obsahuje <b>Misionáři</b>, <b>Misijní organizace</b>, <b>Dopisy misionářů</b> a <b>Nepřečtené dopisy</b>. <b>Stavy misionářů</b> a <b>Četnosti podpory</b> jsou ve složce <b>Nastavení</b>."
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27288,8 +27307,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "Část <b>Soukromé záznamy</b> v Nastavení AI sboru se zobrazuje na webu s Flow. Její seznam <b>Jen pro místní modely nebo modely s nulovým uchováním</b> uvádí druhy záznamů (DocTypy), které tlačítka AI v Churchitu posílají jen přes Private Work a jen modelu označenému Zero retention nebo Local."
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "Složka <b>Sestavy</b> obsahuje Aktuální modlitební seznam, Naléhavé prosby o modlitbu, Končí tento týden, Nedávno vytvořeno a Nedávno vyslyšeno. Stavy prosby a Typy prosby jsou ve složce <b>Nastavení</b>. Pracovní prostor Souhrn také ukazuje karty <b>Aktivní prosby o modlitbu</b> a <b>Vyslyšené modlitby tento měsíc</b>."
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27590,8 +27609,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Hlavní kontakt domácnosti se stane Hlavním kontaktem rodiny. Osoba s nastaveným Dítě je Dítě a ostatní jsou Dospělí."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "IRS stanovuje nové sazby každý rok. Churchit je v prosinci získá sám a <b>Daňové tabulky</b> (ve složce Nastavení) ukazují, které roky tam jsou. V části <b>Nastavení mezd</b> to můžete vypnout."
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27734,8 +27753,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "Modul Studium obsahuje Bibli a vaše kázání. Pracovníci a členové čtou Bibli v aplikaci, kazatel uchovává každé kázání s poznámkami, snímky a záznamem a členové se učí Písmo zpaměti ve členském portálu. Zveřejněná kázání se zobrazují na vašem webu a v podcastu, pokud mají zvuk."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "Pracovní prostor Studium obsahuje zkratku k Bibli, počet vašich kázání a graf kázání podle měsíců. Postranní panel nabízí <b>Bibli</b>, <b>Kázání</b>, <b>Série kázání</b>, <b>Pracovní listy ke kázání</b>, <b>Verše k zapamatování</b> a sestavu <b>Verše nazpaměť</b>. <b>Překlady Bible</b> jsou ve složce <b>Nastavení</b>."
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27746,8 +27765,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "Datum konce podpory nesmí být dřívější než datum začátku podpory."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "Pracovní prostor Web sboru zobrazuje počet webových stránek, graf webových stránek podle typu a náhled vaší domovské stránky. Kliknutím na náhled otevřete webové stránky na nové kartě. Postranní panel nabízí <b>Webové stránky</b>, <b>Webové formuláře</b>, <b>Nastavení webových stránek</b>, <b>Motivy webových stránek</b>, <b>Nastavení stránky O nás</b> a <b>Nastavení kontaktního formuláře</b>. <b>Nastavení portálu</b>, <b>Skript webu</b>, <b>Postranní panely webu</b> a <b>Meta údaje trasy webové stránky</b> jsou ve složce <b>Nastavení</b>."
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28542,8 +28561,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "Členové rodiny {0} a vše, co ji uvádí, se přesune do této rodiny a rodina {0} se smaže. Tato rodina si ponechá své údaje a z rodiny {0} dostane ty, které nemá. Sloučení nelze vrátit zpět."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "Nabídka je tabulka <b>Nabídka</b> v <b>Nastavení portálu</b> (ve složce Nastavení v postranním panelu Web sboru). <b>Role</b> v každém řádku určuje, kdo ji vidí. Chcete-li stránku v nabídce přidat, odebrat nebo přejmenovat, změňte tuto tabulku. Řádek pro stránku mimo aplikaci, například stránku jen pro členy, tuto stránku otevře. Stránka vypnutá v Modulech sboru z nabídky zmizí."
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28765,8 +28784,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "Stránky o sboru jsou dostupné i členům: Domů, Články víry, Kázání, Misie, Služby, O nás, Kontakt, Místa, Sledovat živě, Najít skupinu, Kontaktní karta, formulář prosby o modlitbu pro návštěvníky a vaše vlastní Webové stránky, které nejsou Jen pro členy."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "Postranní panel Lidé má nahoře stránky, které používáte každý den: <b>Lidé</b>, <b>Rodiny</b>, <b>Skupiny</b>, <b>Rolodex</b> a <b>Adresář sboru</b>. Ostatní stránky jsou ve složkách: <b>Péče</b>, <b>Návštěvníci a následný kontakt</b>, <b>Nástroje pro skupiny</b>, <b>Členství</b>, <b>Důležitá data</b>, <b>Dopisy</b>, <b>Data</b> a <b>Nastavení</b>. Každá složka končí svými sestavami."
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29507,8 +29526,8 @@ msgid "They were baptized on {0}."
 msgstr "Tato osoba byla pokřtěna dne {0}."
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "Vlastní nástroje Frappe jsou v aplikaci Framework, kterou obrazovka Aplikace ukazuje jen Systémovým správcům. Postranní panel <b>Nastavení</b> uvádí nastavení, která sbor potřebuje, například Uživatelé, E-mailové účty (ve složce E-mail) a Nastavení tisku (ve složce Tisk). Průvodce nastavením se ptá, které části Churchitu váš sbor bude používat. Chcete-li modul později skrýt, zrušte jeho zaškrtnutí v <b>Modulech sboru</b>."
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29945,11 +29964,11 @@ msgstr "Tato přihláška je zaplacena, proto ji může smazat jen Správce sbor
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Tento web zatím neumí odesílat e-maily. Obraťte se na kancelář sboru."
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "Tento web zatím neumí posílat e-maily. Požádejte Systémového správce, aby přidal odchozí E-mailový účet (Nastavení > E-mail > E-mailové účty)."
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "Tento web zatím neumí posílat e-maily. Požádejte Systémového správce, aby přidal odchozí E-mailový účet (Nastavení > Komunikace > E-mailové účty)."
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "Tento web zatím neumí posílat SMS. Požádejte Systémového správce, aby vyplnil Nastavení SMS (Nastavení > Nastavení modulu > Nastavení SMS)."
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "Tento web zatím neumí posílat SMS. Požádejte Systémového správce, aby vyplnil Nastavení SMS (Nastavení > Komunikace > Nastavení SMS)."
 
 msgid "This site cannot send texts."
 msgstr "Tento web neumí odesílat SMS."
@@ -30469,8 +30488,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "Chcete-li osobu později přijmout zpět do členství, požádejte kancelář sboru, aby nastavila její Stav na Aktivní a u její Osoby přidala životní milník Členství."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "Chcete-li zjistit, co se provedlo, otevřete záložku Propojení postupu nebo Spuštění akcí následného kontaktu ve složce Nastavení. <b>Hotovo</b> znamená, že se akce provedla, <b>Přeskočeno</b>, že nebylo co dělat (například osoba nemá adresu nebo už je ve skupině), a <b>Selhalo</b> ukazuje chybu. Neúspěšná akce se znovu neprovede."
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31703,8 +31722,8 @@ msgid "Weekly Metrics"
 msgstr "Týdenní ukazatele"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "Týdenní ukazatele uchovávají čísla každého týdne, abyste viděli, jak se sboru daří v čase: účast, nové návštěvníky, aktivní členy, lidi ve skupinách, lidi ve službě, dary a dárce. Churchit sám každou noc zapíše jeden záznam za každý týden (a za každý sbor, když jich je více). Najdete ho ve složce Nastavení v postranním panelu Souhrn."
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "Vítejte"
@@ -32767,8 +32786,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "Ano. Churchit je v angličtině a v každém jazyce, který Frappe překládá, a navíc ve svahilštině: afrikánština, arabština, bosenština, bulharština, barmština, chorvatština, čeština, dánština, nizozemština, finština, francouzština, němčina, hindština, maďarština, indonéština, italština, khmerština, korejština, mongolština, norština (bokmål), perština, polština, portugalština, brazilská portugalština, rumunština, ruština, srbština (cyrilice a latinka), zjednodušená čínština, slovinština, španělština, svahilština, švédština, tamilština, thajština, tradiční čínština, turečtina, ukrajinština, uzbečtina, vietnamština. Systémový správce nastaví jazyk pro celý web v <b>System Settings</b>. Pracovník si může vybrat vlastní jazyk v <b>Nastavení</b> v nabídce uživatele a Systémový správce může nastavit jazyk člena u jeho uživatele. Návštěvník veřejných webových stránek vidí jazyk svého prohlížeče. Frappe některé jazyky ve výchozím stavu vypíná. Chcete-li nabídnout některý z nich, Systémový správce nejprve zaškrtne <b>Enabled</b> u tohoto jazyka v seznamu <b>Language</b>. První překlady vytvořila AI, takže rodilý mluvčí může najít slovo, které by se dalo zlepšit. Napište nám na <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "Ano. Většina seznamů voleb, například typy a stavy, nabízí na konci <b>Create a new ...</b>. Správce sboru může přidat volby také ve složce Nastavení každého modulu. Chcete-li přidat vlastní pole do formuláře Osoba nebo Rodina, viz <a href=\"/desk/manual%3A-people\">Pole sboru</a> v příručce Lidé."
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "Přijali jste."

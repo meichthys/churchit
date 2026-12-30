@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>Sybalk</b>: die lys langs die Dock. Dit wys die bladsye van die module waarin u is. Die bladsye wat u elke dag gebruik, is bo, en die ander is in vouers."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>Inskrywingsitems</b> is dinge of take wat die byeenkoms nodig het, soos kos of die opstel van stoele. Voeg hulle by die byeenkoms se tabel Inskrywingsitems met die <b>Hoeveelheid benodig</b>. Mense kies items en hoeveelhede by hul inskrywing, en <b>Hoeveelheid ingeskryf</b> by die byeenkoms tel hulle op. Merk <b>Beperk</b> by 'n item om inskrywings te weier wanneer sy hoeveelheid bereik is. 'n Inskrywing wat net items bring, met Woon by ongemerk, neem geen plek in nie. Maak die lys van items onder <b>Inskrywingsitems</b> in die Opstelling-vouer."
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- Klik <b>Ander name</b> om 'n <b>Voorvoegsel</b> (mnr., mev., dr., ds.), 'n <b>Agtervoegsel</b> (Jr., Sr., III) en 'n <b>Vorige van</b> by te voeg, soos 'n nooiensvan. 'n Soektog na 'n persoon vind ook die bynaam en die vorige van."
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- Klik 'n module in die Dock om dit oop te maak. Klik in sy sybalk 'n vouer om dit oop te maak. Die lyste waaruit ander rekords kies, soos tipes en statusse, is in die <b>Opstelling</b>-vouer onderaan."
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- Die stasie weier om 'n kind aan 'n beperkte persoon vry te laat. Net 'n Kerkbestuurder kan dit omseil, en moet 'n rede gee, wat Churchit saam met die bestuurder se naam aanteken."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- Die status is <b>Aanvangsgesprek</b>, <b>Aktief</b>, <b>Gesluit</b> of <b>Verwys</b> (aan 'n ander berader of diens oorgedra).<br>- U kan meer Saaktipes in die Opstelling-vouer byvoeg.<br>- By takkerke kan net die persoon se eie kerk 'n beradingsaak vir hulle oopmaak."
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. Maak in Rock <b>Tools</b> oop, dan <b>Reports</b>, en voeg 'n verslag vir die Person-entiteit by."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. Klik in die lys Offergawestate op <b>Stuur state per e-pos</b>.<br>2. Voer dieselfde Vanaf datum en Tot datum in, en klik op <b>Stuur e-pos</b>."
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. Klik in die Opstelling-vouer van die sybalk op <b>Data-invoere</b>, dan <b>Voeg data-invoer by</b>. Stel <b>Dokumenttipe</b> op <b>Offergawe-invoer</b> en behou <b>Voeg nuwe rekords in</b>."
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. Klik in die lys Offergawestate op <b>Stuur state per e-pos</b>.<br>2. Voer dieselfde Vanaf datum en Tot datum in, en klik op <b>Stuur e-pos</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. Maak <b>Kerktugsake</b> oop (in die Lidmaatskap-vouer) en klik op <b>Voeg kerktugsaak by</b>.<br>2. Kies die <b>Persoon</b>.<br>3. Skryf die kwessie in 'n paar feitelike woorde in <b>Opsomming</b>.<br>4. Stoor."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. Open <b>Werkgewers</b> (in die vouer Opstelling) en klik op <b>Voeg Werkgewer by</b>."
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. Open <b>Werkgewers</b> en klik op <b>Voeg Werkgewer by</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. Maak <b>Opvolgprosesse</b> oop en klik <b>Voeg opvolgproses by</b>. Gee dit 'n naam."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. Maak <b>GL-rekeningtoewysings</b> oop en voeg een toewysing vir elke rekord by. <b>Toewysing vir</b> sê wat die rekord is, <b>Rekord</b> is die fonds, betaalmetode, uitgawetipe of kerk, en <b>Rekening</b> is die rekening presies soos u rekeningkundige stelsel dit wys."
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. Kies by <b>Stuur as</b> <b>E-pos</b> of <b>Teksboodskap</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. Maak in Churchit <b>Data-invoere</b> in die Data-vouer oop en klik <b>Voeg data-invoer by</b>. Stel <b>Dokumenttipe</b> op <b>Planning Center-invoer</b>."
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7083,8 +7083,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "'n Groep is 'n stel mense met 'n gedeelde doel: 'n kleingroep, 'n Sondagskoolklas, 'n koor, 'n komitee. Groepe het lede met rolle soos Leier, kom op gereelde tye bymekaar, en kan lidmate toelaat om vanaf die lidmaatportaal of die webwerf aan te sluit."
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "'n Ligging is 'n plek waar lokale en bates is, soos 'n gebou, 'n verdieping of 'n bergplek. Liggings kan binne mekaar sit: die Hoofgebou hou die Grondverdieping, wat die klaskamers hou. Liggings is in die <b>Opstelling</b>-gids van die sybalk."
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8175,6 +8175,10 @@ msgstr "'n Proses kan self werk doen wanneer 'n kaart oopmaak, 'n stap bereik of
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "'n {0} behou sy ID. Om twee rekords van een {0} te kombineer, voeg een met die ander saam."
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "KI"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "KI-toegang"
@@ -8258,8 +8262,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "KI in ander toepassings op hierdie webwerf, soos Frappe Builder, Frappe Assistant Core en Raven."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "KI word beheer deur <b>Gebruik KI in Churchit</b> in KI-instellings (in die Modulinstellings-vouer van die Instellings-sybalk). Dit is af op 'n nuwe werf, en 'n Churchit-opdatering het dit op ouer werwe afgeskakel. Kerkpersoneel kan KI-instellings lees, maar slegs Kerkbestuurders en Stelselbestuurders kan dit verander."
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "KI is af op hierdie webwerf. Hierdie keuse geld wanneer iemand KI aanskakel."
@@ -10340,20 +10344,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "Geloofsbeginsels vang u leerstellings vas en kan op die openbare webwerf gepubliseer word."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "Daaronder wys grafieke weeklikse offergawes, offergawes volgens fonds, uitgawes en die begrotingsopsomming. Die sybalk lys <b>Kollektes</b>, <b>Aanlynskenkings</b>, <b>Uitgawes</b>, <b>Fondse</b>, <b>Toeseggings</b> en <b>Hulpversoeke</b>. Die verslae is in die vouers <b>Offergawes</b>, <b>Fondsoorsig</b>, <b>Uitgawes en begrotings</b> en <b>Rekeningkunde</b>. Offergawe-instellings, Betaalmetodes, Uitgawetipes en Data-invoere is in die vouer <b>Opstelling</b>."
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Daaronder tel kaarte die lidmate, gesinne en groepe, die eerstekeerbesoekers, die nuwe lidmate van die laaste 30 dae en die mense wat dalk opgehou het om te kom. Die grafieke wys nuwe lidmate per maand en dope per jaar."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "Daaronder tel kaarte die bedienings en die liedere, en 'n grafiek wys die weeklikse bywoning van die laaste drie maande. Die sybalk lys <b>Byeenkomste</b>, <b>Hierdie week</b>, <b>Bedienings</b>, <b>Inboekstasie</b>, <b>Liedere</b> en <b>Beradingsake</b>. Die vouers bevat <b>Byeenkomsbeplanning</b> (inskrywings en hul verslae), <b>Bywoning</b>, <b>Bedieningspanne</b>, <b>Verslae</b> en <b>Opstelling</b>."
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "Onder hulle wys die grafieke die oop take volgens prioriteit en die goedgekeurde en voltooide lokaalbesprekings van elke week. Die sybalk lys <b>Lokale</b>, <b>Lokaalbesprekings</b>, <b>Bates</b>, <b>Take</b> en <b>Notules</b>. Die gids <b>Verslae</b> hou Lokaalgebruik, Uitgeleende bates en Oop werkopdragte van die kerk. <b>Liggings</b> is in die <b>Opstelling</b>-gids."
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "Hulpversoeke"
@@ -10954,10 +10958,6 @@ msgstr "Saaktipe"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "Saaktipe hou die onderwerp breed (Huwelik, Rou, Finansies), sodat die saaklys gelees en getel kan word sonder dat iemand die notas oopmaak."
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "Saaktipes"
 
 msgid "Cash"
 msgstr "Kontant"
@@ -11682,11 +11682,6 @@ msgstr "Kerkbyeenkoms"
 msgid "Church Events"
 msgstr "Kerkbyeenkomste"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "Kerkkenmerke"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "Kerkkenmerke geld vir elke kerk. Net iemand wat oor elke kerk werk, kan dit verander."
 
@@ -11966,6 +11961,11 @@ msgstr "Churchit-KI"
 msgid "Churchit AI actions"
 msgstr "Churchit-KI-aksies"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Churchit-kenmerke"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Churchit-handleiding in Flow-kennis"
 
@@ -12236,8 +12236,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "Churchit wys die skyfies van 'n <a href=\"/desk/manual%3A-study\">Preek</a> volskerm in die blaaier: maak die preek oop en klik op <b>Bied aan</b>. Die Studie-handleiding verduidelik hoe om die skyfies te bou, en wat besoekers op 'n gepubliseerde preek sien. Skyfienotas wys op die skerm, so moenie private notas daar skryf nie. Om liedere aan te bied, of vir meer komplekse eredienste, beveel ons <a href=\"https://freeshow.app/\">FreeShow</a> aan."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "Churchit begin met byeenkomstipes soos Sondagoggenderediens, Gebedsvergadering, Nagmaal, Doop en Groepvergadering. U kan meer byvoeg onder <b>Byeenkomstipes</b> in die Opstelling-vouer."
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13659,6 +13659,10 @@ msgstr "Kon nie betaling begin nie. Probeer asseblief weer."
 msgid "Counseling Case"
 msgstr "Beradingsaak"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "Beradingsaaktipes"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14554,8 +14558,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "Elke aksie loop een keer vir elke kaart en gebeurtenis. Dit word nooit weer probeer nie."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "Elke antwoord is 'n Vormantwoord, in die vouer Vorms van die Instellings-sybalk en op die oortjie Verbindings van sy Vraelys. Nadat 'n gas 'n vorm gestuur het, vind Churchit die persoon met dieselfde naam en e-pos, of voeg hulle by as 'n Besoeker met die Bron Vorm. Die antwoord wys dan <b>Verwerk</b>. 'n Antwoord wat <b>Nuut</b> bly, het nog sy persoon nodig."
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14612,8 +14616,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "Elke persoon wat hierdie posisie beklee en 'n aanmelding het, kry hierdie rolprofiele solank die posisie oop is, en verloor dit wanneer die posisie eindig. Net 'n Stelselbestuurder kan dit verander."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "Elke invoer gaan deur Frappe se <b>Data-invoer</b>-hulpmiddel, in die Data-vouer van die Mense-sybalk. Dit lees die lêer, wys 'n voorskou en voeg die mense op die agtergrond by."
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15186,6 +15190,10 @@ msgstr "Byeenkoms: {0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "Byeenkomste"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "Byeenkomste & Bedienings"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15772,6 +15780,10 @@ msgstr "Finansiële opsomming"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "Finansies"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "Finansies & Betaalstaat"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16863,6 +16875,10 @@ msgstr "Groep {0} behoort aan 'n ander kerk."
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "Groepe"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "Groepe & Sorg"
 
 msgid "Groups I Lead"
 msgstr "Groepe wat ek lei"
@@ -19894,10 +19910,6 @@ msgstr "Modelkontrole"
 msgid "Module Profile"
 msgstr "Module Profile"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "Module-instellings"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "Modules"
@@ -21714,8 +21726,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "Maak <b>Kerkkenmerke</b> oop en maak die <b>Webwerfbladsye</b>-afdeling oop. Elke bladsy wat Churchit op die webwerf sit, het 'n ry. Maak <b>Geaktiveer</b> op 'n ry skoon en stoor om daardie bladsy van die webwerf af te haal. Besoekers kry dan \"Bladsy nie gevind nie\", sy vorm neem geen nuwe inskrywings nie, en sy skakels verdwyn uit die kieslys, die voetstuk, die lidmaatportaal en die werfkaart. Niks word geskrap nie. Merk Geaktiveer weer om die bladsy terug te bring."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "Maak <b>Vraelyste</b> oop (in die vouer Vorms van die Instellings-sybalk), klik op <b>Voeg vraelys by</b> en gee dit 'n <b>Titel</b>. Voeg dan een ry vir elke vraag by:"
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23172,6 +23184,14 @@ msgstr "Gebedsversoek"
 msgid "Prayer Request (Anonymous)"
 msgstr "Gebedsversoek (anoniem)"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "Gebedsversoekstatusse"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "Gebedsversoektipes"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23250,6 +23270,10 @@ msgstr "Gebedsversoeke, gebedsonderwerpe en opsporing van verhoorde gebede."
 
 msgid "Prayer team only"
 msgstr "Slegs gebedspan"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "Gebed, Studie & Sending"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24455,17 +24479,9 @@ msgstr "Versoek tog"
 msgid "Request Sent"
 msgstr "Versoek gestuur"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "Versoekstatusse"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
 msgstr "Versoektipe"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
-msgstr "Versoektipes"
 
 msgid "Request deleted."
 msgstr "Versoek geskrap."
@@ -25972,11 +25988,6 @@ msgstr "Op die openbare webwerf gewys: {0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "Word op die webwerf se voetstuk, die Kontak ons-bladsy, gedrukte briefhoofde en bulletins gewys."
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "Word net gewys wanneer die Kerk-rekord geen Oor-teks het nie. Grondslae > Kerke > Oor is die plek vir die inleiding van u kerk."
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "Aan aangemelde lidmate gewys: {0}"
@@ -26844,6 +26855,10 @@ msgstr "Skakel na die lessenaar"
 msgid "Switch light or dark mode"
 msgstr "Wissel tussen ligte en donker modus"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "Stelsel"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "Stelselbestuurder"
@@ -27037,6 +27052,10 @@ msgstr "Spanrooster"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "Spanleiers sien hierdie datums, en die rooster slaan u oor wanneer dit plekke vul."
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "Tegnies"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "Vertel ons 'n bietjie van uself, en ons sal met u in verbinding tree."
 
@@ -27228,24 +27247,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "Die <b>Sorgbord</b> wys die oop versoeke as kaarte in 'n kolom vir elke status. Sleep 'n kaart na 'n ander kolom om sy status te verander. Maak dit oop vanaf die Sorgbord-kortpad op die Mense-werkruimte, of kies <b>Kanban</b> in die aansigkieslys van die lys. Skryf in <b>Oplossingsnotas</b> wat gedoen is. As u 'n opgeloste versoek heropen, gaan dit terug op die versorger se ToDo-lys."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "Die werkruimte <b>Kerkbetaalstaat</b> wys <b>Betalings en vorms</b> (wat u nog moet betaal of indien), <b>Geld verskuldig uit betaallopies</b> (die totaal daarvan) en 'n grafiek van wat die betaalstaat elke maand gekos het. Die sybalk lys <b>Betaallopies</b>, <b>Werknemers</b>, <b>Betalings en vorms</b> en die <b>Betaalstaatregister</b>. U werkgewers is in die vouer <b>Opstelling</b>."
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "Die <b>Kommunikasie</b>-werkruimte het twee kortpaaie: <b>Geskeduleerde e-posse</b> (die e-posse wat wag om gestuur te word, die vroegste eerste) en <b>Briewe om te deel</b>. Daaronder wys 'n grafiek die Kerk-e-posse wat elke maand gestuur is. Die sybalk lys <b>Kerk-e-posse</b>, <b>Bulletins</b>, <b>E-possjablone</b>, <b>Briewe om te deel</b>, <b>Kommunikasietoestemmings</b> en, wanneer Raven geïnstalleer is, <b>Personeelklets</b>. Sendelingbriewe en Persoonbriewe is in die <b>Briewe</b>-vouer. Bulletininstellings, Kommunikasiedoele, Stootkennisgewing-instellings en SMS-instellings is in die <b>Opstelling</b>-vouer."
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "Die <b>Gekoppelde KI-toepassings</b>-verslag (Instellings-sybalk, Modulinstellings) lys elke persoon en toepassing met 'n aktiewe koppeling: wanneer dit gekoppel het, wanneer sy token laas verfris is, en hoeveel aktiewe tokens dit hou. Dit wys nooit 'n token nie. Om 'n toepassing af te teken, gebruik die skakel in die kennisgewing, of maak <b>OAuth-draertoken</b> oop, filter volgens die persoon en die toepassing, en verwyder die tokens of stel hul Status op Herroep. 'n Persoon kan ook 'n toepassing herroep op hul eie Derdeparty-toepassings-bladsy."
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "Die <b>Kontak ons</b>-bladsy wys die kerkadres, tensy u <b>Kontakadres verskil van die kerkadres</b> in <b>Kontak ons-instellings</b> merk en 'n ander een tik. 'n Boodskap van die kontakvorm gaan na <b>Stuur aan e-pos</b> in Kontak ons-instellings, of na die e-pos van die Kerk wanneer dit leeg is."
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "Die kaart <b>Huidige sendelinge</b> tel elke sendeling wat nie Onaktief is nie, so Hangende sendelinge tel ook. Klik op die kaart om die lys Huidige sendelinge oop te maak. Die sybalk lys <b>Sendelinge</b>, <b>Sendingorganisasies</b>, <b>Sendelingbriewe</b> en <b>Briewe nog nie gelees nie</b>. <b>Sendelingstatusse</b> en <b>Ondersteuningsfrekwensies</b> is in die <b>Opstelling</b>-gids."
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27288,8 +27307,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "Die <b>Private rekords</b>-deel van KI-instellings wys op 'n werf met Flow. Sy lys <b>Slegs vir plaaslike of geen-bewaring-modelle</b> noem die soorte rekords (DocTypes) wat Churchit se KI-knoppies slegs deur Privaat werk stuur, en slegs na 'n model wat Geen bewaring of Plaaslik gemerk is."
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "Die <b>Verslae</b>-vouer hou die Aktiewe gebedslys, Dringende gebedsversoeke, Eindig hierdie week, Onlangs geskep en Onlangs verhoor. Versoekstatusse en Versoektipes is in die <b>Opstelling</b>-vouer. Die Opsomming-werkruimte wys ook die <b>Aktiewe gebedsversoeke</b>- en <b>Gebede hierdie maand verhoor</b>-kaarte."
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27590,8 +27609,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Die Huishouding se Primêre kontak word die gesin se Primêre kontak. 'n Persoon met Kind gestel is 'n Kind, en die ander is Volwassenes."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "Die IRS stel elke jaar nuwe tariewe vas. Churchit kry dit vanself in Desember, en <b>Belastingtabelle</b> (in die Opstelling-gids) wys watter jare daar is. In <b>Betaalstaatinstellings</b> kan u dit afskakel."
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27734,8 +27753,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "Die Studie-module bevat die Bybel en u preke. Personeel en lidmate lees die Bybel in die toepassing, die pastoor hou elke preek met sy notas, skyfies en opname, en lidmate memoriseer die Skrif in die lidmaatportaal. Gepubliseerde preke verskyn op u webwerf, en in 'n potgooi wanneer hulle oudio het."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "Die Studie-werkruimte het 'n kortpad na die Bybel, 'n telling van u preke en 'n grafiek van preke per maand. Die sybalk lys <b>Bybel</b>, <b>Preke</b>, <b>Preekreekse</b>, <b>Preekwerkblaaie</b>, <b>Memoriseerverse</b> en die <b>Bybelmemorisering</b>-verslag. <b>Bybelvertalings</b> is in die <b>Opstelling</b>-vouer."
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27746,8 +27765,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "Die einddatum van ondersteuning kan nie voor die begindatum van ondersteuning wees nie."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "Die Kerkwebwerf-werkruimte wys die aantal webblaaie, 'n grafiek van webblaaie per tipe en 'n voorskou van u tuisblad. Klik op die voorskou om die webwerf in 'n nuwe oortjie oop te maak. Die sybalk lys <b>Webblaaie</b>, <b>Webvorms</b>, <b>Webwerf-instellings</b>, <b>Webwerftemas</b>, <b>Oor ons-instellings</b> en <b>Kontak ons-instellings</b>. <b>Portaalinstellings</b>, <b>Webwerfskrif</b>, <b>Webwerfsybalke</b> en <b>Webwerfroete-metadata</b> is in die <b>Opstelling</b>-vouer."
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28542,8 +28561,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "Die lede van {0} en alles wat dit noem, skuif na hierdie gesin, en {0} word uitgevee. Hierdie gesin behou sy eie besonderhede en kry die wat dit nie het nie van {0}. U kan nie 'n samevoeging ongedaan maak nie."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "Die kieslys is die <b>Kieslys</b>-tabel in <b>Portaalinstellings</b> (in die Opstelling-vouer van die Kerkwebwerf-sybalk). Die <b>Rol</b> op elke ry bepaal wie dit sien. Om 'n bladsy in die kieslys by te voeg, te verwyder of te hernoem, verander daardie tabel. 'n Ry vir 'n bladsy buite die toepassing, soos 'n bladsy slegs vir lidmate, maak daardie bladsy oop. 'n Bladsy wat in Kerkkenmerke afgeskakel is, verdwyn uit die kieslys."
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28765,8 +28784,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "Die bladsye oor die kerk gaan ook vir lidmate: Tuis, Geloofsbeginsels, Preke, Sending, Bedienings, Oor ons, Kontak ons, Liggings, Kyk regstreeks, Vind 'n groep, die Kontakkaart, die gebedsversoekvorm vir besoekers, en u eie Webblaaie wat nie Slegs lidmate is nie."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "Die Mense-sybalk het die bladsye wat u elke dag gebruik bo-aan: <b>Mense</b>, <b>Gesinne</b>, <b>Groepe</b>, <b>Rolodex</b> en <b>Kerkgids</b>. Die ander bladsye is in vouers: <b>Sorg</b>, <b>Besoekers en opvolg</b>, <b>Groephulpmiddels</b>, <b>Lidmaatskap</b>, <b>Datums</b>, <b>Briewe</b>, <b>Data</b> en <b>Opstelling</b>. Elke vouer eindig met sy verslae."
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29507,8 +29526,8 @@ msgid "They were baptized on {0}."
 msgstr "Hulle is op {0} gedoop."
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "Frappe se eie gereedskap is in die Framework-toepassing, wat die Toepassingskerm slegs aan Stelselbestuurders wys. Die <b>Instellings</b>-sybalk lys die instellings wat 'n kerk nodig het, soos Gebruikers, E-posrekeninge (in die E-pos-vouer) en Drukinstellings (in die Druk-vouer). Die opstelwizard vra watter dele van Churchit u kerk sal gebruik. Om 'n module later te versteek, ontmerk dit in <b>Churchit-kenmerke</b>."
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29945,11 +29964,11 @@ msgstr "Hierdie inskrywing is betaal, so slegs 'n Kerkbestuurder kan dit verwyde
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Hierdie webwerf kan nog nie e-pos stuur nie. Vra die kerkkantoor."
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "Hierdie webwerf kan nog nie e-posse stuur nie. Vra 'n Stelselbestuurder om 'n uitgaande E-posrekening by te voeg (Instellings > E-pos > E-posrekeninge)."
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "Hierdie webwerf kan nog nie e-posse stuur nie. Vra 'n Stelselbestuurder om 'n uitgaande E-posrekening by te voeg (Instellings > Kommunikasie > E-posrekeninge)."
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "Hierdie webwerf kan nog nie teksboodskappe stuur nie. Vra 'n Stelselbestuurder om SMS-instellings in te vul (Instellings > Module-instellings > SMS-instellings)."
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "Hierdie webwerf kan nog nie teksboodskappe stuur nie. Vra 'n Stelselbestuurder om SMS-instellings in te vul (Instellings > Kommunikasie > SMS-instellings)."
 
 msgid "This site cannot send texts."
 msgstr "Hierdie webwerf kan nie teksboodskappe stuur nie."
@@ -30469,8 +30488,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "Om die persoon later weer as lidmaat te ontvang, vra die kerkkantoor om hul Status op Aktief te stel en 'n Lidmaatskap-lewensgebeurtenis op hul Persoon by te voeg."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "Om te sien wat uitgevoer is, maak die Verbindings-oortjie van die proses oop, of Uitvoerings van opvolgaksies in die Opstelling-vouer. <b>Klaar</b> beteken die aksie is uitgevoer, <b>Oorgeslaan</b> dat daar niks te doen was nie (byvoorbeeld die persoon het geen adres nie of is reeds in die groep), en <b>Misluk</b> wys die fout. 'n Aksie wat misluk het, loop nie weer nie."
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31703,8 +31722,8 @@ msgid "Weekly Metrics"
 msgstr "Weeklikse maatstawwe"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "Weeklikse maatstawwe hou die getalle van elke week, sodat u kan sien hoe die kerk oor tyd vaar: bywoning, eerstekeerbesoekers, aktiewe lidmate, mense in groepe, mense wat dien, en offergawes en gewers. Churchit skryf elke nag vanself een rekord vir elke week (en vir elke kerk, by meer as een). U vind dit in die Opstelling-vouer van die Opsomming-sybalk."
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "Welkom"
@@ -32767,8 +32786,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "Ja. Churchit kom in Engels en in elke taal wat Frappe vertaal, plus Swahili: Afrikaans, Arabies, Bosnies, Bulgaars, Birmaans, Kroaties, Tsjeggies, Deens, Nederlands, Fins, Frans, Duits, Hindi, Hongaars, Indonesies, Italiaans, Khmer, Koreaans, Mongools, Noorse Bokmål, Persies, Pools, Portugees, Brasiliaanse Portugees, Roemeens, Russies, Serwies (Cirillies en Latyns), Vereenvoudigde Chinees, Sloweens, Spaans, Swahili, Sweeds, Tamil, Thai, Tradisionele Chinees, Turks, Oekraïens, Oesbeeks, Viëtnamees. 'n Stelselbestuurder stel die taal vir die hele werf in <b>Stelselinstellings</b>. 'n Personeellid kan hul eie taal kies in <b>Instellings</b> in die gebruikersmenu, en 'n Stelselbestuurder kan 'n lidmaat se taal op hul gebruiker stel. 'n Besoeker aan die openbare webwerf sien die taal van hul blaaier. Frappe skakel sommige tale by verstek af. Om een daarvan aan te bied, merk 'n Stelselbestuurder eers <b>Geaktiveer</b> op daardie taal in die <b>Taal</b>-lys. KI het die eerste vertalings gemaak, so 'n moedertaalspreker kan 'n woord vind om te verbeter. Sê dit vir ons op <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "Ja. Die meeste lyste van keuses, soos tipes en statusse, bied <b>Skep 'n nuwe ...</b> aan die einde. 'n Kerkbestuurder kan ook keuses byvoeg in die Opstelling-vouer van elke module. Om u eie velde by die Persoon- of Gesin-vorm te voeg, sien <a href=\"/desk/manual%3A-people\">Kerkvelde</a> in die Mense-handleiding."
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "U het aanvaar."

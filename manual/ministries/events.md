@@ -35,7 +35,7 @@ Under **Actions** on a saved event are **Check-In Station**, **Book a Room**, **
 
 ## Event types and templates
 
-Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under **Event Types** in the Setup folder.
+Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under **Event Types** in the Events & Ministries folder of the Settings sidebar.
 
 An event type can name a **Template Event**, which is an earlier event whose details you want to copy. On a new event of that type, set the Start Date first, then click **Fill From Template**. Churchit copies most details, the schedule (moved to the new date, at the same times) and the attendance rows.
 

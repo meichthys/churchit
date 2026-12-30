@@ -7,6 +7,6 @@ The Study module holds the Bible and your sermons. Staff and members read the Bi
 
 Church Managers can add and change sermons, series, handouts and Bible translations, and Church Staff can read them. Each member keeps their own Bible Memory list.
 
-The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists **Bible**, **Sermons**, **Sermon Series**, **Sermon Handouts**, **Bible Memory Items** and the **Bible Memory** report. **Bible Translations** is in the **Setup** folder.
+The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists **Bible**, **Sermons**, **Sermon Series**, **Sermon Handouts**, **Bible Memory Items** and the **Bible Memory** report. **Bible Translations** is in the **Prayer, Study & Missions** folder of the **Settings** sidebar.
 
 If you don't want the Study module at all, untick it in **Churchit Features**. This also takes the sermon pages, the podcast, the Bible on the website and the Bible Memory page off the website and the member portal.

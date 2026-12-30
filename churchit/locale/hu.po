@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>Oldalsáv</b>: a Dock melletti lista. A modul oldalait mutatja, amelyben van. A naponta használt oldalak felül vannak, a többi mappákban."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>Jelentkezési tételek</b> olyan dolgok vagy feladatok, amelyekre az alkalomnak szüksége van, például étel vagy a székek felállítása. Adja hozzá őket az alkalom Jelentkezési tételek táblázatához a <b>Szükséges mennyiség</b> megadásával. Az emberek a jelentkezésükön választanak tételeket és mennyiségeket, az alkalom <b>Jelentkezett mennyiség</b> mezője pedig összeadja őket. Jelölje be a <b>Korlátozott</b> négyzetet egy tételnél, hogy a mennyiség elérésekor elutasítsa a jelentkezéseket. Az a jelentkezés, amely csak tételeket hoz, és a Részt vesz nincs bejelölve, nem foglal helyet. A tételek listáját a Beállítás mappa <b>Jelentkezési tételek</b> pontjában készítheti el."
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- Kattintson a <b>Más nevek</b> gombra, hogy hozzáadjon <b>Előtagot</b> (Úr, Asszony, Dr., Tisztelendő), <b>Toldalékot</b> (Jr., Sr., III) és <b>Korábbi vezetéknevet</b>, például leánykori nevet. A személy keresése a becenevet és a korábbi vezetéknevet is megtalálja."
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- Kattintson egy modulra a Dockban a megnyitásához. Az oldalsávjában kattintson egy mappára a megnyitásához. Azok a listák, amelyekből más rekordok választanak, például a típusok és állapotok, a <b>Beállítás</b> mappában vannak alul."
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- A beléptetőpont megtagadja a gyermek kiadását a korlátozott személynek. Ezt csak a Gyülekezeti adminisztrátor írhatja felül, és indokot kell megadnia, amelyet a Churchit az adminisztrátor nevével rögzít."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- Az állapot <b>Felvétel</b>, <b>Aktív</b>, <b>Lezárva</b> vagy <b>Továbbirányítva</b> (átadva másik tanácsadónak vagy szolgálatnak).<br>- További Eset típusokat a Beállítás mappában vehet fel.<br>- Fiókgyülekezeteknél csak a személy saját gyülekezete nyithat tanácsadási esetet hozzá."
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. A Rockban nyissa meg az <b>Eszközök</b>, majd a <b>Jelentések</b> menüt, és adjon hozzá egy jelentést a Személy entitáshoz."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. Az Adományigazolások listában kattintson az <b>Igazolások küldése e-mailben</b> gombra.<br>2. Adja meg ugyanazt a Dátumtól és Dátumig értéket, és kattintson az <b>E-mail</b> gombra."
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. Az oldalsáv Beállítás mappájában kattintson az <b>Adatimportálások</b>, majd az <b>Adatimportálás hozzáadása</b> gombra. Állítsa a <b>Dokumentumtípus</b> mezőt <b>Adományok importálása</b> értékre, és hagyja meg az <b>Új rekordok beszúrása</b> beállítást."
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. Az Adományigazolások listában kattintson az <b>Igazolások küldése e-mailben</b> gombra.<br>2. Adja meg ugyanazt a Dátumtól és Dátumig értéket, és kattintson az <b>E-mail</b> gombra."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. Nyissa meg az <b>Egyházfegyelmi eseteket</b> (a Tagság mappában), és kattintson az <b>Egyházfegyelmi eset hozzáadása</b> gombra.<br>2. Válassza ki a <b>Személyt</b>.<br>3. Az <b>Összefoglalás</b> mezőben néhány tárgyszerű szóval írja le, miről van szó.<br>4. Mentse el."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. Nyissa meg a <b>Munkáltatók</b> listát (a Beállítás mappában), és kattintson a <b>Munkáltató Hozzáadása</b> gombra."
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. Nyissa meg a <b>Munkáltatók</b> listát, és kattintson a <b>Munkáltató Hozzáadása</b> gombra."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. Nyissa meg az <b>Utánkövetési folyamatok</b> listát, és kattintson az <b>Utánkövetési folyamat hozzáadása</b> gombra. Adjon neki nevet."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. Nyissa meg a <b>GL-számlák megfeleltetése</b> részt, és vegyen fel egy megfeleltetést minden rekordhoz. A <b>Megfeleltetés tárgya</b> megmondja, mi a rekord, a <b>Rekord</b> az alap, fizetési mód, kiadástípus vagy gyülekezet, a <b>Számla</b> pedig a számla pontosan úgy, ahogyan a könyvelőrendszere mutatja."
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. A <b>Küldés módja</b> mezőben válassza az <b>E-mail</b> vagy az <b>SMS</b> lehetőséget."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. A Churchitben nyissa meg az <b>Adatimportálások</b> listát az Adat mappában, és kattintson az <b>Adatimportálás hozzáadása</b> gombra. Állítsa a <b>Dokumentumtípust</b> <b>Planning Center-importálásra</b>."
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7083,8 +7083,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "A Csoport közös céllal rendelkező személyek halmaza: kiscsoport, vasárnapi iskolai osztály, énekkar, bizottság. A csoportoknak vannak tagjai szerepekkel, például Vezető, rendszeres időpontokban találkoznak, és lehetővé tehetik, hogy a tagok a tagportálról vagy a webhelyről csatlakozzanak."
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "A Helyszín az a hely, ahol termek és eszközök vannak, például egy épület, egy emelet vagy egy raktár. A helyszínek egymásban is lehetnek: a Főépület tartalmazza a Földszintet, amely a tantermeket tartalmazza. A helyszínek az oldalsáv <b>Beállítás</b> mappájában vannak."
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8175,6 +8175,10 @@ msgstr "A folyamat önállóan is végezhet munkát, amikor egy kártya megnyíl
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "A(z) {0} megtartja az azonosítóját. Két {0} rekord egyesítéséhez vonja össze az egyiket a másikkal."
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "MI"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "MI-hozzáférés"
@@ -8258,8 +8262,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "MI a webhely más alkalmazásaiban, például a Frappe Builderben, a Frappe Assistant Core-ban és a Ravenben."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "Az MI-t a <b>MI használata a Churchitben</b> szabályozza az MI-beállításokban (a Beállítások oldalsáv Modulbeállítások mappájában). Új webhelyen ki van kapcsolva, a Churchit egy frissítése pedig a régebbi webhelyeken kikapcsolta. A Gyülekezeti munkatárs olvashatja az MI-beállításokat, de csak a Gyülekezeti adminisztrátor és a Rendszergazda módosíthatja."
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "Az MI ki van kapcsolva ezen a webhelyen. Ez a választás akkor érvényes, ha valaki bekapcsolja az MI-t."
@@ -10340,20 +10344,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "A hitelvek rögzítik a tanbeli megállapításokat, és közzétehetők a nyilvános webhelyen."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "Alattuk diagramok mutatják a heti adakozást, az alapok szerinti adakozást, a kiadásokat és a költségvetési összefoglalót. Az oldalsáv felsorolja a <b>Gyűjtések</b>, <b>Online adományok</b>, <b>Kiadások</b>, <b>Alapok</b>, <b>Felajánlások</b> és <b>Segélykérelmek</b> pontokat. A jelentések az <b>Adakozás</b>, <b>Alapok áttekintése</b>, <b>Kiadások és költségvetések</b> és <b>Könyvelés</b> mappában vannak. Az Adakozás beállításai, a Fizetési módok, a Kiadástípusok és az Adatimportálások a <b>Beállítás</b> mappában találhatók."
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Alattuk kártyák számolják a tagokat, családokat és csoportokat, az először érkező látogatókat, az elmúlt 30 nap új tagjait és azokat a személyeket, akik talán nem járnak már. A diagramok az új tagokat havonta, a keresztségeket évente mutatják."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "Alattuk kártyák számolják a szolgálatokat és az énekeket, egy diagram pedig az elmúlt három hónap heti jelenlétét mutatja. Az oldalsáv felsorolja az <b>Alkalmak</b>, <b>A héten következik</b>, <b>Szolgálatok</b>, <b>Beléptetőpont</b>, <b>Énekek</b> és <b>Tanácsadási esetek</b> pontokat. A mappák: <b>Alkalomtervezés</b> (jelentkezések és jelentéseik), <b>Jelenlét</b>, <b>Szolgálati csapatok</b>, <b>Jelentések</b> és <b>Beállítás</b>."
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "Alattuk a diagramok a nyitott feladatokat mutatják prioritás szerint, és a jóváhagyott és befejezett teremfoglalásokat hetenként. Az oldalsáv a következőket sorolja fel: <b>Termek</b>, <b>Teremfoglalások</b>, <b>Eszközök</b>, <b>Feladatok</b> és <b>Jegyzőkönyv</b>. A <b>Jelentések</b> mappa a Teremhasználatot, a Kölcsönadott eszközöket és a Nyitott gyülekezeti munkalapokat tartalmazza. A <b>Helyszínek</b> a <b>Beállítás</b> mappában van."
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "Segélykérelmek"
@@ -10954,10 +10958,6 @@ msgstr "Eset típusa"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "Az Eset típusa általánosan tartja a témát (házasság, gyász, pénzügyek), így az esetlista úgy olvasható és számolható, hogy senki sem nyitja meg a jegyzeteket."
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "Esettípusok"
 
 msgid "Cash"
 msgstr "Készpénz"
@@ -11682,11 +11682,6 @@ msgstr "Gyülekezeti alkalom"
 msgid "Church Events"
 msgstr "Gyülekezeti alkalmak"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "Gyülekezeti funkciók"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "A Gyülekezeti funkciók minden gyülekezetre érvényesek. Csak az módosíthatja őket, aki minden gyülekezetben dolgozik."
 
@@ -11966,6 +11961,11 @@ msgstr "Churchit MI"
 msgid "Churchit AI actions"
 msgstr "Churchit MI-műveletek"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Churchit-funkciók"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Churchit-kézikönyv a Flow-tudásban"
 
@@ -12236,8 +12236,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "A Churchit egy <a href=\"/desk/manual%3A-study\">Igehirdetés</a> diáit teljes képernyőn mutatja a böngészőben: nyissa meg az igehirdetést, és kattintson a <b>Bemutatás</b> gombra. A Bibliatanulmányozás kézikönyve elmagyarázza, hogyan építheti fel a diákat, és mit látnak a látogatók egy közzétett igehirdetésen. A diajegyzetek látszanak a képernyőn, ezért ne írjon oda magánjegyzeteket. Énekek bemutatásához vagy összetettebb istentiszteletekhez a <a href=\"https://freeshow.app/\">FreeShow</a>-t ajánljuk."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "A Churchit olyan alkalomtípusokkal indul, mint a Vasárnap délelőtti istentisztelet, Imaóra, Úrvacsora, Keresztség és Csoportos összejövetel. Továbbiakat a Beállítás mappa <b>Alkalomtípusok</b> pontjában vehet fel."
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13659,6 +13659,10 @@ msgstr "Nem sikerült elindítani a fizetést. Kérjük, próbálja újra."
 msgid "Counseling Case"
 msgstr "Lelkigondozói eset"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "Tanácsadási esetek típusai"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14554,8 +14558,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "Minden művelet egyszer fut le kártyánként és eseményenként. Soha nem próbálkozik újra."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "Minden válasz egy Űrlapválasz, a Beállítások oldalsáv Űrlapok mappájában és a Kérdéssor Kapcsolatok fülén. Miután a vendég elküldi az űrlapot, a Churchit megkeresi az ugyanolyan nevű és e-mail című személyt, vagy Látogatóként felveszi az Űrlap forrással. A válasz ekkor <b>Feldolgozva</b> állapotot mutat. Az a válasz, amely <b>Új</b> marad, még a személyére vár."
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14612,8 +14616,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "E tisztség minden betöltője, akinek van bejelentkezése, megkapja ezeket a szerepkörprofilokat, amíg a tisztség tart, és elveszíti, amikor a tisztség véget ér. Csak a Rendszergazda módosíthatja őket."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "Minden importálás a Frappe <b>Adatimportálás</b> eszközén keresztül megy, a Személyek oldalsáv Adat mappájában. Beolvassa a fájlt, előnézetet mutat, és a háttérben hozzáadja a személyeket."
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15186,6 +15190,10 @@ msgstr "Alkalom: {0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "Alkalmak"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "Alkalmak & Szolgálatok"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15772,6 +15780,10 @@ msgstr "Pénzügyi összefoglaló"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "Pénzügyek"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "Pénzügyek & Bérszámfejtés"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16863,6 +16875,10 @@ msgstr "A(z) {0} csoport másik gyülekezethez tartozik."
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "Csoportok"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "Csoportok & Gondozás"
 
 msgid "Groups I Lead"
 msgstr "Általam vezetett csoportok"
@@ -19894,10 +19910,6 @@ msgstr "Modellellenőrzés"
 msgid "Module Profile"
 msgstr "Modulprofil"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "Modulbeállítások"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "Modulok"
@@ -21714,8 +21726,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "Nyissa meg a <b>Churchit funkciókat</b>, és nyissa meg a <b>Webhelyoldalak</b> szakaszt. A Churchit által a webhelyre tett minden oldalnak van egy sora. Törölje az <b>Engedélyezve</b> jelölését egy soron, és mentse, hogy levegye az oldalt a webhelyről. A látogatók ekkor „Az oldal nem található” üzenetet kapnak, az űrlapja nem fogad új bejegyzést, és a hivatkozásai eltűnnek a menüből, a láblécből, a tagportálról és a webhelytérképről. Semmi nem törlődik. Az Engedélyezve újbóli bejelölésével visszahozhatja az oldalt."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "Nyissa meg a <b>Kérdéssorok</b> részt (a Beállítások oldalsáv Űrlapok mappájában), kattintson a <b>Kérdéssor hozzáadása</b> gombra, és adjon neki <b>Címet</b>. Ezután vegyen fel egy sort minden kérdéshez:"
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23172,6 +23184,14 @@ msgstr "Imakérés"
 msgid "Prayer Request (Anonymous)"
 msgstr "Imakérés (névtelen)"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "Imakérések állapotai"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "Imakérések típusai"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23250,6 +23270,10 @@ msgstr "Imakérések, imatémák és a meghallgatott imák követése."
 
 msgid "Prayer team only"
 msgstr "Csak az imacsapatnak"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "Ima, Bibliatanulmányozás & Misszió"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24455,17 +24479,9 @@ msgstr "Kérés mindenképp"
 msgid "Request Sent"
 msgstr "Kérés elküldve"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "Kérések állapotai"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
 msgstr "Kérés típusa"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
-msgstr "Kérések típusai"
 
 msgid "Request deleted."
 msgstr "A kérés törölve."
@@ -25972,11 +25988,6 @@ msgstr "Megjelenik a nyilvános webhelyen: {0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "A webhely láblécében, a Kapcsolat oldalon, a nyomtatott fejléces papírokon és az értesítőkben jelenik meg."
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "Csak akkor jelenik meg, ha a Gyülekezet rekordban nincs Névjegy szöveg. Az Alapvetések > Gyülekezetek > Névjegy a helye a gyülekezet bemutatásának."
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "Megjelenik a bejelentkezett tagoknak: {0}"
@@ -26844,6 +26855,10 @@ msgstr "Váltás az asztalra"
 msgid "Switch light or dark mode"
 msgstr "Váltás világos és sötét mód között"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "Rendszer"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "Rendszergazda"
@@ -27037,6 +27052,10 @@ msgstr "Szolgálati naptár"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "A csapatvezetők látják ezeket a dátumokat, és a beosztás kihagyja Önt a helyek kitöltésekor."
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "Technikai"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "Mondjon el egy keveset magáról, és keresni fogjuk."
 
@@ -27228,24 +27247,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "A <b>Gondozási tábla</b> a nyitott kéréseket kártyákként mutatja, állapotonként egy oszlopban. Húzzon egy kártyát másik oszlopba az állapota módosításához. Nyissa meg a Személyek munkaterület Gondozási tábla parancsikonjáról, vagy válassza a <b>Kanban</b> lehetőséget a lista nézetmenüjében. Írja le, mi történt, a <b>Megoldás jegyzeteiben</b>. A megoldott kérés újranyitása visszateszi a gondozó Tennivalók listájára."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "A <b>Gyülekezeti bérszámfejtés</b> munkaterület mutatja a <b>Befizetések és nyomtatványok</b> részt (mit kell még kifizetni vagy benyújtani), a <b>Bérek utáni tartozás</b> összegét (ezek összesen) és egy diagramot arról, mennyibe kerültek a bérek havonta. Az oldalsáv felsorolja a <b>Bérfizetési körök</b>, <b>Dolgozók</b>, <b>Befizetések és nyomtatványok</b> és <b>Bérnyilvántartás</b> elemeket. A munkáltatók a <b>Beállítás</b> mappában vannak."
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "A <b>Kapcsolattartás</b> munkaterületen két parancsikon van: <b>Ütemezett e-mailek</b> (a küldésre váró e-mailek, a legközelebbi elöl) és <b>Megosztandó levelek</b>. Alattuk egy diagram mutatja a havonta elküldött Gyülekezeti e-maileket. Az oldalsáv a következőket sorolja fel: <b>Gyülekezeti e-mailek</b>, <b>Értesítők</b>, <b>E-mail sablonok</b>, <b>Megosztandó levelek</b>, <b>Kapcsolattartási hozzájárulások</b> és, ha a Raven telepítve van, <b>Munkatársi csevegés</b>. A Misszionáriusi levelek és a Személyek levelei a <b>Levelek</b> mappában vannak. Az Értesítő beállításai, a Kapcsolattartás céljai, a Push-értesítések beállításai és az SMS beállításai a <b>Beállítás</b> mappában találhatók."
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "A <b>Csatlakoztatott MI-alkalmazások</b> jelentés (Beállítások oldalsáv, Modulbeállítások) felsorol minden személyt és alkalmazást aktív kapcsolattal: mikor csatlakozott, mikor frissült utoljára a tokenje, és hány aktív tokent tart. Soha nem mutat tokent. Egy alkalmazás kijelentkeztetéséhez használja az értesítésben lévő hivatkozást, vagy nyissa meg az <b>OAuth Bearer Tokent</b>, szűrjön a személyre és az alkalmazásra, és törölje a tokeneket, vagy állítsa az Állapotukat Visszavontra. A személy a saját Harmadik féltől származó alkalmazások oldalán is visszavonhat egy alkalmazást."
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "A <b>Kapcsolat</b> oldal a gyülekezet címét mutatja, hacsak nem jelöli be a <b>A kapcsolati cím eltér a gyülekezet címétől</b> négyzetet a <b>Kapcsolat beállításokban</b>, és nem ad meg másikat. A kapcsolatfelvételi űrlapról küldött üzenet a Kapcsolat beállítások <b>Továbbítás e-mail címre</b> mezőjébe megy, vagy a Gyülekezet e-mail címére, ha az üres."
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "A <b>Jelenlegi misszionáriusok</b> kártya minden nem inaktív misszionáriust számol, így a függőket is. Kattintson a kártyára a Jelenlegi misszionáriusok lista megnyitásához. Az oldalsáv a következőket sorolja fel: <b>Misszionáriusok</b>, <b>Missziói szervezetek</b>, <b>Misszionáriusi levelek</b> és <b>Olvasatlan levelek</b>. A <b>Misszionáriusi állapotok</b> és a <b>Támogatási gyakoriságok</b> a <b>Beállítás</b> mappában vannak."
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27288,8 +27307,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "Az MI-beállítások <b>Privát rekordok</b> része Flow-s webhelyen jelenik meg. A <b>Csak Helyi vagy Nulla megőrzésű modellekhez</b> listája megnevezi azokat a rekordfajtákat (DocType-okat), amelyeket a Churchit MI-gombjai csak a Privát munkán át küldenek, és csak Nulla megőrzés vagy Helyi címkéjű modellnek."
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "A <b>Jelentések</b> mappa tartalmazza az Aktív imalistát, a Sürgős imakéréseket, A héten lejár, a Nemrég létrehozott és a Nemrég meghallgatott listát. A Kérések állapotai és a Kérések típusai a <b>Beállítás</b> mappában vannak. Az Összefoglalás munkaterület az <b>Aktív imakérések</b> és az <b>E hónapban meghallgatott imák</b> kártyákat is mutatja."
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27590,8 +27609,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "A Háztartás elsődleges kapcsolattartója lesz a család Elsődleges kapcsolattartója. A Gyermek jelölésű személy Gyermek, a többiek pedig Felnőttek."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "Az IRS minden évben új adókulcsokat állapít meg. A Churchit decemberben magától beszerzi őket, az <b>Adótáblák</b> (a Beállítás mappában) pedig megmutatja, mely évek vannak meg. Ezt a <b>Bérszámfejtés beállításai</b> között kikapcsolhatja."
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27734,8 +27753,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "A Bibliatanulmányozás modul a Bibliát és az igehirdetéseket tartalmazza. A munkatársak és a tagok az alkalmazásban olvassák a Bibliát, a lelkipásztor minden igehirdetést a jegyzetével, diáival és felvételével tart nyilván, a tagok pedig a tagportálon memorizálják a Szentírást. A közzétett igehirdetések megjelennek a webhelyen, és podcastban is, ha van hanganyaguk."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "A Bibliatanulmányozás munkaterületen van egy gyorsparancs a Bibliához, az igehirdetések száma és egy diagram az igehirdetésekről havonként. Az oldalsáv a következőket sorolja fel: <b>Biblia</b>, <b>Igehirdetések</b>, <b>Igehirdetés-sorozat</b>, <b>Igehirdetési jegyzetlapok</b>, <b>Memorizálandó igeszakaszok</b> és az <b>Igememorizálás</b> jelentés. A <b>Bibliafordítások</b> a <b>Beállítás</b> mappában találhatók."
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27746,8 +27765,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "A támogatás vége nem lehet korábbi, mint a támogatás kezdete."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "A Gyülekezeti webhely munkaterület a weboldalak számát, a weboldalak típus szerinti diagramját és a kezdőlap előnézetét mutatja. Az előnézetre kattintva új fülön megnyílik a webhely. Az oldalsáv a következőket sorolja fel: <b>Weboldalak</b>, <b>Webes űrlapok</b>, <b>Webhely beállítások</b>, <b>Webhely témák</b>, <b>Rólunk beállítások</b> és <b>Kapcsolat beállítások</b>. A <b>Portál beállítások</b>, a <b>Weboldal szkript</b>, a <b>Webhely oldalsávok</b> és a <b>Weboldal útvonal metaadatai</b> a <b>Beállítás</b> mappában vannak."
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28542,8 +28561,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "A(z) {0} tagjai és minden, ami megnevezi, ebbe a családba kerül, a(z) {0} pedig törlődik. Ez a család megtartja a saját adatait, és a(z) {0} családtól megkapja azokat, amelyekkel nem rendelkezik. Az összevonást nem lehet visszavonni."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "A menü a <b>Portál beállítások</b> <b>Menü</b> táblázata (a Gyülekezeti webhely oldalsáv Beállítás mappájában). Az egyes soroknál a <b>Szerepkör</b> dönti el, ki látja. Oldal menühöz adásához, eltávolításához vagy átnevezéséhez módosítsa ezt a táblázatot. Az alkalmazáson kívüli oldal sora, például egy csak tagoknak szóló oldalé, megnyitja azt az oldalt. A Churchit funkciókban kikapcsolt oldal kikerül a menüből."
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28765,8 +28784,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "A gyülekezetről szóló oldalak a tagoknak is szólnak: Kezdőlap, Hitelvek, Igehirdetések, Misszió, Szolgálatok, Rólunk, Kapcsolat, Helyszínek, Élő közvetítés, Csoport keresése, a Kapcsolatfelvételi kártya, a látogatók imakérés-űrlapja, valamint az Ön saját Weboldalai, amelyek nem Csak tagoknak szólnak."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "A Személyek oldalsáv tetején találhatók a mindennap használt oldalak: <b>Személyek</b>, <b>Családok</b>, <b>Csoportok</b>, <b>Címtárkártyák</b> és <b>Gyülekezeti címtár</b>. A többi oldal mappákban van: <b>Gondozás</b>, <b>Látogatók és utánkövetés</b>, <b>Csoporteszközök</b>, <b>Tagság</b>, <b>Dátumok</b>, <b>Levelek</b>, <b>Adat</b> és <b>Beállítás</b>. Minden mappa a jelentéseivel végződik."
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29507,8 +29526,8 @@ msgid "They were baptized on {0}."
 msgstr "Megkeresztelkedésének ideje: {0}."
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "A Frappe saját eszközei a Framework alkalmazásban vannak, amelyet az Alkalmazások képernyő csak a Rendszergazdáknak mutat. A <b>Beállítások</b> oldalsáv felsorolja a gyülekezetnek szükséges beállításokat, például a Felhasználókat, az E-mail fiókokat (az E-mail mappában) és a Nyomtatási beállításokat (a Nyomtatás mappában). A beállítási varázsló megkérdezi, a Churchit mely részeit fogja használni a gyülekezet. Egy modul későbbi elrejtéséhez törölje a jelölését a <b>Gyülekezeti funkciókban</b>."
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29945,11 +29964,11 @@ msgstr "Ez a jelentkezés ki van fizetve, ezért csak a Gyülekezeti adminisztr�
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Ez a webhely még nem tud e-mailt küldeni. Kérdezze meg a gyülekezeti irodát."
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "Ez a webhely még nem tud e-mailt küldeni. Kérje meg a Rendszergazdát, hogy vegyen fel egy kimenő E-mail fiókot (Beállítások > E-mail > E-mail fiókok)."
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "Ez a webhely még nem tud e-mailt küldeni. Kérje meg a Rendszergazdát, hogy vegyen fel egy kimenő E-mail fiókot (Beállítások > Kapcsolattartás > E-mail fiókok)."
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "Ez a webhely még nem tud SMS-t küldeni. Kérje meg a Rendszergazdát, hogy töltse ki az SMS-beállításokat (Beállítások > Modulbeállítások > SMS-beállítások)."
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "Ez a webhely még nem tud SMS-t küldeni. Kérje meg a Rendszergazdát, hogy töltse ki az SMS-beállításokat (Beállítások > Kapcsolattartás > SMS-beállítások)."
 
 msgid "This site cannot send texts."
 msgstr "Ez a webhely nem tud SMS-t küldeni."
@@ -30469,8 +30488,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "Ha később vissza szeretnék fogadni a személyt a tagságba, kérje meg a gyülekezeti irodát, hogy állítsa az Állapotát Aktívra, és vegyen fel egy Tagság életeseményt a Személy rekordján."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "Hogy megnézze, mi futott le, nyissa meg a folyamat Kapcsolatok fülét, vagy a Beállítás mappában az Utánkövetési műveletek futásait. A <b>Kész</b> azt jelenti, hogy a művelet lefutott, a <b>Kihagyva</b>, hogy nem volt teendő (például a személynek nincs címe, vagy már tagja a csoportnak), a <b>Sikertelen</b> pedig a hibát mutatja. A sikertelen művelet nem fut le újra."
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31703,8 +31722,8 @@ msgid "Weekly Metrics"
 msgstr "Heti mutatók"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "A Heti mutatók megőrzi az egyes hetek számait, így láthatja, hogyan megy a gyülekezetnek az idő múlásával: jelenlét, először érkező látogatók, aktív tagok, csoportban lévő személyek, szolgáló személyek, valamint az adakozás és az adakozók. A Churchit minden éjjel magától ír egy rekordot minden hétre (és minden gyülekezetre, ha egynél több van). Az Összefoglalás oldalsáv Beállítás mappájában találja."
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "Üdvözöljük"
@@ -32767,8 +32786,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "Igen. A Churchit angolul és a Frappe által lefordított minden nyelven elérhető, plusz szuahéliül: afrikaans, arab, bosnyák, bolgár, burmai, horvát, cseh, dán, holland, finn, francia, német, hindi, magyar, indonéz, olasz, khmer, koreai, mongol, norvég (bokmål), perzsa, lengyel, portugál, brazil portugál, román, orosz, szerb (cirill és latin), egyszerűsített kínai, szlovén, spanyol, szuahéli, svéd, tamil, thai, hagyományos kínai, török, ukrán, üzbég, vietnami. A Rendszergazda a <b>Rendszerbeállításokban</b> állítja be az egész webhely nyelvét. A munkatárs a felhasználói menü <b>Beállításaiban</b> választhatja ki a saját nyelvét, a Rendszergazda pedig beállíthatja egy tag nyelvét a felhasználóján. A nyilvános webhely látogatója a böngészője nyelvét látja. A Frappe egyes nyelveket alapértelmezés szerint kikapcsol. Egy ilyen felkínálásához a Rendszergazda előbb bejelöli az <b>Engedélyezve</b> négyzetet az adott nyelven a <b>Nyelv</b> listában. Az első fordításokat MI készítette, ezért egy anyanyelvi beszélő talál javítanivaló szót. Jelezze nekünk a <a href=\"https://github.com/meichthys/churchit/issues\">GitHubon</a>."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "Igen. A legtöbb választási lista, például a típusok és állapotok, a végén felkínálja az <b>Új létrehozása...</b> lehetőséget. A Gyülekezeti adminisztrátor a választásokat az egyes modulok Beállítás mappájában is hozzáadhatja. A Személy vagy a Család űrlap saját mezőkkel való bővítéséhez lásd a Személyek kézikönyv <a href=\"/desk/manual%3A-people\">Gyülekezeti mezők</a> részét."
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "Elfogadta."

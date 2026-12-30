@@ -71,7 +71,7 @@ While AI is on and the sentence is missing, a System Manager sees **Add the Chur
 
 The first time a person connects an app (any app that signs in this way, not only AI apps), each System Manager gets a bell notice, and an email if the site sends email, that says who connected which app.
 
-The **Connected AI Apps** report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open **OAuth Bearer Token**, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page.
+The **Connected AI Apps** report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open **OAuth Bearer Token**, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page.
 
 ## Flow, Frappe's AI agents
 

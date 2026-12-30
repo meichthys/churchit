@@ -3,7 +3,7 @@ title: Locations
 emoji: 📍
 sidebar_position: 6
 ---
-A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the **Setup** folder of the sidebar.
+A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find **Locations** in the Operations sidebar, under Meeting Minutes.
 
 <picture>
   <source srcset="../../churchit/public/manual/operations/locations-dark.webp" media="(prefers-color-scheme: dark)">
