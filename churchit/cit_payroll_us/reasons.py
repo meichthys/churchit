@@ -13,7 +13,7 @@ from churchit.cit_payroll_us.doctype.cit_us_tax_answers.cit_us_tax_answers impor
 	CitUSTaxAnswers,
 )
 from churchit.cit_payroll_us.items import MEDICARE, SOCIAL_SECURITY, STATE_TAX
-from churchit.cit_payroll_us.social_security import LOWEST_YEARLY_PAY
+from churchit.cit_payroll_us.social_security import LOWEST_YEARLY_PAY, add_up_pay
 from churchit.utils import LONG_DATE_FORMAT
 
 
@@ -24,7 +24,7 @@ def get_reasons(pack, slip: Document, worker: Document) -> list[str]:
 	if answers.is_minister:
 		reasons.append(_("A church takes no Social Security or Medicare from a minister."))
 	else:
-		reasons.extend(get_social_security_reasons(pack, slip))
+		reasons.extend(get_social_security_reasons(pack, slip, worker))
 	if any(line.item == STATE_TAX and line.amount for line in slip.lines):
 		reasons.append(_("The state tax is the amount that somebody looked up and typed."))
 	return reasons
@@ -67,7 +67,7 @@ def get_w4_reason(pack, answers: CitUSTaxAnswers, year: int, extra: float) -> st
 	).format(year, status, pack.format_amount(extra))
 
 
-def get_social_security_reasons(pack, slip: Document) -> list[str]:
+def get_social_security_reasons(pack, slip: Document, worker: Document) -> list[str]:
 	"""What Social Security and Medicare are taken from, and why one of them can be missing."""
 	if pack.has_opted_out:
 		return [_("No Social Security or Medicare, because the church opted out with Form 8274.")]
@@ -76,14 +76,22 @@ def get_social_security_reasons(pack, slip: Document) -> list[str]:
 		return []
 	bases = {line.item: flt(line.taxable_base) for line in slip.lines if line.kind == WITHHELD}
 	medicare_base, social_security_base = bases.get(MEDICARE, 0), bases.get(SOCIAL_SECURITY, 0)
-	if not medicare_base:
+	pay = add_up_pay(slip.lines)
+	if not (medicare_base or social_security_base):
+		if pack.get_earlier_pay(slip, worker).total + pay >= LOWEST_YEARLY_PAY:
+			return []
 		message = _("No Social Security or Medicare, because the worker got less than {0} this year.")
 		return [message.format(pack.format_amount(LOWEST_YEARLY_PAY))]
+	reasons = []
+	if medicare_base != pay:
+		reasons.append(
+			_("Both taxes also make up for earlier pay of this year that they were not taken from.")
+		)
 	if social_security_base == medicare_base:
 		message = _("Social Security is 6.2% and Medicare is 1.45% of {0}. The church pays the same on top.")
-		return [message.format(pack.format_amount(medicare_base))]
+		return [message.format(pack.format_amount(medicare_base)), *reasons]
 	message = _(
 		"Medicare is 1.45% of {0}. Social Security is 6.2% of {1}, because it stops once the year's pay reaches {2}. The church pays the same on top."
 	)
 	amounts = (medicare_base, social_security_base, table.rates["wage_base"])
-	return [message.format(*map(pack.format_amount, amounts))]
+	return [message.format(*map(pack.format_amount, amounts)), *reasons]

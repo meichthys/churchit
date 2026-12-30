@@ -87,7 +87,7 @@ def get_pay_slip(pay_run: str, worker: str) -> dict:
 		"use_every_payday": get_lines_from(filled) == EVERY_PAYDAY,
 		"can_keep_lines": run.run_type == REGULAR,
 		"can_edit": can_edit,
-		"items": roster.pack.get_items(worker_doc),
+		"items": roster.pack.get_items(worker_doc, slip.payday),
 		"kind_of_worker": roster.pack.get_kind_of_worker(slip, worker_doc),
 		**(
 			get_calculated_part(roster.pack, slip, worker_doc)
@@ -196,7 +196,7 @@ def take_calculated_values(roster: Roster, slip: Document, worker: Document, val
 	"""Give *slip* what somebody typed in the window of a calculated one: the days, the `hours`, {item: hours}, the
 	`one_time` lines and the `asked` amounts, {item: {`amount`, `is_none`}}. The pack works out the rest from them."""
 	take_days(roster, slip, worker, values)
-	items = roster.pack.get_items(worker)
+	items = roster.pack.get_items(worker, slip.payday)
 	rows = [{**row, "kind": items.get(row.get("item"), ("",))[0]} for row in values.one_time or []]
 	lines = [*get_typed_hours(slip, worker, values.hours or {}), *clean_lines(rows, slip, worker)]
 	answers = values.asked or {}

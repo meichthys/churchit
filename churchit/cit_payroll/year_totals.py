@@ -23,7 +23,7 @@ def get_year_lines(slip: Document) -> list[frappe._dict]:
 	"""The items that the worker of *slip* got since the tax year started, those of this payday first.
 
 	`amount` is the amount of this payday, None for an item that is not on it. `year_amount` counts up to it. `hours`
-	are those of this payday that were paid at `rate`.
+	are those of this payday that were paid at `rate`, which came to `hourly_amount`.
 	"""
 	# The print page sends the slip itself, so its worker is only what the browser says.
 	frappe.has_permission("Cit Payroll Worker", "read", slip.worker, throw=True)
@@ -35,7 +35,7 @@ def get_year_lines(slip: Document) -> list[frappe._dict]:
 		if line.parent == slip.name:
 			row.amount = flt(row.amount) + flt(line.amount)
 			if line.hours:
-				row.update({"hours": line.hours, "rate": line.rate})
+				row.update({"hours": line.hours, "rate": line.rate, "hourly_amount": line.amount})
 	return list(rows.values())
 
 

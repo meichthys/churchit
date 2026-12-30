@@ -8,6 +8,7 @@ from churchit.cit_payroll.doctype.cit_payroll_worker.cit_payroll_worker import g
 from churchit.cit_payroll.report.payroll_register.payroll_register import execute
 from churchit.cit_payroll.run_view import get_run_view
 from churchit.cit_payroll.slip_window import get_pay_slip, preview_pay_slip, save_pay_slip
+from churchit.cit_payroll_us.social_security import EarlierPay, get_tax_lines, get_taxed
 from churchit.cit_payroll_us.test_pack import PastorTest
 from churchit.tests.payroll_helpers import (
 	get_slip,
@@ -138,12 +139,78 @@ class TestSocialSecurity(StaffTest):
 		self.assertEqual(lines["Federal Income Tax", "Withheld"][1], 1200)
 		self.assertEqual(lines["Medicare", "Withheld"], (20.3, 1400))
 
-	def test_a_correction_that_is_typed_counts_for_the_next_payday(self):
-		"""The taxes on it are typed too, so the year goes on from there."""
+	def test_the_next_payday_makes_up_for_pay_that_was_typed_without_the_taxes(self):
+		"""The Correction brings the year to $120, and nobody typed the taxes."""
 		helper = self.make_staff("_Test Rhoda", ("Ordinary Wages", "Pay", 60), frequency="Monthly")
 		self.pay_staff(helper, "2026-10-30")
-		pay(helper, "2026-10-30", ("Ordinary Wages", "Pay", 30), run_type="Correction")
-		self.assertEqual(self.pay_staff(helper, "2026-11-30")["Social Security", "Withheld"], (9.3, 150))
+		run = make_run(self.employer, "2026-10-30", "Correction")
+		type_amounts(run, helper, ("Ordinary Wages", "Pay", 60))
+		view = self.get_messages(get_run_view(run), is_stop=False)
+		self.assertIn("the next payday takes them from this pay too", view)
+		submit_run(run)
+
+		run = make_run(self.employer, "2026-11-30")
+		self.assertIn("make up for", " ".join(get_pay_slip(run.name, helper.name)["reasons"]))
+		run.delete()
+		self.assertEqual(self.pay_staff(helper, "2026-11-30")["Social Security", "Withheld"], (11.16, 180))
+		self.assertEqual(self.pay_staff(helper, "2026-12-31")["Medicare", "Withheld"], (0.87, 60))
+
+	def test_taxes_that_are_typed_alone_say_what_they_were_taken_from(self):
+		helper = self.make_staff("_Test Rhoda", ("Ordinary Wages", "Pay", 60), frequency="Monthly")
+		self.pay_staff(helper, "2026-10-30")
+		taxes = [("Social Security", "Withheld", 7.44), ("Medicare", "Withheld", 1.74)]
+		pay(helper, "2026-10-30", ("Ordinary Wages", "Pay", 60), run_type="Correction")
+		pay(helper, "2026-10-30", *taxes, run_type="Correction")
+		self.assertEqual(self.pay_staff(helper, "2026-11-30")["Social Security", "Withheld"], (3.72, 60))
+
+	def test_cents_add_up_to_100_dollars(self):
+		"""3 x 1.15 + 96.55 is a little less than 100 as a float."""
+		earlier = EarlierPay()
+		for amount in (1.15, 1.15, 1.15):
+			earlier.add(amount, {})
+		self.assertEqual(get_tax_lines(earlier, 96.55, 184_500)[0]["amount"], 6.2)
+
+	def test_pay_from_before_churchit_worked_out_the_tax_counts(self):
+		"""Little pay had no tax, and pay whose taxes nobody can see is taken as taxed, with a note."""
+		workers = {
+			make_worker(self.employer, "_Test Rhoda"): 15,
+			make_worker(self.employer, "_Test Naomi"): 90,
+		}
+		self.employer.db_set("calculation", "Record Only")
+		for month in range(1, 7):
+			run = make_run(self.employer, f"2026-{month:02}-28", "Opening")
+			for worker, amount in workers.items():
+				type_amounts(run, worker, ("Salary", "Pay", amount))
+			submit_run(run)
+		self.employer.db_set("calculation", "Calculate")
+
+		for worker, amount in workers.items():
+			row = {"item": "Ordinary Wages", "kind": "Pay", "amount": amount, "from_date": "2026-07-01"}
+			worker.append("regular_pay", row)
+			worker.save()
+			make_answers(worker, "2026-07-01", kind="Other Staff", filing_status=SINGLE, extra_withholding=0)
+		run = make_run(self.employer, "2026-07-31")
+		notes = [
+			row["message"] for row in get_run_view(run)["problems"] if "shows no Social" in row["message"]
+		]
+		self.assertEqual(len(notes), 1)
+		self.assertIn("January 28, 2026", notes[0])
+		taxes = [self.get_social_security(run, worker) for worker in workers]
+		self.assertEqual(taxes, [6.51, 5.58])
+
+	def get_social_security(self, run, worker) -> float:
+		lines = get_pay_slip(run.name, worker.name)["lines"]
+		return next(line["amount"] for line in lines if line["item"] == "Social Security")
+
+	def test_a_tax_shows_how_much_pay_with_another_name_was_taxed(self):
+		"""Record Only takes any name for the pay, so only the typed tax says what it was taken from."""
+		lines = [
+			frappe._dict(item="Salary", kind="Pay", amount=3000),
+			frappe._dict(item="Mileage", kind="Pay", amount=50),
+			frappe._dict(item="Social Security", kind="Withheld", amount=186),
+			frappe._dict(item="Medicare", kind="Withheld", amount=43.5),
+		]
+		self.assertEqual(get_taxed(lines), {"Social Security": 3000, "Medicare": 3000})
 
 	def test_the_pay_of_a_minister_does_not_count(self):
 		"""A minister with a little office work becomes other staff in the middle of the year."""
@@ -161,7 +228,7 @@ class TestSocialSecurity(StaffTest):
 		self.assertNotIn(("Social Security", "Withheld"), self.pay_staff(worker, "2027-02-26"))
 
 	def test_the_register_shows_the_pay_of_each_tax(self):
-		"""Form 941 asks for both, and they are not the taxable pay."""
+		"""Form 941 asks for both, and they are not the taxable pay. Medicare is made up for on the next payday."""
 		clerk = self.make_staff("_Test Priscilla", WAGES, ("403(b) Before Tax", "Withheld", 200, "Plan"))
 		self.pay_staff(clerk, "2026-10-15")
 		pay(
@@ -177,7 +244,7 @@ class TestSocialSecurity(StaffTest):
 		columns, rows = execute({"employer": self.employer.name, "show": "Quarter"})[:2]
 		fields = {column["label"]: column["fieldname"] for column in columns}
 		row = next(row for row in rows if row["worker_name"] == "_Test Priscilla")
-		self.assertEqual([row[fields[label]] for label in ("Taxable Pay", *BASES)], [4000, 4600, 4500])
+		self.assertEqual([row[fields[label]] for label in ("Taxable Pay", *BASES)], [4000, 4600, 4600])
 
 
 class TestForm8274(StaffTest):
@@ -290,6 +357,39 @@ class TestHours(StaffTest):
 		view = get_run_view(self.pay_run)
 		self.assertTrue(view["can_submit"])
 		self.assertIn("no hours are typed for Overtime", self.get_messages(view, is_stop=False))
+
+	def test_overtime_alone_brings_a_note_on_the_other_hours(self):
+		for hours, is_noted in (({"Overtime": 5}, True), ({"Ordinary Wages": 40}, False)):
+			self.type_in_window(self.pay_run, self.worker, hours=hours, asked={"State Tax": {"is_none": 1}})
+			view = get_run_view(self.pay_run)
+			self.assertTrue(view["can_submit"])
+			notes = self.get_messages(view, is_stop=False)
+			self.assertEqual("no hours are typed for Ordinary Wages" in notes, is_noted)
+
+	def test_the_print_tells_the_hours_from_other_pay_with_the_same_name(self):
+		self.type_in_window(
+			self.pay_run,
+			self.worker,
+			hours={"Ordinary Wages": 40},
+			one_time=[{"item": "Ordinary Wages", "amount": 50}],
+			asked={"State Tax": {"is_none": 1}},
+		)
+		slip = get_slip(submit_run(self.pay_run), self.worker)
+		text = frappe.get_print("Cit Pay Slip", slip.name, "Pay Slip")
+		self.assertRegex(text, r"40 hours at \D*20.00<br>\D*50.00 more")
+
+	def test_a_draft_starts_again_when_the_tax_is_typed_or_worked_out_from_now_on(self):
+		self.type_in_window(self.pay_run, self.worker, hours={"Ordinary Wages": 40})
+		answers = frappe.get_doc("Cit US Tax Answers", {"worker": self.worker.name})
+		answers.update({"is_rare_case": 1}).save()
+		view = get_run_view(self.pay_run)
+		self.assertFalse(view["can_submit"])
+		self.assertIn("type the amounts", self.get_messages(view, is_stop=True))
+
+		type_amounts(self.pay_run, self.worker, ("Ordinary Wages", "Pay", 800))
+		self.assertTrue(get_run_view(self.pay_run)["can_submit"])
+		answers.update({"is_rare_case": 0}).save()
+		self.assertIn("type the hours", self.get_messages(get_run_view(self.pay_run), is_stop=True))
 
 	def test_hours_below_zero_are_refused(self):
 		with self.assertRaisesRegex(frappe.ValidationError, "less than 0"):

@@ -20,6 +20,7 @@
   "period_to",
   "no_regular_pay",
   "is_added",
+  "calculation",
   "is_period_typed",
   "settles_period",
   "section_break_1",
@@ -140,6 +141,15 @@
    "read_only": 1
   },
   {
+   "fieldname": "calculation",
+   "fieldtype": "Select",
+   "hidden": 1,
+   "label": "Tax Amounts",
+   "options": "\nRecord Only\nCalculate",
+   "print_hide": 1,
+   "read_only": 1
+  },
+  {
    "default": "0",
    "fieldname": "is_period_typed",
    "fieldtype": "Check",
@@ -233,7 +243,7 @@
  "index_web_pages_for_search": 0,
  "is_submittable": 1,
  "links": [],
- "modified": "2026-12-24 08:12:29.506268",
+ "modified": "2026-12-29 23:09:11.583259",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Pay Slip",

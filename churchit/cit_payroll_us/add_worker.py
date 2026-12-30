@@ -23,6 +23,7 @@ from churchit.cit_payroll_us.doctype.cit_us_tax_answers.cit_us_tax_answers impor
 	US_TAX_ANSWERS,
 	CitUSTaxAnswers,
 )
+from churchit.cit_payroll_us.items import OVERTIME
 from churchit.cit_payroll_us.pack import UnitedStates
 
 WORKER = "Cit Payroll Worker"
@@ -141,7 +142,15 @@ def make_slip(worker: Document, pack: RecordOnly) -> Document:
 	)
 	hourly = list(get_hourly_rows(worker, payday))
 	if hourly and not any(row.kind == PAY and flt(row.amount) for row in worker.regular_pay):
-		slip.append("lines", {"item": hourly[0], "kind": PAY, "hours": EXAMPLE_HOURS, "is_typed": 1})
+		slip.append(
+			"lines",
+			{
+				"item": min(hourly, key=lambda item: item == OVERTIME),
+				"kind": PAY,
+				"hours": EXAMPLE_HOURS,
+				"is_typed": 1,
+			},
+		)
 		for asked in pack.get_asked_amounts(slip, worker):
 			slip.append("lines", {"item": asked.item, "kind": WITHHELD, "amount": 0, "is_typed": 1})
 	slip.set("lines", pack.get_lines(slip, worker))

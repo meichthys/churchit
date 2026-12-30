@@ -47,15 +47,17 @@ The worker pays 6.2% for Social Security and 1.45% for Medicare, and the church 
 
 If you start in the middle of a year, record the earlier pay first (see [Start in the middle of a year](start-in-the-middle-of-a-year.md)). Churchit needs it for the $100 and for the yearly limit.
 
+In an Opening or Correction run you type both taxes yourself. If you leave them out, the next payday takes them from that pay too.
+
 ## If the church filed Form 8274
 
 A few churches opted out of Social Security and Medicare for their staff with Form 8274. If yours did, type the day in **Form 8274 Filed On** on the [employer](employers.md). The church then takes neither tax and pays neither, and the workers pay the tax for the self-employed with their own tax return.
 
-Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice.
+Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day.
 
 ## Good to know
 
-- **Exempt workers.** Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick **Exempt From Withholding**. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form. Social Security and Medicare still count.
+- **Exempt workers.** Someone who claims on Form W-4 to be exempt has no federal income tax withheld. Tick **Exempt From Withholding**. It lasts until the middle of February of the next year. From January on, the pay run reminds you to ask for a new form, which has to be signed in the new year. Social Security and Medicare still count.
 
 - **Form W-2.** Churchit doesn't fill in this form for staff yet. Set the [Payroll Register](payroll-register.md) to **Year**, and type its numbers at `www.ssa.gov/bso`, which is free.
 
