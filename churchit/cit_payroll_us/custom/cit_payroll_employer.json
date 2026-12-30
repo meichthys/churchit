@@ -18,8 +18,7 @@
       "label": "Employer Identification Number (EIN)",
       "module": "Cit Payroll US",
       "name": "Cit Payroll Employer-us_ein",
-      "depends_on": "eval:doc.country === 'United States'",
-      "description": "Very sensitive. Protect this number: only the church's payroll people can see it, and it must never go into an email, a report, or an attachment. Churchit uses it to fill in the IRS forms, and never stores the filled forms."
+      "description": "The nine digits from the IRS, for Form W-2."
     },
     {
       "dt": "Cit Payroll Employer",

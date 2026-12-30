@@ -63,7 +63,7 @@ class CitPayrollWorker(Document):
 			frappe.throw(_("The End Date cannot be before the Start Date."))
 
 	def keep_only_the_last_digits(self):
-		"""Refuse a full tax ID, which nothing in Churchit needs."""
+		"""Refuse a full tax ID here, where everyone who sees pay reads it. A pack that fills in a form has its own field."""
 		ending = "".join(character for character in self.tax_id_ending or "" if character.isalnum())
 		if len(ending) > TAX_ID_DIGITS:
 			frappe.throw(_("Type only the last {0} digits of the tax ID.").format(TAX_ID_DIGITS))

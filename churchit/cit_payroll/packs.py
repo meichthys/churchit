@@ -184,6 +184,10 @@ class RecordOnly:
 		"""The forms that *run* and others are about. They are looked at again when a run is submitted or canceled."""
 		return []
 
+	def get_year_form(self, year: int) -> dict | None:
+		"""The `label` and the download `method` of the form that this pack fills in for each worker and *year*."""
+		return None
+
 	def get_forms_of_worker(self, worker: Document) -> list[Form]:
 		"""The forms about *worker*, such as one that says that they started."""
 		return []

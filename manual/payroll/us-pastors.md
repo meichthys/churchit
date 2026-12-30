@@ -71,6 +71,34 @@ For someone who starts, the list also has a **New Hire Report**. File it on your
 
 Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts.
 
+## Fill in Form W-2
+
+In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027.
+
+1. Open the [employer](employers.md) and type the **Employer Identification Number (EIN)**.
+
+2. Open the [worker](workers.md) and type the **Social Security Number**. Only Church Payroll Editors can see it.
+
+3. Open the [Payroll Register](payroll-register.md), choose the dates of the year, and set **One Row for Each** to **Year**.
+
+4. In the row of the worker, click **Form W-2** beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it.
+
+5. Check each box, and type what's missing. You can still type in the PDF.
+
+Churchit fills in the names, the numbers and the addresses, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:
+
+- **Retirement.** Box 12 with its code, such as E for a 403(b), and the **Retirement plan** box in box 13.
+
+- **State and local tax.** Boxes 15 to 20.
+
+- **The name.** Churchit takes the last word of the legal name as the last name. Correct a last name that has two words.
+
+:::caution[Don't mail Copy A]
+The Social Security Administration doesn't accept the red Copy A from this PDF, and can charge a penalty for it. File online for free at `www.ssa.gov/bso`, or order the paper form from the IRS. The other copies are fine to print and hand out.
+:::
+
+For other staff, Churchit refuses, because their form also needs their Social Security and Medicare wages. Your payroll company or accountant has those.
+
 ## Change the tax answers
 
 When the pastor gives you a new Form W-4, open the worker, then **US Tax Answers**. Click **Change from a Later Day**, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers.

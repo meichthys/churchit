@@ -4,12 +4,14 @@
       "dt": "Cit Payroll Worker",
       "fieldname": "us_ssn",
       "fieldtype": "Data",
+      "permlevel": 1,
+      "no_copy": 1,
       "insert_after": "tax_id_ending",
       "label": "Social Security Number",
       "module": "Cit Payroll US",
       "name": "Cit Payroll Worker-us_ssn",
       "depends_on": "eval:doc.country === 'United States'",
-      "description": "Very sensitive. Protect this number: only the church's payroll people can see it, and it must never go into an email, a report, or an attachment. Churchit uses it only to fill in a Form W-2, and never stores the filled form."
+      "description": "For Form W-2. Only Church Payroll Editors can see it."
     }
   ],
   "custom_perms": [],

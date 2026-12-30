@@ -7,6 +7,7 @@ The IRS sets new payroll tax rates each December and changes some forms each yea
 - [ ] Run the tests in `churchit/cit_payroll_us/test_withholding.py`.
 - [ ] Read the new [Form W-4](https://www.irs.gov/forms-pubs/about-form-w-4) and check that Churchit asks the same questions.
 - [ ] Merge the rate file into `develop`, and get it onto `version-16` before January 1. Churches read it from `version-16` each day.
+- [ ] Save the new [Form W-2](https://www.irs.gov/pub/irs-pdf/fw2.pdf) as `churchit/cit_payroll_us/forms/blank/w2-<year>.pdf` and add its map of boxes, `forms/maps/<year>.json`. Fill one in and look at each copy. Without them, the Payroll Register has no Form W-2 button for that year.
 - [ ] Add the federal holidays to `churchit/cit_payroll_us/due_dates.py` if Congress made a new one.
 - [ ] Open each link in the state tax guide of the manual, and correct the rules that changed.
 

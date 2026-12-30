@@ -37,6 +37,7 @@ from churchit.cit_payroll_us.due_dates import (
 	get_filing_day,
 	get_quarter,
 )
+from churchit.cit_payroll_us.forms import W2, get_map
 from churchit.cit_payroll_us.items import (
 	HOUSING,
 	INCOME_TAX,
@@ -369,6 +370,11 @@ class UnitedStates(RecordOnly):
 				and (bool(self.employer.us_filed_941) or self.has_withheld(until=last)),
 			)
 		]
+
+	def get_year_form(self, year: int) -> dict | None:
+		if W2 not in get_map(year):
+			return None
+		return {"label": _("Form W-2"), "method": "churchit.cit_payroll_us.forms.api.download_w2"}
 
 	def get_forms_of_worker(self, worker: Document) -> list[Form]:
 		"""The report to the state that *worker* started, which it wants for a pastor too."""

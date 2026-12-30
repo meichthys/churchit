@@ -1,154 +1,218 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Fill in the blank IRS forms from the Payroll Register and the employer and worker records.
+"""Fills in the blank Form W-2 of the IRS from a minister's final pay slips and the worker and employer records.
 
-The map of boxes belongs to the year, like the tax rate tables: one JSON file per year in ``maps/`` names each box
-and the short AcroForm field that takes it, and the blank form for that year sits in ``blank/``. A filled form is
-returned as bytes and never stored, because it holds a worker's wages (the privacy rule the register follows).
+The map of boxes belongs to the year, like the tax rate tables: `maps/<year>.json` names the page of each copy with
+the start of its field names, and the number of each box. `blank/w2-<year>.pdf` is the form of that year from irs.gov.
+A filled form is returned as bytes and never stored, because it holds a worker's pay and Social Security number.
+
+Only a minister's form: other staff also need their Social Security and Medicare wages, which Churchit doesn't know.
 """
 
 import json
-import os
+from datetime import date
+from functools import cache
 from io import BytesIO
+from pathlib import Path
 
 import frappe
-import pypdf
 from frappe import _
-from frappe.utils import flt, getdate
+from frappe.model.document import Document
+from frappe.utils import flt, formatdate
+from pypdf import PdfReader, PdfWriter
 
+from churchit.cit_payroll.lines import PAY, round_amount
 from churchit.cit_payroll.packs import get_pack
-from churchit.cit_payroll_us.items import HOUSING, INCOME_TAX
+from churchit.cit_payroll_us.doctype.cit_us_tax_answers.cit_us_tax_answers import get_answers
+from churchit.cit_payroll_us.items import (
+	HOUSING,
+	INCOME_TAX,
+	ITEMS,
+	MEDICARE,
+	SOCIAL_SECURITY,
+	TAX_CORRECTION,
+)
+from churchit.utils import LONG_DATE_FORMAT
 
-FORMS_DIR = os.path.dirname(__file__)
-BLANK_DIR = os.path.join(FORMS_DIR, "blank")
-MAPS_DIR = os.path.join(FORMS_DIR, "maps")
+W2 = "w2"
+FORMS = Path(__file__).parent
+SUFFIXES = {"JR", "SR", "II", "III", "IV", "V"}
 
 
+@cache
 def get_map(year: int) -> dict:
-	"""The box map of *year*: ``{"w2": {...}, "941": {...}}``, empty when no form has been added for it yet."""
-	path = os.path.join(MAPS_DIR, f"{year}.json")
-	if not os.path.exists(path):
-		return {}
-	with open(path) as handle:
-		return json.load(handle)
+	"""{form: its copies and boxes} of *year*, empty while Churchit has none. Read only: every request shares it."""
+	path = FORMS / "maps" / f"{year}.json"
+	return json.loads(path.read_text()) if path.exists() else {}
 
 
-def blank_pdf(year: int, form: str) -> bytes:
-	"""The blank *form* ("w2" or "941") PDF of *year*, as bytes."""
-	names = {"w2": f"w2-{year}.pdf", "941": f"941-{year}.pdf"}
-	path = os.path.join(BLANK_DIR, names[form])
-	if not os.path.exists(path):
-		frappe.throw(_("Churchit has no blank {0} for {1} yet.").format(form, year))
-	with open(path, "rb") as handle:
-		return handle.read()
+def fill_w2(worker: Document, year: int) -> bytes:
+	"""The Form W-2 of *worker* for *year* as a PDF, each copy filled in. Never store it."""
+	form = get_map(year).get(W2)
+	if not form:
+		frappe.throw(_("Churchit has no Form W-2 for {0} yet.").format(year))
+	values = get_w2_values(worker, year)
+	copies = {
+		int(page): {f"{prefix}{form['boxes'][box]}": value for box, value in values.items()}
+		for page, prefix in form["copies"].items()
+	}
+	return fill_pdf((FORMS / "blank" / f"{W2}-{year}.pdf").read_bytes(), copies)
 
 
-def _full_names(page) -> list[str]:
-	"""The full AcroForm name of every field annotation on *page*, in order."""
-	names = []
-	annots = page.get("/Annots")
-	if annots is None:
-		return names
-	for ref in annots.get_object():
-		field = ref.get_object()
-		parts, node = [], field
-		while node is not None:
-			title = node.get("/T")
-			if title:
-				parts.append(str(title))
-			parent = node.get("/Parent")
-			node = parent.get_object() if parent is not None else None
-		if parts:
-			names.append(".".join(reversed(parts)))
-	return names
-
-
-def fill_pdf(blank: bytes, page_index: int, fields: dict[str, str]) -> bytes:
-	"""Write *fields* (short field name to text) onto *page_index* of *blank* and return the filled PDF bytes.
-
-	A short name that no field on that page wears is skipped, so a map may name a box the form does not have.
-	"""
-	reader = pypdf.PdfReader(BytesIO(blank))
-	writer = pypdf.PdfWriter(clone_from=reader)
-	page = writer.pages[page_index]
-	available = _full_names(page)
-	update = {}
-	for short, value in fields.items():
-		for name in available:
-			if name.rsplit(".", 1)[-1].split("[")[0] == short:
-				update[name] = value
-				break
-	if update:
-		writer.update_page_form_field_values(page, update, auto_regenerate=True)
+def fill_pdf(blank: bytes, copies: dict[int, dict[str, str]]) -> bytes:
+	"""*blank* with the values of *copies*, {page: {short field name: text}}. A name that the page lacks is an error."""
+	writer = PdfWriter(clone_from=PdfReader(BytesIO(blank)))
+	for page_number, values in copies.items():
+		page = writer.pages[page_number]
+		names = get_field_names(page)
+		filled = {names[short]: value for short, value in values.items() if value}
+		writer.update_page_form_field_values(page, filled, auto_regenerate=True)
 	out = BytesIO()
 	writer.write(out)
 	return out.getvalue()
 
 
-def money(amount: float) -> str:
-	"""An amount the way the IRS forms want it: dollars and cents, no dollar sign."""
-	return f"{flt(amount):,.2f}"
+def get_field_names(page) -> dict[str, str]:
+	"""{short name, such as f1_01: full name} of each field on *page*."""
+	names = {}
+	for reference in page.get("/Annots", []):
+		node, parts = reference.get_object(), []
+		while node is not None:
+			if title := node.get("/T"):
+				parts.append(str(title))
+			node = node["/Parent"].get_object() if "/Parent" in node else None
+		if parts:
+			names[parts[0].split("[")[0]] = ".".join(reversed(parts))
+	return names
 
 
-def get_w2_figures(worker, year: int) -> dict[str, float]:
-	"""The W-2 numbers of *worker* for tax year *year*, added up from the submitted pay slips."""
-	employer = worker.employer
-	pack = get_pack(employer)
-	year_start = pack.get_year_start(getdate(f"{year}-07-01"))
-	Slip = frappe.qb.DocType("Cit Pay Slip")
-	slips = (
-		frappe.qb.from_(Slip)
-		.select(Slip.name)
-		.where(Slip.employer == employer)
-		.where(Slip.worker == worker.name)
-		.where(Slip.docstatus == 1)
-		.run(plist=True)
-	)
-	wages = fed_tax = housing = 0.0
-	for name in slips:
-		slip = frappe.get_doc("Cit Pay Slip", name)
-		if pack.get_year_start(getdate(slip.payday)) != year_start:
-			continue
-		wages += flt(pack.get_taxable_pay(slip, worker))
-		for line in slip.lines:
-			if line.item == INCOME_TAX:
-				fed_tax += flt(line.amount)
-			elif line.item == HOUSING:
-				housing += flt(line.amount)
-	return {"wages": wages, "fed_tax": fed_tax, "housing": housing}
-
-
-def fill_w2(worker, year: int) -> bytes:
-	"""The filled Form W-2 of *worker* for tax year *year*, as PDF bytes. Never store it."""
-	box_map = get_map(year).get("w2")
-	if not box_map:
-		frappe.throw(_("Churchit has no Form W-2 map for {0} yet.").format(year))
-	worker_doc = frappe.get_cached_doc(
-		"Cit Payroll Worker", worker if isinstance(worker, str) else worker.name
-	)
-	employer = frappe.get_cached_doc("Cit Payroll Employer", worker_doc.employer)
-	figures = get_w2_figures(worker_doc, year)
-	name = (worker_doc.legal_name or "").split(" ")
-	first = name[0] if name else ""
-	last = " ".join(name[1:]) if len(name) > 1 else ""
-	address = " ".join(
-		part
-		for part in (
-			worker_doc.address_line_1,
-			worker_doc.address_line_2,
-			f"{worker_doc.city}, {worker_doc.state} {worker_doc.postal_code}",
-		)
-		if part
-	)
-	values = {
-		box_map["ssn"]: worker_doc.us_ssn or "",
-		box_map["ein"]: employer.us_ein or "",
-		box_map["employer"]: employer.legal_name or "",
-		box_map["first_name"]: first,
-		box_map["last_name"]: last,
-		box_map["address"]: address,
-		box_map["box1"]: money(figures["wages"]),
-		box_map["box2"]: money(figures["fed_tax"]),
+def get_w2_values(worker: Document, year: int) -> dict[str, str]:
+	"""{box: its text} for *worker* and *year*."""
+	employer = frappe.get_cached_doc("Cit Payroll Employer", worker.employer)
+	figures = get_w2_figures(worker, year)
+	first_name, last_name, suffix = split_name(worker.legal_name)
+	housing = figures["housing"]
+	return {
+		"ssn": format_number(worker.us_ssn, _("Social Security Number"), 3, 5),
+		"ein": format_number(employer.us_ein, _("Employer Identification Number (EIN)"), 2),
+		"employer": get_employer_text(employer),
+		"first_name": first_name,
+		"last_name": last_name,
+		"suffix": suffix,
+		"address": get_address_text(
+			worker.address_line_1, worker.address_line_2, worker.city, worker.state, worker.postal_code
+		),
+		"box1": format_money(figures["wages"]),
+		"box2": format_money(figures["income_tax"]),
+		# The form is in English, whatever the language of the user.
+		"box14": f"{HOUSING} {format_money(housing)}" if housing else "",
 	}
-	return fill_pdf(blank_pdf(year, "w2"), box_map.get("page", 1), values)
+
+
+def get_w2_figures(worker: Document, year: int) -> dict[str, float]:
+	"""The taxable pay, the federal income tax and the untaxed housing on *worker*'s final pay slips of *year*.
+
+	Form W-2 is for the calendar year of the paydays, whatever tax year the employer has.
+	"""
+	pack = get_pack(worker.employer)
+	# church-scope: the slips of one worker, whom the caller has checked
+	slips = frappe.get_all(
+		"Cit Pay Slip",
+		filters={
+			"worker": worker.name,
+			"employer": worker.employer,
+			"docstatus": 1,
+			"payday": ("between", (date(year, 1, 1), date(year, 12, 31))),
+		},
+		fields=["name", "payday", "taxable_pay"],
+		order_by="payday",
+	)
+	if not slips:
+		frappe.throw(_("{0} has no final pay slip in {1}.").format(worker.legal_name, year))
+	lines = {slip.name: [] for slip in slips}
+	for line in frappe.get_all(
+		"Cit Pay Slip Line",
+		filters={"parenttype": "Cit Pay Slip", "parent": ("in", list(lines))},
+		fields=["parent", "item", "kind", "amount", "taxable_base"],
+	):
+		lines[line.parent].append(line)
+	refuse_other_staff(worker, slips, lines)
+	refuse_unknown_pay(slips, lines)
+
+	every_line = [line for slip in slips for line in lines[slip.name]]
+	return {
+		# A slip from before the employer chose Calculate stored no taxable pay.
+		"wages": round_amount(
+			sum(flt(slip.taxable_pay) or pack.add_up_taxable(lines[slip.name], False) for slip in slips)
+		),
+		"income_tax": round_amount(
+			sum(flt(line.amount) for line in every_line if line.item in (INCOME_TAX, TAX_CORRECTION))
+		),
+		"housing": round_amount(
+			sum(flt(line.amount) - flt(line.taxable_base) for line in every_line if line.item == HOUSING)
+		),
+	}
+
+
+def refuse_other_staff(worker: Document, slips: list, lines: dict[str, list]) -> None:
+	"""Refuse a *worker* who is not a minister on each payday, or whose pay had a tax that a minister's never has."""
+	answers = [get_answers(worker.name, slip.payday) for slip in slips]
+	is_minister = {answer.is_minister for answer in answers if answer} == {True}
+	items = {line.item for slip_lines in lines.values() for line in slip_lines if line.amount}
+	if not is_minister or items & {SOCIAL_SECURITY, MEDICARE}:
+		frappe.throw(
+			_(
+				"Churchit fills in Form W-2 only for a pastor or other minister, and {0} was not one on every payday of the year. Use the Payroll Register to fill it in yourself."
+			).format(worker.legal_name)
+		)
+
+
+def refuse_unknown_pay(slips: list, lines: dict[str, list]) -> None:
+	"""Refuse pay with an item that says nothing about the tax, from before the employer chose Calculate."""
+	for slip in slips:
+		for line in lines[slip.name]:
+			if line.kind == PAY and line.item not in ITEMS:
+				frappe.throw(
+					_(
+						"Churchit does not know if {0} on the pay slip of {1} is taxed, so it can't fill in Form W-2. Use the Payroll Register to fill it in yourself."
+					).format(line.item, formatdate(slip.payday, LONG_DATE_FORMAT))
+				)
+
+
+def split_name(legal_name: str) -> tuple[str, str, str]:
+	"""The first name with the middle ones, the last name and the suffix, such as Jr., of *legal_name*."""
+	names = legal_name.replace(",", " ").split()
+	suffix = names.pop() if len(names) > 2 and names[-1].rstrip(".").upper() in SUFFIXES else ""
+	last_name = names.pop() if len(names) > 1 else ""
+	return " ".join(names), last_name, suffix
+
+
+def get_employer_text(employer: Document) -> str:
+	"""The legal name of *employer*, above the address of its church when there is one."""
+	address = employer.church and frappe.db.get_value("Cit Church", employer.church, "address")
+	fields = ("address_line1", "address_line2", "city", "state", "pincode")
+	lines = frappe.db.get_value("Address", address, fields) if address else None
+	return "\n".join(filter(None, (employer.legal_name, get_address_text(*lines) if lines else "")))
+
+
+def get_address_text(line_1: str, line_2: str, city: str, state: str, postal_code: str) -> str:
+	"""An address on up to three lines, without the parts that are blank."""
+	place = ", ".join(filter(None, (city, " ".join(filter(None, (state, postal_code))))))
+	return "\n".join(filter(None, (line_1, line_2, place)))
+
+
+def format_number(number: str | None, label: str, *hyphens: int) -> str:
+	"""The nine digits of *number* with hyphens before these positions, or blank when nobody typed it."""
+	digits = "".join(character for character in number or "" if character.isdecimal())
+	if not number:
+		return ""
+	if len(digits) != 9:
+		frappe.throw(_("{0} must have nine digits.").format(label))
+	starts = (0, *hyphens)
+	return "-".join(digits[start:end] for start, end in zip(starts, (*hyphens, 9), strict=True))
+
+
+def format_money(amount: float) -> str:
+	"""*amount* the way the form wants it: with cents, and no dollar sign or comma."""
+	return f"{amount:.2f}"
