@@ -3139,8 +3139,10 @@ somebody typed for that payday, and `get_lines` works out the rest on each read,
 numbers. The name of a pay item says how it is taxed (`cit_payroll_us/items.py`), never a switch on the screen. The tax
 answers of a worker are dated records: a final slip was worked out with those of its payday, so a change is a new
 record. `withholding.py` uses `Decimal` and rounds once, like the IRS tables that `test_withholding` compares it with.
-Social Security and Medicare depend on every final slip of the calendar year (`social_security.py`), so a new item that
-is wages needs its `social_security` weight, and a new kind of worker its line in `is_taxed`.
+Social Security and Medicare depend on every final slip of the calendar year (`social_security.py`): a payday taxes the
+pay of the year less what both taxes were already taken from. So a new item that is wages needs its `social_security`
+weight, and a new kind of worker its line in `get_earlier_pay`. A draft slip notes in `calculation` whether its lines
+were typed as all of the pay or as what comes on top, and starts again when that changes.
 
 **Pay by the hour** is a Regular Pay row with a `rate` and no `amount`. `get_regular_lines` leaves such a row out, because
 it is no line until somebody types the hours of a payday. The slip then stores the hours, and `get_lines_of_hours` takes
