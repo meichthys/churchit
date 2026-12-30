@@ -6,11 +6,11 @@ from dataclasses import replace
 import frappe
 from frappe import _
 from frappe.model.document import Document
-from frappe.utils import formatdate, getdate
+from frappe.utils import flt, formatdate, getdate
 
 from churchit.church_scope import refuse_another_churches_parent
 from churchit.cit_payroll.due_items import update_forms
-from churchit.cit_payroll.lines import clean_text
+from churchit.cit_payroll.lines import PAY, clean_text
 from churchit.cit_payroll.packs import get_pack
 from churchit.cit_payroll.posting import refuse_another_churches_funds
 from churchit.cit_payroll.regular_pay import get_checked_on, get_key, get_newest_rows, part_renamed_rows
@@ -46,6 +46,7 @@ class CitPayrollWorker(Document):
 		if before := self.get_doc_before_save():
 			part_renamed_rows(self, {row.name: get_key(row) for row in before.regular_pay})
 		self.refuse_two_rows_from_one_day()
+		self.refuse_a_wrong_rate()
 		self.note_checked_rows()
 
 	def on_update(self):
@@ -73,6 +74,7 @@ class CitPayrollWorker(Document):
 		seen = set()
 		for row in self.regular_pay:
 			row.item, row.owed_to = clean_text(row.item), clean_text(row.owed_to)
+			row.rate = flt(row.rate)  # a blank one is not another rate than the 0 in the database
 			key = (*get_key(row), getdate(row.from_date))
 			if key in seen:
 				frappe.throw(
@@ -82,11 +84,20 @@ class CitPayrollWorker(Document):
 				)
 			seen.add(key)
 
+	def refuse_a_wrong_rate(self):
+		for row in self.regular_pay:
+			if flt(row.rate) and (flt(row.amount) or row.kind != PAY):
+				frappe.throw(
+					_(
+						"Type an amount or an Hourly Rate for {0}, not both. Only pay has an Hourly Rate."
+					).format(frappe.bold(row.item))
+				)
+
 	def note_checked_rows(self):
 		"""A row that somebody types or changes is checked with it, and no longer moves with a pay run."""
 		for row in self.regular_pay:
 			if row.is_new() or any(
-				row.has_value_changed(field) for field in ("amount", "from_date", "item", "kind")
+				row.has_value_changed(field) for field in ("amount", "rate", "from_date", "item", "kind")
 			):
 				row.checked_on = get_checked_on(getdate(row.from_date))
 				if not self.flags.from_pay_run:

@@ -16,10 +16,11 @@ from frappe.model.document import Document
 from frappe.utils import cint, flt, getdate
 
 from churchit.cit_payroll.doctype.cit_pay_run.cit_pay_run import refuse_old_reads, save_from_run
-from churchit.cit_payroll.lines import COST_KINDS, KINDS, WITHHELD, clean_text
+from churchit.cit_payroll.lines import COST_KINDS, KINDS, PAY, WITHHELD, clean_text
 from churchit.cit_payroll.packs import RecordOnly
 from churchit.cit_payroll.periods import REGULAR
 from churchit.cit_payroll.regular_pay import (
+	get_hourly_rows,
 	get_key,
 	get_newest_rows,
 	is_regular_pay,
@@ -32,6 +33,7 @@ from churchit.cit_payroll.turns import get_suggested_payday
 
 # The window that types every line has no column for the last three. It gives them back.
 WINDOW_LINE_FIELDS = ("item", "amount", "kind", "owed_to", "approved_on", "note", "expense_type")
+SHOWN_LINE_FIELDS = (*WINDOW_LINE_FIELDS, "hours", "rate")
 
 
 @frappe.whitelist(methods=["GET"])
@@ -81,7 +83,7 @@ def get_pay_slip(pay_run: str, worker: str) -> dict:
 		"version": get_version(slip, worker_doc),
 		"pay_frequency": worker_doc.pay_frequency,
 		"no_regular_pay": slip.no_regular_pay,
-		"lines": [{field: line.get(field) for field in WINDOW_LINE_FIELDS} for line in filled.lines],
+		"lines": [{field: line.get(field) for field in SHOWN_LINE_FIELDS} for line in filled.lines],
 		"use_every_payday": get_lines_from(filled) == EVERY_PAYDAY,
 		"can_keep_lines": run.run_type == REGULAR,
 		"can_edit": can_edit,
@@ -191,12 +193,12 @@ def take_days(roster: Roster, slip: Document, worker: Document, values: frappe._
 
 
 def take_calculated_values(roster: Roster, slip: Document, worker: Document, values: frappe._dict) -> None:
-	"""Give *slip* what somebody typed in the window of a calculated one: the days, the `one_time` lines and the
-	`asked` amounts, {item: {`amount`, `is_none`}}. The pack works out the rest from them."""
+	"""Give *slip* what somebody typed in the window of a calculated one: the days, the `hours`, {item: hours}, the
+	`one_time` lines and the `asked` amounts, {item: {`amount`, `is_none`}}. The pack works out the rest from them."""
 	take_days(roster, slip, worker, values)
 	items = roster.pack.get_items(worker)
 	rows = [{**row, "kind": items.get(row.get("item"), ("",))[0]} for row in values.one_time or []]
-	lines = clean_lines(rows, slip, worker)
+	lines = [*get_typed_hours(slip, worker, values.hours or {}), *clean_lines(rows, slip, worker)]
 	answers = values.asked or {}
 	for asked in roster.pack.get_asked_amounts(slip, worker):
 		answer = answers.get(asked.item) or {}
@@ -207,23 +209,38 @@ def take_calculated_values(roster: Roster, slip: Document, worker: Document, val
 	slip.set("lines", lines)
 
 
+def get_typed_hours(slip: Document, worker: Document, hours: dict) -> list[dict]:
+	"""A line for each item that *worker* gets by the hour, with the *hours* that somebody typed for it."""
+	if slip.no_regular_pay:
+		return []
+	items = [item for item in get_hourly_rows(worker, getdate(slip.period_to)) if flt(hours.get(item))]
+	if any(flt(hours[item]) < 0 for item in items):
+		frappe.throw(_("The hours can't be less than 0."))
+	return [{"item": item, "kind": PAY, "hours": flt(hours[item]), "is_typed": 1} for item in items]
+
+
 def get_calculated_part(pack: RecordOnly, slip: Document, worker: Document) -> dict:
 	"""What the window of a calculated *slip* shows: what somebody typed, and what the pack made of it."""
 	asked = {row.item: row for row in pack.get_asked_amounts(slip, worker)}
 	typed = [line for line in slip.lines if line.is_typed]
 	answers = {line.item: line.amount for line in typed if line.item in asked}
+	hours = {line.item: line.hours for line in typed if line.hours}
 	return {
 		"is_calculated": True,
 		"one_time": [
 			{field: line.get(field) for field in WINDOW_LINE_FIELDS}
 			for line in typed
-			if line.item not in asked
+			if line.item not in asked and not line.hours
+		],
+		"hours": [
+			{"item": item, "rate": row.rate, "hours": hours.get(item)}
+			for item, row in get_hourly_rows(worker, getdate(slip.period_to)).items()
 		],
 		"asked": [
 			{**asdict(row), "amount": answers.get(item) or None, "is_none": int(answers.get(item) == 0)}
 			for item, row in asked.items()
 		],
-		"lines": [{field: line.get(field) for field in WINDOW_LINE_FIELDS} for line in slip.lines],
+		"lines": [{field: line.get(field) for field in SHOWN_LINE_FIELDS} for line in slip.lines],
 		"take_home_pay": slip.take_home_pay,
 		"reasons": pack.get_reasons(slip, worker) if slip.lines else [],
 	}

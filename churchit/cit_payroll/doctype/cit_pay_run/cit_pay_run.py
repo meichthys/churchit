@@ -284,5 +284,16 @@ def save_from_run(slip: Document) -> None:
 
 def as_typed_line(line: Document) -> dict:
 	"""The values of a pay slip *line* for another slip, as if somebody typed them there."""
-	fields = ("item", "kind", "taxable_base", "amount", "owed_to", "approved_on", "note", "expense_type")
+	fields = (
+		"item",
+		"kind",
+		"hours",
+		"rate",
+		"taxable_base",
+		"amount",
+		"owed_to",
+		"approved_on",
+		"note",
+		"expense_type",
+	)
 	return {**{field: line.get(field) for field in fields}, "is_typed": 1}

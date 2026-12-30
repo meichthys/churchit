@@ -6,6 +6,8 @@
 A pay slip takes the newest row for each item, kind and Owed To that starts by the end of its pay period, whatever
 day the payday is. So a raise can be typed ahead, and pay for an earlier period still has the amounts of its time. A
 row of 0 ends the line from its date on.
+
+A row of pay can hold an hourly rate instead of an amount. The hours are typed on each payday.
 """
 
 from datetime import date
@@ -15,9 +17,9 @@ from frappe import _
 from frappe.model.document import Document
 from frappe.utils import flt, getdate
 
-from churchit.cit_payroll.lines import COST_KINDS, OWED_KINDS, clean_text
+from churchit.cit_payroll.lines import COST_KINDS, OWED_KINDS, clean_text, round_amount
 
-LINE_FIELDS = ("item", "kind", "amount", "owed_to", "approved_on", "expense_type")
+LINE_FIELDS = ("item", "kind", "amount", "rate", "owed_to", "approved_on", "expense_type")
 
 
 def get_key(row) -> tuple[str, str, str]:
@@ -40,6 +42,26 @@ def get_regular_lines(worker: Document, period_to: date) -> list[dict]:
 	"""The lines that *worker*'s regular pay gives for a pay period up to *period_to*."""
 	rows = [row for row in get_newest_rows(worker, period_to).values() if flt(row.amount)]
 	return [{field: row.get(field) for field in LINE_FIELDS} for row in rows]
+
+
+def get_hourly_rows(worker: Document, period_to: date) -> dict[str, Document]:
+	"""{item: row} of the pay that *worker* gets by the hour in a pay period up to *period_to*."""
+	return {row.item: row for row in get_newest_rows(worker, period_to).values() if flt(row.rate)}
+
+
+def get_lines_of_hours(lines: list[dict], worker: Document, period_to: date) -> list[dict]:
+	"""*lines* with each typed number of hours paid at the newest rate of *worker*. Hours of an item that is no longer
+	paid by the hour are left out."""
+	rows = get_hourly_rows(worker, period_to)
+	paid = []
+	for line in lines:
+		if not flt(line.get("hours")):
+			paid.append(line)
+		elif row := rows.get(line["item"]):
+			amount = round_amount(flt(line["hours"]) * flt(row.rate))
+			values = {"rate": row.rate, "amount": amount, "expense_type": row.expense_type}
+			paid.append(frappe._dict(line, **values))
+	return paid
 
 
 def get_unchecked_lines(worker: Document, slip: Document, year_start: date) -> list[Document]:
@@ -119,8 +141,8 @@ def set_from(worker: Document, row: Document | None, line: dict, origin: dict) -
 
 def end_line(worker: Document, row: Document, origin: dict) -> None:
 	"""End the line of *row* on the `from_date` of *origin* with a row of 0."""
-	if flt(row.amount):
-		set_from(worker, row, {**row.as_dict(), "amount": 0}, origin)
+	if flt(row.amount) or flt(row.rate):
+		set_from(worker, row, {**row.as_dict(), "amount": 0, "rate": 0}, origin)
 
 
 def move_kept_rows(worker: Document, old_run: str, slip: Document) -> bool:

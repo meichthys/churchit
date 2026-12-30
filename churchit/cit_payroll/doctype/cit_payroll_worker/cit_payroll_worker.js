@@ -50,8 +50,10 @@ async function offer_pay_items(frm) {
 	const names = Object.keys(frm.pay_items);
 	const { grid } = frm.fields_dict.regular_pay;
 	grid.update_docfield_property("item", "options", names);
-	grid.update_docfield_property("approved_on", "in_list_view", names.length);
-	grid.update_docfield_property("approved_on", "hidden", !names.length);
+	for (const fieldname of ["rate", "approved_on"]) {
+		grid.update_docfield_property(fieldname, "in_list_view", names.length);
+		grid.update_docfield_property(fieldname, "hidden", !names.length);
+	}
 	grid.reset_grid();
 	gray_other_rows(frm);
 }

@@ -95,6 +95,8 @@ class Roster:
 		)
 		self.set_days(slip, worker)
 		slip.set("lines", self.pack.get_lines(slip, worker))
+		for index, line in enumerate(slip.lines, 1):
+			line.idx = index  # a line that somebody typed still has the place where it was stored
 		slip.set_totals()
 		slip.taxable_pay = self.pack.get_taxable_pay(slip, worker)
 		slip.flags.worker = worker

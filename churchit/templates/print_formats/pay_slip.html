@@ -24,6 +24,7 @@
   .pay-slip .columns th { padding: 0 0 2px !important; font-size: 9pt; }
   .pay-slip .kind th { padding-top: 10px !important; border-bottom: 1px solid #000 !important; font-weight: 700; }
   .pay-slip .kind .note { font-weight: 400; font-size: 9pt; }
+  .pay-slip .hours { font-size: 9pt; }
   .pay-slip .total td { border-top: 1px solid #999 !important; font-weight: 700; }
   .pay-slip .take-home { margin-top: 14px; border-top: 2px solid #000; border-bottom: 2px solid #000; }
   .pay-slip .take-home td { padding: 8px 0 !important; vertical-align: middle; font-size: 12pt; font-weight: 700; }
@@ -81,7 +82,7 @@
     {%- if items %}
     <tr class="kind"><th colspan="3">{{ title }}{% if note %} <span class="note">{{ note }}</span>{% endif %}</th></tr>
     {%- for line in items %}
-    <tr><td>{{ line.item|e }}</td><td class="amount">{{ money(line.amount) }}</td><td class="amount">{{ money(line.year_amount) }}</td></tr>
+    <tr><td>{{ line.item|e }}{% if line.hours %}<div class="hours">{{ _("{0} hours at {1}").format(frappe.format(line.hours, {"fieldtype": "Float"}), money(line.rate)) }}</div>{% endif %}</td><td class="amount">{{ money(line.amount) }}</td><td class="amount">{{ money(line.year_amount) }}</td></tr>
     {%- endfor %}
     {%- if total is not none %}
     <tr class="total"><td>{{ _("Total") }}</td><td class="amount">{{ money(total) }}</td><td class="amount">{{ money(year_total) }}</td></tr>

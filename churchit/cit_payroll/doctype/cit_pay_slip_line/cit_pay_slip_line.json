@@ -9,6 +9,8 @@
  "field_order": [
   "item",
   "kind",
+  "hours",
+  "rate",
   "taxable_base",
   "amount",
   "column_break_1",
@@ -35,6 +37,17 @@
    "label": "Kind",
    "options": "Pay\nWithheld\nChurch's Share\nShown Only",
    "reqd": 1
+  },
+  {
+   "fieldname": "hours",
+   "fieldtype": "Float",
+   "label": "Hours",
+   "precision": "2"
+  },
+  {
+   "fieldname": "rate",
+   "fieldtype": "Currency",
+   "label": "Hourly Rate"
   },
   {
    "description": "The pay that this line is worked out from.",
@@ -88,7 +101,7 @@
  "index_web_pages_for_search": 0,
  "istable": 1,
  "links": [],
- "modified": "2026-12-24 07:42:32.000000",
+ "modified": "2026-12-29 22:47:16.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll",
  "name": "Cit Pay Slip Line",

@@ -46,6 +46,7 @@ function get_calculated_fields(slip) {
 		{ fieldtype: "HTML", fieldname: "about" },
 		{ fieldtype: "Section Break", hide_border: 1 },
 		get_date_field("period_from", __("Pay Period From"), slip),
+		...slip.hours.map((row, index) => get_hours_field(slip, row, index)),
 		{
 			fieldtype: "Check",
 			fieldname: "no_regular_pay",
@@ -69,6 +70,26 @@ function get_calculated_fields(slip) {
 		{ fieldtype: "Section Break", label: __("Pay Slip") },
 		{ fieldtype: "HTML", fieldname: "result" },
 	];
+}
+
+// The box for the hours of one item. It starts blank, so that nobody is paid for the hours of the last time.
+function get_hours_field(slip, row, index) {
+	const rate = churchit.payroll.money(row.rate);
+	return {
+		fieldtype: "Float",
+		fieldname: `hours_${index}`,
+		label:
+			slip.hours.length > 1
+				? __("Hours of {0}", [__(row.item)])
+				: __("Hours"),
+		default: row.hours,
+		precision: 2,
+		non_negative: 1,
+		depends_on: "eval:!doc.no_regular_pay",
+		description: __("{0} an hour. Type the hours of this pay period.", [
+			rate,
+		]),
+	};
 }
 
 // The box of an amount that Churchit can't work out, and the tick for none.
@@ -141,6 +162,12 @@ function get_typed_values(slip, dialog) {
 			is_none: dialog.get_value(`none_${index}`),
 		};
 	});
+	const hours = Object.fromEntries(
+		slip.hours.map((row, index) => [
+			row.item,
+			dialog.get_value(`hours_${index}`),
+		]),
+	);
 	return {
 		period_from: dialog.get_value("period_from"),
 		period_to: dialog.get_value("period_to"),
@@ -149,6 +176,7 @@ function get_typed_values(slip, dialog) {
 			(row) => row.item || row.amount,
 		),
 		asked,
+		hours,
 		version: slip.version,
 	};
 }

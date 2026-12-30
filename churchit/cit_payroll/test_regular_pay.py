@@ -4,7 +4,7 @@
 import frappe
 from frappe.utils import getdate
 
-from churchit.cit_payroll.regular_pay import get_regular_lines
+from churchit.cit_payroll.regular_pay import get_lines_of_hours, get_regular_lines
 from churchit.cit_payroll.run_view import get_run_view
 from churchit.cit_payroll.slip_window import get_pay_slip, mark_as_checked, save_pay_slip
 from churchit.tests.helpers import RollbackEachTest
@@ -304,3 +304,29 @@ class TestRegularPay(RollbackEachTest):
 
 	def get_reminders(self, run) -> list[dict]:
 		return [problem for problem in get_run_view(run)["problems"] if not problem["is_stop"]]
+
+	def test_pay_by_the_hour_has_a_rate_instead_of_an_amount(self):
+		"""Its hours are typed on each payday, so it gives no line by itself."""
+		worker = make_worker(self.employer, "_Test Hours", PENSION)
+		worker.append(
+			"regular_pay", {"item": "Wages", "kind": "Pay", "rate": 20.05, "from_date": "2025-01-01"}
+		)
+		worker.save()
+		self.assertEqual(self.get_amounts(worker, "2026-01-31"), [("Pension", 50)])
+
+		typed = [
+			{"item": "Wages", "hours": 7.5},
+			{"item": "Overtime", "hours": 2},
+			{"item": "Gift", "amount": 5},
+		]
+		lines = get_lines_of_hours(typed, worker, getdate("2026-01-31"))
+		self.assertEqual([(line["item"], line["amount"]) for line in lines], [("Wages", 150.38), ("Gift", 5)])
+
+		for row in ({"amount": 100}, {"kind": "Withheld"}):
+			with (
+				self.subTest(row),
+				self.assertRaisesRegex(frappe.ValidationError, "an amount or an Hourly Rate"),
+			):
+				changed = frappe.get_doc("Cit Payroll Worker", worker.name)
+				changed.regular_pay[1].update(row)
+				changed.save()
