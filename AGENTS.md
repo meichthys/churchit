@@ -1552,6 +1552,9 @@ so `churchit/tests/test_onboarding_hygiene.py` checks them rather than leaving t
 - **Descriptions are plain words.** Onboarding step, tour step and doctype descriptions have no
   backticks: the desk shows one as a typed character in a tour and as code in a step
   (`test_descriptions_use_plain_words_without_code_marks`).
+- **Frappe shows every checklist to a System Manager**, also when its records are closed to them, as
+  pay is. `public/js/onboarding_access.js` then says who gives access in place of "Page not found",
+  and reloads the page of someone who got access after they opened it.
 - **One script adds 'Take the Tour'.** `public/js/help_icon_on_form.js` puts it in the '...' menu of
   every form that has a standard Form Tour, found by the tour's `reference_doctype`, because a tour
   name can differ from its doctype (Budget, Email Account Setup). Frappe 16.54 lists no tours at
