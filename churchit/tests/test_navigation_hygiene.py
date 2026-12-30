@@ -45,6 +45,16 @@ LONG_LABELS = {
 	),
 }
 
+# Pages that Settings shares with another sidebar, with the reason.
+SHARED_SETTINGS = {
+	"Cit Church": "Foundations lists every church, and Settings opens the church's own details",
+}
+
+# Sidebars that keep their module's settings, with the reason.
+SIDEBARS_WITH_THEIR_OWN_SETTINGS = {
+	"Web Site": "Whoever works on the website changes its settings along with its pages",
+}
+
 # Sidebars whose sections are not yet closed folders.
 SIDEBARS_WITHOUT_FOLDERS = {}
 
@@ -90,6 +100,15 @@ def get_folder_problems(sidebar) -> list[tuple[str, str]]:
 def is_desk_route(url: str) -> bool:
 	parts = urlsplit(url or "")
 	return not parts.netloc and parts.path.lstrip("/").split("/")[0] in ("app", "desk")
+
+
+def get_changing_roles(doctype: str) -> set[str]:
+	"""The roles that may change a record of *doctype*. An owner-only right does not count."""
+	return {
+		rule.role
+		for rule in frappe.get_meta(doctype).permissions
+		if rule.write and not rule.permlevel and not rule.if_owner
+	}
 
 
 class TestNavigationHygiene(FrappeTestCase):
@@ -175,6 +194,45 @@ class TestNavigationHygiene(FrappeTestCase):
 				if item.is_default_module and item.link_to:
 					claims.setdefault(item.link_to, []).append(sidebar.name)
 		self.assertEqual({name: owners for name, owners in claims.items() if len(owners) > 1}, {})
+
+	def test_settings_are_only_in_the_settings_sidebar(self):
+		"""A church finds each setting in one place, so no module keeps a settings page or a Setup folder."""
+		settings = next(sidebar for sidebar in self.documents if sidebar.name == "Settings")
+		in_settings = {(item.link_type, item.link_to) for item in settings.items if item.type == "Link"}
+		found = []
+		for sidebar in self.documents:
+			if sidebar.name in {"Settings", *SIDEBARS_WITH_THEIR_OWN_SETTINGS}:
+				continue
+			for item in sidebar.items:
+				if item.type == "Section Break":
+					if item.label in ("Setup", "Settings"):
+						found.append((sidebar.name, item.label))
+				elif item.link_type == "DocType" and item.link_to not in SHARED_SETTINGS:
+					is_single = frappe.get_meta(item.link_to).issingle
+					if is_single or (item.link_type, item.link_to) in in_settings:
+						found.append((sidebar.name, item.label))
+		self.assertEqual(found, [])
+
+	def test_settings_links_to_each_sidebar_that_keeps_its_own_settings(self):
+		"""Someone who looks for the website in Settings finds the way to it."""
+		settings = next(sidebar for sidebar in self.documents if sidebar.name == "Settings")
+		linked = {item.link_to for item in settings.items if item.link_type == "Workspace"}
+		self.assertEqual(sorted(set(SIDEBARS_WITH_THEIR_OWN_SETTINGS) - linked), [])
+
+	def test_every_role_that_changes_a_setting_sees_settings(self):
+		"""The workspace's roles decide who has Settings in the dock, so a missing role loses its settings."""
+		settings = next(sidebar for sidebar in self.documents if sidebar.name == "Settings")
+		shown_to = {row.role for row in frappe.get_doc("Workspace", "Settings").roles}
+		modules = frappe.get_all("Module Def", filters={"app_name": "churchit"}, pluck="name")
+		missing = {}
+		for item in settings.items:
+			if item.link_type != "DocType" or not item.link_to:
+				continue
+			if frappe.db.get_value("DocType", item.link_to, "module") not in modules:
+				continue
+			if roles := get_changing_roles(item.link_to) - shown_to - {"Administrator"}:
+				missing[item.label] = sorted(roles)
+		self.assertEqual(missing, {})
 
 	def test_no_url_item_opens_a_desk_route(self):
 		"""The desk opens every URL item in a new tab; use a doctype's default view or a workspace shortcut."""

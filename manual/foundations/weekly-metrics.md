@@ -3,7 +3,7 @@ title: Weekly Metrics
 emoji: 📈
 sidebar_position: 4
 ---
-Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar.
+Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar.
 
 <picture>
   <source srcset="../../churchit/public/manual/foundations/weekly-metrics-dark.webp" media="(prefers-color-scheme: dark)">

@@ -35,7 +35,7 @@ Later, the pastor clicks Brief Me on a person before a visit. Because Brief Me i
 
 ## Turn AI on or off
 
-AI is controlled by **Use AI in Churchit** in [AI Settings](ai-setup-for-system-managers.md) (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it.
+AI is controlled by **Use AI in Churchit** in [AI Settings](ai-setup-for-system-managers.md) (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it.
 
 To turn AI on:
 

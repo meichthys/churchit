@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>Странична лента</b>: списъкът до dock. Показва страниците на модула, в който сте. Страниците, които използвате всеки ден, са най-горе, а другите са в папки."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>Елементи за записване</b> са неща или задачи, от които мероприятието има нужда, например храна или подреждане на столове. Добавете ги в таблицата Елементи за записване на мероприятието с <b>Нужно количество</b>. Хората избират елементи и количества при записването си, а <b>Записано количество</b> на мероприятието ги сумира. Отметнете <b>Ограничено</b> на елемент, за да отказвате записвания, когато количеството му бъде достигнато. Записване, което носи само елементи, с неотметнато Ще присъства, не заема място. Направете списъка с елементи под <b>Елементи за записване</b> в папката Настройка."
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- Щракнете върху <b>Други имена</b>, за да добавите <b>Префикс</b> (г-н, г-жа, д-р, пастор), <b>Наставка</b> (Jr., Sr., III) и <b>Предишна фамилия</b>, например моминско име. Търсенето на лице намира и псевдонима, и предишната фамилия."
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- Щракнете върху модул в dock, за да го отворите. В страничната му лента щракнете върху папка, за да я отворите. Списъците, от които другите записи избират, като видове и статуси, са в папката <b>Настройка</b> най-долу."
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- Станцията отказва да предаде дете на лице с ограничение. Само Администратор на църквата може да отмени това и трябва да посочи причина, която Churchit записва с името на администратора."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- Статусът е <b>Първоначална оценка</b>, <b>Активно</b>, <b>Затворено</b> или <b>Пренасочено</b> (предадено на друг консултант или служба).<br>- Можете да добавите още Видове случаи в папката Настройка.<br>- При дъщерни църкви само собствената църква на лицето може да отвори случай на консултиране за него."
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. В Rock отворете <b>Tools</b>, после <b>Reports</b>, и добавете отчет за обекта Person."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. В списъка Справки за дарения щракнете върху <b>Изпращане на справки по имейл</b>.<br>2. Въведете същата От дата и До дата и щракнете върху <b>Имейл</b>."
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. В папката Настройка на страничната лента щракнете върху <b>Импорт на данни</b>, после <b>Добавяне на импорт на данни</b>. Задайте <b>Тип документ</b> на <b>Импорт на дарения</b> и оставете <b>Вмъкване на нови записи</b>."
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. В списъка Справки за дарения щракнете върху <b>Изпращане на справки по имейл</b>.<br>2. Въведете същата От дата и До дата и щракнете върху <b>Имейл</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. Отворете <b>Случаи на църковна дисциплина</b> (в папката „Членство“) и щракнете върху <b>Добавяне на случай на църковна дисциплина</b>.<br>2. Изберете <b>Лице</b>.<br>3. В <b>Обобщение</b> опишете проблема с няколко думи, само факти.<br>4. Запазете."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. Отворете <b>Работодатели</b> (в папката „Настройка“) и щракнете върху <b>Добавяне на Работодател</b>."
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. Отворете <b>Работодатели</b> и щракнете върху <b>Добавяне на Работодател</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. Отворете <b>Процеси на проследяване</b> и щракнете върху <b>Добавяне на процес на проследяване</b>. Дайте му име."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. Отворете <b>Съпоставяне на GL сметки</b> и добавете по едно съпоставяне за всеки запис. <b>Съпоставяне за</b> казва какъв е записът, <b>Запис</b> е фондът, видът плащане, видът разход или църквата, а <b>Сметка</b> е сметката точно както я показва вашата счетоводна система."
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. В <b>Изпращане като</b> изберете <b>Имейл</b> или <b>SMS</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. В Churchit отворете <b>Импорти на данни</b> в папка „Данни“ и щракнете върху <b>Добавяне на импорт на данни</b>. Задайте <b>Тип на документа</b> <b>Импорт от Planning Center</b>."
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7083,8 +7083,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "Групата е множество хора с обща цел: малка група, клас на неделното училище, хор, комитет. Групите имат членове с роли като Лидер, събират се в редовно време и могат да позволяват на членове да се присъединяват от портала за членове или от уебсайта."
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "Местоположението е място, където са залите и имуществото, например сграда, етаж или навес за съхранение. Местоположенията могат да са едно в друго: Главната сграда съдържа Партера, който съдържа класните стаи. Местоположенията са в папката <b>Настройка</b> на страничната лента."
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8175,6 +8175,10 @@ msgstr "Процесът може да върши работа сам, кога�
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "Записът „{0}“ запазва своя ID. За да комбинирате два записа „{0}“ за един и същ обект, обединете единия в другия."
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "ИИ"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "Достъп на ИИ"
@@ -8258,8 +8262,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "ИИ в други приложения на този сайт, например Frappe Builder, Frappe Assistant Core и Raven."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "ИИ се управлява от <b>Използване на ИИ в Churchit</b> в Настройки на ИИ (в папката Настройки на модули на страничната лента Настройки). На нов сайт е изключено, а актуализация на Churchit го изключи на по-старите сайтове. Служителите на църквата могат да четат Настройки на ИИ, но само Администраторите на църквата и Системните администратори могат да ги променят."
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "ИИ е изключен на този сайт. Този избор важи, когато някой включи ИИ."
@@ -10340,20 +10344,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "Вярванията съдържат вашите доктринални изложения и могат да се публикуват в публичния уебсайт."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "Под тях диаграми показват седмичните дарения, даренията по фонд, разходите и обобщението на бюджета. Страничната лента изброява <b>Колекти</b>, <b>Онлайн дарения</b>, <b>Разходи</b>, <b>Фондове</b>, <b>Обещания</b> и <b>Заявки за финансова помощ</b>. Отчетите са в папките <b>Дарения</b>, <b>Обзор на фондовете</b>, <b>Разходи и бюджети</b> и <b>Счетоводство</b>. Настройки на даренията, Видове плащане, Видове разходи и Импорт на данни са в папката <b>Настройка</b>."
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Под тях карти броят членовете, семействата и групите, посетителите за първи път, новите членове от последните 30 дни и лицата, които може да са спрели да идват. Диаграмите показват новите членове по месеци и кръщенията по години."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "Под тях карти броят служенията и песните, а диаграма показва седмичното присъствие през последните три месеца. Страничната лента изброява <b>Мероприятия</b>, <b>Предстоящо тази седмица</b>, <b>Служения</b>, <b>Станция за чекиране</b>, <b>Песни</b> и <b>Случаи на консултиране</b>. Папките съдържат <b>Планиране на мероприятия</b> (записвания и техните отчети), <b>Присъствие</b>, <b>Екипи на служение</b>, <b>Отчети</b> и <b>Настройка</b>."
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "Под тях диаграмите показват отворените задачи по приоритет и одобрените и завършените резервации на зали за всяка седмица. Страничната лента показва <b>Зали</b>, <b>Резервации на зали</b>, <b>Имущество</b>, <b>Задачи</b> и <b>Протоколи от събрания</b>. Папката <b>Отчети</b> съдържа Използване на залите, Заето имущество и Отворени работни поръчки на църквата. <b>Местоположения</b> е в папката <b>Настройка</b>."
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "Заявки за финансова помощ"
@@ -10954,10 +10958,6 @@ msgstr "Вид случай"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "Вид случай държи темата обобщена (брак, скръб, финанси), за да може списъкът със случаи да се чете и брои, без никой да отваря бележките."
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "Видове случаи"
 
 msgid "Cash"
 msgstr "Пари в брой"
@@ -11682,11 +11682,6 @@ msgstr "Църковно мероприятие"
 msgid "Church Events"
 msgstr "Църковни мероприятия"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "Възможности на църквата"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "Възможностите на църквата важат за всяка църква. Само някой, който работи във всички църкви, може да ги променя."
 
@@ -11966,6 +11961,11 @@ msgstr "ИИ на Churchit"
 msgid "Churchit AI actions"
 msgstr "Действия с ИИ на Churchit"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Възможности на Churchit"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Ръководство на Churchit в знанията на Flow"
 
@@ -12236,8 +12236,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "Churchit показва слайдовете на <a href=\"/desk/manual%3A-study\">Проповед</a> на цял екран в браузъра: отворете проповедта и щракнете върху <b>Представяне</b>. Ръководството за Изучаване обяснява как да направите слайдовете и какво виждат посетителите на публикувана проповед. Бележките към слайдовете се показват на екрана, затова не пишете там лични бележки. За представяне на песни или за по-сложни богослужения препоръчваме <a href=\"https://freeshow.app/\">FreeShow</a>."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "Churchit започва с видове мероприятия като Неделно утринно богослужение, Молитвено събрание, Господна вечеря, Кръщение и Събрание на група. Можете да добавите още под <b>Видове мероприятия</b> в папката Настройка."
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13659,6 +13659,10 @@ msgstr "Плащането не можа да започне. Моля, опит
 msgid "Counseling Case"
 msgstr "Случай на консултиране"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "Видове случаи на консултиране"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14554,8 +14558,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "Всяко действие се изпълнява веднъж за всяка карта и събитие. Никога не се повтаря."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "Всеки отговор е Отговор на формуляр, в папката Формуляри на страничната лента Настройки и в раздела Връзки на неговия Въпросник. След като гост изпрати формуляр, Churchit намира лицето със същото име и имейл или го добавя като Посетител с Източник Формуляр. Тогава отговорът показва <b>Обработено</b>. Отговор, който остава <b>Ново</b>, все още има нужда от своето лице."
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14612,8 +14616,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "Всеки, който заема тази длъжност и има вход, получава тези профили на роли, докато длъжността е в сила, и ги губи, когато тя приключи. Само системен администратор може да ги промени."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "Всеки импорт минава през инструмента <b>Импорт на данни</b> на Frappe, в папка „Данни“ на страничната лента „Хора“. Той чете файла, показва преглед и добавя лицата на заден план."
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15186,6 +15190,10 @@ msgstr "Мероприятие: {0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "Мероприятия"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "Мероприятия & Служения"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15772,6 +15780,10 @@ msgstr "Финансово обобщение"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "Финанси"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "Финанси & Заплати"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16863,6 +16875,10 @@ msgstr "Група {0} принадлежи на друга църква."
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "Групи"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "Групи & Грижа"
 
 msgid "Groups I Lead"
 msgstr "Групи, които водя"
@@ -19894,10 +19910,6 @@ msgstr "Проверка на модела"
 msgid "Module Profile"
 msgstr "Module Profile"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "Настройки на модулите"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "Модули"
@@ -21714,8 +21726,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "Отворете <b>Възможности на църквата</b> и отворете раздела <b>Страници на уебсайта</b>. Всяка страница, която Churchit поставя в уебсайта, има ред. Махнете отметката на <b>Включено</b> на ред и запазете, за да свалите тази страница от уебсайта. Тогава посетителите получават „Страницата не е намерена“, формулярът ѝ не приема нови записи, а връзките ѝ изчезват от менюто, долния колонтитул, портала за членове и картата на сайта. Нищо не се изтрива. Отметнете Включено отново, за да върнете страницата."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "Отворете <b>Въпросници</b> (в папката Формуляри на страничната лента Настройки), щракнете върху <b>Добавяне на въпросник</b> и му дайте <b>Заглавие</b>. После добавете по един ред за всеки въпрос:"
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23172,6 +23184,14 @@ msgstr "Молитвена нужда"
 msgid "Prayer Request (Anonymous)"
 msgstr "Молитвена нужда (анонимна)"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "Статуси на молитвените нужди"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "Видове молитвени нужди"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23250,6 +23270,10 @@ msgstr "Молитвени нужди, молитвени теми и просл
 
 msgid "Prayer team only"
 msgstr "Само за молитвения екип"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "Молитва, Изучаване & Мисии"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24455,17 +24479,9 @@ msgstr "Заявяване въпреки това"
 msgid "Request Sent"
 msgstr "Молбата е изпратена"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "Статуси на нуждите"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
 msgstr "Вид на нуждата"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
-msgstr "Видове нужди"
 
 msgid "Request deleted."
 msgstr "Заявката е изтрита."
@@ -25972,11 +25988,6 @@ msgstr "Показва се в публичния уебсайт: {0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "Показва се в долния колонтитул на уебсайта, на страницата Свържете се с нас, на печатните бланки и в бюлетините."
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "Показва се само когато записът на Църквата няма текст за нея. Основи > Църкви > За нас е мястото за представянето на вашата църква."
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "Показва се на влезли членове: {0}"
@@ -26844,6 +26855,10 @@ msgstr "Превключване към бюрото"
 msgid "Switch light or dark mode"
 msgstr "Превключване между светъл и тъмен режим"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "Система"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "Системен администратор"
@@ -27037,6 +27052,10 @@ msgstr "График на екипа"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "Лидерите на екипа виждат тези дати, а графикът ви пропуска, когато запълва места."
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "Технически"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "Разкажете ни малко за себе си и ще се свържем с вас."
 
@@ -27228,24 +27247,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "<b>Таблото за грижа</b> показва отворените заявки като карти в колона за всеки статус. Плъзнете карта в друга колона, за да промените статуса ѝ. Отворете го от прекия път „Табло за грижа“ в работното пространство „Хора“ или изберете <b>Канбан</b> в менюто за изглед на списъка. Напишете какво е направено в <b>Бележки за решението</b>. Повторното отваряне на решена заявка я връща в списъка със задачи на грижещия се."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "Работното пространство <b>Заплати на църквата</b> показва <b>Плащания и формуляри</b> (какво още трябва да платите или подадете), <b>Дължими пари за заплати</b> (общата сума) и диаграма на разхода за заплати по месеци. Страничната лента изброява <b>Платежни ведомости</b>, <b>Служители</b>, <b>Плащания и формуляри</b> и <b>Регистър на заплатите</b>. Работодателите ви са в папката <b>Настройка</b>."
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "Работното пространство <b>Комуникации</b> има две преки пътища: <b>Насрочени имейли</b> (имейлите, които чакат изпращане, най-скорошните първи) и <b>Писма за споделяне</b>. Под тях диаграма показва Имейлите на църквата, изпратени всеки месец. Страничната лента съдържа <b>Имейли на църквата</b>, <b>Бюлетини</b>, <b>Шаблони за имейли</b>, <b>Писма за споделяне</b>, <b>Съгласия за комуникация</b> и, когато е инсталиран Raven, <b>Чат на служителите</b>. Писма от мисионери и Писма от лица са в папката <b>Писма</b>. Настройки на бюлетина, Цели на комуникацията, Настройки на push известията и Настройки на SMS са в папката <b>Настройка</b>."
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "Отчетът <b>Свързани приложения с ИИ</b> (странична лента Настройки, Настройки на модули) изброява всяко лице и приложение с активна връзка: кога се е свързало, кога токенът му е обновен за последно и колко активни токена държи. Той никога не показва токен. За да изключите приложение, използвайте връзката в известието или отворете <b>OAuth Bearer Token</b>, филтрирайте по лицето и приложението и изтрийте токените или задайте техния Статус на Отменено. Лице може да отмени приложение и на собствената си страница Third Party Apps."
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "Страницата <b>Свържете се с нас</b> показва адреса на църквата, освен ако отметнете <b>Адресът за контакт се различава от адреса на църквата</b> в <b>Настройки на Свържете се с нас</b> и въведете друг. Съобщение от формуляра за контакт отива на <b>Имейл за препращане</b> в Настройки на Свържете се с нас или на имейла на Църквата, когато той е празен."
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "Картата <b>Настоящи мисионери</b> брои всеки мисионер, който не е неактивен, така че мисионерите в очакване също се броят. Щракнете върху картата, за да отворите списъка с настоящи мисионери. Страничната лента показва <b>Мисионери</b>, <b>Мисионерски организации</b>, <b>Писма от мисионери</b> и <b>Непрочетени писма</b>. <b>Статуси на мисионерите</b> и <b>Честоти на подкрепата</b> са в папката <b>Настройка</b>."
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27288,8 +27307,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "Частта <b>Частни записи</b> на Настройки на ИИ се показва на сайт с Flow. Нейният списък <b>Само за локални модели или модели без съхранение</b> назовава видовете записи (DocType), които бутоните с ИИ на Churchit изпращат само през Private Work и само към модел с етикет Без съхранение или Локален."
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "Папката <b>Отчети</b> съдържа „Активен молитвен списък“, „Спешни молитвени нужди“, „Приключва тази седмица“, „Наскоро създадени“ и „Наскоро отговорени“. „Статуси на нуждите“ и „Видове нужди“ са в папка <b>Настройка</b>. Работното пространство „Обобщение“ показва и картите <b>Активни молитвени нужди</b> и <b>Молитвени нужди с отговор този месец</b>."
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27590,8 +27609,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Основният контакт на домакинството става основен контакт на семейството. Лице със зададено „Дете“ е дете, а останалите са възрастни."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "IRS определя нови ставки всяка година. Churchit ги получава сам през декември, а <b>Данъчни таблици</b> (в папката „Настройка“) показва кои години вече ги има. В <b>Настройки на заплатите</b> можете да изключите това."
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27734,8 +27753,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "Модулът Изучаване съдържа Библията и вашите проповеди. Служителите и членовете четат Библията в приложението, пасторът води всяка проповед с бележките, слайдовете и записа ѝ, а членовете наизустяват Писанието в портала за членове. Публикуваните проповеди се появяват във вашия уебсайт и в подкаст, когато имат звук."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "Работното пространство Изучаване има пряк път към Библията, брой на вашите проповеди и диаграма на проповедите по месеци. Страничната лента изброява <b>Библия</b>, <b>Проповеди</b>, <b>Поредица проповеди</b>, <b>Конспекти на проповеди</b>, <b>Пасажи за наизустяване</b> и отчета <b>Наизустяване на Писанието</b>. <b>Преводи на Библията</b> е в папката <b>Настройка</b>."
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27746,8 +27765,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "Крайната дата на подкрепата не може да е преди началната."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "Работното пространство Сайт на църквата показва броя на уеб страниците, диаграма на уеб страниците по тип и преглед на началната ви страница. Щракнете върху прегледа, за да отворите уебсайта в нов раздел. Страничната лента изброява <b>Уеб страници</b>, <b>Уеб формуляри</b>, <b>Настройки на уебсайта</b>, <b>Теми на уебсайта</b>, <b>Настройки на Относно нас</b> и <b>Настройки на Свържете се с нас</b>. <b>Настройки на портала</b>, <b>Скрипт на уебсайта</b>, <b>Странични ленти на уебсайта</b> и <b>Метаданни на маршрути на уебсайта</b> са в папката <b>Настройка</b>."
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28542,8 +28561,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "Членовете на {0} и всичко, което го назовава, се преместват в това семейство, а {0} се изтрива. Това семейство запазва своите данни и получава от {0} тези, които няма. Обединяването не може да се отмени."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "Менюто е таблицата <b>Меню</b> в <b>Настройки на портала</b> (в папката Настройка на страничната лента Сайт на църквата). <b>Ролята</b> на всеки ред решава кой го вижда. За да добавите, премахнете или преименувате страница в менюто, променете тази таблица. Ред за страница извън приложението, например страница само за членове, отваря тази страница. Страница, изключена във Възможности на църквата, излиза от менюто."
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28765,8 +28784,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "Страниците за църквата са достъпни и за членовете: Начало, Вярвания, Проповеди, Мисии, Служения, Относно нас, Свържете се с нас, Местоположения, Гледайте на живо, Намерете група, Картата за връзка, формулярът за молитвени нужди за посетители и вашите собствени Уеб страници, които не са Само за членове."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "Страничната лента „Хора“ има страниците, които използвате всеки ден, най-горе: <b>Хора</b>, <b>Семейства</b>, <b>Групи</b>, <b>Rolodex</b> и <b>Църковен указател</b>. Останалите страници са в папки: <b>Грижа</b>, <b>Посетители и проследяване</b>, <b>Инструменти за групите</b>, <b>Членство</b>, <b>Дати</b>, <b>Писма</b>, <b>Данни</b> и <b>Настройка</b>. Всяка папка завършва със своите отчети."
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29507,8 +29526,8 @@ msgid "They were baptized on {0}."
 msgstr "Кръстен е на {0}."
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "Собствените инструменти на Frappe са в приложението Framework, което екранът Приложения показва само на Системни администратори. Страничната лента <b>Настройки</b> изброява настройките, от които една църква има нужда, като Потребители, Имейл акаунти (в папката Имейл) и Настройки на печата (в папката Печат). Съветникът за настройка пита кои части на Churchit ще използва вашата църква. За да скриете модул по-късно, премахнете отметката му във <b>Възможности на Churchit</b>."
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29945,11 +29964,11 @@ msgstr "Това записване е платено, затова само А�
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Този сайт още не може да изпраща имейл. Попитайте църковната канцелария."
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "Този сайт още не може да изпраща имейли. Помолете Системен администратор да добави изходящ Имейл акаунт (Settings > Email > Email Accounts)."
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "Този сайт още не може да изпраща имейли. Помолете Системен администратор да добави изходящ Имейл акаунт (Settings > Communications > Email Accounts)."
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "Този сайт още не може да изпраща SMS. Помолете Системен администратор да попълни Настройки на SMS (Settings > Module Settings > SMS Settings)."
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "Този сайт още не може да изпраща SMS. Помолете Системен администратор да попълни Настройки на SMS (Settings > Communications > SMS Settings)."
 
 msgid "This site cannot send texts."
 msgstr "Този сайт не може да изпраща SMS."
@@ -30469,8 +30488,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "За да приемете лицето отново в членство по-късно, помолете църковната канцелария да зададе статуса му на Активно и да добави житейско събитие Членство в неговия запис „Лице“."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "За да видите какво е изпълнено, отворете раздел „Връзки“ на процеса или „Изпълнения на действия за проследяване“ в папка „Настройка“. <b>Готово</b> означава, че действието е изпълнено, <b>Пропуснато</b> че не е имало какво да се прави (например лицето няма адрес или вече е в групата), а <b>Неуспешно</b> показва грешката. Неуспешно действие не се изпълнява отново."
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31703,8 +31722,8 @@ msgid "Weekly Metrics"
 msgstr "Седмични показатели"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "Седмични показатели пази числата на всяка седмица, за да виждате как се справя църквата във времето: присъствие, посетители за първи път, активни членове, хора в групи, хора, които служат, дарения и дарители. Churchit записва по един запис за всяка седмица (и за всяка църква, при повече от една) сам всяка нощ. Ще го намерите в папката Настройка на страничната лента Обобщение."
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "Добре дошли"
@@ -32767,8 +32786,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "Да. Churchit е на английски и на всеки език, който Frappe превежда, плюс суахили: африкаанс, арабски, босненски, български, бирмански, хърватски, чешки, датски, нидерландски, фински, френски, немски, хинди, унгарски, индонезийски, италиански, кхмерски, корейски, монголски, норвежки букмол, персийски, полски, португалски, бразилски португалски, румънски, руски, сръбски (кирилица и латиница), опростен китайски, словенски, испански, суахили, шведски, тамилски, тайландски, традиционен китайски, турски, украински, узбекски, виетнамски. Системен администратор задава езика за целия сайт в <b>Системни настройки</b>. Служител може да избере собствения си език в <b>Настройки</b> в менюто на потребителя, а Системен администратор може да зададе езика на член в неговия потребител. Посетител на публичния уебсайт вижда езика на своя браузър. Frappe изключва някои езици по подразбиране. За да предложите някой от тях, Системен администратор първо отмята <b>Активирано</b> на този език в списъка <b>Език</b>. Първите преводи са направени от ИИ, затова човек, за когото езикът е роден, може да намери дума за подобряване. Кажете ни в <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "Да. Повечето списъци с избори, като видове и статуси, предлагат <b>Създаване на нов ...</b> в края. Администратор на църквата може да добавя избори и в папката Настройка на всеки модул. За да добавите собствени полета във формуляра на Лице или Семейство, вижте <a href=\"/desk/manual%3A-people\">Полета на църквата</a> в ръководството за Хора."
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "Приехте."

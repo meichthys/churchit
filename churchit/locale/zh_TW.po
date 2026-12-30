@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>側邊欄</b>：Dock 旁邊的清單。它顯示您所在模組的頁面。每天使用的頁面在頂端，其他的放在資料夾中。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>報名項目</b>是聚會需要的物品或工作，例如食物或擺放椅子。請連同<b>需要數量</b>把它們加入聚會的報名項目表格。報名時，人們可選取項目和數量，聚會上的<b>已報名數量</b>會加總。在項目上勾選<b>有限制</b>，數量額滿時就會拒絕報名。只帶項目、未勾選出席的報名不佔名額。項目清單請在設定資料夾的<b>報名項目</b>中建立。"
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- 點選<b>其他名稱</b>，可新增<b>稱謂</b>（先生、女士、博士、牧師）、<b>後綴</b>（Jr.、Sr.、III）和<b>先前姓氏</b>，例如婚前姓氏。搜尋人員時，也會找到暱稱和先前姓氏。"
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- 點選 Dock 中的模組即可開啟。在其側邊欄中，點選資料夾即可開啟。其他記錄用來選擇的清單（例如類型和狀態），在底部的<b>設定</b>資料夾中。"
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- 報到站會拒絕把孩子交給受限制的人。只有教會管理員可以覆寫，且必須填寫原因，Churchit 會連同管理員的姓名一起記錄。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- 狀態為<b>初談</b>、<b>活躍</b>、<b>已關閉</b>或<b>已轉介</b>（轉給其他協談員或機構）。<br>- 您可以在設定資料夾中新增更多個案類型。<br>- 有分堂時，只有該人員所屬的教會可以為他們開啟協談個案。"
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. 在 Rock 中，開啟<b>Tools</b>，再開啟<b>Reports</b>，並為 Person 實體新增報表。"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. 在奉獻證明清單中，點選<b>寄送奉獻證明</b>。<br>2. 輸入相同的起始日期和結束日期，然後點選<b>寄送</b>。"
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. 在側邊欄的設定資料夾中，點選<b>資料匯入</b>，再點選<b>新增資料匯入</b>。把<b>文件類型</b>設為<b>奉獻匯入</b>，並保留<b>插入新記錄</b>。"
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. 在奉獻證明清單中，點選<b>寄送奉獻證明</b>。<br>2. 輸入相同的起始日期和結束日期，然後點選<b>寄送</b>。"
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. 開啟<b>教會懲戒個案</b>（在會籍資料夾中），並點選<b>新增教會懲戒個案</b>。<br>2. 選擇<b>人員</b>。<br>3. 在<b>摘要</b>中，用幾個字如實寫下所關切的事。<br>4. 儲存。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. 開啟<b>雇主</b>（在「設定」資料夾中），點選<b>新增 薪資雇主</b>。"
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. 開啟<b>雇主</b>，點選<b>新增 薪資雇主</b>。"
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. 開啟<b>跟進流程</b>，點選<b>新增跟進流程</b>。為它取個名稱。"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. 開啟<b>GL 會計科目對照</b>，為每筆記錄新增一個對照。<b>對照對象</b>說明這筆記錄是什麼，<b>記錄</b>是基金、付款方式、支出類型或教會，<b>會計科目</b>則是與您的會計系統完全相同的科目。"
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. 在<b>寄送方式</b>選取<b>電子郵件</b>或<b>簡訊</b>。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. 在 Churchit 的資料資料夾中開啟<b>資料匯入</b>，點選<b>新增資料匯入</b>。將<b>文件類型</b>設為 <b>Planning Center 匯入</b>。"
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7085,8 +7085,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "小組是一群有共同目標的人：小型小組、主日學班級、詩班、委員會。小組有各種角色的成員，例如帶領人，定期聚會，也可以讓成員從會友入口網站或網站加入。"
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "地點是場地和資產所在的地方，例如建築、樓層或儲藏室。地點可以彼此包含：主建築包含一樓，一樓又包含各間教室。地點在側邊欄的<b>設定</b>資料夾中。"
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8177,6 +8177,10 @@ msgstr "流程可以在卡片開啟、到達某個步驟或關閉時自動做事
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "{0} 會保留其 ID。若要合併同一個 {0} 的兩筆記錄，請將其中一筆合併到另一筆。"
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "AI"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "AI 存取"
@@ -8260,8 +8264,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "此網站上其他應用程式的 AI，例如 Frappe Builder、Frappe Assistant Core 和 Raven。"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "AI 由教會 AI 設定中的<b>在 Churchit 中使用 AI</b> 控制（在「設定」側邊欄的「模組設定」資料夾中）。新網站上它是關閉的，而 Churchit 更新時，也會把較舊網站上的它關閉。教會同工可以閱讀教會 AI 設定，但只有教會管理員和系統管理員可以更改。"
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "這個網站已關閉 AI。有人開啟 AI 時，這個選擇才會生效。"
@@ -10342,20 +10346,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "信條記錄您的教義宣告，並可發佈到公開網站。"
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "在它們下方，圖表顯示每週奉獻、依基金統計的奉獻、支出和預算摘要。側邊欄列出<b>奉獻批次</b>、<b>線上奉獻記錄</b>、<b>支出</b>、<b>基金</b>、<b>認獻</b>和<b>救助申請</b>。報表在<b>奉獻</b>、<b>基金概況</b>、<b>支出與預算</b>和<b>會計</b>資料夾。奉獻設定、付款方式、支出類型和資料匯入在<b>設定</b>資料夾。"
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "在它們下方，卡片會計算會友、家庭和小組的數量、首次來訪者、最近 30 天的新會友，以及可能已不再來的人。圖表顯示每月的新會友和每年的受洗人數。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "在它們下方，卡片統計事工和詩歌的數量，圖表顯示最近三個月的每週出席。側邊欄列出<b>聚會</b>、<b>本週即將舉行</b>、<b>事工</b>、<b>報到站</b>、<b>詩歌</b>和<b>協談個案</b>。資料夾有<b>聚會規劃</b>（報名及其報表）、<b>出席</b>、<b>事工團隊</b>、<b>報表</b>和<b>設定</b>。"
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "在它們下方，圖表會顯示依優先順序統計的未結案任務，以及每週已核准和已完成的場地預約。側邊欄列出<b>場地</b>、<b>場地預約</b>、<b>資產</b>、<b>任務</b>和<b>會議記錄</b>。<b>報表</b>資料夾包含場地使用情形、借出中的資產和未結案的教會工單。<b>地點</b>在<b>設定</b>資料夾中。"
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "救助申請"
@@ -10956,10 +10960,6 @@ msgstr "個案類型"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "個案類型只粗略區分主題（婚姻、哀傷、財務），讓人不必打開備註就能瀏覽和統計個案清單。"
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "個案類型"
 
 msgid "Cash"
 msgstr "現金"
@@ -11684,11 +11684,6 @@ msgstr "教會聚會"
 msgid "Church Events"
 msgstr "教會聚會"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "教會功能"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "教會功能適用於每間教會。只有跨所有教會工作的人才能變更它們。"
 
@@ -11968,6 +11963,11 @@ msgstr "Churchit AI"
 msgid "Churchit AI actions"
 msgstr "Churchit AI 動作"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Churchit 功能"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Flow 知識中的 Churchit 手冊"
 
@@ -12238,8 +12238,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "Churchit 在瀏覽器中以全螢幕顯示<a href=\"/desk/manual%3A-study\">講道</a>的投影片：開啟講道並點選<b>投影</b>。研讀手冊說明如何製作投影片，以及訪客在已發佈的講道上看到什麼。投影片備註會顯示在螢幕上，所以不要在那裡寫私人備註。要投影詩歌，或進行較複雜的崇拜，我們建議使用 <a href=\"https://freeshow.app/\">FreeShow</a>。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "Churchit 一開始就有聚會類型，例如主日崇拜、禱告會、聖餐、受洗和小組聚會。您可以在設定資料夾的<b>聚會類型</b>下新增更多。"
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13661,6 +13661,10 @@ msgstr "無法開始付款。請再試一次。"
 msgid "Counseling Case"
 msgstr "輔導個案"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "協談個案類型"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14556,8 +14560,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "每個動作對每張卡片和每個事件只執行一次。絕不會重試。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "每個答案是一筆表單回覆，位於設定側邊欄的表單資料夾，也在問卷的關聯分頁。訪客送出表單後，Churchit 會找到姓名和電子郵件相同的人員，或把他們新增為來訪者，來源為表單。回覆隨後會顯示<b>已處理</b>。仍是<b>新增</b>的回覆，還需要找出對應的人員。"
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14614,8 +14618,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "每位擔任此職務且有登入帳號的人，會在職務有效期間獲得這些角色設定檔，並在職務結束時失去它們。只有系統管理員可以更改。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "每次匯入都透過 Frappe 的<b>資料匯入</b>工具進行，位於人員側邊欄的資料資料夾中。它會讀取檔案，顯示預覽，並在背景新增人員。"
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15188,6 +15192,10 @@ msgstr "聚會：{0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "聚會"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "聚會與事工"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15774,6 +15782,10 @@ msgstr "財務摘要"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "財務"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "財務與薪資"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16865,6 +16877,10 @@ msgstr "小組 {0} 屬於另一間教會。"
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "小組"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "小組與關懷"
 
 msgid "Groups I Lead"
 msgstr "我帶領的小組"
@@ -19896,10 +19912,6 @@ msgstr "模型檢查"
 msgid "Module Profile"
 msgstr "模組設定檔"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "模組設定"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "模組"
@@ -21716,8 +21728,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "開啟<b>教會功能</b>，再開啟<b>網站頁面</b>區段。Churchit 放到網站上的每個頁面都有一列。取消勾選某一列的<b>已啟用</b>並儲存，即可把該頁面從網站移除。訪客會看到「找不到頁面」，其表單不再接受新的輸入，其連結也會從選單、頁尾、會友入口網站和網站地圖中消失。不會刪除任何內容。再次勾選已啟用，頁面就會回來。"
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "開啟<b>問卷</b>（在設定側邊欄的表單資料夾中），點選<b>新增問卷</b>並填寫<b>標題</b>。然後為每個問題新增一列："
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23174,6 +23186,14 @@ msgstr "代禱事項"
 msgid "Prayer Request (Anonymous)"
 msgstr "代禱事項（匿名）"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "代禱事項狀態"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "代禱事項類型"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23252,6 +23272,10 @@ msgstr "代禱事項、禱告主題和蒙應允禱告的追蹤。"
 
 msgid "Prayer team only"
 msgstr "僅限代禱團隊"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "禱告、研讀與宣教"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24457,16 +24481,8 @@ msgstr "仍要申請"
 msgid "Request Sent"
 msgstr "事項已送出"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "事項狀態"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
-msgstr "事項類型"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
 msgstr "事項類型"
 
 msgid "Request deleted."
@@ -25974,11 +25990,6 @@ msgstr "顯示在公開網站：{0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "顯示在網站頁尾、聯絡我們頁面、列印的信紙抬頭和週報上。"
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "只有在教會記錄沒有「關於」文字時才會顯示。根基 > 教會 > 關於，是填寫教會簡介的地方。"
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "顯示給已登入的會友：{0}"
@@ -26846,6 +26857,10 @@ msgstr "切換至 Desk"
 msgid "Switch light or dark mode"
 msgstr "切換淺色或深色模式"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "系統"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "系統管理員"
@@ -27039,6 +27054,10 @@ msgstr "團隊服事表"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "團隊帶領人會看到這些日期，排班時也會略過您。"
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "技術"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "告訴我們一些關於您的事，我們會與您聯絡。"
 
@@ -27230,24 +27249,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "<b>關懷看板</b>以卡片顯示未結案的需求，每種狀態一欄。將卡片拖到另一欄即可變更其狀態。可從人員工作區的關懷看板捷徑開啟，或在清單的檢視選單中選擇<b>看板</b>。請在<b>處理備註</b>寫下做了什麼。重新開啟已解決的需求，會讓它回到關懷同工的待辦事項清單。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "<b>教會薪資</b>工作區顯示<b>付款與表單</b>（您還需要支付或申報的事項）、<b>薪資相關待付款項</b>（它們的總額），以及每月薪資花費的圖表。側邊欄列出<b>發薪批次</b>、<b>同工</b>、<b>付款與表單</b>和<b>薪資彙總表</b>。雇主在<b>設定</b>資料夾中。"
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "<b>通訊</b>工作區有兩個捷徑：<b>已排程的電子郵件</b>（等待寄出的郵件，最近的排在前面）和<b>待分享的信件</b>。捷徑下方的圖表顯示每月寄出的教會郵件。側邊欄列出<b>教會郵件</b>、<b>週報</b>、<b>電子郵件範本</b>、<b>待分享的信件</b>、<b>通訊同意</b>，安裝 Raven 後還有<b>同工聊天</b>。宣教士信件和人員信件在<b>信件</b>資料夾中。週報設定、通訊目的、推播設定和 SMS 設定在<b>設定</b>資料夾中。"
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "<b>已連結的 AI 應用程式</b>報表（「設定」側邊欄的「模組設定」）列出每位有作用中連線的人員和應用程式：連線時間、權杖上次更新的時間，以及持有多少個有效權杖。它絕不會顯示權杖。若要登出應用程式，請使用通知中的連結，或開啟 <b>OAuth Bearer Token</b>，依人員和應用程式篩選，並刪除權杖或把其狀態設為已撤銷。人員也可以在自己的「第三方應用程式」頁面撤銷應用程式。"
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "<b>聯絡我們</b>頁面顯示教會地址，除非您在<b>聯絡我們設定</b>中勾選<b>聯絡地址與教會地址不同</b>並輸入另一個地址。聯絡表單傳來的訊息會寄到聯絡我們設定中的<b>轉寄電子郵件</b>，如果它是空的，則寄到教會的電子郵件。"
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "<b>現任宣教士</b>卡片會計算每位不是不活躍的宣教士，所以待處理的宣教士也會計入。點選卡片可開啟現任宣教士清單。側邊欄列出<b>宣教士</b>、<b>差會</b>、<b>宣教士信件</b>和<b>未讀信件</b>。<b>宣教士狀態</b>和<b>支持頻率</b>在<b>設定</b>資料夾中。"
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27290,8 +27309,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "教會 AI 設定的<b>私人記錄</b>部分會顯示在有 Flow 的網站上。其清單<b>僅供本機或零留存模型使用</b>列出記錄種類（DocType），Churchit 的 AI 按鈕只會透過 Private Work 傳送這些記錄，且只傳給標示為零留存或本機的模型。"
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "<b>報表</b>資料夾包含目前代禱清單、緊急代禱事項、本週結束、近期新增和近期蒙應允。事項狀態和事項類型在<b>設定</b>資料夾。摘要工作區也顯示<b>目前代禱事項</b>和<b>本月蒙應允的禱告</b>卡片。"
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27592,8 +27611,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "家庭主要聯絡人會成為家庭的主要聯絡人。設為孩子的人是孩子，其他人是成人。"
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "IRS 每年訂定新稅率。Churchit 會在十二月自動取得，<b>稅率表</b>（在「設定」資料夾中）顯示已有哪些年份。您可以在<b>薪資設定</b>中關閉此功能。"
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27736,8 +27755,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "研讀模組收錄聖經和您的講道。同工和會友在應用程式中閱讀聖經，牧師保存每篇講道的筆記、投影片和錄音，會友在會友入口網站背誦經文。已發佈的講道會顯示在您的網站上，有錄音時也會放進 Podcast。"
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "研讀工作區有聖經捷徑、講道數量，以及依月份統計的講道圖表。側邊欄列出<b>聖經</b>、<b>講道</b>、<b>講道系列</b>、<b>講道大綱</b>、<b>背誦經文</b>和<b>背經</b>報表。<b>聖經譯本</b>在<b>設定</b>資料夾中。"
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27748,8 +27767,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "支持結束日期不能早於支持開始日期。"
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "教會網站工作區顯示網頁數量、依類型統計的網頁圖表，以及首頁預覽。點選預覽可在新分頁中開啟網站。側邊欄列出<b>網頁</b>、<b>網頁表單</b>、<b>網站設定</b>、<b>網站佈景主題</b>、<b>關於我們設定</b>和<b>聯絡我們設定</b>。<b>入口網站設定</b>、<b>網站指令碼</b>、<b>網站側邊欄</b>和<b>網站路由 Meta</b> 在<b>設定</b>資料夾中。"
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28544,8 +28563,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "{0} 的成員和所有指名它的內容都會移到這個家庭，且 {0} 會被刪除。這個家庭保留自己的資料，並從 {0} 取得它所缺少的資料。合併後無法復原。"
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "選單是<b>入口網站設定</b>中的<b>選單</b>資料表（在教會網站側邊欄的設定資料夾中）。每一列的<b>角色</b>決定誰能看到它。要在選單中新增、移除或重新命名頁面，請更改該資料表。指向應用程式以外頁面的列（例如僅限會友的頁面）會開啟該頁面。在教會功能中關閉的頁面會從選單中消失。"
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28767,8 +28786,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "關於教會的頁面對會友也一樣可用：首頁、信條、講道、宣教、事工、關於我們、聯絡我們、地點、線上觀看、尋找小組、聯絡卡、訪客的代禱事項表單，以及您自己非僅限會友的網頁。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "人員側邊欄的上方是您每天使用的頁面：<b>人員</b>、<b>家庭</b>、<b>小組</b>、<b>名片簿</b>和<b>教會通訊錄</b>。其他頁面放在資料夾中：<b>關懷</b>、<b>來訪者與跟進</b>、<b>小組工具</b>、<b>會籍</b>、<b>日期</b>、<b>信件</b>、<b>資料</b>和<b>設定</b>。每個資料夾的最後是其報表。"
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29509,8 +29528,8 @@ msgid "They were baptized on {0}."
 msgstr "他們於 {0} 受洗。"
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "Frappe 自己的工具在 Framework 應用程式中，應用程式頁面只對系統管理員顯示。<b>設定</b>側邊欄列出教會需要的設定，例如使用者、電子郵件帳號（在「電子郵件」資料夾中）和列印設定（在「列印」資料夾中）。設定精靈會詢問您的教會將使用 Churchit 的哪些部分。若要稍後隱藏某個模組，請在<b>教會功能</b>中取消勾選。"
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29947,11 +29966,11 @@ msgstr "此報名已付款，因此只有教會管理員可以刪除。請改為
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "這個網站尚無法寄送電子郵件。請洽詢教會辦公室。"
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "這個網站還無法寄送電子郵件。請洽系統管理員新增寄信用的電子郵件帳號（設定 > 電子郵件 > 電子郵件帳號）。"
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "這個網站還無法寄送電子郵件。請洽系統管理員新增寄信用的電子郵件帳號（設定 > 通訊 > 電子郵件帳號）。"
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "這個網站還無法傳送簡訊。請洽系統管理員填寫 SMS 設定（設定 > 模組設定 > SMS 設定）。"
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "這個網站還無法傳送簡訊。請洽系統管理員填寫 SMS 設定（設定 > 通訊 > SMS 設定）。"
 
 msgid "This site cannot send texts."
 msgstr "這個網站無法傳送簡訊。"
@@ -30471,8 +30490,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "之後若要重新接納此人入會籍，請教會辦公室將其狀態設為活躍，並在其人員記錄上新增會籍人生大事。"
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "若要查看執行了什麼，請開啟流程的關聯分頁，或設定資料夾中的跟進動作執行記錄。<b>完成</b>表示動作已執行，<b>已略過</b>表示沒有事可做（例如此人沒有地址或已在小組中），<b>失敗</b>會顯示錯誤。失敗的動作不會再次執行。"
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31705,8 +31724,8 @@ msgid "Weekly Metrics"
 msgstr "每週統計"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "每週統計保存每週的數字，讓您可以看到教會長期的狀況：出席、首次來訪者、活躍會友、加入小組的人員、服事的人員，以及奉獻和奉獻者。Churchit 每晚會自動為每一週（有多間教會時則為每間教會）寫入一筆記錄。您可以在「摘要」側邊欄的「設定」資料夾中找到它。"
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "歡迎"
@@ -32769,8 +32788,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "可以。Churchit 提供英文和 Frappe 翻譯的每一種語言，另外還有史瓦希里語：南非荷蘭語、阿拉伯語、波士尼亞語、保加利亞語、緬甸語、克羅埃西亞語、捷克語、丹麥語、荷蘭語、芬蘭語、法語、德語、印地語、匈牙利語、印尼語、義大利語、高棉語、韓語、蒙古語、書面挪威語、波斯語、波蘭語、葡萄牙語、巴西葡萄牙語、羅馬尼亞語、俄語、塞爾維亞語（西里爾字母和拉丁字母）、簡體中文、斯洛維尼亞語、西班牙語、史瓦希里語、瑞典語、坦米爾語、泰語、繁體中文、土耳其語、烏克蘭語、烏茲別克語、越南語。系統管理員在<b>系統設定</b>中設定整個網站的語言。同工可以在使用者選單的<b>設定</b>中選擇自己的語言，系統管理員也可以在會友的使用者記錄上設定其語言。公開網站的訪客會看到其瀏覽器的語言。Frappe 預設會關閉部分語言。若要提供其中一種，系統管理員要先在<b>語言</b>清單中，勾選該語言的<b>已啟用</b>。最初的翻譯是由 AI 完成的，因此母語人士可能會發現可以改進的用詞。請到 <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a> 告訴我們。"
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "可以。大多數選項清單（例如類型和狀態）的最後都有<b>建立新的……</b>。教會管理員也可以在每個模組的「設定」資料夾中新增選項。若要為人員或家庭表單加入自己的欄位，請見人員手冊中的<a href=\"/desk/manual%3A-people\">教會欄位</a>。"
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "您已接受。"

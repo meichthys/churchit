@@ -5,7 +5,7 @@ sidebar_position: 12
 ---
 Churchit keeps its own fund ledger. If your church also uses an accounting system, such as QuickBooks, you can send it a journal of the gifts, expenses and fund transfers.
 
-1. Open **GL Account Mappings** and add one mapping for each record. **Mapping For** says what the record is, **Record** is the fund, payment type, expense type or church, and **Account** is the account exactly as your accounting system shows it.
+1. Open **GL Account Mappings** (in the Finances & Payroll folder of the Settings sidebar) and add one mapping for each record. **Mapping For** says what the record is, **Record** is the fund, payment type, expense type or church, and **Account** is the account exactly as your accounting system shows it.
 
 2. Map each fund to the account its money goes to, each payment type (such as Cash, Check and Online) to the account the money comes into, each expense type to its expense account, and your church to the account that pays its expenses.
 

@@ -9,4 +9,4 @@ Church Pastoral Care and Church Manager users look after the requests: they can 
 
 The Prayers workspace starts with the requests waiting for you: **Urgent Prayer Requests**, **Awaiting Approval** and **Ending This Week** (the open requests whose End Date is in the next 7 days). Below these, a chart shows the active requests by type. The sidebar lists **Prayer Requests**, **Awaiting Approval** and **Prayers**.
 
-The **Reports** folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the **Setup** folder. The Summary workspace also shows the **Active Prayer Requests** and **Prayers Answered This Month** cards.
+The **Reports** folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the **Prayer, Study & Missions** folder of the **Settings** sidebar. The Summary workspace also shows the **Active Prayer Requests** and **Prayers Answered This Month** cards.

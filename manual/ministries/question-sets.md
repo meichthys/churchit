@@ -16,7 +16,7 @@ For the children's camp, you make a Question Set with Child's T-shirt size (a ch
 
 ## Make a question set
 
-Open **Question Sets** (in the Forms folder of the Settings sidebar), click **Add Question Set** and give it a **Title**. Then add one row for each question:
+Open **Question Sets** (in the Forms folder of the Ministries sidebar), click **Add Question Set** and give it a **Title**. Then add one row for each question:
 
 - **Question**: the question as people read it, such as T-shirt size.
 
@@ -40,7 +40,7 @@ To use a Question Set as a form on its own, tick **Publish as a Form** in the We
 
 Click **Open Form** under Links on the Question Set to open it, and copy its address into a web page, an email or a QR code. The form asks for a first name, a last name and an email address, then the questions. Tick **Members Only** to let only signed-in members answer. Their answer is then linked to their own Person.
 
-Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows **Processed**. If it stays **New**, it still needs its person.
+Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows **Processed**. If it stays **New**, it still needs its person.
 
 To follow up each answer, add the trigger **Form Submitted** to a [Follow-up Workflow](../people/follow-up.md) and choose the Question Set (see [Follow-up](../people/follow-up.md) in the People manual).
 

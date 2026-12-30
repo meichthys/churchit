@@ -1240,8 +1240,8 @@ msgid "- <b>Sidebar</b>: the list next to the dock. It shows the pages of the mo
 msgstr "- <b>Pasek boczny</b>: lista obok docka. Pokazuje strony modułu, w którym jesteś. Strony, których używasz codziennie, są na górze, a pozostałe w folderach."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Setup folder."
-msgstr "- <b>Elementy zapisu</b> to rzeczy lub zadania, których potrzebuje spotkanie, takie jak jedzenie lub ustawienie krzeseł. Dodaj je do tabeli Elementy zapisu spotkania z polem <b>Potrzebna ilość</b>. Ludzie wybierają elementy i ilości w swoim zapisie, a <b>Ilość zapisana</b> przy spotkaniu sumuje je. Zaznacz <b>Ograniczone</b> przy elemencie, aby odmawiać zapisów po osiągnięciu jego ilości. Zapis, który tylko wnosi elementy, bez zaznaczonej Obecności, nie zajmuje miejsca. Listę elementów utworzysz w sekcji <b>Elementy zapisu</b> w folderze Ustawienia."
+msgid "- <b>Sign-Up Items</b> are things or jobs the event needs, such as food or setting up chairs. Add them to the event's Sign-Up Items table with the <b>Quantity Needed</b>. People choose items and quantities on their sign-up, and <b>Quantity Signed Up</b> on the event adds them up. Tick <b>Limited</b> on an item to refuse sign-ups once its quantity is reached. A sign-up that only brings items, with Attending unticked, doesn't take a place. You make the list of items under <b>Sign-Up Items</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "- <b>Sign-Ups</b>: <b>Upcoming</b> lists the member's places at events with their status (Confirmed, Pending, Waitlisted or Cancelled), <b>Open</b> lists the events that take sign-ups now, and <b>Attended</b> is the attendance history. An event with questions or choices opens the church's sign-up page, <a href=\"/desk/manual%3A-ministries\">/register</a>. While sign-ups are open, a member can change or cancel a sign-up, and a freed place goes to the next person on the waitlist."
@@ -1881,8 +1881,8 @@ msgid "- Click <b>Other Names</b> to add a <b>Prefix</b> (Mr., Mrs., Dr., Rev.),
 msgstr "- Kliknij <b>Inne imiona</b>, aby dodać <b>Tytuł</b> (Pan, Pani, Dr, Pastor), <b>Przyrostek</b> (Jr., Sr., III) i <b>Poprzednie nazwisko</b>, na przykład nazwisko panieńskie. Wyszukiwanie osoby znajduje też przezwisko i poprzednie nazwisko."
 
 #. Paragraph text in the Help Workspace
-msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The lists that other records choose from, such as types and statuses, are in the <b>Setup</b> folder at the bottom."
-msgstr "- Kliknij moduł w docku, aby go otworzyć. W jego pasku bocznym kliknij folder, aby go otworzyć. Listy, z których wybierają inne rekordy, takie jak typy i statusy, są w folderze <b>Ustawienia</b> na dole."
+msgid "- Click a module in the dock to open it, and click a folder in its sidebar to see what's in it. The settings are in one place: the <b>Settings</b> module near the bottom of the dock. Its sidebar has a folder for each part of the app, with its settings and the lists that other records choose from, such as types and statuses. The website is the exception: its settings are in <b>Web Site</b>, beside the pages, and <b>Website</b> in Settings takes you there. You see Settings only if your role can change something in it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "- Don't type rows in the Ledger by hand, because the balance follows the rows. Use a fund transfer or an expense instead."
@@ -2569,8 +2569,8 @@ msgid "- The station won't release a child to a restricted person. Only a Church
 msgstr "- Punkt meldunkowy odmawia wydania dziecka osobie objętej zakazem. Tylko Administrator kościoła może to zmienić i musi podać powód, który Churchit zapisuje z jego imieniem i nazwiskiem."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more Case Types in the Setup folder.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
-msgstr "- Status to <b>Rozmowa wstępna</b>, <b>Aktywny</b>, <b>Zamknięte</b> lub <b>Przekazane dalej</b> (przekazane innemu doradcy lub służbie).<br>- Więcej Typów spraw możesz dodać w folderze Ustawienia.<br>- W przypadku filii tylko kościół danej osoby może dla niej otworzyć sprawę poradnictwa."
+msgid "- The status is <b>Intake</b>, <b>Active</b>, <b>Closed</b> or <b>Referred</b> (passed on to another counselor or service).<br>- You can add more under <b>Counseling Case Types</b>, in the Events &amp; Ministries folder of the Settings sidebar.<br>- If you have branch churches, only the person's own church can open a counseling case for them."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "- The suggestion is made in the background and appears a moment after the request is saved. Only Church Pastoral Care, Church Manager and System Manager users see it. The person who asked, the prayer team and other staff never see it."
@@ -3066,12 +3066,12 @@ msgid "1. In Rock, open <b>Tools</b>, then <b>Reports</b>, and add a report for 
 msgstr "1. W Rock otwórz <b>Tools</b>, potem <b>Reports</b> i dodaj raport dla encji Person."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
-msgstr "1. Na liście Zestawienia ofiar kliknij <b>Wyślij zestawienia e-mailem</b>.<br>2. Wpisz te same Od daty i Do daty i kliknij <b>Wyślij e-mailem</b>."
+msgid "1. In the <b>Settings</b> sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. In the Setup folder of the sidebar, click <b>Data Imports</b>, then <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Giving Import</b> and keep <b>Insert New Records</b>."
-msgstr "1. W folderze Ustawienia na pasku bocznym kliknij <b>Importy danych</b>, a potem <b>Dodaj import danych</b>. Ustaw <b>Typ dokumentu</b> na <b>Import ofiar</b> i zostaw <b>Wstaw nowe rekordy</b>."
+msgid "1. In the Giving Statements list, click <b>Email Statements</b>.<br>2. Enter the same From Date and To Date, and click <b>Email</b>."
+msgstr "1. Na liście Zestawienia ofiar kliknij <b>Wyślij zestawienia e-mailem</b>.<br>2. Wpisz te same Od daty i Do daty i kliknij <b>Wyślij e-mailem</b>."
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. In the Stripe Dashboard, open <b>Payments</b>, set the dates and click <b>Export</b>."
@@ -3158,8 +3158,8 @@ msgid "1. Open <b>Discipline Cases</b> (in the Membership folder) and click <b>A
 msgstr "1. Otwórz <b>Sprawy dyscypliny kościelnej</b> (w folderze Członkostwo) i kliknij <b>Dodaj Sprawę dyscypliny kościelnej</b>.<br>2. Wybierz <b>Osobę</b>.<br>3. W polu <b>Podsumowanie</b> opisz problem w kilku rzeczowych słowach.<br>4. Zapisz."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "1. Open <b>Employers</b> (in the Setup folder) and click <b>Add Payroll Employer</b>."
-msgstr "1. Otwórz <b>Pracodawcy</b> (w folderze Ustawienia) i kliknij <b>Dodaj Pracodawca</b>."
+msgid "1. Open <b>Employers</b> and click <b>Add Payroll Employer</b>."
+msgstr "1. Otwórz <b>Pracodawcy</b> i kliknij <b>Dodaj Pracodawca</b>."
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "1. Open <b>Events</b> and click <b>Add Church Event</b>.<br>2. Type the name, choose the <b>Type</b> (such as Sunday Morning Service or Group Meeting) and the <b>Associated Ministry</b>, and set the <b>Start Date</b>, <b>Start Time</b> and <b>End Time</b>. Add the address if it isn't at the church.<br>3. To show it on the public website, tick <b>Publish</b> in the <b>Website and Streaming</b> section.<br>4. Save."
@@ -3178,8 +3178,8 @@ msgid "1. Open <b>Follow-up Workflows</b> and click <b>Add Follow-up Workflow</b
 msgstr "1. Otwórz <b>Procesy dalszego kontaktu</b> i kliknij <b>Dodaj proces dalszego kontaktu</b>. Nadaj mu nazwę."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "1. Open <b>GL Account Mappings</b> and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
-msgstr "1. Otwórz <b>Mapowania kont GL</b> i dodaj jedno mapowanie dla każdego rekordu. <b>Mapowanie dla</b> mówi, czym jest rekord, <b>Rekord</b> to fundusz, typ płatności, typ wydatku lub kościół, a <b>Konto</b> to konto dokładnie tak, jak pokazuje je Twój system księgowy."
+msgid "1. Open <b>GL Account Mappings</b> (in the Finances &amp; Payroll folder of the Settings sidebar) and add one mapping for each record. <b>Mapping For</b> says what the record is, <b>Record</b> is the fund, payment type, expense type or church, and <b>Account</b> is the account exactly as your accounting system shows it."
+msgstr ""
 
 #. Paragraph text in the Manual: Finances Workspace
 msgid "1. Open <b>Giving Statements</b> and click <b>Generate Statements</b>.<br>2. Check the <b>From Date</b> and <b>To Date</b>. They start as January 1 to December 31 of last year."
@@ -3416,8 +3416,8 @@ msgid "2. In <b>Send As</b>, choose <b>Email</b> or <b>Text Message</b>."
 msgstr "2. W polu <b>Wyślij jako</b> wybierz <b>E-mail</b> lub <b>Wiadomość SMS</b>."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "2. In Churchit, open <b>Data Imports</b> in the Data folder and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
-msgstr "2. W Churchit otwórz <b>Import danych</b> w folderze Dane i kliknij <b>Dodaj import danych</b>. Ustaw <b>Typ dokumentu</b> na <b>Planning Center Import</b>."
+msgid "2. In Churchit, open <b>Data Imports</b> in the Settings sidebar and click <b>Add Data Import</b>. Set <b>Document Type</b> to <b>Planning Center Import</b>."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "2. In the <b>Top Bar Items</b> table, click <b>Add Row</b>."
@@ -7083,8 +7083,8 @@ msgid "A Group is a set of people with a shared purpose: a small group, a Sunday
 msgstr "Grupa to zbiór osób ze wspólnym celem: mała grupa, zajęcia szkółki niedzielnej, chór, komitet. Grupy mają członków z rolami, na przykład Lider, spotykają się w stałych terminach i mogą pozwalać członkom na dołączanie z portalu członkowskiego lub ze strony internetowej."
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find Locations in the <b>Setup</b> folder of the sidebar."
-msgstr "Lokalizacja to miejsce, w którym są sale i przedmioty, takie jak budynek, piętro lub szopa magazynowa. Lokalizacje mogą się mieścić jedna w drugiej: Budynek główny zawiera Parter, który zawiera sale lekcyjne. Lokalizacje są w folderze <b>Ustawienia</b> na pasku bocznym."
+msgid "A Location is a place where you have rooms and assets, such as a building, a floor or a storage shed. Locations can sit inside each other: the Main Building holds the Ground Floor, which holds the classrooms. You'll find <b>Locations</b> in the Operations sidebar, under Meeting Minutes."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "A Member Transfer records a member who moves to another church, or comes from one, often with a letter of transfer between the churches. Church Manager and Church People Editor users handle transfers."
@@ -8175,6 +8175,10 @@ msgstr "Proces może sam wykonywać pracę, gdy karta się otwiera, dociera do k
 msgid "A {0} keeps its ID. To combine two records of one {0}, merge one into the other."
 msgstr "{0} zachowuje swoje ID. Aby połączyć dwa rekordy jednego obiektu ({0}), scal jeden z drugim."
 
+#. Label of a Sidebar Item
+msgid "AI"
+msgstr "AI"
+
 #. Label of the exposure_html (HTML) field in DocType 'Cit AI Settings'
 msgid "AI Access"
 msgstr "Dostęp AI"
@@ -8258,8 +8262,8 @@ msgid "AI in other apps on this site, such as Frappe Builder, Frappe Assistant C
 msgstr "AI w innych aplikacjach na tej stronie, takich jak Frappe Builder, Frappe Assistant Core i Raven."
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the Module Settings folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
-msgstr "AI kontroluje <b>Użyj AI w Churchit</b> w Ustawieniach AI (w folderze Ustawienia modułów na pasku bocznym Ustawienia). Na nowej stronie jest wyłączone, a aktualizacja Churchit wyłączyła je na starszych stronach. Pracownicy kościoła mogą czytać Ustawienia AI, ale zmieniać je mogą tylko Administratorzy kościoła i Menedżerowie systemu."
+msgid "AI is controlled by <b>Use AI in Churchit</b> in AI Settings (in the AI folder of the Settings sidebar). It's off on a new site, and a Churchit update turned it off on older sites too. Church Staff can read AI Settings, but only Church Managers and System Managers can change it."
+msgstr ""
 
 msgid "AI is off on this site. This choice applies when someone turns AI on."
 msgstr "AI jest wyłączone na tej witrynie. Ten wybór zadziała, gdy ktoś włączy AI."
@@ -10340,20 +10344,20 @@ msgid "Beliefs capture your doctrinal statements and can be published to the pub
 msgstr "Zasady wiary zawierają Twoje wyznanie doktrynalne i można je opublikować na stronie internetowej."
 
 #. Paragraph text in the Manual: Finances Workspace
-msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and Data Imports are in the <b>Setup</b> folder."
-msgstr "Pod nimi wykresy pokazują cotygodniowe ofiary, ofiary według funduszy, wydatki i podsumowanie budżetu. Pasek boczny wymienia <b>Kolekty</b>, <b>Darowizny online</b>, <b>Wydatki</b>, <b>Fundusze</b>, <b>Deklaracje</b> i <b>Wnioski o pomoc finansową</b>. Raporty są w folderach <b>Ofiary</b>, <b>Przegląd funduszy</b>, <b>Wydatki i budżety</b> oraz <b>Księgowość</b>. Ustawienia ofiar, Typy płatności, Typy wydatków i Importy danych są w folderze <b>Ustawienia</b>."
+msgid "Below that, charts show weekly giving, giving by fund, expenses and the budget summary. The sidebar lists <b>Collections</b>, <b>Online Donations</b>, <b>Expenses</b>, <b>Funds</b>, <b>Pledges</b> and <b>Alms Requests</b>. The reports are in the <b>Giving</b>, <b>Fund Activity</b>, <b>Expenses &amp; Budgets</b> and <b>Accounting</b> folders. Giving Settings, Payment Types, Expense Types and GL Account Mappings are in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year."
 msgstr "Pod nimi karty liczą członków, rodziny i grupy, nowych odwiedzających, nowych członków z ostatnich 30 dni oraz osoby, które mogły przestać przychodzić. Wykresy pokazują nowych członków według miesięcy i chrzty według lat."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Reports</b> and <b>Setup</b>."
-msgstr "Pod nimi karty liczą służby i pieśni, a wykres pokazuje tygodniową obecność z ostatnich trzech miesięcy. Pasek boczny wymienia <b>Spotkania</b>, <b>W tym tygodniu</b>, <b>Służby</b>, <b>Punkt meldunkowy</b>, <b>Pieśni</b> i <b>Sprawy poradnictwa</b>. Foldery zawierają <b>Planowanie spotkań</b> (zapisy i ich raporty), <b>Obecność</b>, <b>Zespoły służby</b>, <b>Raporty</b> i <b>Ustawienia</b>."
+msgid "Below these, cards count the ministries and the songs, and a chart shows the weekly attendance of the last three months. The sidebar lists <b>Events</b>, <b>Coming Up This Week</b>, <b>Ministries</b>, <b>Check-In Station</b>, <b>Songs</b> and <b>Counseling Cases</b>. The folders hold <b>Event Planning</b> (sign-ups and their reports), <b>Attendance</b>, <b>Ministry Teams</b>, <b>Forms</b> (question sets and the answers to them) and <b>Reports</b>. Check-In Settings and the types, such as Event Types, are in the <b>Events &amp; Ministries</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Operations Workspace
-msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b> and <b>Meeting Minutes</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders. <b>Locations</b> is in the <b>Setup</b> folder."
-msgstr "Pod nimi wykresy pokazują otwarte zadania według priorytetu oraz zaaprobowane i zakończone rezerwacje sal w każdym tygodniu. Pasek boczny wymienia <b>Sale</b>, <b>Rezerwacje sal</b>, <b>Przedmioty</b>, <b>Zadania</b> i <b>Protokoły zebrań</b>. Folder <b>Raporty</b> zawiera Wykorzystanie sal, Wypożyczone przedmioty i Otwarte zlecenia prac kościoła. <b>Lokalizacje</b> są w folderze <b>Ustawienia</b>."
+msgid "Below these, charts show the open tasks by priority and the approved and completed room bookings for each week. The sidebar lists <b>Rooms</b>, <b>Room Bookings</b>, <b>Assets</b>, <b>Tasks</b>, <b>Meeting Minutes</b> and <b>Locations</b>. The <b>Reports</b> folder holds Room Usage, Assets on Loan and Open Church Work Orders."
+msgstr ""
 
 msgid "Benevolence Requests"
 msgstr "Wnioski o pomoc finansową"
@@ -10954,10 +10958,6 @@ msgstr "Typ sprawy"
 #. Description of a step in the Form Tour 'Counseling Case'
 msgid "Case Type keeps the subject coarse (Marriage, Grief, Finances) so the case list can be read and counted without anyone opening the notes."
 msgstr "Typ sprawy określa temat ogólnie (małżeństwo, żałoba, finanse), więc listę spraw można czytać i liczyć bez otwierania notatek."
-
-#. Label of a Sidebar Item
-msgid "Case Types"
-msgstr "Typy spraw"
 
 msgid "Cash"
 msgstr "Gotówka"
@@ -11682,11 +11682,6 @@ msgstr "Spotkanie kościelne"
 msgid "Church Events"
 msgstr "Spotkania kościoła"
 
-#. Label of a Sidebar Item
-#. Label of a shortcut in the Settings Workspace
-msgid "Church Features"
-msgstr "Opcje kościoła"
-
 msgid "Church Features apply to every church. Only someone who works across every church can change them."
 msgstr "Opcje kościoła dotyczą każdego kościoła. Zmieniać je może tylko ktoś, kto pracuje we wszystkich kościołach."
 
@@ -11966,6 +11961,11 @@ msgstr "AI w Churchit"
 msgid "Churchit AI actions"
 msgstr "Działania AI w Churchit"
 
+#. Label of a Sidebar Item
+#. Label of a shortcut in the Settings Workspace
+msgid "Churchit Features"
+msgstr "Opcje Churchit"
+
 msgid "Churchit Manual in Flow knowledge"
 msgstr "Podręcznik Churchit w wiedzy Flow"
 
@@ -12236,8 +12236,8 @@ msgid "Churchit shows the slides of a <a href=\"/desk/manual%3A-study\">Sermon</
 msgstr "Churchit pokazuje slajdy <a href=\"/desk/manual%3A-study\">Kazania</a> na pełnym ekranie w przeglądarce: otwórz kazanie i kliknij <b>Pokaż</b>. Podręcznik Nauczanie wyjaśnia, jak zbudować slajdy i co widzą odwiedzający na opublikowanym kazaniu. Notatki do slajdów pokazują się na ekranie, więc nie pisz tam prywatnych notatek. Do prezentowania pieśni lub dla bardziej złożonych nabożeństw polecamy <a href=\"https://freeshow.app/\">FreeShow</a>."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Setup folder."
-msgstr "Churchit zaczyna z typami spotkań takimi jak Nabożeństwo niedzielne rano, Spotkanie modlitewne, Wieczerza Pańska, Chrzest i Spotkanie grupy. Możesz dodać więcej w sekcji <b>Typy spotkań</b> w folderze Ustawienia."
+msgid "Churchit starts with event types such as Sunday Morning Service, Prayer Meeting, Communion, Baptism and Group Meeting. You can add more under <b>Event Types</b> in the Events &amp; Ministries folder of the Settings sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Church Payroll Workspace
 msgid "Churchit stops a pay run that still has one of the two taxes, because paying it can end the church's choice. If an earlier payday took one of them by mistake, give it back with a Correction before you type the day."
@@ -13659,6 +13659,10 @@ msgstr "Nie można rozpocząć płatności. Spróbuj ponownie."
 msgid "Counseling Case"
 msgstr "Sprawa poradnictwa"
 
+#. Label of a Sidebar Item
+msgid "Counseling Case Types"
+msgstr "Typy spraw poradnictwa"
+
 #. Title of an Onboarding Step
 #. Label of a Sidebar Item
 msgid "Counseling Cases"
@@ -14554,8 +14558,8 @@ msgid "Each action runs once for each card and event, and is never retried."
 msgstr "Każde działanie wykonuje się raz dla każdej karty i zdarzenia. Nigdy nie jest ponawiane."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Settings sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
-msgstr "Każda odpowiedź to Odpowiedź formularza, w folderze Formularze na pasku bocznym Ustawień oraz na zakładce Powiązania w jej Kwestionariuszu. Gdy gość wyśle formularz, Churchit znajduje osobę o tym samym imieniu, nazwisku i e-mailu albo dodaje ją jako Odwiedzającego z Formularzem źródłowym. Odpowiedź pokazuje wtedy <b>Przetworzone</b>. Odpowiedź, która pozostaje <b>Nowa</b>, nadal potrzebuje swojej osoby."
+msgid "Each answer is saved as a Form Response, which you'll find in the Forms folder of the Ministries sidebar and on the Connections tab of its Question Set. After a guest sends a form, Churchit finds the person with the same name and email, or adds them as a Visitor with the Source Form. The response then shows <b>Processed</b>. If it stays <b>New</b>, it still needs its person."
+msgstr ""
 
 #. Paragraph text in the Manual: Ministries Workspace
 msgid "Each answer keeps the question as it was asked, so changing the set later doesn't change old answers. If you have more than one church, a Question Set belongs to one of them. Tick <b>Shared with All Churches</b> to let every church use it."
@@ -14612,8 +14616,8 @@ msgid "Each holder of this position who has a login gets these role profiles whi
 msgstr "Każda osoba, która zajmuje to stanowisko i ma login, dostaje te profile ról, dopóki stanowisko jest otwarte, a traci je, gdy stanowisko się kończy. Zmienić je może tylko Administrator systemu."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background."
-msgstr "Każdy import przechodzi przez narzędzie Frappe <b>Import danych</b> w folderze Dane paska bocznego Osoby. Odczytuje plik, pokazuje podgląd i dodaje osoby w tle."
+msgid "Each import goes through Frappe's <b>Data Import</b> tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "Each internet address can send the form at most 10 times a minute. Guests on the church Wi-Fi share one address, so on a busy Sunday someone may see \"too many requests\". They can send the card again a minute later."
@@ -15186,6 +15190,10 @@ msgstr "Spotkanie: {0}"
 #. Title of an Onboarding Step
 msgid "Events"
 msgstr "Spotkania"
+
+#. Label of a Sidebar Item
+msgid "Events & Ministries"
+msgstr "Spotkania & Służby"
 
 #. Label of a Sidebar Item
 msgid "Events Report"
@@ -15772,6 +15780,10 @@ msgstr "Podsumowanie finansów"
 #. Label of the enable_finances (Check) field in DocType 'Cit Features'
 msgid "Finances"
 msgstr "Finanse"
+
+#. Label of a Sidebar Item
+msgid "Finances & Payroll"
+msgstr "Finanse & Płace"
 
 #. Label of a Sidebar Item
 msgid "Finances Manual"
@@ -16863,6 +16875,10 @@ msgstr "Grupa {0} należy do innego kościoła."
 #. Label of a Sidebar Item
 msgid "Groups"
 msgstr "Grupy"
+
+#. Label of a Sidebar Item
+msgid "Groups & Care"
+msgstr "Grupy & Opieka"
 
 msgid "Groups I Lead"
 msgstr "Grupy, które prowadzę"
@@ -19894,10 +19910,6 @@ msgstr "Sprawdzenie modelu"
 msgid "Module Profile"
 msgstr "Profil modułu"
 
-#. Label of a Sidebar Item
-msgid "Module Settings"
-msgstr "Ustawienia modułów"
-
 #. Label of the section_modules (Section Break) field in DocType 'Cit Features'
 msgid "Modules"
 msgstr "Moduły"
@@ -21714,8 +21726,8 @@ msgid "Open <b>Churchit Features</b> and go to the <b>Website Pages</b> section,
 msgstr "Otwórz <b>Opcje kościoła</b> i otwórz sekcję <b>Strony internetowe</b>. Każda strona, którą Churchit umieszcza na stronie internetowej, ma wiersz. Odznacz <b>Włączone</b> w wierszu i zapisz, aby wyłączyć tę stronę. Odwiedzający zobaczą wtedy „Page not found”, jej formularz nie przyjmie nowych wpisów, a jej linki znikną z menu, stopki, portalu członkowskiego i mapy witryny. Nic nie jest usuwane. Zaznacz Włączone ponownie, aby przywrócić stronę."
 
 #. Paragraph text in the Manual: Ministries Workspace
-msgid "Open <b>Question Sets</b> (in the Forms folder of the Settings sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
-msgstr "Otwórz <b>Kwestionariusze</b> (w folderze Formularze na pasku bocznym Ustawień), kliknij <b>Dodaj kwestionariusz</b> i nadaj mu <b>Tytuł</b>. Potem dodaj jeden wiersz dla każdego pytania:"
+msgid "Open <b>Question Sets</b> (in the Forms folder of the Ministries sidebar), click <b>Add Question Set</b> and give it a <b>Title</b>. Then add one row for each question:"
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "Open <b>Webhooks</b> and add one:"
@@ -23172,6 +23184,14 @@ msgstr "Prośba modlitewna"
 msgid "Prayer Request (Anonymous)"
 msgstr "Prośba modlitewna (anonimowa)"
 
+#. Label of a Sidebar Item
+msgid "Prayer Request Statuses"
+msgstr "Statusy próśb modlitewnych"
+
+#. Label of a Sidebar Item
+msgid "Prayer Request Types"
+msgstr "Typy próśb modlitewnych"
+
 #. Label of the prayer_requests (Table) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin'
 #. Label of the show_prayer_requests (Check) field in DocType 'Cit Bulletin
@@ -23250,6 +23270,10 @@ msgstr "Prośby modlitewne, tematy modlitwy i śledzenie wysłuchanych modlitw."
 
 msgid "Prayer team only"
 msgstr "Tylko zespół modlitewny"
+
+#. Label of a Sidebar Item
+msgid "Prayer, Study & Missions"
+msgstr "Modlitwa, Nauczanie & Misje"
 
 #. Title of an Onboarding Step
 #. Title of a Sidebar
@@ -24455,17 +24479,9 @@ msgstr "Zgłoś mimo to"
 msgid "Request Sent"
 msgstr "Prośba wysłana"
 
-#. Label of a Sidebar Item
-msgid "Request Statuses"
-msgstr "Statusy próśb"
-
 #. Label of the reference_doctype (Link) field in DocType 'Cit AI Suggestion'
 msgid "Request Type"
 msgstr "Typ prośby"
-
-#. Label of a Sidebar Item
-msgid "Request Types"
-msgstr "Typy próśb"
 
 msgid "Request deleted."
 msgstr "Prośbę usunięto."
@@ -25972,11 +25988,6 @@ msgstr "Widoczne na publicznej stronie internetowej: {0}"
 msgid "Shown on the website footer, the Contact Us page, printed letterheads and bulletins."
 msgstr "Wyświetlane w stopce strony internetowej, na stronie Kontakt, na drukowanych papierach firmowych i w biuletynach."
 
-#. Description of the 'company_introduction' field in DocType 'About Us
-#. Settings'
-msgid "Shown only when the Church record has no About text. Foundations > Churches > About is the place for the introduction of your church."
-msgstr "Pokazywane tylko wtedy, gdy rekord Kościoła nie ma tekstu O nas. Podstawy > Kościoły > O nas to miejsce na wprowadzenie o Twoim kościele."
-
 #, python-brace-format
 msgid "Shown to signed-in members: {0}"
 msgstr "Widoczne dla zalogowanych członków: {0}"
@@ -26844,6 +26855,10 @@ msgstr "Przełącz na biurko"
 msgid "Switch light or dark mode"
 msgstr "Przełącz tryb jasny lub ciemny"
 
+#. Label of a Sidebar Item
+msgid "System"
+msgstr "System"
+
 #. Name of a role
 msgid "System Manager"
 msgstr "Administrator systemu"
@@ -27037,6 +27052,10 @@ msgstr "Grafik zespołu"
 msgid "Team leaders see these dates, and the schedule skips you when it fills places."
 msgstr "Liderzy zespołów widzą te daty, a grafik pomija Cię przy obsadzaniu miejsc."
 
+#. Label of a Sidebar Item
+msgid "Technical"
+msgstr "Techniczne"
+
 msgid "Tell us a little about yourself, and we will be in touch."
 msgstr "Napisz nam kilka słów o sobie, a odezwiemy się do Ciebie."
 
@@ -27228,24 +27247,24 @@ msgid "The <b>Care Board</b> shows the open requests as cards, with a column for
 msgstr "<b>Tablica opieki</b> pokazuje otwarte prośby jako karty w kolumnie dla każdego statusu. Przeciągnij kartę do innej kolumny, aby zmienić jej status. Otwórz ją ze skrótu Tablica opieki w obszarze roboczym Osoby albo wybierz <b>Kanban</b> w menu widoków listy. Wpisz, co zrobiono, w <b>Notatkach o rozwiązaniu</b>. Ponowne otwarcie rozwiązanej prośby wraca na listę Do zrobienia opiekuna."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b> and the <b>Payroll Register</b>. Your employers are in the <b>Setup</b> folder."
-msgstr "Obszar roboczy <b>Płace kościoła</b> pokazuje <b>Płatności i formularze</b> (co trzeba jeszcze zapłacić lub złożyć), <b>Do zapłaty z tytułu płac</b> (łączną sumę) i wykres kosztu płac w każdym miesiącu. Pasek boczny zawiera <b>Listy płac</b>, <b>Pracownicy</b>, <b>Płatności i formularze</b> oraz <b>Rejestr płac</b>. Pracodawcy są w folderze <b>Ustawienia</b>."
+msgid "The <b>Church Payroll</b> workspace shows <b>Payments and Forms</b> (what you still have to pay or file), <b>Payroll Money Owed</b> (the total of it) and a chart of what payroll cost each month. The sidebar lists <b>Pay Runs</b>, <b>Workers</b>, <b>Payments and Forms</b>, the <b>Payroll Register</b>, <b>Employers</b>, <b>US Tax Answers</b> and <b>Tax Tables</b>. <b>Payroll Settings</b> is in the <b>Finances &amp; Payroll</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
-msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder, and Bulletin Settings, Communication Purposes, Push Settings and SMS Settings in the <b>Setup</b> folder."
-msgstr "Obszar roboczy <b>Komunikacja</b> ma dwa skróty: <b>Zaplanowane e-maile</b> (e-maile czekające na wysłanie, najbliższe na początku) i <b>Listy do udostępnienia</b>. Pod nimi wykres pokazuje e-maile kościoła wysłane w każdym miesiącu. Pasek boczny zawiera <b>E-maile kościoła</b>, <b>Biuletyny</b>, <b>Szablony e-maili</b>, <b>Listy do udostępnienia</b>, <b>Zgody na komunikację</b> oraz, gdy zainstalowano Raven, <b>Czat pracowników</b>. Listy misjonarzy i Listy od osób są w folderze <b>Listy</b>. Ustawienia biuletynu, Cele komunikacji, Ustawienia powiadomień push i Ustawienia SMS są w folderze <b>Ustawienia</b>."
+msgid "The <b>Communications</b> workspace has two shortcuts: <b>Scheduled Emails</b> (the emails waiting to be sent, soonest first) and <b>Letters To Be Shared</b>. Below them, a chart shows the Church Emails sent each month. The sidebar lists <b>Church Emails</b>, <b>Bulletins</b>, <b>Email Templates</b>, <b>Letters To Be Shared</b>, <b>Communication Consents</b> and, when Raven is installed, <b>Staff Chat</b>. You'll find Missionary Letters and Person Letters in the <b>Letters</b> folder. Bulletin Settings, Communication Purposes, Push Settings and SMS Settings are in the <b>Communications</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "The <b>Connected AI Apps</b> report (Settings sidebar, Module Settings) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
-msgstr "Raport <b>Połączone aplikacje AI</b> (pasek boczny Ustawienia, Ustawienia modułów) wymienia każdą osobę i aplikację z aktywnym połączeniem: kiedy się połączyła, kiedy jej token był ostatnio odświeżony i ile aktywnych tokenów ma. Nigdy nie pokazuje tokenu. Aby wylogować aplikację, użyj linku w powiadomieniu albo otwórz <b>OAuth Bearer Token</b>, przefiltruj według osoby i aplikacji i usuń tokeny lub ustaw ich Status na Unieważnione. Osoba może też odwołać aplikację na własnej stronie Aplikacje zewnętrzne."
+msgid "The <b>Connected AI Apps</b> report (Settings sidebar, AI) lists each person and app with an active connection: when it connected, when its token last refreshed, and how many active tokens it holds. It never shows a token. To sign an app out, use the link in the notice, or open <b>OAuth Bearer Token</b>, filter by the person and the app, and delete the tokens or set their Status to Revoked. A person can also revoke an app on their own Third Party Apps page."
+msgstr ""
 
 #. Paragraph text in the Manual: Website Workspace
 msgid "The <b>Contact Us</b> page shows the church address, unless you tick <b>Contact address differs from the church address</b> in <b>Contact Us Settings</b> and type another one. Messages from the contact form go to <b>Forward To Email</b> in Contact Us Settings, or to the email of the Church when that's empty."
 msgstr "Strona <b>Kontakt</b> pokazuje adres kościoła, chyba że zaznaczysz <b>Adres kontaktowy jest inny niż adres kościoła</b> w <b>Ustawieniach formularza kontaktowego</b> i wpiszesz inny. Wiadomość z formularza kontaktowego trafia na adres z pola <b>Prześlij na e-mail</b> w Ustawieniach formularza kontaktowego albo na e-mail Kościoła, gdy to pole jest puste."
 
 #. Paragraph text in the Manual: Missions Workspace
-msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Setup</b> folder."
-msgstr "Karta <b>Obecni misjonarze</b> liczy każdego misjonarza, który nie jest nieaktywny, więc oczekujący też się liczą. Kliknij kartę, aby otworzyć listę Obecnych misjonarzy. Pasek boczny zawiera <b>Misjonarze</b>, <b>Organizacje misyjne</b>, <b>Listy misjonarzy</b> i <b>Nieprzeczytane listy</b>. <b>Statusy misjonarzy</b> i <b>Częstotliwości wsparcia</b> są w folderze <b>Ustawienia</b>."
+msgid "The <b>Current Missionaries</b> card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists <b>Missionaries</b>, <b>Missionary Agencies</b>, <b>Missionary Letters</b> and <b>Letters Not Yet Read</b>. <b>Missionary Statuses</b> and <b>Support Frequencies</b> are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Directory</b> page of the member portal lists the people of the member's church, so members can find each other. To turn it on, tick <b>Member Directory</b> in <b>People Settings</b>."
@@ -27288,8 +27307,8 @@ msgid "The <b>Private Records</b> part of AI Settings shows on a site with Flow.
 msgstr "Część <b>Prywatne rekordy</b> w Ustawieniach AI pokazuje się na stronie z Flow. Jej lista <b>Tylko dla modeli lokalnych lub bez przechowywania</b> wymienia rodzaje rekordów (DocType), które przyciski AI w Churchit wysyłają tylko przez Private Work i tylko do modelu z etykietą Bez przechowywania lub Lokalny."
 
 #. Paragraph text in the Manual: Prayers Workspace
-msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Request Statuses and Request Types are in the <b>Setup</b> folder. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
-msgstr "Folder <b>Raporty</b> zawiera Aktualną listę modlitewną, Pilne prośby modlitewne, Kończące się w tym tygodniu, Ostatnio dodane i Ostatnio wysłuchane. Statusy próśb i Typy próśb są w folderze <b>Ustawienia</b>. Obszar roboczy Podsumowanie pokazuje też karty <b>Aktywne prośby modlitewne</b> i <b>Wysłuchane modlitwy w tym miesiącu</b>."
+msgid "The <b>Reports</b> folder holds the Active Prayer List, Urgent Prayer Requests, Ending This Week, Recently Created and Recently Answered. Prayer Request Types and Prayer Request Statuses are in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar. The Summary workspace also shows the <b>Active Prayer Requests</b> and <b>Prayers Answered This Month</b> cards."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The <b>Stay in Touch</b> boxes, <b>Email Me Church News and Events</b> and <b>Text Me Church News and Events</b>, record the guest's yes to Church News (see <a href=\"/desk/manual%3A-communications\">Consent</a> in the Communications manual)."
@@ -27590,8 +27609,8 @@ msgid "The Household Primary Contact becomes the family's Primary Contact. Anyon
 msgstr "Główny kontakt gospodarstwa domowego zostaje Głównym kontaktem rodziny. Osoba z ustawionym Dzieckiem jest Dzieckiem, a pozostałe są Dorosłymi."
 
 #. Paragraph text in the Manual: Church Payroll Workspace
-msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> (in the Setup folder) shows which years are there. In <b>Payroll Settings</b> you can turn this off."
-msgstr "IRS co roku ustala nowe stawki. Churchit pobiera je sam w grudniu, a <b>Tabele podatkowe</b> (w folderze Ustawienia) pokazują, które lata są dostępne. W <b>Ustawienia płac</b> możesz to wyłączyć."
+msgid "The IRS sets new rates each year. Churchit gets them by itself in December, and <b>Tax Tables</b> shows which years are there. In <b>Payroll Settings</b> you can turn this off."
+msgstr ""
 
 #. Paragraph text in the Manual: People Workspace
 msgid "The Inactivity Candidates and First-Time Visitors cards on the People workspace count the people on these lists in your church."
@@ -27734,8 +27753,8 @@ msgid "The Study module holds the Bible and your sermons. Staff and members read
 msgstr "Moduł Nauczanie zawiera Biblię i Twoje kazania. Pracownicy i członkowie czytają Biblię w aplikacji, pastor prowadzi każde kazanie z notatkami, slajdami i nagraniem, a członkowie uczą się Pisma Świętego na pamięć w portalu członkowskim. Opublikowane kazania pojawiają się w witrynie, a w podcaście, jeśli mają nagranie audio."
 
 #. Paragraph text in the Manual: Study Workspace
-msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Setup</b> folder."
-msgstr "W obszarze Nauczanie jest skrót do Biblii, liczba Twoich kazań i wykres kazań według miesięcy. Pasek boczny zawiera <b>Biblię</b>, <b>Kazania</b>, <b>Serie kazań</b>, <b>Konspekty kazań</b>, <b>Wersety do zapamiętania</b> i raport <b>Wersety na pamięć</b>. <b>Przekłady Biblii</b> są w folderze <b>Ustawienia</b>."
+msgid "The Study workspace has a shortcut to the Bible, a count of your sermons and a chart of sermons by month. The sidebar lists <b>Bible</b>, <b>Sermons</b>, <b>Sermon Series</b>, <b>Sermon Handouts</b>, <b>Bible Memory Items</b> and the <b>Bible Memory</b> report. <b>Bible Translations</b> is in the <b>Prayer, Study &amp; Missions</b> folder of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of the 'Summary and Help' (Check) field in DocType 'Cit
 #. Features'
@@ -27746,8 +27765,8 @@ msgid "The Support End Date cannot be before the Support Start Date."
 msgstr "Data zakończenia wsparcia nie może być wcześniejsza niż data rozpoczęcia."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b> and <b>Contact Us Settings</b>. You'll find <b>Portal Settings</b>, <b>Website Script</b>, <b>Website Sidebars</b> and <b>Website Route Meta</b> in the <b>Setup</b> folder."
-msgstr "Obszar Strona kościoła pokazuje liczbę stron internetowych, wykres stron według typu i podgląd Twojej strony głównej. Kliknij podgląd, aby otworzyć stronę internetową w nowej zakładce. Pasek boczny zawiera <b>Strony</b>, <b>Formularze internetowe</b>, <b>Ustawienia strony internetowej</b>, <b>Motywy strony internetowej</b>, <b>Ustawienia strony O nas</b> i <b>Ustawienia formularza kontaktowego</b>. <b>Ustawienia portalu</b>, <b>Skrypt strony internetowej</b>, <b>Paski boczne strony internetowej</b> i <b>Meta trasy witryny</b> są w folderze <b>Ustawienia</b>."
+msgid "The Web Site workspace shows the number of web pages, a chart of web pages by type and a preview of your home page. Click the preview to open the website in a new tab. The sidebar lists everything about your website: <b>Web Pages</b>, <b>Web Forms</b>, <b>Website Settings</b>, <b>Website Themes</b>, <b>About Us Settings</b>, <b>Contact Us Settings</b> and <b>Portal Settings</b>. <b>Website Sidebars</b>, <b>Website Route Meta</b> and <b>Website Script</b> are in the <b>Technical</b> folder. <b>Website</b> in the Settings sidebar opens this workspace too."
+msgstr ""
 
 #. Paragraph text in the Manual: Foundations Workspace
 msgid "The Website manual covers what each church shows on the website, such as its own About text and photo on the Locations page. With more than one church, tick <b>Publish</b> on each church that should appear on the website."
@@ -28542,8 +28561,8 @@ msgid "The members of {0} and everything that names it move to this family, and 
 msgstr "Członkowie rodziny {0} i wszystko, co ją wymienia, przechodzą do tej rodziny, a {0} zostaje usunięta. Ta rodzina zachowuje własne dane i dostaje z {0} te, których nie ma. Nie można cofnąć scalenia."
 
 #. Paragraph text in the Manual: Website Workspace
-msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Setup folder of the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
-msgstr "Menu to tabela <b>Menu</b> w <b>Ustawieniach portalu</b> (w folderze Ustawienia paska bocznego Strony kościoła). <b>Rola</b> w każdym wierszu decyduje, kto go widzi. Aby dodać, usunąć lub zmienić nazwę strony w menu, zmień tę tabelę. Wiersz strony spoza aplikacji, takiej jak strona tylko dla członków, otwiera tę stronę. Strona wyłączona w Opcjach kościoła znika z menu."
+msgid "The menu comes from the <b>Menu</b> table in <b>Portal Settings</b> (in the Web Site sidebar), so change that table to add, remove or rename a page. The <b>Role</b> on each row decides who sees it. A row can also open a page outside the app, such as a members-only page. If you turn a page off in Churchit Features, it leaves the menu."
+msgstr ""
 
 #. Description of the 'Wording Per Church' (Table) field in DocType 'Cit Giving
 #. Settings'
@@ -28765,8 +28784,8 @@ msgid "The pages about the church are gone for members too: Home, Beliefs, Sermo
 msgstr "Strony o kościele są dostępne także dla członków: Strona główna, Zasady wiary, Kazania, Misje, Służby, O nas, Kontakt, Lokalizacje, Oglądaj na żywo, Znajdź grupę, Karta powitalna, formularz próśb modlitewnych dla odwiedzających oraz Twoje własne Strony, które nie są Tylko dla członków."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b>, <b>Data</b> and <b>Setup</b>. Each folder ends with its reports."
-msgstr "Pasek boczny Osoby ma u góry strony używane codziennie: <b>Osoby</b>, <b>Rodziny</b>, <b>Grupy</b>, <b>Rolodex</b> i <b>Książka adresowa kościoła</b>. Pozostałe strony są w folderach: <b>Opieka</b>, <b>Odwiedzający i dalszy kontakt</b>, <b>Narzędzia grup</b>, <b>Członkostwo</b>, <b>Daty</b>, <b>Listy</b>, <b>Dane</b> i <b>Ustawienia</b>. Każdy folder kończy się swoimi raportami."
+msgid "The pages you use every day are at the top of the People sidebar: <b>People</b>, <b>Families</b>, <b>Groups</b>, <b>Rolodex</b> and <b>Church Directory</b>. The rest are in folders: <b>Care</b>, <b>Visitors &amp; Follow-up</b>, <b>Group Tools</b>, <b>Membership</b>, <b>Dates</b>, <b>Letters</b> and <b>Data</b>. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the <b>People</b> and <b>Groups &amp; Care</b> folders of the <b>Settings</b> sidebar."
+msgstr ""
 
 #. Description of a DocType
 msgid "The parts of a prayer: for example prayer requests, people and verses."
@@ -29507,8 +29526,8 @@ msgid "They were baptized on {0}."
 msgstr "Chrzest odbył się {0}."
 
 #. Paragraph text in the Help Workspace
-msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
-msgstr "Własne narzędzia Frappe są w aplikacji Framework, którą ekran Aplikacje pokazuje tylko Menedżerom systemu. Pasek boczny <b>Ustawienia</b> wymienia ustawienia, których potrzebuje kościół, takie jak Użytkownicy, Konta e-mail (w folderze E-mail) i Ustawienia druku (w folderze Druk). Kreator ustawień pyta, których części Churchit będzie używał Twój kościół. Aby później ukryć moduł, odznacz go w <b>Opcjach kościoła</b>."
+msgid "They're in the Framework app, which the Apps screen shows only to System Managers. The <b>Settings</b> sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in <b>Churchit Features</b>."
+msgstr ""
 
 #. Description of a DocType
 msgid "Things that need to get done (Like a checklist or ToDo list)"
@@ -29945,11 +29964,11 @@ msgstr "Ten zapis jest opłacony, więc usunąć go może tylko Administrator ko
 msgid "This site cannot send email yet. Ask the church office."
 msgstr "Ta witryna nie może jeszcze wysyłać e-maili. Zapytaj w kancelarii kościoła."
 
-msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Email > Email Accounts)."
-msgstr "Ta witryna nie może jeszcze wysyłać e-maili. Poproś Administratora systemu o dodanie wychodzącego Konta e-mail (Ustawienia > E-mail > Konta e-mail)."
+msgid "This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account (Settings > Communications > Email Accounts)."
+msgstr "Ta witryna nie może jeszcze wysyłać e-maili. Poproś Administratora systemu o dodanie wychodzącego Konta e-mail (Ustawienia > Komunikacja > Konta e-mail)."
 
-msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Module Settings > SMS Settings)."
-msgstr "Ta witryna nie może jeszcze wysyłać SMS-ów. Poproś Administratora systemu o wypełnienie Ustawień SMS (Ustawienia > Ustawienia modułów > Ustawienia SMS)."
+msgid "This site cannot send texts yet. Ask a System Manager to fill in SMS Settings (Settings > Communications > SMS Settings)."
+msgstr "Ta witryna nie może jeszcze wysyłać SMS-ów. Poproś Administratora systemu o wypełnienie Ustawień SMS (Ustawienia > Komunikacja > Ustawienia SMS)."
 
 msgid "This site cannot send texts."
 msgstr "Ta witryna nie może wysyłać SMS-ów."
@@ -30469,8 +30488,8 @@ msgid "To receive the person back into membership later, ask the church office t
 msgstr "Aby później ponownie przyjąć osobę do członkostwa, poproś kancelarię kościoła o ustawienie jej Statusu na Aktywny i dodanie wydarzenia z życia Członkostwo w jej Osobie."
 
 #. Paragraph text in the Manual: People Workspace
-msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Setup folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
-msgstr "Aby zobaczyć, co zostało wykonane, otwórz zakładkę Powiązania procesu albo Wykonania działań dalszego kontaktu w folderze Ustawienia. <b>Gotowe</b> znaczy, że działanie zostało wykonane, <b>Pominięto</b>, że nie było nic do zrobienia (na przykład osoba nie ma adresu albo jest już w grupie), a <b>Niepowodzenie</b> pokazuje błąd. Działanie, które się nie powiodło, nie wykonuje się ponownie."
+msgid "To see what ran, open the Connections tab of the workflow, or Follow-up Action Runs in the Visitors &amp; Follow-up folder. <b>Done</b> means the action ran, <b>Skipped</b> means there was nothing to do (for example, the person has no address or is already in the group), and <b>Failed</b> shows the error. A failed action doesn't run again."
+msgstr ""
 
 #. Paragraph text in the Manual: Communications Workspace
 msgid "To send the message later, set <b>Send At</b> before you click Send. It goes out within a few minutes of that time. Until then, a Church Manager can click <b>Actions</b>, then <b>Unschedule</b>, to turn it back into a draft and change it. A scheduled email is locked for Church Office users, so ask a Church Manager to unschedule it first. The Scheduled Emails shortcut lists the emails that are waiting."
@@ -31703,8 +31722,8 @@ msgid "Weekly Metrics"
 msgstr "Wskaźniki tygodniowe"
 
 #. Paragraph text in the Manual: Foundations Workspace
-msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Setup folder of the Summary sidebar."
-msgstr "Wskaźniki tygodniowe zachowują liczby z każdego tygodnia, aby było widać, jak z czasem wiedzie się kościołowi: obecność, nowi odwiedzający, aktywni członkowie, osoby w grupach, osoby w służbie oraz ofiary i ofiarodawcy. Churchit sam zapisuje co noc jeden rekord dla każdego tygodnia (i dla każdego kościoła, gdy jest ich więcej). Znajdziesz go w folderze Ustawienia na pasku bocznym Podsumowanie."
+msgid "Weekly Metrics keeps the numbers of each week, so you can see how the church is doing over time: attendance, first-time visitors, active members, people in groups, people who serve, and giving and givers. Every night, Churchit writes the record by itself: one for each week (and for each church, if you have more than one). You'll find it in the Key Reports folder of the Summary sidebar."
+msgstr ""
 
 msgid "Welcome"
 msgstr "Powitanie"
@@ -32767,8 +32786,8 @@ msgid "Yes. Churchit comes in English and in each language that Frappe translate
 msgstr "Tak. Churchit jest dostępny po angielsku i w każdym języku, który tłumaczy Frappe, oraz po suahili: afrikaans, arabski, bośniacki, bułgarski, birmański, chorwacki, czeski, duński, niderlandzki, fiński, francuski, niemiecki, hindi, węgierski, indonezyjski, włoski, khmerski, koreański, mongolski, norweski (bokmål), perski, polski, portugalski, portugalski brazylijski, rumuński, rosyjski, serbski (cyrylica i łacinka), chiński uproszczony, słoweński, hiszpański, suahili, szwedzki, tamilski, tajski, chiński tradycyjny, turecki, ukraiński, uzbecki, wietnamski. Menedżer systemu ustawia język całej strony w <b>Ustawieniach systemu</b>. Pracownik może wybrać własny język w <b>Ustawieniach</b> w menu użytkownika, a Menedżer systemu może ustawić język członka w jego użytkowniku. Odwiedzający stronę publiczną widzi język swojej przeglądarki. Frappe domyślnie wyłącza niektóre języki. Aby udostępnić jeden z nich, Menedżer systemu najpierw zaznacza <b>Włączone</b> przy tym języku na liście <b>Język</b>. Pierwsze tłumaczenia wykonało AI, więc osoba, dla której to język ojczysty, może znaleźć słowo do poprawy. Napisz do nas na <a href=\"https://github.com/meichthys/churchit/issues\">GitHub</a>."
 
 #. Paragraph text in the Help Workspace
-msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
-msgstr "Tak. Większość list wyboru, takich jak typy i statusy, oferuje na końcu <b>Utwórz nowy ...</b>. Administrator kościoła może też dodawać opcje w folderze Ustawienia każdego modułu. Aby dodać własne pola do formularza osoby lub rodziny, zobacz <a href=\"/desk/manual%3A-people\">Pola kościoła</a> w podręczniku Osoby."
+msgid "Yes. Most lists of choices, such as types and statuses, offer <b>Create a new ...</b> at the end. A Church Manager can also add choices in the <b>Settings</b> sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see <a href=\"/desk/manual%3A-people\">Church fields</a> in the People manual."
+msgstr ""
 
 msgid "You accepted."
 msgstr "Zaakceptowano."

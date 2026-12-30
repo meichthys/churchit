@@ -9,4 +9,4 @@ Church Managers add and change missionaries and agencies, and Church Staff can r
 
 The Missions workspace shows how many missionaries you support now, how many agencies you work with, a chart of missionaries by status and the Missionary Map. The map shows every missionary who has a pin, even the Sensitive ones, because only staff see it.
 
-The **Current Missionaries** card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists **Missionaries**, **Missionary Agencies**, **Missionary Letters** and **Letters Not Yet Read**. **Missionary Statuses** and **Support Frequencies** are in the **Setup** folder.
+The **Current Missionaries** card counts every missionary who is not Inactive, so Pending missionaries count too. Click the card to open the Current Missionaries list. The sidebar lists **Missionaries**, **Missionary Agencies**, **Missionary Letters** and **Letters Not Yet Read**. **Missionary Statuses** and **Support Frequencies** are in the **Prayer, Study & Missions** folder of the **Settings** sidebar.

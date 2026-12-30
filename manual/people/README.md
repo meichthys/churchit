@@ -13,4 +13,4 @@ The **People** workspace starts with the work that's waiting for you: **Open Car
 
 Below them, cards count your members, families and groups, first-time visitors, new members in the last 30 days and people who may have stopped coming. The charts show new members by month and baptisms by year.
 
-The pages you use every day are at the top of the People sidebar: **People**, **Families**, **Groups**, **Rolodex** and **Church Directory**. The rest are in folders: **Care**, **Visitors & Follow-up**, **Group Tools**, **Membership**, **Dates**, **Letters**, **Data** and **Setup**. Each folder ends with its reports.
+The pages you use every day are at the top of the People sidebar: **People**, **Families**, **Groups**, **Rolodex** and **Church Directory**. The rest are in folders: **Care**, **Visitors & Follow-up**, **Group Tools**, **Membership**, **Dates**, **Letters** and **Data**. Each folder ends with its reports. People Settings and the lists of choices, such as Member Statuses and Group Types, are in the **People** and **Groups & Care** folders of the **Settings** sidebar.

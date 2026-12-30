@@ -5,7 +5,7 @@ sidebar_position: 2
 ---
 An employer is your church as the tax office knows it: its legal name, its country, and the expense types that pay comes from. Most churches add one. If you have more than one church, add an employer for each church that pays people itself.
 
-1. Open **Employers** (in the Setup folder) and click **Add Payroll Employer**.
+1. Open **Employers** and click **Add Payroll Employer**.
 
 2. Type the **Legal Name**, as on the church's tax papers, and choose the **Country**. If you have one church, Churchit fills them in, so check them.
 

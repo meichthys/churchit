@@ -9,7 +9,7 @@ A list remembers the filters and the sort you last used on it. The number next t
 
 **Can I add my own choices to a drop-down list?**
 
-Yes. Most lists of choices, such as types and statuses, offer **Create a new ...** at the end. A Church Manager can also add choices in the Setup folder of each module. To add your own fields to the Person or Family form, see [Church fields](../people/person.md#church-fields) in the People manual.
+Yes. Most lists of choices, such as types and statuses, offer **Create a new ...** at the end. A Church Manager can also add choices in the **Settings** sidebar, where each part of the app has its own folder. To add your own fields to the Person or Family form, see [Church fields](../people/person.md#church-fields) in the People manual.
 
 **Can a report be emailed to me every week?**
 
@@ -21,7 +21,7 @@ Open the form, click **...** at the top right and choose **Take the Tour**. The 
 
 **Where are Frappe's own tools?**
 
-They're in the Framework app, which the Apps screen shows only to System Managers. The **Settings** sidebar lists the settings a church needs, such as Users, Email Accounts (in the Email folder) and Print Settings (in the Printing folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in **Churchit Features**.
+They're in the Framework app, which the Apps screen shows only to System Managers. The **Settings** sidebar lists the settings a church needs, such as Users, Email Accounts (in the Communications folder) and Print Settings (in the System folder). The setup wizard asks which parts of Churchit your church will use. To hide a module later, untick it in **Churchit Features**.
 
 **What is in the sample data, and how do I remove it?**
 

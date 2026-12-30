@@ -387,12 +387,12 @@ def get_sending_problem(channel: str) -> str | None:
 		if not can_send_texts():
 			return _(
 				"This site cannot send texts yet. Ask a System Manager to fill in SMS Settings "
-				"(Settings > Module Settings > SMS Settings)."
+				"(Settings > Communications > SMS Settings)."
 			)
 	elif not can_send_email():
 		return _(
 			"This site cannot send emails yet. Ask a System Manager to add an outgoing Email Account "
-			"(Settings > Email > Email Accounts)."
+			"(Settings > Communications > Email Accounts)."
 		)
 	return None
 

@@ -5,7 +5,7 @@ sidebar_position: 15
 ---
 When your church moves to Churchit, you can bring your people with you from another church system or a spreadsheet. Churchit makes a Person for each row and a Family for each household, and keeps the ID each person had in the old system. That way, when you import a newer file from the same system, Churchit updates those people instead of adding them again. Church Managers and System Managers can import people.
 
-Each import goes through Frappe's **Data Import** tool, in the Data folder of the People sidebar. It reads the file, shows you a preview, then adds the people in the background.
+Each import goes through Frappe's **Data Import** tool, in the Settings sidebar. It reads the file, shows you a preview, then adds the people in the background.
 
 :::note[Example]
 Your church used Planning Center. You export the people as a CSV file, make a Data Import with the type Planning Center Import, and upload the file. The preview asks you to map the Name Prefix "Mr." to Mr. After the import, 350 people and 140 families are in Churchit, and Possible Duplicates lists 4 pairs to check.
@@ -15,7 +15,7 @@ Your church used Planning Center. You export the people as a CSV file, make a Da
 
 1. In Planning Center People, open the gear menu and click **Import & Export CSV**, then **Start Export**. Download the CSV file from the email (open the ZIP file if needed).
 
-2. In Churchit, open **Data Imports** in the Data folder and click **Add Data Import**. Set **Document Type** to **Planning Center Import**.
+2. In Churchit, open **Data Imports** in the Settings sidebar and click **Add Data Import**. Set **Document Type** to **Planning Center Import**.
 
 3. For the first import, keep **Import Type** as **Insert New Records**. For a later import, choose **Insert or Update Records**.
 
