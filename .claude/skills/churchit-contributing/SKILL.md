@@ -173,9 +173,6 @@ Closes #<issue>
 ## What changed
 - <The three to five things a reviewer most needs to know. No file names.>
 
-## Tests
-<The commands that you ran and their result. Name each failure that is also on develop.>
-
 ## Screenshots
 <Before and after, desktop and mobile, for a desk or portal change. Omit for other changes.>
 ```
