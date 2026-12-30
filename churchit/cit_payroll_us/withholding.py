@@ -107,6 +107,12 @@ def check_rates(rates: dict) -> None:
 		raise ValueError("the adjustment for a married couple is not the higher one")
 
 
+def check_wage_base(rates: dict) -> None:
+	"""Raise a ValueError when *rates* have no Social Security wage base, which Publication 15-T does not print."""
+	if to_decimal(rates.get("wage_base")) <= to_decimal(rates["adjustment"]["other"]):
+		raise ValueError("the Social Security wage base is missing or too low")
+
+
 def check_examples(rates: dict, examples: list[dict]) -> None:
 	"""Raise a ValueError when *rates* do not give the tax of a worked example, or when there is none."""
 	if not examples:

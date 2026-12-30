@@ -63,6 +63,16 @@
       "name": "Cit Payroll Employer-us_filed_941",
       "default": "0",
       "description": "Tick it if the church has filed this quarterly form at any time."
+    },
+    {
+      "dt": "Cit Payroll Employer",
+      "fieldname": "us_form_8274_on",
+      "fieldtype": "Date",
+      "insert_after": "us_filed_941",
+      "label": "Form 8274 Filed On",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_form_8274_on",
+      "description": "Only if the church opted out of Social Security and Medicare for its staff with this form. Blank for most churches."
     }
   ],
   "custom_perms": [],

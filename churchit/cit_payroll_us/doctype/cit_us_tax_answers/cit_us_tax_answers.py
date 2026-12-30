@@ -10,6 +10,7 @@ from frappe.utils import add_days, flt, formatdate, getdate
 
 from churchit.church_scope import refuse_another_churches_parent
 from churchit.cit_payroll.periods import REGULAR
+from churchit.cit_payroll_us.due_dates import get_business_day
 from churchit.cit_payroll_us.withholding import (
 	HEAD_OF_HOUSEHOLD,
 	MARRIED,
@@ -28,10 +29,20 @@ STATUSES = {
 	"Married Filing Jointly or Qualifying Surviving Spouse": MARRIED,
 	"Head of Household": HEAD_OF_HOUSEHOLD,
 }
+# The month and the day of the next year.
+EXEMPTION_ENDS = 2, 15
+HALF_OR_MORE = "Half of the Time or More"
 # A Form W-4 from before this day asks for allowances.
 NEW_FORM_SINCE = getdate("2020-01-01")
 # What no amount on a pay slip depends on.
-NOTES = ("state_tax_note", "decided_by", "decided_on", "own_social_security", "form_4361_approved_on")
+NOTES = (
+	"state_tax_note",
+	"decided_by",
+	"decided_on",
+	"other_work",
+	"own_social_security",
+	"form_4361_approved_on",
+)
 
 
 class CitUSTaxAnswers(Document):
@@ -57,17 +68,35 @@ class CitUSTaxAnswers(Document):
 	@property
 	def is_calculated(self) -> bool:
 		"""True when Churchit works out the tax. Otherwise the treasurer types each amount."""
-		return self.is_minister and not self.is_rare_case
+		return bool(self.kind) and not self.is_rare_case
+
+	@property
+	def is_income_tax_withheld(self) -> bool:
+		"""True unless this is a minister who did not ask for it."""
+		return bool(self.withhold_federal_tax) if self.is_minister else True
+
+	@property
+	def is_w4_asked_for(self) -> bool:
+		return bool(self.withhold_federal_tax if self.is_minister else self.has_w4)
 
 	@property
 	def has_the_whole_w4(self) -> bool:
-		"""True when nothing is missing on the Form W-4 to withhold federal tax, or none is withheld."""
-		if not self.withhold_federal_tax:
+		"""True when nothing is missing on the Form W-4, or none is needed."""
+		if not self.is_w4_asked_for:
 			return True
 		if not self.w4_signed_on:
 			return False
+		if self.exemption_end:
+			return True
 		is_old_form = getdate(self.w4_signed_on) < NEW_FORM_SINCE
 		return bool(self.old_marital_status if is_old_form else self.filing_status)
+
+	@property
+	def exemption_end(self) -> date | None:
+		"""The last payday on which no federal income tax is withheld, because the worker claimed that on the form."""
+		if self.is_minister or not (self.has_w4 and self.is_exempt and self.w4_signed_on):
+			return None
+		return get_business_day(date(getdate(self.w4_signed_on).year + 1, *EXEMPTION_ENDS))
 
 	def refuse_a_second_from_this_day(self):
 		other = {"worker": self.worker, "from_date": self.from_date, "name": ("!=", self.name or "")}
@@ -106,11 +135,18 @@ class CitUSTaxAnswers(Document):
 			)
 
 	def refuse_a_form_to_come(self):
-		if self.withhold_federal_tax and self.w4_signed_on and getdate(self.w4_signed_on) > getdate():
+		if self.is_w4_asked_for and self.w4_signed_on and getdate(self.w4_signed_on) > getdate():
 			frappe.throw(_("The Form W-4 can't be signed on a day to come."))
 
-	def get_w4(self, rates: dict) -> W4:
-		"""The answers on the worker's Form W-4, whichever form it is."""
+	def get_w4(self, rates: dict, started_on: date) -> W4:
+		"""The answers on the Form W-4 of a worker who *started_on* that day, whichever form it is.
+
+		Without a form, or after an exemption ran out, the worker counts as single with no other answers. For somebody
+		from before 2020 that is an old form without allowances (IRS Publication 15-T)."""
+		if not self.is_w4_asked_for and started_on < NEW_FORM_SINCE:
+			return convert_old_form(rates, is_married=False, allowances=0, extra=to_decimal(0))
+		if not self.is_w4_asked_for or self.exemption_end:
+			return W4()
 		extra = to_decimal(flt(self.extra_withholding))
 		if getdate(self.w4_signed_on) < NEW_FORM_SINCE:
 			is_married = self.old_marital_status == "Married"

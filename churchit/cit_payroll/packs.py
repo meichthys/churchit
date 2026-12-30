@@ -124,6 +124,11 @@ class RecordOnly:
 		"""The part of the pay on *slip* that income tax is taken from, or 0 when the pack does not know it."""
 		return 0
 
+	def get_taxed_pay(self, lines: list) -> dict[str, float]:
+		"""{column of the Payroll Register: pay} for each tax that is taken from another part of the pay on the *lines* of
+		a slip than the income tax."""
+		return {}
+
 	def get_problems(self, slip: Document, worker: Document) -> list[Problem]:
 		"""What stops *slip*, and what the treasurer should know about it."""
 		if slip.no_regular_pay and not slip.lines:

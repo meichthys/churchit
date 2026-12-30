@@ -1,14 +1,15 @@
 # This source code is freely given for the sake of the gospel (Matthew 10:8)
 # and is licensed under MIT No Attribution (MIT-0).
 
-"""Works out the pay slip of a minister in the United States.
+"""Works out the pay slip of a church worker in the United States.
 
 A church withholds federal income tax from a minister only when they ask for it on a Form W-4, and never Social Security
-or Medicare. Housing that the church approved before the payday stays out of the taxable pay. The state's tax is an
-amount that the treasurer looks up.
+or Medicare. Housing that the church approved before the payday stays out of the taxable pay. Other staff pay all three
+taxes, and the church pays Social Security and Medicare a second time (`social_security.py`), unless it opted out with
+Form 8274. The state's tax is an amount that the treasurer looks up.
 
-Churchit does not work out the tax of other staff yet, nor of a rare case, nor of a payday that somebody records
-afterwards. There the treasurer types each line, with an item from the same list.
+Churchit does not work out the tax of a rare case, nor of a payday that somebody records afterwards. There the
+treasurer types each line, with an item from the same list.
 """
 
 from dataclasses import replace
@@ -23,10 +24,16 @@ from churchit.cit_payroll.doctype.cit_tax_table.cit_tax_table import get_table
 from churchit.cit_payroll.lines import OWED_KINDS, PAY, WITHHELD, clean_text, round_amount
 from churchit.cit_payroll.packs import AskedAmount, Form, Problem, RecordOnly
 from churchit.cit_payroll.periods import EVERY_OTHER_WEEK, MONTHLY, REGULAR, TWICE_A_MONTH, WEEKLY
-from churchit.cit_payroll.regular_pay import get_newest_rows, get_regular_lines
+from churchit.cit_payroll.regular_pay import (
+	get_hourly_rows,
+	get_lines_of_hours,
+	get_newest_rows,
+	get_regular_lines,
+)
 from churchit.cit_payroll.year_totals import CORRECTION
 from churchit.cit_payroll_us.doctype.cit_us_tax_answers.cit_us_tax_answers import (
-	NEW_FORM_SINCE,
+	HALF_OR_MORE,
+	US_TAX_ANSWERS,
 	CitUSTaxAnswers,
 	get_answers,
 )
@@ -45,9 +52,19 @@ from churchit.cit_payroll_us.items import (
 	ITEMS,
 	LOCAL_TAX,
 	MEDICARE,
+	ORDINARY_WAGES,
+	OVERTIME,
 	SOCIAL_SECURITY,
 	STATE_TAX,
 	TAX_CORRECTION,
+	Item,
+)
+from churchit.cit_payroll_us.reasons import get_reasons
+from churchit.cit_payroll_us.social_security import (
+	HIGHEST_YEARLY_PAY,
+	add_up_pay,
+	get_pay_before,
+	get_tax_lines,
 )
 from churchit.cit_payroll_us.states import STATE_TAX_PAGES, STATES_WITHOUT_INCOME_TAX
 from churchit.cit_payroll_us.tax_rates import UnitedStatesRates
@@ -66,6 +83,7 @@ class UnitedStates(RecordOnly):
 	def __init__(self, employer: Document):
 		super().__init__(employer)
 		self.tables = {}
+		self.worker_with_first_tax = None
 
 	@property
 	def withheld_columns(self):
@@ -85,10 +103,24 @@ class UnitedStates(RecordOnly):
 		answers = self.get_answers(slip, worker)
 		return slip.run_type == REGULAR and bool(answers) and answers.is_calculated
 
+	@property
+	def has_opted_out(self) -> bool:
+		"""True when the church's staff and the church pay no Social Security and Medicare, by Form 8274."""
+		return bool(self.employer.us_form_8274_on)
+
 	def get_items(self, worker: Document | None = None) -> dict[str, tuple[str, ...]]:
-		answers = worker and get_answers(worker.name, getdate())
-		is_calculated = bool(answers) and answers.is_calculated
-		return {item.name: item.kinds for item in ITEMS.values() if not (is_calculated and item.is_for_staff)}
+		return self.get_items_for(worker and get_answers(worker.name, getdate()))
+
+	def get_items_for(self, answers: CitUSTaxAnswers | None) -> dict[str, tuple[str, ...]]:
+		"""{item: its kinds} for a worker with these *answers*."""
+		return {item.name: item.kinds for item in ITEMS.values() if self.is_offered(item, answers)}
+
+	def is_offered(self, item: Item, answers: CitUSTaxAnswers | None) -> bool:
+		if self.has_opted_out and item.name in (SOCIAL_SECURITY, MEDICARE):
+			return False
+		if not (answers and answers.is_calculated):
+			return True
+		return not item.is_worked_out and (answers.is_minister or not item.is_for_ministers)
 
 	def get_kind_of_worker(self, slip: Document, worker: Document) -> str:
 		answers = self.get_answers(slip, worker)
@@ -109,8 +141,13 @@ class UnitedStates(RecordOnly):
 		if not self.is_calculated(slip, worker):
 			return [self.with_owed_to(line) for line in super().get_lines(slip, worker)]
 
+		period_to = getdate(slip.period_to)
 		typed = [line.as_dict() for line in slip.lines if line.is_typed]
-		regular = [] if slip.no_regular_pay else get_regular_lines(worker, getdate(slip.period_to))
+		typed = get_lines_of_hours(typed, worker, period_to)
+		regular = [] if slip.no_regular_pay else get_regular_lines(worker, period_to)
+		if self.get_blank_hours(typed, slip, worker) and not any(line["kind"] == PAY for line in regular):
+			# Nothing is taken from pay that is not there yet.
+			regular = []
 		if self.is_other_pay(typed) or any(line["item"] == STATE_TAX for line in typed):
 			# The state's tax on the worker is for the usual pay only.
 			regular = [line for line in regular if line["item"] != STATE_TAX]
@@ -121,8 +158,15 @@ class UnitedStates(RecordOnly):
 		return [
 			*(line for line in lines if line["kind"] == PAY),
 			*self.get_income_tax_lines(lines, slip, worker),
+			*self.get_social_security_lines(lines, slip, worker),
 			*(line for line in lines if line["kind"] != PAY),
 		]
+
+	def get_blank_hours(self, lines: list, slip: Document, worker: Document) -> list[str]:
+		"""The items that *worker* gets by the hour, while *lines* hold no hours for any of them."""
+		if slip.no_regular_pay or any(line.get("hours") for line in lines):
+			return []
+		return list(get_hourly_rows(worker, getdate(slip.period_to)))
 
 	def is_other_pay(self, typed: list) -> bool:
 		"""True when one of the *typed* lines changes the pay that is taxed."""
@@ -146,6 +190,17 @@ class UnitedStates(RecordOnly):
 	def get_taxable_pay(self, slip: Document, worker: Document) -> float:
 		return self.add_up_taxable(slip.lines, self.is_calculated(slip, worker))
 
+	def get_taxed_pay(self, lines: list) -> dict[str, float]:
+		"""What Form 941 asks for beside the taxable pay. A line that somebody typed does not say what it was taken from,
+		so there it is all the pay that the tax counts."""
+		pay = {}
+		for label, item in ((_("Social Security Wages"), SOCIAL_SECURITY), (_("Medicare Wages"), MEDICARE)):
+			taxes = [line for line in lines if line.item == item and line.kind == WITHHELD and line.amount]
+			if taxes:
+				base = sum(flt(line.taxable_base) for line in taxes)
+				pay[label] = base or round_amount(add_up_pay(lines))
+		return pay
+
 	def add_up_taxable(self, lines: list, is_calculated: bool) -> float:
 		"""The pay of *lines* that federal income tax is taken from. Typed lines do not say whether the church approved
 		the housing, so there none of it is taxed."""
@@ -159,16 +214,17 @@ class UnitedStates(RecordOnly):
 		return round_amount(total)
 
 	def get_income_tax_lines(self, lines: list[dict], slip: Document, worker: Document) -> list[dict]:
-		"""The federal income tax of *lines*, when there is pay, the minister asked for it and the rates are there."""
+		"""The federal income tax of *lines*, when there is pay, the rates are there and it is withheld."""
 		answers, table = self.get_answers(slip, worker), self.get_table(getdate(slip.payday))
 		is_paid = any(line["kind"] == PAY and line["amount"] for line in lines)
-		if not (is_paid and answers.withhold_federal_tax and table):
+		is_withheld = answers.is_income_tax_withheld and answers.has_the_whole_w4
+		if not (is_paid and table and is_withheld) or self.is_exempt(slip, worker):
 			return []
 
 		taxable = self.add_up_taxable(lines, is_calculated=True)
-		w4 = answers.get_w4(table.rates)
+		w4 = answers.get_w4(table.rates, getdate(worker.start_date))
 		if slip.no_regular_pay:
-			# The regular payday takes the extra amount that the minister asked for.
+			# The regular payday takes the extra amount that the worker asked for.
 			w4 = replace(w4, extra=to_decimal(0))
 		tax = get_income_tax(
 			table.rates,
@@ -188,6 +244,23 @@ class UnitedStates(RecordOnly):
 			}
 		]
 
+	def is_exempt(self, slip: Document, worker: Document) -> bool:
+		"""True while the worker's claim on Form W-4 that no federal income tax is withheld lasts."""
+		end = self.get_answers(slip, worker).exemption_end
+		return bool(end) and getdate(slip.payday) <= end
+
+	def get_social_security_lines(self, lines: list[dict], slip: Document, worker: Document) -> list[dict]:
+		"""The Social Security and Medicare of *lines*, which a church never takes from a minister."""
+		table = self.get_table(getdate(slip.payday))
+		if self.get_answers(slip, worker).is_minister or self.has_opted_out or not table:
+			return []
+		return get_tax_lines(self.get_pay_before(slip, worker), add_up_pay(lines), table.rates["wage_base"])
+
+	def get_pay_before(self, slip: Document, worker: Document) -> float:
+		if "us_pay_before" not in worker.flags:
+			worker.flags.us_pay_before = 0 if worker.is_new() else get_pay_before(worker, slip)
+		return worker.flags.us_pay_before
+
 	def get_problems(self, slip: Document, worker: Document) -> list[Problem]:
 		if slip.run_type == REGULAR and not self.get_answers(slip, worker):
 			return [
@@ -201,58 +274,112 @@ class UnitedStates(RecordOnly):
 			return [*self.get_item_problems(slip), *super().get_problems(slip, worker)]
 		if slip.no_regular_pay and not slip.lines:
 			return []
+		blank_hours = self.get_blank_hours(slip.lines, slip, worker)
 		if not any(line.kind == PAY for line in slip.lines):
-			return [Problem(_("there is no pay yet. Open the worker and add their regular pay."))]
+			message = _("there is no pay yet. Open the worker and add their regular pay.")
+			if blank_hours:
+				message = _("type the hours, or tick No Regular Pay This Time.")
+			return [Problem(message)]
 		return [
-			*self.get_item_problems(slip, is_calculated=True),
+			*self.get_hours_problems(slip, worker, blank_hours),
+			*self.get_answer_problems(slip, worker),
+			*self.get_item_problems(slip, self.get_answers(slip, worker)),
 			*self.get_regular_tax_problems(slip, worker),
 			*self.get_tax_problems(slip, worker),
 			*super().get_problems(slip, worker),
 			*self.get_housing_notes(slip),
 			*self.get_other_pay_notes(slip, worker),
+			*self.get_exemption_notes(slip, worker),
 			*self.get_first_tax_notes(slip),
 		]
 
-	def get_item_problems(self, slip: Document, is_calculated: bool = False) -> list[Problem]:
-		"""Lines whose item says nothing about the tax, and money for nobody."""
+	def get_hours_problems(self, slip: Document, worker: Document, blank_hours: list[str]) -> list[Problem]:
+		"""Hours that nobody typed. Beside a salary they are only a note, because there may be none."""
+		if not blank_hours:
+			return []
+		has_salary = any(line.kind == PAY and not line.is_typed for line in slip.lines)
+		message = _("type the hours, or tick No Regular Pay This Time.")
+		if has_salary:
+			message = _("no hours are typed for {0}.").format(", ".join(map(_, blank_hours)))
+		return [Problem(message, is_stop=not has_salary)]
+
+	def get_answer_problems(self, slip: Document, worker: Document) -> list[Problem]:
+		"""Tax answers that are missing, or that Churchit cannot work out the tax for."""
+		answers = self.get_answers(slip, worker)
+		message = None
+		if not answers.has_the_whole_w4:
+			message = _("the day or the filing status of the Form W-4 is missing.")
+		elif answers.is_minister and answers.other_work == HALF_OR_MORE:
+			message = _(
+				"with this much ordinary work, other tax rules apply to all of the pay. Ask an accountant, tick {0} in the tax answers and type the tax yourself."
+			).format(_(answers.meta.get_label("is_rare_case")))
+		elif (
+			answers.is_minister
+			and not answers.other_work
+			and any(line.item in (ORDINARY_WAGES, OVERTIME) for line in slip.lines)
+		):
+			message = _("answer how much ordinary work this minister does, in the tax answers.")
+		if not message:
+			return []
+		route = f"/desk/{frappe.scrub(US_TAX_ANSWERS).replace('_', '-')}/{answers.name}"
+		return [Problem(message, route=route, button=_("Open the Tax Answers"))]
+
+	def get_item_problems(self, slip: Document, answers: CitUSTaxAnswers | None = None) -> list[Problem]:
+		"""Lines whose item says nothing about the tax or is not for a worker with these *answers*, and money for
+		nobody. No *answers*: the treasurer types each line."""
 		problems = []
 		for line in slip.lines:
 			item = ITEMS.get(line.item)
 			if not item or line.kind not in item.kinds:
 				message = _("{0} ({1}) is not a pay item. Choose one from the list.")
 				problems.append(Problem(message.format(line.item, _(line.kind))))
-			elif is_calculated and item.is_for_staff and line.is_typed:
-				message = _("take off the line {0}. Churchit works out the tax of a minister.")
+			elif self.has_opted_out and item.name in (SOCIAL_SECURITY, MEDICARE):
+				message = _(
+					"take off the line {0}. The church opted out with Form 8274, and paying this tax can end that."
+				)
+				problems.append(Problem(message.format(line.item)))
+			elif answers and item.is_worked_out and line.is_typed:
+				message = _("take off the line {0}. Churchit works out this tax.")
+				problems.append(Problem(message.format(line.item)))
+			elif answers and item.is_for_ministers and not answers.is_minister:
+				message = _("{0} is only for a pastor or other minister. Choose another item.")
 				problems.append(Problem(message.format(line.item)))
 			elif line.kind in OWED_KINDS and line.amount and not clean_text(line.owed_to):
 				problems.append(Problem(_("type who gets the {0}, in Owed To.").format(line.item)))
 		return problems
 
 	def get_regular_tax_problems(self, slip: Document, worker: Document) -> list[Problem]:
-		"""Taxes in the regular pay of a minister, which would come on top of what Churchit works out."""
+		"""Taxes in the regular pay, which would come on top of what Churchit works out."""
 		if slip.no_regular_pay:
 			return []
-		message = _(
-			"end the line {0} in the Regular Pay of this worker. Churchit works out the tax of a minister."
-		)
+		message = _("end the line {0} in the Regular Pay of this worker. Churchit works out this tax.")
 		return [
 			Problem(message.format(line["item"]))
 			for line in get_regular_lines(worker, getdate(slip.period_to))
-			if line["item"] in ITEMS and ITEMS[line["item"]].is_for_staff
+			if line["item"] in ITEMS and ITEMS[line["item"]].is_worked_out
 		]
 
 	def get_tax_problems(self, slip: Document, worker: Document) -> list[Problem]:
 		"""What Churchit does not know about the federal and the state tax of a calculated *slip*."""
 		problems = []
 		payday = getdate(slip.payday)
-		if self.get_answers(slip, worker).withhold_federal_tax and not self.get_table(payday):
+		answers = self.get_answers(slip, worker)
+		if answers.is_income_tax_withheld and not self.get_table(payday):
 			message = _("Churchit has no tax rates for {0} yet.").format(payday.year)
 			problems.append(Problem(message, needs_tax_table=True))
+		if not (answers.is_minister or self.has_opted_out):
+			yearly_pay = self.get_pay_before(slip, worker) + add_up_pay(line.as_dict() for line in slip.lines)
+			if yearly_pay > HIGHEST_YEARLY_PAY:
+				message = _(
+					"this worker gets more than {0} this year, and Churchit doesn't work out the Additional Medicare Tax. Ask an accountant."
+				)
+				problems.append(Problem(message.format(self.format_amount(HIGHEST_YEARLY_PAY))))
 
 		is_typed = any(line.item == STATE_TAX and line.is_typed for line in slip.lines)
 		if not is_typed and any(asked.is_needed for asked in self.get_asked_amounts(slip, worker)):
 			message = _("type the state tax, or tick No State Tax.")
-			if self.is_other_pay([line for line in slip.lines if line.is_typed]):
+			is_hourly = any(line.hours for line in slip.lines)
+			if not is_hourly and self.is_other_pay([line for line in slip.lines if line.is_typed]):
 				message = _("the pay is not the usual one. Type the state tax for this payday.")
 			problems.append(Problem(message))
 		return problems
@@ -298,7 +425,7 @@ class UnitedStates(RecordOnly):
 	def get_other_pay_notes(self, slip: Document, worker: Document) -> list[Problem]:
 		"""Notes on taxes that do not fit the pay of this payday, because it is not the usual one."""
 		notes = []
-		if slip.no_regular_pay and self.get_answers(slip, worker).withhold_federal_tax:
+		if slip.no_regular_pay and any(line.item == INCOME_TAX for line in slip.lines):
 			notes.append(
 				_(
 					"the federal tax can be too low, because the regular pay is not on this pay slip. Add a gift to a regular payday instead."
@@ -309,12 +436,28 @@ class UnitedStates(RecordOnly):
 			notes.append(_("the Local Tax is the usual amount, but the pay is not the usual one. Check it."))
 		return [Problem(note, is_stop=False) for note in notes]
 
+	def get_exemption_notes(self, slip: Document, worker: Document) -> list[Problem]:
+		"""A note in the year in which the worker's claim to be exempt ends: ask again, or tax is withheld."""
+		payday, end = getdate(slip.payday), self.get_answers(slip, worker).exemption_end
+		if not end or payday.year < end.year:
+			return []
+		message = _(
+			"the exemption on the Form W-4 lasts until {0}. If the worker is still exempt, ask for a new form and add new tax answers."
+		)
+		if payday > end:
+			message = _(
+				"the exemption on the Form W-4 ended on {0}, so federal tax is withheld as for a single worker. Ask for a new form and add new tax answers."
+			)
+		return [Problem(message.format(formatdate(end, LONG_DATE_FORMAT)), is_stop=False)]
+
 	def get_first_tax_notes(self, slip: Document) -> list[Problem]:
-		"""A note on the first federal tax that the church ever withholds: a quarterly form starts with it."""
-		if self.employer.us_filed_941 or not any(line.item == INCOME_TAX for line in slip.lines):
+		"""A note on the first federal tax that the church ever withholds: a quarterly form starts with it. One worker of
+		the run has it, not each of them."""
+		if self.employer.us_filed_941 or not any(line.owed_to == IRS and line.amount for line in slip.lines):
 			return []
-		if self.has_withheld():
+		if self.worker_with_first_tax not in (None, slip.worker) or self.has_withheld():
 			return []
+		self.worker_with_first_tax = slip.worker
 		message = _("this is the church's first federal tax. From now on, it files Form 941 each quarter.")
 		return [Problem(message, is_stop=False)]
 
@@ -412,36 +555,7 @@ class UnitedStates(RecordOnly):
 		return [AskedAmount(STATE_TAX, state, is_needed, answers.state_tax_note or "", page)]
 
 	def get_reasons(self, slip: Document, worker: Document) -> list[str]:
-		answers = self.get_answers(slip, worker)
-		reasons = []
-		if housing := sum(
-			flt(line.amount) - flt(line.taxable_base) for line in slip.lines if line.kind == PAY
-		):
-			reasons.append(
-				_("{0} is housing that the church approved before the payday, so it is not taxed.").format(
-					self.format_amount(housing)
-				)
-			)
-		table = self.get_table(getdate(slip.payday))
-		if not answers.withhold_federal_tax:
-			reasons.append(_("No federal tax is withheld, because the worker did not ask for it."))
-		elif table:
-			extra = 0 if slip.no_regular_pay else flt(answers.extra_withholding)
-			reasons.append(self.get_income_tax_reason(answers, table, extra))
-		reasons.append(_("A church takes no Social Security or Medicare from a minister."))
-		if any(line.item == STATE_TAX and line.amount for line in slip.lines):
-			reasons.append(_("The state tax is the amount that somebody looked up and typed."))
-		return reasons
-
-	def get_income_tax_reason(self, answers: CitUSTaxAnswers, table: frappe._dict, extra: float) -> str:
-		year = table.from_date.year
-		is_old_form = getdate(answers.w4_signed_on) < NEW_FORM_SINCE
-		status = _(answers.old_marital_status if is_old_form else answers.filing_status)
-		if not extra:
-			return _("The federal tax comes from the IRS tables of {0} for: {1}.").format(year, status)
-		return _(
-			"The federal tax comes from the IRS tables of {0} for: {1}. It includes {2} more on each payday, as the worker asked."
-		).format(year, status, self.format_amount(extra))
+		return get_reasons(self, slip, worker)
 
 	def format_amount(self, amount: float) -> str:
 		return fmt_money(amount, currency=self.currency)

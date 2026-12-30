@@ -2,8 +2,8 @@
  "title": "United States 2027",
  "from_date": "2027-01-01",
  "to_date": "2027-12-31",
- "revision": 1,
- "source": "IRS Publication 15-T (2027), https://www.irs.gov/publications/p15t",
+ "revision": 2,
+ "source": "IRS Publication 15-T (2027), https://www.irs.gov/publications/p15t, and Publication 15",
  "rates": {
   "brackets": {
    "one_job": {
@@ -267,7 +267,8 @@
    "married": 12900,
    "other": 8600
   },
-  "allowance": 4300
+  "allowance": 4300,
+  "wage_base": 192300
  },
  "examples": [
   {

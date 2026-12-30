@@ -18,15 +18,18 @@
   "column_break_2",
   "decided_by",
   "decided_on",
+  "other_work",
   "tax_section",
   "own_social_security",
   "form_4361_approved_on",
+  "has_w4",
   "column_break_3",
   "withhold_federal_tax",
   "no_state_tax",
   "state_tax_note",
   "w4_section",
   "w4_signed_on",
+  "is_exempt",
   "filing_status",
   "old_marital_status",
   "old_allowances",
@@ -123,10 +126,18 @@
    "mandatory_depends_on": "eval:doc.kind === 'Pastor or Other Minister'"
   },
   {
+   "fieldname": "other_work",
+   "fieldtype": "Select",
+   "label": "Ordinary Work for the Church",
+   "options": "\nLess Than Half of the Time\nHalf of the Time or More",
+   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case",
+   "description": "Work that is not a minister's, such as in the office. Blank if there is none."
+  },
+  {
    "fieldname": "tax_section",
    "fieldtype": "Section Break",
    "label": "Taxes",
-   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case"
+   "depends_on": "eval:doc.kind && !doc.is_rare_case"
   },
   {
    "fieldname": "own_social_security",
@@ -134,14 +145,23 @@
    "label": "The Pastor's Own Social Security",
    "options": "Pays It\nDeclined It (Approved Form 4361)",
    "default": "Pays It",
-   "description": "The church withholds none either way."
+   "description": "The church withholds none either way.",
+   "depends_on": "eval:doc.kind === 'Pastor or Other Minister'"
   },
   {
    "fieldname": "form_4361_approved_on",
    "fieldtype": "Date",
    "label": "Form 4361 Approved On",
-   "depends_on": "eval:doc.own_social_security !== 'Pays It'",
+   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && doc.own_social_security !== 'Pays It'",
    "mandatory_depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.own_social_security !== 'Pays It'"
+  },
+  {
+   "fieldname": "has_w4",
+   "fieldtype": "Check",
+   "default": "1",
+   "label": "Signed Form W-4 on File",
+   "depends_on": "eval:doc.kind === 'Other Staff'",
+   "description": "Without one, Churchit uses the IRS rule for the Start Date."
   },
   {
    "fieldname": "column_break_3",
@@ -152,14 +172,15 @@
    "fieldtype": "Check",
    "default": "0",
    "label": "Withhold Federal Income Tax",
-   "description": "Only if the pastor asks for it on a signed Form W-4."
+   "description": "Only if the pastor asks for it on a signed Form W-4.",
+   "depends_on": "eval:doc.kind === 'Pastor or Other Minister'"
   },
   {
    "fieldname": "no_state_tax",
    "fieldtype": "Check",
    "default": "0",
    "label": "No State Tax Withheld",
-   "description": "Often none. Some states want it once you withhold federal tax."
+   "description": "Only if the state takes none from this worker."
   },
   {
    "fieldname": "state_tax_note",
@@ -172,36 +193,44 @@
    "fieldname": "w4_section",
    "fieldtype": "Section Break",
    "label": "Form W-4",
-   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax"
+   "depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4)"
   },
   {
    "fieldname": "w4_signed_on",
    "fieldtype": "Date",
    "label": "W-4 Signed On",
-   "mandatory_depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax"
+   "mandatory_depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4)"
+  },
+  {
+   "fieldname": "is_exempt",
+   "fieldtype": "Check",
+   "default": "0",
+   "label": "Exempt From Withholding",
+   "depends_on": "eval:doc.kind === 'Other Staff'",
+   "description": "Only if the worker claims it on the form. It lasts until the middle of February of the next year."
   },
   {
    "fieldname": "filing_status",
    "fieldtype": "Select",
    "label": "Filing Status",
    "options": "\nSingle or Married Filing Separately\nMarried Filing Jointly or Qualifying Surviving Spouse\nHead of Household",
-   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax && doc.w4_signed_on >= '2020-01-01'",
-   "mandatory_depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax && doc.w4_signed_on >= '2020-01-01'"
+   "depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4) && !(doc.kind === 'Other Staff' && doc.is_exempt) && doc.w4_signed_on >= '2020-01-01'",
+   "mandatory_depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4) && !(doc.kind === 'Other Staff' && doc.is_exempt) && doc.w4_signed_on >= '2020-01-01'"
   },
   {
    "fieldname": "old_marital_status",
    "fieldtype": "Select",
    "label": "Marital Status",
    "options": "\nSingle, or Married at the Higher Single Rate\nMarried",
-   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax && doc.w4_signed_on && doc.w4_signed_on < '2020-01-01'",
-   "mandatory_depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax && doc.w4_signed_on && doc.w4_signed_on < '2020-01-01'"
+   "depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4) && !(doc.kind === 'Other Staff' && doc.is_exempt) && doc.w4_signed_on && doc.w4_signed_on < '2020-01-01'",
+   "mandatory_depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4) && !(doc.kind === 'Other Staff' && doc.is_exempt) && doc.w4_signed_on && doc.w4_signed_on < '2020-01-01'"
   },
   {
    "fieldname": "old_allowances",
    "fieldtype": "Int",
    "label": "Allowances",
    "non_negative": 1,
-   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax && doc.w4_signed_on && doc.w4_signed_on < '2020-01-01'",
+   "depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4) && !(doc.kind === 'Other Staff' && doc.is_exempt) && doc.w4_signed_on && doc.w4_signed_on < '2020-01-01'",
    "description": "Line 5 of the form."
   },
   {
@@ -213,13 +242,14 @@
    "fieldtype": "Currency",
    "label": "Extra Withholding Each Payday",
    "non_negative": 1,
-   "description": "Step 4(c) of the form, or line 6 of a form from before 2020."
+   "description": "Step 4(c) of the form, or line 6 of a form from before 2020.",
+   "depends_on": "eval:!(doc.kind === 'Other Staff' && doc.is_exempt)"
   },
   {
    "fieldname": "more_section",
    "fieldtype": "Section Break",
    "label": "More W-4 Answers",
-   "depends_on": "eval:doc.kind === 'Pastor or Other Minister' && !doc.is_rare_case && doc.withhold_federal_tax && doc.w4_signed_on >= '2020-01-01'",
+   "depends_on": "eval:!doc.is_rare_case && (doc.kind === 'Pastor or Other Minister' ? doc.withhold_federal_tax : doc.kind === 'Other Staff' && doc.has_w4) && !(doc.kind === 'Other Staff' && doc.is_exempt) && doc.w4_signed_on >= '2020-01-01'",
    "collapsible": 1,
    "collapsible_depends_on": "eval:doc.has_two_jobs || doc.credits || doc.other_income || doc.deductions"
   },
@@ -259,7 +289,7 @@
  "grid_page_length": 50,
  "index_web_pages_for_search": 0,
  "links": [],
- "modified": "2026-12-24 08:02:40.000000",
+ "modified": "2026-12-29 22:50:10.000000",
  "modified_by": "Administrator",
  "module": "Cit Payroll US",
  "name": "Cit US Tax Answers",
