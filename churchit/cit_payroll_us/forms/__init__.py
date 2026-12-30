@@ -5,7 +5,12 @@
 
 The map of boxes belongs to the year, like the tax rate tables: `maps/<year>.json` names the page of each copy with
 the start of its field names, and the number of each box. `blank/w2-<year>.pdf` is the form of that year from irs.gov.
-A filled form is returned as bytes and never stored, because it holds a worker's pay and Social Security number.
+A filled form is returned as bytes and never stored, because it holds a worker's pay.
+
+Churchit never asks for the whole Social Security number, so nobody can read it here or in a backup. The IRS lets the
+copies of the employee show only its last four digits. A copy in `copies_without_ssn` goes to a state office, which
+may want the whole number, so somebody types it in the PDF. Copy A has no line in the map: the Social Security
+Administration refuses it from this PDF. Each page has two forms, for two employees, and only the upper one is used.
 
 Only a minister's form: other staff also need their Social Security and Medicare wages, which Churchit doesn't know.
 """
@@ -48,15 +53,17 @@ def get_map(year: int) -> dict:
 
 
 def fill_w2(worker: Document, year: int) -> bytes:
-	"""The Form W-2 of *worker* for *year* as a PDF, each copy filled in. Never store it."""
+	"""The Form W-2 of *worker* for *year* as a PDF, without Copy A. Never store it."""
 	form = get_map(year).get(W2)
 	if not form:
 		frappe.throw(_("Churchit has no Form W-2 for {0} yet.").format(year))
 	values = get_w2_values(worker, year)
-	copies = {
-		int(page): {f"{prefix}{form['boxes'][box]}": value for box, value in values.items()}
-		for page, prefix in form["copies"].items()
-	}
+	copies = {}
+	for page, prefix in form["copies"].items():
+		left_out = {"ssn"} if page in form["copies_without_ssn"] else set()
+		copies[int(page)] = {
+			f"{prefix}{form['boxes'][box]}": value for box, value in values.items() if box not in left_out
+		}
 	return fill_pdf((FORMS / "blank" / f"{W2}-{year}.pdf").read_bytes(), copies)
 
 
@@ -94,8 +101,8 @@ def get_w2_values(worker: Document, year: int) -> dict[str, str]:
 	first_name, last_name, suffix = split_name(worker.legal_name)
 	housing = figures["housing"]
 	return {
-		"ssn": format_number(worker.us_ssn, _("Social Security Number"), 3, 5),
-		"ein": format_number(employer.us_ein, _("Employer Identification Number (EIN)"), 2),
+		"ssn": get_masked_ssn(worker.tax_id_ending),
+		"ein": format_ein(employer.us_ein),
 		"employer": get_employer_text(employer),
 		"first_name": first_name,
 		"last_name": last_name,
@@ -202,15 +209,19 @@ def get_address_text(line_1: str, line_2: str, city: str, state: str, postal_cod
 	return "\n".join(filter(None, (line_1, line_2, place)))
 
 
-def format_number(number: str | None, label: str, *hyphens: int) -> str:
-	"""The nine digits of *number* with hyphens before these positions, or blank when nobody typed it."""
-	digits = "".join(character for character in number or "" if character.isdecimal())
+def get_masked_ssn(ending: str | None) -> str:
+	"""A Social Security number that shows only its *ending*, or blank when that is not four digits."""
+	return f"***-**-{ending}" if ending and ending.isdecimal() and len(ending) == 4 else ""
+
+
+def format_ein(number: str | None) -> str:
+	"""The employer's nine digits as 12-3456789, or blank when nobody typed them."""
 	if not number:
 		return ""
+	digits = "".join(character for character in number if character.isdecimal())
 	if len(digits) != 9:
-		frappe.throw(_("{0} must have nine digits.").format(label))
-	starts = (0, *hyphens)
-	return "-".join(digits[start:end] for start, end in zip(starts, (*hyphens, 9), strict=True))
+		frappe.throw(_("The Employer Identification Number (EIN) must have nine digits."))
+	return f"{digits[:2]}-{digits[2:]}"
 
 
 def format_money(amount: float) -> str:

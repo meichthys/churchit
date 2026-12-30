@@ -1,19 +1,5 @@
 {
-  "custom_fields": [
-    {
-      "dt": "Cit Payroll Worker",
-      "fieldname": "us_ssn",
-      "fieldtype": "Data",
-      "permlevel": 1,
-      "no_copy": 1,
-      "insert_after": "tax_id_ending",
-      "label": "Social Security Number",
-      "module": "Cit Payroll US",
-      "name": "Cit Payroll Worker-us_ssn",
-      "depends_on": "eval:doc.country === 'United States'",
-      "description": "For Form W-2. Only Church Payroll Editors can see it."
-    }
-  ],
+  "custom_fields": [],
   "custom_perms": [],
   "doctype": "Cit Payroll Worker",
   "links": [

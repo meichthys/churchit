@@ -28,7 +28,7 @@ If Churchit works out your tax, a window asks for everything at once (see [Add a
 
 - If the person has no address of their own, Churchit copies the one of their family.
 
-- **Tax ID Ending** holds the last four digits only. Keep the full number on the signed paper. In the United States, **Social Security Number** holds the full number for [Form W-2](us-pastors.md#fill-in-form-w-2), and only Church Payroll Editors can see it. Leave it blank if you don't use that form.
+- **Tax ID Ending** holds the last four digits only. Keep the full number on the signed paper.
 
 - When someone leaves, type the **End Date**. For 60 days you can still add them to a pay run, for a last payday.
 

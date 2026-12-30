@@ -5,7 +5,6 @@ from io import BytesIO
 from unittest import TestCase
 
 import frappe
-from frappe import client
 from frappe.utils.response import build_response
 from freezegun import freeze_time
 from pypdf import PdfReader
@@ -17,10 +16,11 @@ from churchit.cit_payroll_us.forms import (
 	FORMS,
 	W2,
 	fill_pdf,
-	format_number,
+	format_ein,
 	get_address_text,
 	get_field_names,
 	get_map,
+	get_masked_ssn,
 	get_w2_figures,
 	split_name,
 )
@@ -50,6 +50,7 @@ class TestFormFiles(TestCase):
 			form = get_map(int(path.stem))[W2]
 			pages = PdfReader(FORMS / "blank" / f"{W2}-{path.stem}.pdf").pages
 			self.assertEqual(set(form["boxes"]), BOXES)
+			self.assertLessEqual(set(form["copies_without_ssn"]), set(form["copies"]))
 			self.assertIn(path.stem, pages[1].extract_text())
 			for page, prefix in form["copies"].items():
 				names = get_field_names(pages[int(page)])
@@ -69,10 +70,11 @@ class TestFormFiles(TestCase):
 		self.assertEqual(
 			get_address_text("1 Main St", "", "Mesa", "AZ", "85201"), "1 Main St\nMesa, AZ 85201"
 		)
-		self.assertEqual(format_number("123 45 6789", "SSN", 3, 5), "123-45-6789")
-		self.assertEqual(format_number("123456789", "EIN", 2), "12-3456789")
-		self.assertEqual(format_number(None, "EIN", 2), "")
-		self.assertRaises(frappe.ValidationError, format_number, "1234", "SSN", 3, 5)
+		self.assertEqual(get_masked_ssn("6789"), "***-**-6789")
+		self.assertEqual([get_masked_ssn(ending) for ending in (None, "", "89", "A789")], [""] * 4)
+		self.assertEqual(format_ein("12 3456789"), "12-3456789")
+		self.assertEqual(format_ein(None), "")
+		self.assertRaises(frappe.ValidationError, format_ein, "1234")
 
 
 @freeze_time("2028-01-10")
@@ -85,12 +87,12 @@ class TestFormW2(PastorTest):
 		download_w2(worker.name, year)
 		return build_response()
 
-	def test_the_download_fills_in_every_copy(self):
+	def test_the_download_fills_in_every_copy_but_copy_a(self):
 		self.employer.db_set("us_ein", "123456789")
 		pastor = self.make_pastor()
 		pastor.update(
 			{
-				"us_ssn": "123456789",
+				"tax_id_ending": "6789",
 				"address_line_1": "1 Main St",
 				"city": "Mesa",
 				"state": "AZ",
@@ -106,7 +108,7 @@ class TestFormW2(PastorTest):
 		self.assertEqual((response.status_code, response.mimetype), (200, "application/pdf"))
 		pages = get_filled(response.data)
 
-		self.assertEqual(list(pages), [1, 2, 3, 5, 7, 9])
+		self.assertEqual(list(pages), [2, 3, 5, 7, 9])
 		boxes = get_map(2027)[W2]["boxes"]
 		for page, values in pages.items():
 			prefix = get_map(2027)[W2]["copies"][str(page)]
@@ -115,7 +117,8 @@ class TestFormW2(PastorTest):
 			self.assertEqual(
 				found,
 				{
-					"ssn": "123-45-6789",
+					# The state's copy, page 2, leaves it for somebody to type.
+					"ssn": None if page == 2 else "***-**-6789",
 					"ein": "12-3456789",
 					"first_name": "_Test",
 					"last_name": "Aquila",
@@ -168,7 +171,7 @@ class TestFormW2(PastorTest):
 		with self.assertRaisesRegex(frappe.ValidationError, "only for a pastor"):
 			self.download(staff)
 
-	def test_only_an_editor_of_the_church_gets_the_form_and_the_number(self):
+	def test_only_an_editor_of_the_church_gets_the_form(self):
 		_root, branch_a, branch_b = make_two_churches()
 		reader = ensure_user("_test_w2_reader@example.com", "Reader", (READER,))
 		editor = ensure_user("_test_w2_editor@example.com", "Editor", (EDITOR,))
@@ -183,21 +186,17 @@ class TestFormW2(PastorTest):
 				calculation="Calculate",
 				us_state="Arizona",
 			)
-			worker = make_worker(
-				employer, f"_Test {church}", ("Ministry Pay", "Pay", 4000), us_ssn="123456789"
-			)
+			worker = make_worker(employer, f"_Test {church}", ("Ministry Pay", "Pay", 4000))
 			make_answers(worker)
 			pay(worker, JANUARY)
 			workers.append(worker)
 		mine, other = workers
 
 		frappe.set_user(reader)
-		self.assertFalse(client.get("Cit Payroll Worker", mine.name).get("us_ssn"))
 		self.assertRaises(frappe.PermissionError, self.download, mine)
 		self.assertNotIn("year_form", execute({"show": "Year"})[1][0])
 
 		frappe.set_user(editor)
-		self.assertEqual(client.get("Cit Payroll Worker", mine.name)["us_ssn"], "123456789")
 		self.assertEqual(self.download(mine).status_code, 200)
 		self.assertRaises(frappe.PermissionError, self.download, other)
 		self.assertEqual(execute({"show": "Year"})[1][0]["year_form"]["year"], 2027)
