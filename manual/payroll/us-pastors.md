@@ -71,6 +71,38 @@ For someone who starts, the list also has a **New Hire Report**. File it on your
 
 Churchit reminds Church Payroll Editors five days before something is due. If it's a day late, Church Finance and Church Managers hear of it too, with no names or amounts.
 
+## Fill in Form W-2
+
+In January, each pastor gets a Form W-2 for the year that ended. Churchit fills in the IRS form from the final pay slips. The first year is 2027.
+
+1. Open the [employer](employers.md) and type the **Employer Identification Number (EIN)**.
+
+2. Open the [worker](workers.md) and check the address and **Tax ID Ending**, the last four digits of the Social Security number.
+
+3. Open the [Payroll Register](payroll-register.md), choose the dates of the year, and set **One Row for Each** to **Year**.
+
+4. In the row of the worker, click **Form W-2** beside the year. The PDF downloads to your computer, and Churchit keeps no copy of it. A message then tells you where to type the Social Security number.
+
+5. Check each box, and type what's missing. You can still type in the PDF.
+
+Churchit fills in the names, the addresses, the EIN, the taxable pay (box 1), the federal income tax (box 2) and the housing allowance that wasn't taxed (box 14). Type these yourself:
+
+- **The whole Social Security number, on Copy 1 only.** Copy 1 is for a state or city that wants a paper form. The pastor's copies show only the last four digits, such as `***-**-6789`, which the IRS allows. Churchit never asks for the whole number: keep it on the signed Form W-4.
+
+- **Retirement.** Box 12 with its code, such as E for a 403(b), and the **Retirement plan** box in box 13.
+
+- **State and local tax.** Boxes 15 to 20.
+
+- **The name.** Churchit takes the last word of the legal name as the last name. Correct a last name that has two words.
+
+Each page has the same form twice, because paper forms hold two employees on a sheet. Churchit fills in the upper one, and the lower one stays blank. Don't copy the pastor's numbers into it.
+
+:::caution[This PDF doesn't file anything]
+You still send the numbers to the Social Security Administration. Type them at `www.ssa.gov/bso`, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it.
+:::
+
+For other staff, Churchit refuses, because their form also needs their Social Security and Medicare wages. Your payroll company or accountant has those.
+
 ## Change the tax answers
 
 When the pastor gives you a new Form W-4, open the worker, then **US Tax Answers**. Click **Change from a Later Day**, type the day from which the new answers count, change them and save. Paydays before that day keep the old answers.

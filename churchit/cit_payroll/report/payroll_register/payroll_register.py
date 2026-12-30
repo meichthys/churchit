@@ -10,6 +10,7 @@ from frappe.utils import add_days, add_months, flt, formatdate, get_last_day, ge
 from pypika import Order
 
 from churchit.church_scope import get_church_columns, scoped
+from churchit.cit_payroll.access import EDITOR
 from churchit.cit_payroll.lines import KINDS, clean_text
 from churchit.cit_payroll.packs import get_pack
 from churchit.cit_payroll.run_view import SUMS
@@ -32,6 +33,8 @@ def execute(filters=None):
 	rows = {}
 	for slip in slips:
 		add_slip(rows, slip, get_period(slip, filters), lines.get(slip.name, []))
+	if filters.show == YEAR and EDITOR in frappe.get_roles():
+		add_year_forms(rows, slips)
 	data = get_sorted_rows(rows)
 	has_taxable_pay = any(slip.taxable_pay for slip in slips)
 	columns = [*get_columns(filters, items, has_taxable_pay), *get_church_columns(filters)]
@@ -150,6 +153,14 @@ def add_slip(rows: dict, slip, period: tuple[date, str], lines: list) -> None:
 		row[field] = flt(row.get(field)) + flt(line.amount)
 
 
+def add_year_forms(rows: dict, slips: list) -> None:
+	"""Give each of the *rows* of a year the form that its employer's pack fills in, for the link of the script."""
+	employers = {slip.worker: slip.employer for slip in slips}
+	for (start, worker), row in rows.items():
+		if form := get_pack(employers[worker]).get_year_form(start.year):
+			row["year_form"] = {**form, "year": start.year}
+
+
 def get_sorted_rows(rows: dict) -> list[dict]:
 	"""The *rows* of `add_slip`: the newest period first, and by name in each."""
 	by_name = sorted(rows.items(), key=lambda pair: (pair[1]["worker_name"].casefold(), pair[0][1]))
@@ -171,7 +182,7 @@ def get_columns(filters, items: dict, has_taxable_pay: bool) -> list[dict]:
 			"fieldtype": "Data",
 			"label": _(show),
 			"align": "left",
-			"width": 120 if show == PAYDAY else 210,
+			"width": {PAYDAY: 120, YEAR: 250}.get(show, 210),
 		},
 	]
 	for field, label in (

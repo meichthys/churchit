@@ -12,9 +12,19 @@
     },
     {
       "dt": "Cit Payroll Employer",
+      "fieldname": "us_ein",
+      "fieldtype": "Data",
+      "insert_after": "us_section",
+      "label": "Employer Identification Number (EIN)",
+      "module": "Cit Payroll US",
+      "name": "Cit Payroll Employer-us_ein",
+      "description": "The nine digits from the IRS, for Form W-2."
+    },
+    {
+      "dt": "Cit Payroll Employer",
       "fieldname": "us_state",
       "fieldtype": "Autocomplete",
-      "insert_after": "us_section",
+      "insert_after": "us_ein",
       "label": "US State",
       "module": "Cit Payroll US",
       "name": "Cit Payroll Employer-us_state",

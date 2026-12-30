@@ -44,6 +44,10 @@ GET_BY_DESIGN = {
 		"the signed link at the foot of every Church Email; GET only shows a confirm button and the POST "
 		"acts; the signature is the check, not the session"
 	),
+	"churchit.cit_payroll_us.forms.api.download_w2": (
+		"a click in the Payroll Register downloads it with GET; it writes only the Access Log entry of the "
+		"download, and the PDF goes to the browser that asked"
+	),
 	"churchit.cit_people.ai.get_group_briefing": (
 		"an AI app reads a briefing with GET, so MCP runs it with read permission; it writes only the "
 		"Access Log entry of the read"
