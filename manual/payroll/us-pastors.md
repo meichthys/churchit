@@ -5,7 +5,7 @@ sidebar_position: 8
 ---
 For a church in the United States, Churchit works out a pastor's pay slip: the housing allowance, the federal income tax and the take-home pay. It also tells you when to pay the IRS and when to file Form 941.
 
-Churchit works out the tax of ministers only. For other staff, type the tax from your payroll company or accountant on each [pay run](pay-runs.md#type-a-pay-slip), as before.
+For a secretary, a custodian or anyone else who isn't a minister, see [Staff in the United States](us-staff.md).
 
 ## Turn it on
 
@@ -45,6 +45,8 @@ A pastor gets $4,000 of ministry pay and $2,000 for housing each month. The elde
 
 - **Retirement.** What the pastor saves in a 403(b) plan is a row in Regular Pay, with the plan in **Owed To**.
 
+- **Ordinary work.** If the pastor also does work that isn't a minister's, such as in the office, choose how much of it in **Ordinary Work for the Church**. For less than half of their time, nothing changes. From half on, other rules count for all of the pay, so the pay run stops. Ask an accountant.
+
 - **Rare cases.** Tick **Religious Order, Form 4029, Visa or Overseas Work** if it fits. You then type this worker's tax yourself.
 
 ## Run a payday
@@ -63,7 +65,9 @@ From the first federal tax that you withhold on, the church files Form 941 for e
 
 - **Federal Income Tax** goes on line 3.
 
-- If the church pays only pastors, check the box on line 4, because none of the pay is subject to Social Security or Medicare.
+- **Social Security Wages** and **Medicare Wages** go on lines 5a and 5c. The form takes both halves of the tax from them. If its total is a few cents off from what you paid, that's rounding, and line 7 is for it.
+
+- If the church pays only pastors, or filed Form 8274, check the box on line 4, because none of the pay is subject to Social Security or Medicare.
 
 A quarter without any pay run isn't on the list. Unless the IRS told the church otherwise, file the form for that quarter too, with zeros.
 
@@ -101,7 +105,7 @@ Each page has the same form twice, because paper forms hold two employees on a s
 You still send the numbers to the Social Security Administration. Type them at `www.ssa.gov/bso`, which is free, with the whole Social Security number. Churchit leaves the red Copy A blank, because the Social Security Administration doesn't accept it from this PDF and can charge a penalty for it.
 :::
 
-For other staff, Churchit refuses, because their form also needs their Social Security and Medicare wages. Your payroll company or accountant has those.
+For other staff, Churchit doesn't fill in the form yet. The [Payroll Register](payroll-register.md) has the numbers.
 
 ## Change the tax answers
 
@@ -111,7 +115,7 @@ When the pastor gives you a new Form W-4, open the worker, then **US Tax Answers
 
 The IRS sets new rates each year. Churchit gets them by itself in December, and **Tax Tables** (in the Setup folder) shows which years are there. In **Payroll Settings** you can turn this off.
 
-If a payday comes and its year is missing, the pay run stops. Click **Make a Tax Table** and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is.
+If a payday comes and its year is missing, the pay run stops. Click **Make a Tax Table** and copy the numbers from IRS Publication 15-T into the window. It shows you where each one is. The last one, the Social Security wage base, is in Publication 15.
 
 ## Please confirm
 

@@ -16,6 +16,8 @@ The **Payroll Register** lists what each worker got, from the submitted pay slip
 
 - Choose a **Worker** to see one person.
 
+- For a church in the United States, the register also shows the pay that each tax was taken from: **Taxable Pay** for the income tax, **Social Security Wages** and **Medicare Wages**.
+
 - For a church in the United States, Church Payroll Editors can click **Form W-2** beside the year, when there is **One Row for Each** **Year** (see [Fill in Form W-2](us-pastors.md#fill-in-form-w-2)).
 
 To download the report as a spreadsheet, click **...**, then **Export**. Only Church Payroll Editors can do this. Leave **Export in Background** unticked. The report has no PDF button, because a copy of the PDF would stay in Churchit, where a System Manager can open it.

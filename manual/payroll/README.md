@@ -5,7 +5,7 @@ desk_title: 💵Church Payroll Manual
 ---
 Church Payroll records what the church pays its pastors and staff. On each payday you type the amounts from your payroll company or accountant. Churchit adds them up, prints the pay slips, takes the money out of the funds, and lists what you still have to send to a tax office or a pension fund. It works in any country.
 
-For [pastors in the United States](us-pastors.md), Churchit also works out the federal income tax. Everywhere else you type the tax.
+For [pastors](us-pastors.md) and [staff](us-staff.md) in the United States, Churchit also works out the federal taxes. Everywhere else you type the tax.
 
 Churchit sends no money. You pay your workers and the tax office from your bank or on the official website, as you do today.
 

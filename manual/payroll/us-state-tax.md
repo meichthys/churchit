@@ -1,7 +1,7 @@
 ---
 title: State tax in the United States
 emoji: 🗺️
-sidebar_position: 9
+sidebar_position: 10
 ---
 Churchit doesn't work out state income tax. You look the amount up on the state's own website and type it once. Churchit uses it on every payday and reminds you to look it up again.
 
@@ -18,6 +18,8 @@ Alaska, Florida, Nevada, New Hampshire, South Dakota, Tennessee, Texas, Washingt
 4. Look up the tax for one payday, with the pay that's taxed and how often you pay.
 
 5. On the [worker](workers.md), add a row to **Regular Pay**: **State Tax** and the amount. In **How to Work Out the State Tax** on the tax answers, type how you found it, such as "2.0% of pay, Form A-4". The pay run shows it to whoever looks the amount up next time.
+
+If the worker is paid by the hour, leave out the row. Type the amount on each payday instead, beside the hours.
 
 Look the amount up again each January, after a raise, and when the worker gives you a new form. The pay run reminds you.
 

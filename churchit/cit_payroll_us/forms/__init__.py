@@ -12,7 +12,7 @@ copies of the employee show only its last four digits. A copy in `copies_without
 may want the whole number, so somebody types it in the PDF. Copy A has no line in the map: the Social Security
 Administration refuses it from this PDF. Each page has two forms, for two employees, and only the upper one is used.
 
-Only a minister's form: other staff also need their Social Security and Medicare wages, which Churchit doesn't know.
+Only a minister's form: other staff also need the boxes for Social Security and Medicare, which are not in the map.
 """
 
 import json
